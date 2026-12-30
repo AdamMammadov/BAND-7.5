@@ -1,0 +1,415 @@
+# n401 | B2 | Past Simple, Past Continuous, Past Perfect: hekayə | C4 C5 I6
+| fon, davam edən | **was / were -ing** | The sun **was shining**. |
+| əsas hadisələr | **Past Simple** | Suddenly the phone **rang**. |
+| əvvəl baş vermiş | **had V3** | I **had forgotten** my key. |
+| əvvəl davam etmiş | **had been -ing** | I **had been waiting** for an hour. |
+Speaking Part 2-də bir hekayədə dördünü işlətmək Grammar balını birbaşa qaldırır.
+> I was walking home when I saw an accident. = Evə gedərkən qəza gördüm.
+> She was tired because she had been working all night. = Bütün gecə işlədiyi üçün yorğun idi.
+> By the time the police came, the thief had escaped. = Polis gələnə qədər oğru qaçmışdı.
+> While we were having dinner, the lights went out. = Biz şam yeməyi yeyərkən işıqlar söndü.
+> He had never spoken in public before that day. = O günə qədər heç vaxt camaat qarşısında danışmamışdı.
+! Hal felləri (know, want, have) fonda da Past Simple qalır: "I was knowing him" səhvdir.
+Q I ___ a shower when the phone rang. | was having* / had / had had | Davam edən fon.
+Q The ground was wet because it ___ . | had been raining* / was rained / rains | Əvvəl davam edib.
+Q When I ___ the noise, I ran outside. | heard* / was hearing / had been hearing | Bir an.
+T They ___ (drive) for six hours before they stopped. | had been driving | Dayanana qədər müddət.
+T As I ___ (cross) the street, a car nearly hit me. | was crossing | Fon.
+X While I walked home, I was seeing him. = While I was walking home, I saw him. | Fon və hadisə.
+X After he has eaten, he left. = After he had eaten, he left. | Keçmişdən əvvəl.
+
+# n402 | B2 | Past Perfect Continuous | I10
+**had been + -ing**: keçmişdəki bir andan əvvəl davam edən proses.
+- Müddət: She **had been studying** for hours before the exam.
+- Səbəb: His eyes were red; he **had been crying**.
+- Nəticə və ya say varsa: had V3: She **had read** 200 pages.
+> We had been waiting for two hours when the bus arrived. = Avtobus gələndə iki saat idi gözləyirdik.
+> He was out of breath because he had been running. = Qaçdığı üçün nəfəsi kəsilmişdi.
+> How long had you been living there before you moved? = Köçməzdən əvvəl orada nə qədər yaşayırdın?
+> The company had been losing money for years. = Şirkət illərlə pul itirirdi.
+> She hadn't been sleeping well before the interview. = Müsahibədən əvvəl yaxşı yatmırdı.
+! İndi ilə bağlıdırsa have been, keçmiş anla bağlıdırsa had been: I **have been** waiting (indi hələ də) / I **had been** waiting when he came.
+Q The road was icy because it ___ all night. | had been snowing* / has been snowing / snows | Keçmiş səbəb.
+Q By 1990 he ___ three novels. | had written* / had been writing / has written | Say: had V3.
+Q She ___ there for ten years when it closed. | had been working* / has been working / is working | Keçmiş an.
+T I was angry. I ___ (wait) since noon. | had been waiting ~ 'd been waiting | Keçmişdə müddət.
+X When she arrived, I have been cooking for an hour. = When she arrived, I had been cooking for an hour. | Keçmiş an: had been.
+X They had been knowing each other for years. = They had known each other for years. | Hal feli.
+
+# n403 | B2 | Should have, could have, needn't have | I36
+| **should have V3** | etməli idin, etmədin |
+| **shouldn't have V3** | etməməli idin, etdin |
+| **could have V3** | edə bilərdin, etmədin |
+| **needn't have V3** | lazım deyildi, amma etdin |
+| **must have V3** | yəqin edib |
+| **can't have V3** | edə bilməzdi |
+> You should have told me earlier. = Mənə daha tez deməli idin.
+> I shouldn't have eaten so much. = Bu qədər yeməməli idim.
+> We could have taken a taxi. = Taksi götürə bilərdik.
+> You needn't have bought milk. We have plenty. = Süd almağın lazım deyildi. Bizdə çoxdur.
+> He must have forgotten about the meeting. = Yəqin, görüşü unudub.
+! Danışıqda "should've" /ˈʃʊdəv/ eşidilir, ona görə bəziləri "should of" yazır. Yazıda **should have**.
+Q The ground is wet. It ___ . | must have rained* / should have rained / must rain | Dəlil.
+Q You ___ me! I was so worried. | should have called* / must have called / should call | Məzəmmət.
+Q She ___ the news. She looks so calm. | can't have heard* / mustn't have heard / shouldn't hear | Ola bilməz.
+T You ___ have cooked. We've already eaten. | needn't | Lazım deyildi.
+X You should have went to bed. = You should have gone to bed. | V3: gone.
+X The government should of acted earlier. = The government should have acted earlier. | Have.
+
+# n404 | B2 | Modal + be -ing: must be working | I43
+- **modal + be + -ing**: indi davam edən ehtimal: She **must be sleeping**.
+- **modal + have been + -ing**: keçmişdə davam edən: They **might have been waiting**.
+- İki modal birləşmir, ikincisi dəyişir: will **be able to**, might **have to**, should **be able to**.
+> He must be studying; his door is closed. = Yəqin oxuyur, qapısı bağlıdır.
+> You shouldn't be working so late. = Bu qədər gec işləməməlisən.
+> They may have been trying to call us. = Bəlkə, bizə zəng etməyə çalışırdılar.
+> You might have to wait. = Gözləməli ola bilərsən.
+> Students should be able to choose their subjects. = Tələbələr fənlərini seçə bilməlidir.
+! "will must, can might" yoxdur. must → **have to**, can → **be able to**: You **will have to** pay.
+Q Don't call now. She ___ dinner. | might be having* / might have / might having | İndi davam edir.
+Q In future, workers ___ learn new skills. | will have to* / will must / must to | Will + have to.
+Q He looks exhausted. He ___ all night. | must have been working* / must work / must be work | Keçmişdə davam edib.
+T You should be ___ (relax), not working! | relaxing | Should be + ing.
+X People will can work from anywhere. = People will be able to work from anywhere. | Will be able to.
+X She must sleeping now. = She must be sleeping now. | Be çatmır.
+
+# n405 | B2 | Ön sözlü relative clause: in which, to whom | I53
+| danışıq | The house **which** I live **in** |
+| formal | The house **in which** I live |
+| adam | the person **to whom** I spoke |
+| miqdar | ten students, **two of whom** failed / ideas, **most of which** are new |
+- Ön sözdən sonra **that** və **who** olmaz: in that, to who yox.
+> The company for which she works is Swiss. = Onun işlədiyi şirkət İsveçrənindir.
+> This is a period in which prices rose rapidly. = Bu, qiymətlərin sürətlə artdığı dövrdür.
+> He has three sons, two of whom are doctors. = Üç oğlu var, ikisi həkimdir.
+> The report contains 20 tables, most of which are useful. = Hesabatda 20 cədvəl var, əksəriyyəti faydalıdır.
+> There are many ways in which we can help. = Kömək edə biləcəyimiz çox yol var.
+! "many students, most of **them** are..." iki cümləni vergüllə birləşdirmək səhvidir (comma splice): most of **whom** are.
+Q The people with ___ I work are friendly. | whom* / who / that | Ön sözdən sonra whom.
+Q The survey asked 500 adults, half ___ smoked. | of whom* / of them / of which | Adam: of whom.
+Q The speed ___ ice melts is increasing. | at which* / which / in that | At a speed.
+T The reasons for ___ they left are unclear. | which | Ön söz + which.
+X The room in that we met was cold. = The room in which we met was cold. | That olmaz.
+X I have many books, most of them are old. = I have many books, most of which are old. | Comma splice.
+
+# n406 | B2 | Relative clause-u qısaltmaq | I56 C27
+- **who/which + be** atılır: the man (who is) **sitting** there; the car (that was) **stolen** last night.
+- Aktiv → **-ing**: people **living** in cities. Passiv → **V3**: goods **produced** in China.
+- Sıra, superlative-dən sonra **to**: the first person **to land**, the only one **to pass**.
+> The woman talking to Ali is my boss. = Əli ilə danışan qadın mənim müdirimdir.
+> The data shown in the chart is from 2020. = Diaqramda göstərilən məlumat 2020-ci ilə aiddir.
+> She was the first woman to win the prize. = O, mükafatı qazanan ilk qadın idi.
+> People working at night often sleep badly. = Gecə işləyən insanlar çox vaxt pis yatır.
+> The number of students applying for grants rose. = Qrant üçün müraciət edən tələbələrin sayı artdı.
+! "People are living in cities have better jobs" iki feil qarışır. Düzgün: People **living** in cities **have** better jobs.
+Q The bridge ___ in 1900 is still used. | built* / building / was built | Passiv: V3.
+Q The people ___ outside look cold. | waiting* / waited / are waiting | Aktiv: -ing.
+Q He was the last person ___ . | to leave* / leaving to / leave | The last to.
+T The methods ___ (use) in this study are simple. | used | Passiv.
+X The man is wearing a hat is my uncle. = The man wearing a hat is my uncle. | Bir əsas feil.
+X Food producing locally is fresher. = Food produced locally is fresher. | Passiv: V3.
+
+# n407 | B2 | Zərf cümlələrini qısaltmaq: having finished | I65 C28
+Mübtəda eynidirsə, qısalt:
+- eyni vaxtda / səbəb: **Feeling** tired, she went home.
+- əvvəl bitib: **Having finished** her work, she went home.
+- passiv: **Built** in 1850, the house needs repairs.
+- while/when/after/before + -ing: **While studying** abroad, he learned to cook.
+> Walking home, I met an old friend. = Evə gedərkən köhnə dostuma rast gəldim.
+> Having lived in Spain, she speaks Spanish well. = İspaniyada yaşadığı üçün ispanca yaxşı danışır.
+> Not knowing what to say, he kept silent. = Nə deyəcəyini bilmədiyi üçün susdu.
+> Compared with 2010, the figure doubled. = 2010-cu illə müqayisədə rəqəm iki dəfə artdı.
+> When used correctly, this tool saves time. = Düzgün istifadə ediləndə bu alət vaxta qənaət edir.
+! Mübtədalar fərqlidirsə, gülməli məna çıxır (dangling): "Walking home, **the rain** started" = yağış evə gedirdi. Düz: As **I** was walking home, the rain started.
+Q ___ the door, he left. | Having locked* / Locked / Have locked | Əvvəl kilidlədi.
+Q ___ by the noise, the baby cried. | Woken* / Waking / Having woken | Passiv.
+Q Not ___ the answer, I guessed. | knowing* / known / know | Səbəb.
+T While ___ (wait) for the bus, she read a book. | waiting | While + ing.
+X Being cold, the window was closed by me. = Being cold, I closed the window. | Eyni mübtəda.
+X Compare to 2000, sales fell. = Compared to 2000, sales fell. | V3.
+
+# n408 | B2 | The more ... the more, getting bigger and bigger | I60 C18
+- **The + müqayisə, the + müqayisə**: **The more** you practise, **the better** you get.
+- Tədrici: **more and more** expensive, **bigger and bigger**.
+- Gücləndirmək: **much / far / considerably / slightly** + müqayisə. (very bigger yox)
+- **by far** + superlative: by far the largest.
+> The older I get, the less I sleep. = Yaşım artdıqca daha az yatıram.
+> It is getting harder and harder to find a flat. = Mənzil tapmaq getdikcə çətinləşir.
+> Trains are considerably faster than buses. = Qatarlar avtobuslardan xeyli sürətlidir.
+> This was by far the most popular option. = Bu, açıq-aşkar ən populyar seçim idi.
+> The sooner we start, the better. = Nə qədər tez başlasaq, o qədər yaxşıdır.
+! "very better, very higher" səhvdir: **much** better, **far** higher.
+Q The harder you work, ___ you earn. | the more* / more / the most | The ... the.
+Q The new system is ___ better. | far* / very / more | Gücləndirici: far.
+Q Life is becoming ___ expensive. | more and more* / the more / most and most | Tədrici.
+T The figure for Japan was slightly ___ (high) than for Korea. | higher | Müqayisə.
+X More you read, more you learn. = The more you read, the more you learn. | The lazımdır.
+X Houses are very more expensive now. = Houses are much more expensive now. | Much.
+
+# n409 | B2 | Şərtlər: qarışıq, gizli, tərs | I72 C20 C21
+| qarışıq | If I **had studied** medicine, I **would be** a doctor now. |
+| gizli şərt | **Without** water, we **would die**. **But for** your help, I'd have failed. |
+| tərs (formal) | **Had I known**, I would have come. **Should you need** help, call me. **Were it** cheaper, more people would buy it. |
+| digər | suppose, providing, on condition that, otherwise |
+> If I hadn't missed the bus, I would be at home now. = Avtobusu qaçırmasaydım, indi evdə olardım.
+> Without technology, life would be harder. = Texnologiyasız həyat daha çətin olardı.
+> Had they listened, the accident would not have happened. = Qulaq assaydılar, qəza olmazdı.
+> Should you have any questions, please contact us. = Sualınız olarsa, bizimlə əlaqə saxlayın.
+> But for the traffic, we would have arrived on time. = Tıxac olmasaydı, vaxtında çatardıq.
+! Tərs formada if yazılmır: "If had I known" səhvdir. İnkar birləşmir: Had I **not** known (Hadn't I known yox).
+Q ___ I known the truth, I would have acted. | Had* / If / Have | Tərs üçüncü şərt.
+Q If he had taken the job, he ___ in London now. | would be living* / would have lived / will live | Keçmiş şərt, indiki nəticə.
+Q ___ your support, I would have given up. | Without* / Unless / Except | Gizli şərt.
+T ___ you need more information, visit our website. | Should | Formal şərt.
+X If I didn't lose my phone yesterday, I would have it now. = If I hadn't lost my phone yesterday, I would have it now. | Keçmiş: had V3.
+X Hadn't he helped us, we would have failed. = Had he not helped us, we would have failed. | Not ayrıca.
+
+# n410 | B2 | Wish, if only, as if, it's time | I73 C22 C23 C24
+| indi haqqında | I wish I **had** more time. |
+| keçmiş haqqında | I wish I **had studied** harder. |
+| narazılıq, gələcək | I wish he **would stop** talking. |
+| it's (high) time | It's time we **left**. |
+| as if / as though | He talks as if he **knew** everything. |
+> I wish I spoke Chinese. = Kaş çincə danışa biləydim.
+> If only I had listened to her! = Kaş ona qulaq assaydım!
+> I wish it would stop raining. = Kaş yağış kəsəydi.
+> It's high time the government acted. = Hökumətin hərəkətə keçməsinin vaxtıdır.
+> She treats me as if I were a child. = O mənimlə uşaq kimi rəftar edir.
+! Özün üçün "I wish I would" olmaz: I wish I **could**. hope real, wish xəyaldır: I **hope** you pass (wish yox).
+Q I wish I ___ taller. | were* / am / would be | İndiki xəyal.
+Q I wish I ___ that email yesterday. | hadn't sent* / didn't send / wouldn't send | Keçmiş peşmanlıq.
+Q It's time you ___ to bed. | went* / go / will go | It's time + keçmiş.
+T I wish you ___ stop shouting! | would | Narazılıq.
+X I wish I can fly. = I wish I could fly. | Can → could.
+X I wish you will pass the exam. = I hope you will pass the exam. | Real ümid: hope.
+
+# n411 | B2 | Causative: have it done, get it done | C9
+| have / get + əşya + V3 | başqasına etdirmək: I **had my hair cut**. |
+| have + kim + feil | I **had the plumber fix** it. |
+| get + kim + to + feil | I **got him to help** me. |
+| pis hadisə | She **had her bag stolen**. |
+> I'm having my car repaired. = Maşınımı təmir etdirirəm.
+> She got her brother to paint the room. = Qardaşına otağı rənglətdirdi.
+> We had our house broken into. = Evimizə oğru girdi.
+> Where do you get your hair cut? = Saçını harada kəsdirirsən?
+> The council had the old bridge replaced. = Bələdiyyə köhnə körpünü dəyişdirdi.
+! "I cut my hair yesterday" = özüm kəsdim. Bərbər kəsibsə: I **had my hair cut**.
+Q I need to have my eyes ___ . | tested* / test / testing | Have + əşya + V3.
+Q I'll get someone ___ it. | to clean* / clean / cleaned | Get sb to.
+Q They had an architect ___ the house. | design* / to design / designed by | Have sb do.
+T We had our passports ___ (steal) in Rome. | stolen | Pis hadisə.
+X I repaired my phone at the shop. = I had my phone repaired at the shop. | Başqası edib.
+X She got him wash the car. = She got him to wash the car. | Get + to.
+
+# n412 | B2 | Feil + obyekt + -ing və ya to | C37 C39
+| see, hear, watch, notice + kim + **-ing** | prosesi gördüm: I saw him **crossing** the road. |
+| ... + kim + **feil** | tam gördüm: I saw him **cross** the road. |
+| prevent, stop + kim + **from** -ing | mane olmaq |
+| accuse **of**, blame **for**, thank **for**, congratulate **on** + -ing | |
+| spend time / money, have trouble, be busy + **-ing** | |
+> The law prevents companies from polluting rivers. = Qanun şirkətlərin çayları çirkləndirməsinə mane olur.
+> I spend an hour a day reading. = Gündə bir saat oxumağa sərf edirəm.
+> She had trouble finding the address. = Ünvanı tapmaqda çətinlik çəkdi.
+> We heard someone shouting. = Kiminsə qışqırdığını eşitdik.
+> He was accused of stealing. = O, oğurluqda ittiham olundu.
+! "spend time **to read / for reading**" səhvdir: spend time **reading**. Speaking-də hər gün işlənir.
+Q Young people spend hours ___ games. | playing* / to play / for play | Spend + ing.
+Q Noise stops me from ___ . | concentrating* / concentrate / to concentrate | From + ing.
+Q They blamed him ___ the accident. | for causing* / to cause / of cause | Blame for.
+T I had difficulty ___ (understand) the lecture. | understanding | Difficulty + ing.
+X The rain prevented us to go out. = The rain prevented us from going out. | Prevent from.
+X I spend a lot of money for buying clothes. = I spend a lot of money buying clothes. | Spend + ing.
+
+# n413 | B2 | It is said that, he is thought to | C8
+Mənbəsi deyilməyən fikir, akademik üslub:
+- **It is + V3 + that**: It **is believed that** tea came from China.
+- **Mübtəda + is + V3 + to**: Tea **is believed to have come** from China.
+| indiki | to be | davamlı | to be doing | keçmiş | to have done |
+> It is estimated that 40% of food is wasted. = Yeməyin 40%-nin israf olunduğu hesablanır.
+> The temple is thought to be 2,000 years old. = Məbədin 2000 yaşı olduğu güman edilir.
+> The company is reported to have lost millions. = Şirkətin milyonlar itirdiyi bildirilir.
+> Coffee is known to improve concentration. = Kofenin diqqəti yaxşılaşdırdığı məlumdur.
+> It is often argued that money brings happiness. = Tez-tez iddia olunur ki, pul xoşbəxtlik gətirir.
+! "It is believed that **to be**" iki quruluşu qarışdırır. that + cümlə, ya da mübtəda + to.
+Q The painting is said ___ a fake. | to be* / being / that is | Is said to.
+Q ___ is widely believed that sleep improves memory. | It* / This / There | It is believed.
+Q The Vikings are thought ___ America first. | to have reached* / to reach / reached | Keçmiş.
+T It is generally ___ (accept) that exercise is healthy. | accepted | V3.
+X It believes that the city is old. = It is believed that the city is old. | Passiv.
+X He is said that he is rich. = He is said to be rich. | Is said to.
+
+# n414 | B2 | Task 1: the number, the amount, the proportion | C10
+| the number of + cəm | feil **tək**: The number of cars **rose**. |
+| a number of + cəm | feil **cəm**: A number of cars **were** sold. |
+| the amount of + sayılmayan | the amount of waste |
+| the proportion / percentage of | the percentage of people who smoke |
+| the figure for | The figure for China was 20%. |
+> The number of visitors has doubled. = Ziyarətçilərin sayı iki dəfə artıb.
+> A number of factors affect health. = Bir sıra amillər sağlamlığa təsir edir.
+> The proportion of women in work increased. = İşləyən qadınların payı artdı.
+> The figure for Italy was much lower. = İtaliya üzrə rəqəm xeyli aşağı idi.
+> The amount of electricity used fell. = İstifadə olunan elektrikin miqdarı azaldı.
+! İnsanlar "artmır", say artır: "Tourists increased" yox: **The number of tourists** increased.
+Q The number of schools ___ since 1990. | has risen* / have risen / are risen | The number: tək.
+Q The ___ of water consumed was huge. | amount* / number / figure | Sayılmayan.
+Q A number of studies ___ this. | show* / shows / showing | A number of: cəm.
+T The ___ for France stood at 12%. | figure | The figure for.
+X Smokers decreased by 5%. = The number of smokers decreased by 5%. | Say azalır.
+X The percentage of people use the internet rose. = The percentage of people who use the internet rose. | Who çatmır.
+
+# n415 | B2 | Task 1: rəqəmlə ön sözlər (by, to, at, from, of) |
+| rose **to** 50% | son rəqəm |
+| rose **by** 10% | fərq |
+| **from** 40 **to** 50 | aralıq |
+| **an increase of** 10% **in** sales | isim formasında |
+| stood **at** / peaked **at** / remained stable **at** | nöqtə |
+| **between** 1990 **and** 2000, **over** the period | vaxt |
+> Sales rose by 20% to 60,000 units. = Satış 20% artaraq 60 000 ədədə çatdı.
+> There was a fall of 5% in unemployment. = İşsizlikdə 5% azalma oldu.
+> The figure peaked at 75% in 2015. = Rəqəm 2015-də 75%-lə zirvəyə çatdı.
+> Prices went up from 3 to 5 dollars. = Qiymətlər 3 dollardan 5 dollara qalxdı.
+> It remained stable at around 30%. = Təxminən 30% səviyyəsində sabit qaldı.
+! "increased **by** 50%" və "increased **to** 50%" tam fərqli faktdır. Səhv ön söz = səhv məlumat, Task Achievement balı da düşür.
+Q The rate fell from 12% ___ 8%. | to* / by / at | Son rəqəm.
+Q Production grew ___ a third. | by* / to / at | Fərq.
+Q There was a sharp rise ___ prices. | in* / of / at | A rise in sth.
+T Coal use peaked ___ 40 million tonnes. | at | Nöqtə.
+X There was an increase of prices. = There was an increase in prices. | Nəyin: in.
+X The figure stood in 30%. = The figure stood at 30%. | Stand at.
+
+# n416 | B2 | Task 1: kəsr, dəfə, müqayisə |
+| 25% | a quarter | 33% | a third | 66% | two thirds |
+| 50% | half | 48% | just under half | 52% | just over half |
+- **twice as many / much as**, **three times the** figure for, **double**, **a tenfold increase**.
+- fraction + of + cəm → cəm feil: Two thirds of students **are** women.
+> A quarter of the budget goes on housing. = Büdcənin dörddə biri mənzilə gedir.
+> Just over half of adults own a car. = Böyüklərin yarıdan bir az çoxunun maşını var.
+> Germany produced three times as much as Spain. = Almaniya İspaniyadan üç dəfə çox istehsal etdi.
+> The number of users doubled in five years. = İstifadəçilərin sayı beş ildə iki dəfə artdı.
+> Nearly two thirds of the water is used in farming. = Suyun təxminən üçdə ikisi kənd təsərrüfatında işlənir.
+! "two times more than" qeyri-dəqiqdir. Təmiz variant: **twice as many as**.
+Q 34% is about a ___ . | third* / quarter / half | 1/3.
+Q ___ as many men as women chose football. | Twice* / Two times more / Double of | Twice as many as.
+Q 73% is just under three ___ . | quarters* / thirds / fourths of | 3/4.
+T Half of the students ___ (live) at home in 2020. | lived | Keçmiş il.
+X The half of people agreed. = Half of the people agreed. | Half of the.
+X Two third of workers drive. = Two thirds of workers drive. | Cəm: thirds.
+
+# n417 | B2 | Task 1: zaman seçimi |
+| bitmiş dövr (1990-2010) | Past Simple | sales **rose** |
+| keçmişdən indiyə | Present Perfect | sales **have risen** since 2010 |
+| il yoxdur, proses | Present Simple | the chart **shows**, the beans **are dried** |
+| gələcək proqnoz | is expected to / will | |
+| bir nöqtəyə qədər | Past Perfect | By 2005 it **had doubled** |
+> The graph shows how sales changed. = Qrafik satışın necə dəyişdiyini göstərir.
+> In 1990, 20% of people lived alone. = 1990-cı ildə insanların 20%-i tək yaşayırdı.
+> By 2010 this had risen to 35%. = 2010-cu ilə qədər bu, 35%-ə qalxmışdı.
+> The population is projected to reach 10 million. = Əhalinin 10 milyona çatacağı proqnozlaşdırılır.
+> The leaves are then washed and dried. = Sonra yarpaqlar yuyulur və qurudulur.
+! Giriş cümləsi həmişə indiki zamandadır (The chart **shows**), rəqəmlər isə ilə görə dəyişir.
+Q Between 1980 and 2000, car use ___ . | grew* / grows / has grown | Bitmiş dövr.
+Q The table ___ data on energy use. | gives* / gave / is giving | Giriş: indiki.
+Q By 1995, the number ___ to 3 million. | had climbed* / has climbed / climbs | By + keçmiş.
+T The figure is expected ___ (fall) by 2040. | to fall | Proqnoz.
+X In 2005 sales have reached a peak. = In 2005 sales reached a peak. | Bitmiş il.
+X The graph is showing the price of oil. = The graph shows the price of oil. | Present Simple.
+
+# n418 | B2 | Bağlayıcı sözlər: moreover, however, for instance |
+| əlavə | In addition, Moreover, Furthermore |
+| əks | However, Nevertheless, By contrast |
+| nümunə | For example, For instance, such as |
+| nəticə | Therefore, As a result, Consequently |
+| yekun | In conclusion, Overall |
+- Cümlə başında, vergüllə. İki cümlə arasında nöqtə və ya nöqtəli vergül.
+- Hər cümlədə bağlayıcı işlətmək **balı salır**. this, these, such ilə bağla.
+> Cars pollute the air. Moreover, they cause noise. = Maşınlar havanı çirkləndirir. Üstəlik səs-küy yaradır.
+> Some skills, such as cooking, are rarely taught. = Yemək bişirmək kimi bəzi bacarıqlar nadir hallarda öyrədilir.
+> It is cheap; however, it is not reliable. = Ucuzdur, lakin etibarlı deyil.
+> Prices rose. By contrast, wages fell. = Qiymətlər artdı. Maaşlar isə, əksinə, azaldı.
+> Overall, tourism has more benefits than drawbacks. = Ümumilikdə turizmin üstünlüyü çatışmazlığından çoxdur.
+! "It is cheap, however it is slow" comma splice-dır. **; however,** və ya nöqtə. "On the other hand" yalnız iki tərəf olanda.
+Q Many jobs are boring. ___, they pay well. | However* / Moreover / For example | Əks.
+Q Several countries, ___ Norway, have banned it. | such as* / for example of / like as | Nümunə.
+Q The plan was costly. ___, it was dropped. | As a result* / In addition / Such as | Nəticə.
+T In ___, it will create new jobs. (əlavə) | addition | In addition.
+X He was ill, therefore he left. = He was ill; therefore, he left. | Nöqtəli vergül.
+X For example like Japan has fast trains. = For example, Japan has fast trains. | Bir nümunə sözü.
+
+# n419 | B2 | Təkrardan qaçmaq: this, such, the former |
+| **this + isim** | əvvəlki cümləni yığır: **This trend** continued. |
+| **such + isim** | belə: **Such policies** are expensive. |
+| **the former / the latter** | birincisi / ikincisi |
+| **one / that / those** | The climate of Baku is warmer than **that** of Sheki. |
+| **do so** | He was asked to leave but refused to **do so**. |
+> Prices doubled. This increase shocked buyers. = Qiymətlər iki dəfə artdı. Bu artım alıcıları şoka saldı.
+> Such measures are rarely popular. = Belə tədbirlər nadir hallarda populyar olur.
+> Tea and coffee are popular; the latter is stronger. = Çay və kofe populyardır; ikincisi daha güclüdür.
+> Exports were higher than those of Italy. = İxrac İtaliyanınkından yüksək idi.
+> Many want to save energy but fail to do so. = Çoxu enerjiyə qənaət etmək istəyir, amma edə bilmir.
+! Tək "This" qeyri-müəyyəndir. **this + isim** yaz: this problem, this approach. Reading-də isə "this" sualın açarıdır: nəyə aiddir?
+Q The population of Asia is larger than ___ of Europe. | that* / it / this | Eyni isim, tək.
+Q Fines and bans are common; the ___ (fines) are more effective. | former* / latter / first | Birincisi.
+Q The figures for 2020 were lower than ___ for 2010. | those* / that / them | Cəm.
+T Traffic is heavy. ___ problem affects everyone. | This | This + isim.
+X The weather in Baku is better than London. = The weather in Baku is better than that in London. | Eyni şeyləri müqayisə et.
+X Such problem are common. = Such problems are common. | Such + cəm.
+
+# n420 | B2 | Mürəkkəb cümlə qurmaq: band 7 resepti |
+Bir sadə fikri dörd üsulla böyüt:
+| relative | Cycling, **which costs nothing**, keeps people fit. |
+| ziddiyyət | **Although** cycling is healthy, few people do it. |
+| şərt | **If** cities built more lanes, more people would cycle. |
+| participle | People cycle more, **reducing** pollution. |
+- Hər 2 mürəkkəb cümlədən sonra 1 qısa cümlə yaz. Aydınlıq uzunluqdan vacibdir.
+> Cars are convenient, but they pollute the air, which harms health. = Maşınlar rahatdır, amma havanı çirkləndirir, bu isə sağlamlığa ziyandır.
+> While some people like cities, others prefer the peace of villages. = Bəziləri şəhəri sevsə də, başqaları kəndin sakitliyini üstün tutur.
+> The factory closed, leaving 200 people without jobs. = Zavod bağlandı və 200 nəfəri işsiz qoydu.
+> If schools taught money skills, fewer adults would be in debt. = Məktəblər pul bacarığı öyrətsəydi, daha az adam borcda olardı.
+> Education, which is a basic right, should be free. = Əsas hüquq olan təhsil pulsuz olmalıdır.
+! Üç yox, iki fikir bir cümlədə kifayətdir. Uzun cümlədə feil itirsə, bal da itir.
+Q The company cut costs, ___ in lower prices. | resulting* / resulted / which resulting | Participle nəticə.
+Q ___ technology saves time, it can be addictive. | While* / Despite / Because of | Ziddiyyət.
+Q Many families move abroad, ___ causes a loss of workers. | which* / that / what | Bütün cümlə: which.
+T If governments ___ (invest) more, roads would be safer. | invested | İkinci şərt.
+X People drive everywhere, this causes traffic. = People drive everywhere, which causes traffic. | Comma splice.
+X Although it is expensive but it is useful. = Although it is expensive, it is useful. | But artıqdır.
+
+# n421 | B2 | Another use of gerund: it's no use, can't help | I77
+| it's no use / no good + -ing | It's no use **crying**. |
+| can't help + -ing | I can't help **laughing**. |
+| be worth + -ing | It's worth **visiting**. |
+| there's no point (in) + -ing | There's no point **arguing**. |
+| need + -ing (passiv) | The car needs **washing**. |
+| come / go + -ing | go **shopping** |
+> The museum is worth visiting. = Muzeyə getməyə dəyər.
+> There's no point in worrying. = Narahat olmağın mənası yoxdur.
+> I couldn't help smiling. = Gülümsəməyə bilmədim.
+> The walls need painting. = Divarların rənglənməsi lazımdır.
+> It's no use asking him. = Ondan soruşmağın xeyri yoxdur.
+! "It's worth **to visit**" səhvdir: It's worth **visiting**. Speaking-də yer tövsiyə edəndə lazımdır.
+Q It's worth ___ early to avoid queues. | going* / to go / go | Worth + ing.
+Q There's no point ___ for him. | waiting* / to waiting / wait | No point + ing.
+Q My shoes need ___ . | cleaning* / to clean / clean | Need + ing: passiv.
+T I can't help ___ (think) about it. | thinking | Can't help + ing.
+X This book worths reading. = This book is worth reading. | Worth sifətdir.
+X It's no use to complain. = It's no use complaining. | No use + ing.
+
+# n422 | B2 | Speaking: vaxt qazanmaq və fikir bağlamaq |
+| vaxt qazanmaq | That's an interesting question. / Let me think. |
+| fikir | I'd say..., As far as I'm concerned..., It seems to me that... |
+| dəqiqləşdirmək | What I mean is..., In other words... |
+| nümunə | Take my city, for instance. |
+| ehtiyat | It depends on..., generally speaking, to some extent |
+| yekun | So, all in all... |
+> That's a tricky question, but I'd say yes. = Çətin sualdır, amma məncə, hə.
+> Generally speaking, young people read less. = Ümumiyyətlə, gənclər az oxuyur.
+> What I mean is that it takes time. = Demək istədiyim odur ki, vaxt aparır.
+> It depends on the person, to some extent. = Müəyyən qədər adamdan asılıdır.
+> As far as I know, it was built in the 1990s. = Bildiyimə görə, 1990-cı illərdə tikilib.
+! Əzbər uzun giriş ("This is a very interesting question which many people discuss nowadays...") balı salır. Bir qısa ifadə, sonra birbaşa cavab.
+Q As far as I'm ___, it's a waste of money. | concerned* / concerning / worried | Sabit ifadə.
+Q ___ speaking, people here are friendly. | Generally* / General / In general | Generally speaking.
+Q It ___ on how much time you have. | depends* / depended / is depend | It depends on.
+T In other ___, it was a disaster. | words | Başqa sözlə.
+X According to me, it is wrong. = In my opinion, it is wrong. | According to yalnız başqası üçün.
+X It is depend on the situation. = It depends on the situation. | Feldir.

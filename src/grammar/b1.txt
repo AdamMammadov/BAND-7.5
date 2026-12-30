@@ -1,0 +1,654 @@
+# n301 | B1 | Present Simple və Present Continuous: dərin fərq | I1 I2 C1
+| Present Simple | Present Continuous |
+| daimi hal, fakt, cədvəl | müvəqqəti hal |
+| I **live** in Baku. | I'm **living** with my aunt this month. |
+| vərdiş | dəyişən tendensiya: Prices **are rising**. |
+| film, kitab məzmunu | **always** + -ing = şikayət: He's **always losing** his keys. |
+> The Earth goes round the Sun. = Yer Günəşin ətrafında fırlanır.
+> More and more people are working from home. = Getdikcə daha çox adam evdən işləyir.
+> She is staying with friends until she finds a flat. = Mənzil tapana qədər dostlarında qalır.
+> He is always complaining about the food. = O, həmişə yeməkdən şikayətlənir.
+> The novel tells the story of a doctor. = Roman bir həkimin hekayəsini danışır.
+! Task 2 girişində tendensiya: "Nowadays more people **are choosing** to live alone." Sadə indiki də olar, amma davamlı forma dəyişikliyi göstərir.
+Q Global temperatures ___ . | are rising* / rises / are rise | Dəyişən tendensiya.
+Q Water ___ at 100 degrees. | boils* / is boiling / boil | Fakt.
+Q I usually drive, but this week I ___ the bus. | am taking* / take / takes | Müvəqqəti.
+T My brother ___ always ___ (borrow) my clothes! | is borrowing ~ is, borrowing ~ is / borrowing | Always + ing: şikayət.
+T The museum ___ (open) at ten every day. | opens | Cədvəl.
+X She is working here since 2020. = She has worked here since 2020. | Since: Present Perfect.
+X The number of tourists is growing every year since then. = The number of tourists has grown every year since then. | Since then.
+
+# n302 | B1 | İki mənalı fellər: think, have, see, taste | I4 C3
+Bəzi fellər həm hal, həm hərəkət bildirir və məna dəyişir.
+| hal | hərəkət |
+| I **think** it's fair. (fikir) | I'm **thinking** about it. (düşünürəm) |
+| I **have** a car. (sahib) | I'm **having** lunch. (yeyirəm) |
+| I **see**. (anlayıram) | I'm **seeing** a doctor. (görüşürəm) |
+| It **tastes** good. | He's **tasting** the soup. |
+| It **weighs** 2 kg. | She's **weighing** the apples. |
+> We are having a great time. = Əla vaxt keçiririk.
+> The box weighs ten kilos. = Qutunun çəkisi on kilodur.
+> I'm seeing my supervisor at noon. = Günorta elmi rəhbərimlə görüşürəm.
+> This milk smells strange. = Bu süddən qəribə iy gəlir.
+> You are being rude. = Sən (indi) kobudluq edirsən.
+! "I am having two brothers" səhvdir, amma "I am having dinner" düzdür. Sahiblik mənasında -ing yoxdur.
+Q Sorry, I can't talk. I ___ lunch. | am having* / have / had | Yemək: hərəkət.
+Q She ___ a degree in physics. | has* / is having / have | Sahiblik.
+Q He ___ silly today. He isn't usually like that. | is being* / is / being | Müvəqqəti davranış.
+T I ___ (think) of changing my job. | am thinking ~ 'm thinking | Hərəkət mənası.
+X I am seeing what you mean. = I see what you mean. | Anlamaq: see.
+X This soup is tasting good. = This soup tastes good. | Dad: hal.
+
+# n303 | B1 | Present Perfect Continuous: müddət | I8 C2
+**have / has been + -ing**: keçmişdə başlayıb, hələ davam edən və ya indicə bitən proses.
+- Nə qədərdir? I **have been waiting** for an hour.
+- Görünən iz: You're wet. **Have** you **been swimming**?
+| Simple: nəticə, say | Continuous: proses, müddət |
+| I've **read** three chapters. | I've **been reading** all day. |
+> She has been learning English for six years. = O, altı ildir ingilis dili öyrənir.
+> How long have you been living here? = Nə qədərdir burada yaşayırsan?
+> It has been raining all morning. = Səhərdən yağış yağır.
+> I have written two essays this week. = Bu həftə iki esse yazmışam.
+> They have been building the bridge since May. = Onlar maydan bəri körpünü tikirlər.
+! Speaking üçün hazır cümlə: "I**'ve been preparing** for IELTS for three months." "I prepare since three months" səhvdir.
+Q I'm tired. I ___ all day. | have been working* / work / am working | Proses və iz.
+Q She ___ five emails so far. | has sent* / has been sending / sends | Say: Simple.
+Q We ___ him for years. | have known* / have been knowing / know | Know hal felidir.
+T They ___ (wait) since nine o'clock. | have been waiting ~ 've been waiting | Davam edən müddət.
+X I am studying English since 2019. = I have been studying English since 2019. | Since.
+X He has been breaking his leg. = He has broken his leg. | Bir dəfəlik nəticə.
+
+# n304 | B1 | For, since, during, while | I7
+| for + müddət | **for** two years, **for** ages |
+| since + başlanğıc | **since** 2020, **since** I was a child |
+| during + isim | **during** the lesson |
+| while + cümlə | **while** we were eating |
+| by + son tarix | **by** 2030 |
+> I've been here since Monday. = Bazar ertəsindən buradayam.
+> She worked abroad for two years. = O, iki il xaricdə işləyib.
+> He fell asleep during the film. = O, film zamanı yuxuya getdi.
+> While I was on holiday, my phone broke. = Tətildə olanda telefonum xarab oldu.
+> There were several changes during this period. = Bu dövrdə bir neçə dəyişiklik oldu.
+! "during two hours" səhvdir. Müddət **for** ilədir: for two hours. during "nə vaxt?" sualına cavabdır.
+Q Nobody spoke ___ the meeting. | during* / while / for | During + isim.
+Q We talked ___ three hours. | for* / during / since | Müddət.
+Q ___ I was cooking, the phone rang. | While* / During / For | While + cümlə.
+T I haven't seen her ___ last summer. | since | Başlanğıc nöqtəsi.
+X I have lived here since ten years. = I have lived here for ten years. | Müddət: for.
+X During I was in London, I visited museums. = While I was in London, I visited museums. | Cümlə: while.
+
+# n305 | B1 | Past Perfect: keçmişin keçmişi | E72 I9
+**had + V3**: keçmişdə iki hadisədən ƏVVƏL baş verən.
+- When I arrived, the train **had left**. (əvvəl qatar getdi)
+- When I arrived, the train **left**. (mən gələndə getdi)
+- Tez-tez: by the time, already, just, never ... before.
+> By the time we got there, the film had started. = Biz çatanda film artıq başlamışdı.
+> She was sad because she had lost her ring. = Üzüyünü itirdiyi üçün kədərli idi.
+> I had never flown before that trip. = O səfərə qədər heç vaxt uçmamışdım.
+> He realised he had left his wallet at home. = Pul kisəsini evdə qoyduğunu anladı.
+> Had you met him before? = Əvvəl onunla tanış olmuşdun?
+! after/before varsa, ardıcıllıq onsuz da aydındır, Past Simple da olar: After she **left**, I called him.
+Q When I got to school, I saw that I ___ my book. | had forgotten* / forget / have forgotten | Daha əvvəl.
+Q The room was dirty. Nobody ___ it for weeks. | had cleaned* / has cleaned / cleans | Keçmişdən əvvəl.
+Q By 2010 the population ___ two million. | had reached* / has reached / reaches | By + keçmiş il.
+T She ___ already ___ (leave) when I called. | had left ~ had, left ~ had / left | Daha əvvəl.
+X When I came home, my family already ate dinner. = When I came home, my family had already eaten dinner. | Əvvəlki hadisə.
+X I had saw that film before. = I had seen that film before. | Had + V3.
+
+# n306 | B1 | Would və used to: köhnə vərdişlər | I41 E68
+- **used to + feil**: əvvəl var idi, indi yoxdur. Hərəkət və hal: I **used to have** long hair.
+- **would + feil**: yalnız təkrarlanan HƏRƏKƏT: Every summer we **would go** to the lake.
+- İnkar, sual: I **didn't use to**, **Did** you **use to**...?
+> I used to play football every day. = Əvvəllər hər gün futbol oynayardım.
+> There used to be a cinema here. = Əvvəllər burada kinoteatr var idi.
+> My grandmother would tell us stories at night. = Nənəm gecələr bizə nağıl danışardı.
+> Did you use to live in Sumqayit? = Əvvəl Sumqayıtda yaşayırdın?
+> I didn't use to like coffee. = Əvvəl kofe xoşlamazdım.
+! "would have long hair, would be shy" olmaz, hal felidir. Belə yerdə **used to**. Speaking Part 2-də ikisini növbələ.
+Q I ___ be very shy as a child. | used to* / would / use to | Hal: used to.
+Q Did you ___ to walk to school? | use* / used / using | Did-dən sonra use.
+Q On Sundays my father ___ take us fishing. | would* / was / did use | Təkrar hərəkət.
+T There ___ to be a park here, but now it's a car park. | used | Əvvəl var idi.
+X I use to smoke when I was young. = I used to smoke when I was young. | Keçmiş: used.
+X I was used to live in Ganja. = I used to live in Ganja. | Be used to başqa mənadır.
+
+# n307 | B1 | Be used to və get used to |
+| **used to** + feil | əvvəllər edərdim |
+| **be used to** + isim/-ing | alışmışam |
+| **get used to** + isim/-ing | alışıram, öyrəşirəm |
+- Burada **to** ön sözdür, ona görə -ing gəlir: I'm used to **getting** up early.
+> I am used to working at night. = Gecə işləməyə öyrəşmişəm.
+> She is getting used to her new job. = O, yeni işinə alışır.
+> It took me months to get used to the cold. = Soyuğa alışmağım aylar çəkdi.
+> We aren't used to driving on the left. = Biz soldan maşın sürməyə alışmamışıq.
+> You'll get used to it. = Alışacaqsan.
+! "I am used to get up early" səhvdir: used to **getting**. Birinci feil "am" varsa, sonra -ing.
+Q He isn't used to ___ alone. | living* / live / lived | Be used to + ing.
+Q I ___ smoke, but I stopped. | used to* / am used to / get used to | Köhnə vərdiş.
+Q Foreign students soon ___ the food. | get used to* / used to / are used | Alışmaq.
+T I can't get used to ___ (wear) glasses. | wearing | To + ing.
+X I'm used to wake up at five. = I'm used to waking up at five. | Be used to + ing.
+X She used to living here. = She used to live here. | Used to + feil.
+
+# n308 | B1 | Gələcək: will, going to, -ing müqayisəsi | I11 C6
+| Anlıq qərar, vəd, fikir | **will** |
+| Niyyət, görünən əlamət | **be going to** |
+| Razılaşdırılmış görüş | **Present Continuous** |
+| Cədvəl | **Present Simple** |
+- Digər: **be about to** (indicə), **be likely to** (ehtimal), **be due to** (rəsmi vaxt).
+> The population is likely to grow. = Əhalinin artması ehtimalı böyükdür.
+> The plane is about to take off. = Təyyarə indicə qalxacaq.
+> The report is due to be published in May. = Hesabat mayda çıxmalıdır.
+> I'm going to start running this year. = Bu il qaçmağa başlamaq niyyətindəyəm.
+> Sea levels will probably continue to rise. = Dəniz səviyyəsi yəqin ki, artmağa davam edəcək.
+! Task 1-də gələcək rəqəmlər üçün: "**is expected / predicted / projected to** reach 9 million by 2050". Adi will-dən daha akademikdir.
+Q The figure is expected ___ 40% by 2040. | to reach* / reach / reaching | Expected to.
+Q Hurry! The shop is ___ to close. | about* / near / soon | Be about to.
+Q "What would you like?" "I ___ the soup, please." | 'll have* / 'm going to have had / have | Anlıq qərar.
+T It is ___ (ehtimal) to rain tomorrow. | likely | Be likely to.
+X The number will likely to increase. = The number is likely to increase. | Be likely to.
+X I will to meet him at six, we agreed. = I am meeting him at six, we agreed. | Razılaşma.
+
+# n309 | B1 | Modal: ehtimal və əminlik | I42 I32
+| 100% | is |
+| 95% | **must be** (yəqin, dəlilə əsasən) |
+| 50% | **may / might / could be** |
+| 5% | **can't / couldn't be** (ola bilməz) |
+- must-ın inkarı burada **can't**-dır, mustn't yox.
+> He must be tired; he has worked all night. = Yəqin yorğundur, bütün gecə işləyib.
+> That can't be Leyla. She's in London. = O, Leyla ola bilməz. O, Londondadır.
+> They might be stuck in traffic. = Bəlkə, tıxacda qalıblar.
+> This could be the reason. = Səbəb bu ola bilər.
+> You must be joking! = Yəqin zarafat edirsən!
+! "He mustn't be at home" = evdə olmaq qadağandır. "Evdə ola bilməz" = He **can't** be at home.
+Q The lights are off. They ___ be at home. | can't* / mustn't / don't | Məntiqi inkar.
+Q You've been travelling all day. You ___ be hungry. | must* / can / should to | Güclü ehtimal.
+Q I'm not sure, but it ___ be true. | could* / must / can't | 50%.
+T She has a huge house. She ___ be rich. | must | Dəlilə əsasən.
+X It mustn't be true, I don't believe it. = It can't be true, I don't believe it. | Ola bilməz: can't.
+X He must to be the manager. = He must be the manager. | To yoxdur.
+
+# n310 | B1 | Had better, ought to, be supposed to | I34 I37
+| **had better ('d better)** + feil | güclü məsləhət, yoxsa pis olacaq |
+| **ought to** | should ilə eyni, formal |
+| **be supposed to** | gözlənilən, qayda, razılaşma |
+- İnkar: You**'d better not** be late.
+- was supposed to = olmalı idi, amma olmadı.
+> You'd better take an umbrella. = Yaxşısı budur, çətir götür.
+> We ought to help them. = Onlara kömək etməliyik.
+> The train was supposed to leave at ten. = Qatar onda çıxmalı idi (çıxmadı).
+> You aren't supposed to smoke here. = Burada siqaret çəkmək olmaz.
+> He'd better not tell anyone. = Yaxşısı budur, heç kimə deməsin.
+! had better keçmiş deyil və to almır: "You had better **to** go" səhvdir.
+Q You ___ see a doctor before it gets worse. | 'd better* / better to / would better to | Had better.
+Q I ___ to meet him at six, but he didn't come. | was supposed* / supposed / am suppose | Gözlənilən.
+Q We'd better ___ the last bus. | not miss* / not to miss / don't miss | Better not + feil.
+T You are ___ to wear a uniform at this school. | supposed | Qayda.
+X You had better to hurry. = You had better hurry. | To yoxdur.
+X I am suppose to be there. = I am supposed to be there. | Supposed.
+
+# n311 | B1 | Prefer, would rather | I40
+- **prefer A to B**: I prefer tea **to** coffee. I prefer reading **to** watching TV.
+- **would prefer to + feil**: I'd prefer **to stay**.
+- **would rather + feil + than**: I'd rather **walk than** drive.
+- Başqası haqqında: I'd rather you **didn't** smoke. (keçmiş forma)
+> I prefer cats to dogs. = Pişiyi itdən üstün tuturam.
+> I'd rather stay at home tonight. = Bu axşam evdə qalsam yaxşıdır.
+> She would prefer to study in the morning. = O, səhər oxumağı üstün tutardı.
+> I'd rather you came tomorrow. = Sabah gəlsən, daha yaxşı olar.
+> Most people prefer living in cities to living in villages. = Çoxu şəhərdə yaşamağı kənddən üstün tutur.
+! prefer **to**, rather **than**: "I prefer tea than coffee" səhvdir.
+Q I prefer walking ___ driving. | to* / than / from | Prefer A to B.
+Q I'd rather ___ now. | leave* / to leave / leaving | Rather + feil.
+Q I'd rather you ___ my mother. | didn't tell* / don't tell / not tell | Rather + keçmiş.
+T She'd rather read ___ watch TV. | than | Rather ... than.
+X I would rather to go by train. = I would rather go by train. | To yoxdur.
+X He prefers football than basketball. = He prefers football to basketball. | Prefer to.
+
+# n312 | B1 | Passive: bütün zamanlar | I44 C8
+**be + V3**. Zamanı be göstərir.
+| indiki | is made | davamlı | is being made |
+| keçmiş | was made | Present Perfect | has been made |
+| gələcək | will be made | Past Perfect | had been made |
+- Edən məlum deyil və ya vacib deyil. Lazımdırsa **by**.
+> English is spoken in many countries. = İngilis dilində çox ölkədə danışılır.
+> The bridge was built in 1932. = Körpü 1932-ci ildə tikilib.
+> A new school is being built here. = Burada yeni məktəb tikilir.
+> The results have been published. = Nəticələr dərc olunub.
+> The road will be closed on Monday. = Yol bazar ertəsi bağlanacaq.
+! happen, occur, rise, fall, arrive, consist of **məchul ola bilməz**: "The accident was happened" səhvdir.
+Q The letter ___ yesterday. | was sent* / sent / is sent | Keçmiş məchul.
+Q Two million cars ___ every year. | are produced* / produce / is produced | Cəm, indiki.
+Q My phone ___ . I can't find it anywhere. | has been stolen* / has stolen / was been stolen | Present Perfect məchul.
+T The hall ___ being painted at the moment. | is | İndi davam edir.
+T The beans are ___ (dry) in the sun. | dried | Proses təsviri.
+X The accident was happened at night. = The accident happened at night. | Happen məchul olmur.
+X This house built in 1990. = This house was built in 1990. | Was çatmır.
+
+# n313 | B1 | Passive modal fellərlə | I45
+**modal + be + V3**: can be done, must be paid, should be banned.
+- Keçmiş: **should have been** done.
+- have to: The bill **has to be** paid.
+> The problem can be solved. = Problem həll oluna bilər.
+> Children should be taught to cook. = Uşaqlara yemək bişirmək öyrədilməlidir.
+> The form must be signed by a parent. = Forma valideyn tərəfindən imzalanmalıdır.
+> More trees need to be planted. = Daha çox ağac əkilməlidir.
+> The work should have been finished yesterday. = İş dünən bitirilməli idi.
+! Task 2-də şəxssiz və akademik səslənir: "Smoking **should be banned** in public places." Əvvəlki "We should ban" ilə növbələ.
+Q Phones must ___ off. | be switched* / switched / be switch | Modal + be + V3.
+Q This rule should ___ years ago. | have been changed* / be changed / have changed | Keçmiş.
+Q The fee ___ paid online. | can be* / can / cans be | Can be.
+T Plastic bags should be ___ (ban). | banned | V3.
+X The money should spent on education. = The money should be spent on education. | Be çatmır.
+X It can be do easily. = It can be done easily. | V3: done.
+
+# n314 | B1 | Get + V3 və ing/ed hallar | I46 I47
+- **get + V3** danışıqda məchul: get **paid**, get **lost**, get **married**, get **hurt**.
+- be + V3 + ön söz sabit birləşmələr: interested **in**, worried **about**, known **for**, made **of**, crowded **with**, involved **in**, covered **with**.
+> We got lost in the old town. = Köhnə şəhərdə azdıq.
+> She got married last year. = O, keçən il evləndi.
+> The city is known for its food. = Şəhər yeməkləri ilə tanınır.
+> Many people are involved in the project. = Layihədə çox adam iştirak edir.
+> The table is made of wood. = Masa ağacdan düzəldilib.
+! "married with" səhvdir: married **to**. Academic Writing-də get + V3 əvəzinə **be + V3**.
+Q They got ___ in 2015. | married* / marry / marrying | Get + V3.
+Q He is married ___ a teacher. | to* / with / by | Married to.
+Q The region is famous ___ its wine. | for* / with / by | Famous for.
+T I'm worried ___ the results. | about | Worried about.
+X She is interested about art. = She is interested in art. | Interested in.
+X The street was crowded by people. = The street was crowded with people. | Crowded with.
+
+# n315 | B1 | Sual içində cümlə: noun clause | I49
+Sual cümlənin içinə girəndə söz sırası düzəlir: **sual sözü + kim + feil**. do/does itir.
+- Where does he live? → I don't know **where he lives**.
+- Bəli/xeyr sualı: **if / whether**: Ask her **if she is** ready.
+> I don't know what he wants. = Onun nə istədiyini bilmirəm.
+> Can you tell me where the bank is? = Bankın harada olduğunu deyə bilərsiniz?
+> I wonder whether they will come. = Görəsən, gələcəklərmi?
+> What he said surprised everyone. = Onun dediyi hamını təəccübləndirdi.
+> It is not clear why the number fell. = Sayın niyə azaldığı aydın deyil.
+! "I don't know where is he" ən çox rast gəlinən səhvlərdəndir: where **he is**.
+Q Do you know what time ___ ? | it is* / is it / it | Düz sıra.
+Q I can't remember where ___ my keys. | I put* / did I put / put I | Did itir.
+Q She asked ___ I was hungry. | if* / that / do | Bəli/xeyr: if.
+T Nobody knows ___ (səbəb) he left so early. | why | Niyə: why.
+X Can you tell me how much does it cost? = Can you tell me how much it costs? | Does itir.
+X I wonder where are they. = I wonder where they are. | Düz sıra.
+
+# n316 | B1 | That cümlələri | I50
+- Feil + (that): I believe **(that)** education matters.
+- İsim + that: the **fact that**, the **idea that**, the **belief that**: that atılmır.
+- It is + sifət + that: It is **clear that** prices rose.
+- Mübtəda kimi: **The fact that** he lied is worrying.
+> I believe that everyone deserves a chance. = İnanıram ki, hər kəs şansa layiqdir.
+> The fact that it is cheap attracts students. = Ucuz olması tələbələri cəlb edir.
+> It is clear that sales increased. = Satışın artdığı aydındır.
+> The idea that money brings happiness is false. = Pulun xoşbəxtlik gətirməsi fikri yanlışdır.
+> She said that she was busy. = Dedi ki, məşğuldur.
+! Yazıda "that"dan əvvəl vergül qoyulmur: "I think, that..." azərbaycanca qaydadır. İngiliscə: I think that...
+Q It is important ___ children read. | that* / what / which | It is + sifət + that.
+Q The ___ that he won surprised me. | fact* / fact is / think | The fact that.
+Q I agree ___ the task is hard. | that* / with that what / to | Agree that.
+T There is no evidence ___ this method works. | that | Evidence that.
+X I think, that you are right. = I think that you are right. | Vergül yoxdur.
+X The fact of he is late is a problem. = The fact that he is late is a problem. | The fact that.
+
+# n317 | B1 | Reported speech: başqasının sözü | I51 C45
+Giriş feli keçmişdədirsə, zaman bir addım geri gedir.
+| "I **am** busy" | he said he **was** busy |
+| "I **work**" | he **worked** |
+| "I **did** / have done" | he **had done** |
+| "I **will** / can / may" | he **would / could / might** |
+| here, now, today, tomorrow, yesterday | there, then, that day, the next day, the day before |
+- **tell** + kim: told **me**. **say** + (to kim).
+> She said she was tired. = Dedi ki, yorğundur.
+> He told me that he had lost his job. = Mənə işini itirdiyini dedi.
+> They said they would help us. = Dedilər ki, bizə kömək edəcəklər.
+> I told her I couldn't come. = Ona dedim ki, gələ bilmərəm.
+> He said it was raining. = Dedi ki, yağış yağır.
+! "He said me" və "He told that" səhvdir: He **said that**... / He **told me that**...
+Q She ___ me she was leaving. | told* / said / spoke | Tell + kim.
+Q He said he ___ me the next day. | would call* / will call / calls | Will → would.
+Q "I can swim." He said he ___ swim. | could* / can to / was | Can → could.
+T "I am ill." She said she ___ ill. | was | Am → was.
+X He said me that he was busy. = He told me that he was busy. | Told me.
+X She said she has seen it yesterday. = She said she had seen it the day before. | Had + the day before.
+
+# n318 | B1 | Sual və əmri çatdırmaq | C49 C50
+- Sual: ask + **if / sual sözü** + düz sıra: He asked **where I lived**.
+- Əmr, xahiş: tell / ask + kim + **(not) to** + feil: She told me **to wait**.
+- Digər: advised, warned, reminded, encouraged, invited + kim + **to**.
+> He asked me where I worked. = Məndən harada işlədiyimi soruşdu.
+> She asked if I needed help. = Kömək lazım olub-olmadığını soruşdu.
+> The doctor told him to stop smoking. = Həkim ona siqareti atmağı dedi.
+> They warned us not to swim there. = Orada üzməməyi xəbərdar etdilər.
+> I asked her to speak slowly. = Ondan yavaş danışmağı xahiş etdim.
+! "She said me to wait" səhvdir: She **told / asked me to** wait.
+Q He asked me ___ from. | where I was* / where was I / where I | Düz sıra.
+Q The teacher told us ___ late. | not to be* / don't be / to not being | Not to + feil.
+Q She asked ___ I spoke French. | whether* / that / do | If / whether.
+T My friend advised me ___ apply. | to | Advise sb to.
+X She asked me what did I want. = She asked me what I wanted. | Did itir.
+X He told me don't touch it. = He told me not to touch it. | Not to.
+
+# n319 | B1 | Whose, where, when ilə relative clause | I54
+| who / that | adam | whose | onun nəyisə |
+| which / that | əşya | where | yer (= in which) |
+| when | vaxt (= on which) | why | the reason why |
+> The man whose car was stolen called the police. = Maşını oğurlanan kişi polisə zəng etdi.
+> This is the café where we met. = Bu, tanış olduğumuz kafedir.
+> I remember the day when I started school. = Məktəbə başladığım günü xatırlayıram.
+> That's the reason why I left. = Getməyimin səbəbi budur.
+> She works for a company whose products are famous. = O, məhsulları məşhur olan şirkətdə işləyir.
+! where-dən sonra yenidən in/there yazma: "the house where I live **in**" səhvdir: where I live / which I live in.
+Q The town ___ I grew up is small. | where* / which / that | Yer: where.
+Q A student ___ parents live abroad gets extra help. | whose* / who / who's | Yiyəlik: whose.
+Q 2020 was the year ___ everything changed. | when* / which / where | Vaxt.
+T The house ___ we stayed in was old. | which ~ that | In sonda qalıb: which.
+X This is the school where I studied in. = This is the school where I studied. | In artıqdır.
+X The woman who her son is ill is a nurse. = The woman whose son is ill is a nurse. | Whose.
+
+# n320 | B1 | Vergüllü və vergülsüz relative clause | I55
+| Vergülsüz (defining) | hansı olduğunu bildirir: Students **who work hard** pass. |
+| Vergüllü (non-defining) | əlavə məlumat: My brother**, who is 30,** lives in Baku. |
+- Vergüllüdə **that olmaz**, who/which atılmır.
+- Bütün cümləyə aid: He was late, **which** annoyed me.
+> Paris, which is the capital of France, is expensive. = Fransanın paytaxtı olan Paris bahalıdır.
+> People who smoke are at risk. = Siqaret çəkən insanlar risk altındadır.
+> My laptop, which I bought in 2020, is slow. = 2020-də aldığım noutbuk yavaşdır.
+> Sales fell sharply, which was unexpected. = Satış kəskin azaldı, bu isə gözlənilməz idi.
+> The book that you gave me was great. = Mənə verdiyin kitab əla idi.
+! Vergül mənanı dəyişir: "Students, who are lazy, fail" = bütün tələbələr tənbəldir!
+Q My mother, ___ is a doctor, works nights. | who* / that / which | Vergüllü: that olmaz.
+Q The number rose to 80%, ___ was the highest figure. | which* / that / what | Bütün cümlə.
+Q Which sentence means all the drivers were tired? ___ | The drivers, who were tired, stopped.* / The drivers who were tired stopped. / The tired drivers only stopped. | Vergül: hamısı.
+T Mount Everest, ___ is 8,849 metres high, is in Asia. | which | Vergüllü.
+X My father, that is an engineer, helped me. = My father, who is an engineer, helped me. | That olmaz.
+X He passed the exam, what made us happy. = He passed the exam, which made us happy. | Which.
+
+# n321 | B1 | Səbəb və nəticə bağlayıcıları | I62 I66
+| + cümlə | because, since, as |
+| + isim | because **of**, due **to**, owing **to**, as a result **of** |
+| yeni cümlə | Therefore, As a result, Consequently, For this reason |
+| ortada | , so |
+> The match was cancelled because of the rain. = Oyun yağışa görə ləğv olundu.
+> Since it was late, we took a taxi. = Gec olduğu üçün taksi götürdük.
+> The fall was due to higher prices. = Azalma qiymət artımı ilə bağlı idi.
+> Fuel is expensive. As a result, fewer people drive. = Yanacaq bahadır. Nəticədə daha az adam maşın sürür.
+> He failed because he didn't study. = O kəsildi, çünki oxumadı.
+! "because of it was raining" səhvdir. of varsa isim gəlir: because of **the rain**.
+Q The road was closed ___ an accident. | because of* / because / so | Isim: because of.
+Q Crime has fallen. ___, people feel safer. | As a result* / As a result of / Because | Yeni cümlə.
+Q ___ she had no money, she couldn't travel. | Since* / Due to / Therefore | Since + cümlə.
+T The delay was due ___ bad weather. | to | Due to.
+X Because of I was ill, I stayed home. = Because I was ill, I stayed home. | Cümlə: because.
+X It was raining therefore we stayed. = It was raining; therefore, we stayed. | Therefore bağlayıcı deyil.
+
+# n322 | B1 | So ... that, such ... that, so that | I67 C35
+| **so + sifət/zərf + that** | It was **so cold that** we left. |
+| **such + (a) + sifət + isim + that** | It was **such a cold day that** we left. |
+| **so many / much + isim + that** | **so many people that** |
+| **so that** + modal | məqsəd: I wrote it down **so that** I **wouldn't** forget. |
+> The film was so boring that I fell asleep. = Film o qədər darıxdırıcı idi ki, yatdım.
+> It was such a good book that I read it twice. = O qədər yaxşı kitab idi ki, iki dəfə oxudum.
+> She spoke slowly so that everyone could understand. = Hamı başa düşsün deyə yavaş danışdı.
+> There was so much noise that I couldn't sleep. = O qədər səs var idi ki, yata bilmədim.
+> He is such a kind person. = O, çox mehriban adamdır.
+! isim varsa **such**, yalnız sifət varsa **so**: such a good film, so good.
+Q It was ___ difficult test that nobody passed. | such a* / so / so a | İsim var.
+Q He ran ___ fast that I couldn't catch him. | so* / such / very | Zərf: so.
+Q I'll lend you money ___ you can buy it. | so that* / such that / in order to | Məqsəd + cümlə.
+T There were ___ many cars that we couldn't park. | so | So many.
+X It was so a nice day. = It was such a nice day. | Such a.
+X The bag was such heavy that I dropped it. = The bag was so heavy that I dropped it. | Sifət: so.
+
+# n323 | B1 | Ziddiyyət: although, despite, whereas | I63 I68
+| + cümlə | although, even though, while, whereas |
+| + isim/-ing | despite, in spite of |
+| yeni cümlə | However, Nevertheless, On the other hand |
+- whereas / while Task 1-də iki tərəfi qarşılaşdırır: Men preferred tea, **whereas** women chose coffee.
+> Although it was cold, we went out. = Soyuq olsa da, çölə çıxdıq.
+> Despite the rain, they played. = Yağışa baxmayaraq oynadılar.
+> Despite being tired, she continued. = Yorğun olsa da, davam etdi.
+> The rich got richer, whereas the poor got poorer. = Varlılar varlandı, kasıblar isə kasıblaşdı.
+> It is expensive. However, it is worth it. = Bahadır. Lakin dəyər.
+! although və but bir cümlədə olmaz: "Although it rained, **but** we went" səhvdir. despite-dən sonra **of** yoxdur.
+Q ___ his age, he runs every day. | Despite* / Although / However | İsim: despite.
+Q ___ he is rich, he isn't happy. | Although* / Despite / In spite of | Cümlə.
+Q Exports rose, ___ imports fell. | while* / despite / however | İki tərəf.
+T In spite ___ the cost, many people buy it. | of | In spite of.
+X Despite of the noise, I slept. = Despite the noise, I slept. | Of yoxdur.
+X Although she studied, but she failed. = Although she studied, she failed. | But artıqdır.
+
+# n324 | B1 | Otherwise, or else, unless, as long as | I69 I64
+| otherwise / or else | yoxsa | Hurry, **otherwise** you'll miss it. |
+| as long as / provided (that) | şərtlə ki | You can go **as long as** you call me. |
+| in case | ehtiyat üçün | Take a map **in case** you get lost. |
+| even if | hətta ... olsa da | I'll go **even if** it rains. |
+> Leave now, otherwise you'll be late. = İndi çıx, yoxsa gecikəcəksən.
+> You can borrow it as long as you return it. = Qaytarmaq şərtilə götürə bilərsən.
+> Take some cash in case they don't accept cards. = Kart qəbul etməsələr deyə nağd pul götür.
+> Even if I had time, I wouldn't go. = Vaxtım olsa belə, getməzdim.
+> Provided that costs fall, demand will rise. = Xərclər azalsa, tələb artacaq.
+! in case "if" deyil: Take an umbrella **if** it rains (yağsa götür) / **in case** it rains (yağa bilər deyə götür).
+Q Write it down ___ you forget. | in case* / unless / otherwise | Ehtiyat.
+Q Wear a coat, ___ you'll catch a cold. | otherwise* / unless / in case | Yoxsa.
+Q You can stay ___ you are quiet. | as long as* / otherwise / even | Şərtlə.
+T I'll finish it ___ if it takes all night. | even | Even if.
+X Unless you will hurry, we'll be late. = Unless you hurry, we'll be late. | Şərtdə will olmur.
+X Take a jacket in case it will be cold. = Take a jacket in case it is cold. | In case + indiki.
+
+# n325 | B1 | İkinci şərt: If I were | I71 C19
+**If + Past Simple, would + feil**: xəyal, real olmayan indiki.
+- be üçün bütün şəxslərdə **were**: If I **were** you, I would...
+- would if-li hissədə olmur.
+- could, might da olar: If I had time, I **could** help.
+> If I were rich, I would travel the world. = Varlı olsaydım, dünyanı gəzərdim.
+> If I were you, I wouldn't go. = Sənin yerinə olsaydım, getməzdim.
+> What would you do if you lost your job? = İşini itirsəydin, nə edərdin?
+> If public transport were free, fewer people would drive. = İctimai nəqliyyat pulsuz olsaydı, daha az adam maşın sürərdi.
+> She would help if she could. = Bacarsaydı, kömək edərdi.
+! Speaking Part 3-də "What would happen if..." sualına cavab **would** ilədir: "I think people **would** move to cities."
+Q If I ___ more money, I'd buy a house. | had* / have / would have | Xəyal: Past Simple.
+Q If he ___ here, he would know. | were* / is / would be | Be: were.
+Q I ___ it if I were you. | would accept* / accept / will accept | Nəticə: would.
+T What ___ you do if you won a million? | would | Xəyal.
+X If I would have time, I would learn piano. = If I had time, I would learn piano. | If-də would olmur.
+X If I was you I will say sorry. = If I were you, I would say sorry. | Were + would.
+
+# n326 | B1 | Third conditional: keçmiş peşmanlıq | I71 C20
+**If + had V3, would have V3**: keçmişdə olmamış şey, dəyişmək mümkün deyil.
+- If I **had studied**, I **would have passed**. (oxumadım, keçmədim)
+- could have, might have də olar.
+> If we had left earlier, we would have caught the train. = Tez çıxsaydıq, qatara çatardıq.
+> I would have called if I had known. = Bilsəydim, zəng edərdim.
+> If she hadn't helped me, I would have failed. = Kömək etməsəydi, kəsilərdim.
+> What would you have done? = Sən olsaydın, nə edərdin?
+> He might have won if he had trained more. = Daha çox məşq etsəydi, qalib gələ bilərdi.
+! 'd iki sözdür: If I**'d** (had) known, I**'d** (would) have come. V3-dən əvvəl had, have-dən əvvəl would.
+Q If I had seen you, I ___ hello. | would have said* / would say / had said | Nəticə.
+Q If it ___, we would have gone out. | hadn't rained* / didn't rain / wouldn't rain | Şərt: had V3.
+Q She would ___ if you had asked. | have come* / came / had come | Would have V3.
+T If he ___ (take) the map, he wouldn't have got lost. | had taken | Had + V3.
+X If I would have known, I would have come. = If I had known, I would have come. | If-də would olmur.
+X If you had told me, I would helped. = If you had told me, I would have helped. | Have çatmır.
+
+# n327 | B1 | Gerund: mübtəda və ön sözdən sonra | I74 C36
+- Mübtəda: **Smoking is** bad for you. (tək feil)
+- Ön sözdən sonra həmişə -ing: good **at drawing**, interested **in learning**, instead **of going**, before **leaving**.
+- to ön sözdürsə: look forward **to seeing**, be used **to working**, object **to paying**.
+> Reading helps you relax. = Oxumaq dincəlməyə kömək edir.
+> She is good at solving problems. = O, problem həll etməkdə yaxşıdır.
+> I look forward to hearing from you. = Cavabınızı gözləyirəm.
+> He left without saying goodbye. = Sağollaşmadan getdi.
+> Living in a city has many advantages. = Şəhərdə yaşamağın çox üstünlüyü var.
+! "I look forward to **hear** from you" məktubların ən məşhur səhvidir: to **hearing**.
+Q ___ abroad is a good experience. | Studying* / Study / To studying | Mübtəda.
+Q She's thinking of ___ her job. | leaving* / to leave / leave | Ön söz + ing.
+Q Playing games ___ my favourite hobby. | is* / are / be | Tək feil.
+T Thank you for ___ (help) me. | helping | For + ing.
+X I'm interested in learn Spanish. = I'm interested in learning Spanish. | In + ing.
+X Eat vegetables are good for you. = Eating vegetables is good for you. | Gerund + tək.
+
+# n328 | B1 | Infinitive: decide to, want sb to | I75 C38 C39
+- Feil + **to**: agree, decide, hope, plan, promise, refuse, offer, manage, learn, afford, seem, tend.
+- Feil + kim + **to**: want, ask, tell, allow, encourage, expect, help, force, persuade.
+- Sifət + to: easy **to** use, important **to** know. Sual sözü + to: how **to** cook.
+> She decided to change her course. = Fakültəsini dəyişməyə qərar verdi.
+> My parents want me to become a doctor. = Valideynlərim həkim olmağımı istəyir.
+> I can't afford to buy a car. = Maşın almağa imkanım yoxdur.
+> It's important to sleep well. = Yaxşı yatmaq vacibdir.
+> I don't know how to use this app. = Bu proqramı necə işlətməyi bilmirəm.
+! "My parents want **that I become**" azərbaycan quruluşudur. İngiliscə: want **me to become**.
+Q They want us ___ earlier. | to come* / that we come / coming | Want sb to.
+Q He refused ___ . | to answer* / answering / answer | Refuse to.
+Q The new law allows people ___ online. | to vote* / voting / vote | Allow sb to.
+T Older people tend ___ (prefer) quiet places. | to prefer | Tend to.
+X I want that you help me. = I want you to help me. | Want sb to.
+X She suggested to go home. = She suggested going home. | Suggest + ing.
+
+# n329 | B1 | Stop, remember, try: -ing və to məna fərqi | I76 C41 C42
+| **stop doing** etməyi dayandırmaq | **stop to do** etmək üçün dayanmaq |
+| **remember doing** etdiyini xatırlamaq | **remember to do** etməyi unutmamaq |
+| **try doing** sınaq üçün etmək | **try to do** cəhd etmək (çətin) |
+| **regret doing** etdiyinə peşman | **regret to say** təəssüflə bildirmək |
+- like, love, start, begin, continue: hər ikisi, demək olar fərqsiz.
+> I stopped smoking last year. = Keçən il siqareti atdım.
+> He stopped to buy some water. = Su almaq üçün dayandı.
+> Remember to lock the door. = Qapını kilidləməyi unutma.
+> I remember meeting him once. = Onunla bir dəfə görüşdüyümü xatırlayıram.
+> Try restarting the computer. = Kompüteri yenidən işə salmağı yoxla.
+! "I stopped to smoke" = siqaret çəkmək üçün dayandım. Atdınsa: stopped **smoking**.
+Q Please remember ___ the letter today. | to post* / posting / post | Hələ edilməyib.
+Q I'll never forget ___ the sea for the first time. | seeing* / to see / see | Xatirə.
+Q My eyes hurt, so I stopped ___ . | reading* / to read / read | Dayandırmaq.
+T We were lost, so we stopped ___ (ask) for directions. | to ask | Məqsəd.
+X Don't forget calling me tonight. = Don't forget to call me tonight. | Gələcək iş: to.
+X I regret to tell him my secret last year. = I regret telling him my secret last year. | Keçmişə peşmançılıq.
+
+# n330 | B1 | Make, let, have, help: kiməsə etdirmək | C40 C9
+| **make** sb do | məcbur etmək | It **made me cry**. |
+| **let** sb do | icazə vermək | They **let us leave**. |
+| **have** sb do | tapşırmaq | I'll **have him call** you. |
+| **help** sb (to) do | kömək | She **helped me (to) carry** it. |
+- Hamısı to-suz feil. Məchulda to qayıdır: He **was made to** apologise.
+> My boss made me work late. = Müdirim məni gec qədər işlətdi.
+> Let me explain. = İcazə ver, izah edim.
+> Technology helps us save time. = Texnologiya vaxta qənaət etməyə kömək edir.
+> The film made me think. = Film məni düşündürdü.
+> She was made to pay a fine. = Ona cərimə ödətdirdilər.
+! let + kim + **to**-suz: "let me **to** go" səhvdir. allow isə to ilədir: allow me **to** go.
+Q My parents don't let me ___ out late. | stay* / to stay / staying | Let sb do.
+Q What makes you ___ that? | think* / to think / thinking | Make sb do.
+Q The manager had the staff ___ the forms again. | fill in* / to fill in / filled | Have sb do.
+T Exercise helps people ___ (sleep) better. | sleep ~ to sleep | Help.
+X This song makes me to feel happy. = This song makes me feel happy. | To yoxdur.
+X They allowed us leave early. = They allowed us to leave early. | Allow sb to.
+
+# n331 | B1 | Both, either, neither, not only | I70
+- **both A and B** + cəm. **either A or B**, **neither A nor B**: feil yaxındakına uyğun.
+- **not only A but also B**.
+- **Paralel**: eyni söz növü: not only **cheap** but also **healthy**.
+- Me too / Me neither: So do I. / Neither do I.
+> Both the bus and the train are late. = Həm avtobus, həm qatar gecikir.
+> You can either stay or leave. = Ya qal, ya get.
+> Neither the food nor the service was good. = Nə yemək, nə xidmət yaxşı idi.
+> Cycling is not only cheap but also healthy. = Velosiped sürmək həm ucuz, həm də sağlamdır.
+> "I don't like it." "Neither do I." = "Bunu sevmirəm." "Mən də."
+! neither özü inkardır: "I don't like neither" səhvdir: I don't like **either**.
+Q ___ my mother nor my father drives. | Neither* / Either / Both | Neither ... nor.
+Q She speaks not only French ___ German. | but also* / and also / also but | Not only ... but also.
+Q "I love chess." "___ do I." | So* / Neither / Too | Müsbətə razılıq.
+T You can have ___ tea or coffee. | either | Either ... or.
+X Both of them is late. = Both of them are late. | Cəm.
+X I can neither swim or dive. = I can neither swim nor dive. | Neither ... nor.
+
+# n332 | B1 | Qaydasız və sayılmayan isimlər: advice, news, information | I27 I21 C10
+Bunlar ingiliscə **sayılmır**: advice, information, news, furniture, luggage, equipment, homework, research, knowledge, progress, traffic, work, money, weather, evidence.
+- a/an, -s, many yoxdur. Feil **tək**: The news **is** good.
+- Saymaq üçün: **a piece of** advice, **an item of** news.
+- Məna dəyişən: experience (təcrübə) / experiences (hadisələr), time / times, room / rooms.
+> She gave me some useful advice. = Mənə faydalı məsləhət verdi.
+> The information was wrong. = Məlumat səhv idi.
+> We need more equipment. = Bizə daha çox avadanlıq lazımdır.
+> Research shows that sleep matters. = Araşdırma göstərir ki, yuxu vacibdir.
+> There is a lot of traffic today. = Bu gün tıxac çoxdur.
+! "informations, advices, researches, equipments" Writing-də hər dəfə səhv sayılır. some information, a lot of research.
+Q He gave me ___ . | some advice* / an advice / some advices | Sayılmayan.
+Q The news ___ bad. | is* / are / were | Tək.
+Q How ___ luggage do you have? | much* / many / few | Sayılmayan.
+T I need a ___ of information. | piece ~ bit | A piece of.
+X I found many informations online. = I found a lot of information online. | Sayılmayan.
+X The furnitures are old. = The furniture is old. | Sayılmayan, tək.
+
+# n333 | B1 | A lot of, much, many, a few, few | I29 I30
+| | sayılan | sayılmayan |
+| çox | many, a lot of | much, a lot of |
+| bir az (müsbət) | **a few** | **a little** |
+| az (mənfi) | **few** | **little** |
+| akademik | a number of, numerous | an amount of, a great deal of |
+> I have a few friends in Baku. = Bakıda bir neçə dostum var.
+> Few people know the truth. = Həqiqəti az adam bilir.
+> There is little time left. = Az vaxt qalıb.
+> A large number of students failed. = Çox sayda tələbə kəsildi.
+> They spent a great deal of money. = Onlar çox pul xərclədilər.
+! Təsdiq cümləsində much təbii deyil: "I have much money" yox, **a lot of** money. a number **of** + cəm; an amount **of** + sayılmayan.
+Q ___ students came, so we cancelled the class. | Few* / A few / Little | Mənfi az.
+Q Can I ask you ___ questions? | a few* / a little / few | Bir neçə.
+Q A large ___ of water is wasted. | amount* / number / many | Sayılmayan.
+T We still have a ___ time. Don't hurry. | little | Bir az vaxt.
+X There is a few milk. = There is a little milk. | Sayılmayan.
+X The amount of tourists increased. = The number of tourists increased. | Sayılan: number.
+
+# n334 | B1 | Artikl: a, an, the, boş | I28 E29
+| ilk dəfə, biri | **a / an**: I saw **a** film. |
+| ikinci dəfə, məlum | **the**: **The** film was good. |
+| tək olan | **the** sun, **the** government, **the** internet |
+| ümumi cəm, sayılmayan | **boş**: Dogs are friendly. Life is short. |
+| coğrafiya | **the** UK, **the** USA, **the** Caspian Sea, **the** Alps; boş: Asia, Baku, Mount Everest |
+> The sun rises in the east. = Günəş şərqdən çıxır.
+> Children need love. = Uşaqlara sevgi lazımdır.
+> I bought a shirt and a jacket. The jacket was cheap. = Köynək və pencək aldım. Pencək ucuz idi.
+> The Netherlands is a small country. = Niderland kiçik ölkədir.
+> She plays the piano. = O, piano çalır.
+! Ümumi danışanda the qoyma: "**The** people think **the** money is important" yox: People think money is important.
+Q ___ education is the key to success. | -* / The / An | Ümumi anlayış: boş.
+Q She lives in ___ UK. | the* / - / a | The UK.
+Q I had ___ idea. | an* / - / the an | İlk dəfə, tək.
+T There is a man outside. ___ man is wearing a red hat. | The | İkinci dəfə.
+X The life is hard. = Life is hard. | Ümumi: boş.
+X He went to the bed at ten. = He went to bed at ten. | Go to bed sabitdir.
+
+# n335 | B1 | Ön söz birləşmələri: depend on, listen to |
+| depend **on** | listen **to** | wait **for** | belong **to** |
+| agree **with** sb | apply **for** a job | pay **for** sth | arrive **in/at** |
+| good **at** | afraid **of** | proud **of** | responsible **for** |
+| increase **in** | reason **for** | effect **on** | solution **to** |
+> It depends on the weather. = Bu, havadan asılıdır.
+> She is responsible for the budget. = O, büdcəyə cavabdehdir.
+> We arrived at the airport early. = Hava limanına tez çatdıq.
+> There was an increase in prices. = Qiymətlərdə artım oldu.
+> Pollution has a bad effect on health. = Çirklənmə sağlamlığa pis təsir edir.
+! ön söz **olmayanlar**: discuss (about yox), enter (into yox), reach (to yox), contact (with yox), marry (with yox).
+Q We discussed ___ . | the problem* / about the problem / on the problem | Discuss + obyekt.
+Q What is the solution ___ this problem? | to* / of / for to | Solution to.
+Q He is afraid ___ dogs. | of* / from / with | Afraid of.
+T Success depends ___ hard work. | on | Depend on.
+X I arrived to London at noon. = I arrived in London at noon. | Şəhər: arrive in.
+X Listen me! = Listen to me! | Listen to.
+
+# n336 | B1 | Sifət sırası və -ed / -ing | E51 I48
+Sıra: **fikir, ölçü, yaş, forma, rəng, mənşə, material**: a **beautiful old Turkish** carpet.
+- **-ing** səbəb: The lesson is **boring**. **-ed** hiss: I am **bored**.
+> It was an exciting game. = Maraqlı oyun idi.
+> The children were excited. = Uşaqlar həyəcanlı idi.
+> She bought a small black leather bag. = Kiçik qara dəri çanta aldı.
+> The results were surprising. = Nəticələr təəccüblü idi.
+> I'm confused by this question. = Bu sual məni çaşdırdı.
+! "I am boring" = mən darıxdırıcı adamam. Darıxırsansa: I am **bored**.
+Q I'm very ___ in history. | interested* / interesting / interest | Hiss: -ed.
+Q He has a ___ car. | big old red* / red old big / old red big | Ölçü, yaş, rəng.
+Q The journey was ___ . | tiring* / tired / tire | Səbəb: -ing.
+T The news was ___ (shock). | shocking | Səbəb.
+X I was very exciting about the trip. = I was very excited about the trip. | Hiss: -ed.
+X She has blue beautiful eyes. = She has beautiful blue eyes. | Fikir əvvəl.

@@ -5,6 +5,7 @@ import { part1 as more1, cards as cards2 } from '../../data/speaking2.js';
 import { speak, hush, record, wav, base64, dictate } from '../speech.js';
 import { gradeHtml, learn } from '../check.js';
 import { coachText } from '../coach.js';
+import { aiBox } from '../review.js';
 import * as ai from '../ai.js';
 
 const part1 = [...base1, ...more1], cards = [...cards1, ...cards2];
@@ -173,10 +174,23 @@ function run(el, cfg) {
     track('speaking');
     if (cfg.mock && S.mock) S.mock.talk = t.id;
     save();
-    if (!dead) location.hash = `#/speaking/talk/${t.id}`;
+    if (!dead) location.hash = cfg.mock && S.mock ? '#/mock' : `#/speaking/talk/${t.id}`;
   }
   step();
   return () => { dead = true; clear(); hush(); rec?.stop(); rec = null; };
+}
+
+export async function scoreTalk(t) {
+  const blobs = await Promise.all(t.takes.map((_, k) => files.get(`talk-${t.id}-${k}`))), secs = t.takes.reduce((s, x) => s + x.s, 0), parts = [];
+  const rate = Math.max(8000, Math.min(16000, Math.floor(6.5e6 / Math.max(1, secs))));
+  for (let k = 0; k < t.takes.length; k++) if (blobs[k]) parts.push({ text: `Part ${t.takes[k].part}. Question: ${t.takes[k].q}` }, { inlineData: { mimeType: 'audio/wav', data: await base64(await wav(blobs[k], rate)) } });
+  if (!parts.length) throw new Error('Səs yazısı bu cihazda yoxdur.');
+  const j = await ai.gradeTalk(parts), v = Object.values(j?.bands || {}).map(Number);
+  if (v.length !== 4 || v.some(isNaN)) throw new SyntaxError('grade');
+  j.overall = overall(v);
+  t.grade = j;
+  result('speaking', Number(j.overall), { id: t.key, full: t.full });
+  learn(j, 'speaking', `s:${t.key}`);
 }
 
 async function talk(el, id) {
@@ -191,7 +205,8 @@ async function talk(el, id) {
   const show = () => {
     const n = t.grade?.errors?.length || 0;
     $('#hp').innerHTML = t.grade ? `<div class="helper"><div><b>${n ? `${n} səhvi birlikdə düzəldək` : 'Cavabını gücləndirək'}</b><p>Köməkçi öz cümləni göstərir, əvvəl özün düzəldirsən, sonra düzgün variantı dinləyib təkrarlayırsan.</p></div><button id="help">Köməkçi ilə başla</button></div>` : '';
-    $('#g').innerHTML = t.grade ? gradeHtml(t.grade) : `<h2>Qiymətləndirmə</h2><p>AI yazıları dinləyir və hər meyar üzrə bal verir. İnternet yoxdursa, yazı burada qalır, sonra qiymətləndirə bilərsən.</p><button id="ai">AI ilə qiymətləndir</button><div id="msg"></div><h3 style="margin:26px 0 8px">Özünü yoxla</h3><ul><li>Sualı dəqiq cavablandırdım?</li><li>Hər fikrə səbəb və ya nümunə verdim?</li><li>Keçmiş, indiki və şərt cümlələri işlətdim?</li><li>Eyni sözü 3 dəfədən çox demədim?</li><li>Uzun fasilələr harada oldu və niyə?</li></ul>`;
+    $('#g').innerHTML = t.grade ? `<h2>AI ilə işlə</h2>${gradeHtml(t.grade)}` : `<h2>Qiymətləndirmə</h2><p>AI yazıları dinləyir və hər meyar üzrə bal verir. İnternet yoxdursa, yazı burada qalır, sonra qiymətləndirə bilərsən.</p><button id="ai">AI ilə qiymətləndir</button><div id="msg"></div><h3 style="margin:26px 0 8px">Özünü yoxla</h3><ul><li>Sualı dəqiq cavablandırdım?</li><li>Hər fikrə səbəb və ya nümunə verdim?</li><li>Keçmiş, indiki və şərt cümlələri işlətdim?</li><li>Eyni sözü 3 dəfədən çox demədim?</li><li>Uzun fasilələr harada oldu və niyə?</li></ul>`;
+    if (t.grade) aiBox($('#g'), { title: 'Bu cavab haqqında soruş', keep: { key: `s:${t.id}`, title: `Speaking: ${t.title}` }, quick: ['Cavabımı necə uzadım?', 'Daha təbii necə deyərdim?', 'Tələffüzdə nəyə baxım?', '7.5 üçün nə çatmır?'], ctx: () => `IELTS Speaking: ${t.title}. QUESTIONS: ${t.takes.map(x => x.q).join(' | ')}\nTRANSCRIPT: ${t.grade.transcript || ''}\nGRADE: ${JSON.stringify(t.grade.bands)}. ${t.grade.summary}` });
     $('#help')?.addEventListener('click', () => { $('#hp').innerHTML = ''; coachText($('#g'), { errors: t.grade.errors, upgrade: t.grade.upgrade, text: t.grade.transcript || '', close: show, say: x => { hush(); speak(x); } }); });
     $('#ai')?.addEventListener('click', score);
   };
@@ -205,17 +220,7 @@ async function talk(el, id) {
     e.target.disabled = true;
     $('#msg').innerHTML = '<p class="mute">Examiner dinləyir. Bir dəqiqəyə qədər çəkə bilər.</p>';
     try {
-      const rate = Math.max(8000, Math.min(16000, Math.floor(6.5e6 / Math.max(1, secs))));
-      const parts = [];
-      for (let k = 0; k < t.takes.length; k++) if (blobs[k]) parts.push({ text: `Part ${t.takes[k].part}. Question: ${t.takes[k].q}` }, { inlineData: { mimeType: 'audio/wav', data: await base64(await wav(blobs[k], rate)) } });
-      if (!parts.length) throw new Error('Səs yazısı bu cihazda yoxdur.');
-      const j = await ai.gradeTalk(parts);
-      const v = Object.values(j?.bands || {}).map(Number);
-      if (v.length !== 4 || v.some(isNaN)) throw new SyntaxError('grade');
-      j.overall = overall(v);
-      t.grade = j;
-      result('speaking', Number(j.overall), { id: t.key, full: t.full });
-      learn(j, 'speaking', `s:${t.key}`);
+      await scoreTalk(t);
       if (el.isConnected) show();
     } catch (x) { $('#msg').innerHTML = `<p class="bad">${esc(x instanceof SyntaxError ? 'AI cavabı natamam gəldi. Yenidən yoxla.' : x.message)}</p>`; e.target.disabled = false; }
   };

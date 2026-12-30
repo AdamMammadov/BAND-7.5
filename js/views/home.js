@@ -2,11 +2,8 @@ import { $, $$, esc, day, addDays } from '../util.js';
 import { S, save, band, overall, streak, dueCards } from '../store.js';
 import { TAGS } from '../quiz.js';
 import { tests } from '../tests.js';
-import grammar1 from '../../data/grammar1.js';
-import grammar2 from '../../data/grammar2.js';
-import grammar3 from '../../data/grammar3.js';
-
-const G = [...grammar1, ...grammar2, ...grammar3];
+import { G } from '../grammar.js';
+import { nextLesson } from './grammar.js';
 
 const SK = [['listening', 'Listening'], ['reading', 'Reading'], ['writing', 'Writing'], ['speaking', 'Speaking']];
 const DAYS = ['Bazar', 'Bazar ertəsi', 'Çərşənbə axşamı', 'Çərşənbə', 'Cümə axşamı', 'Cümə', 'Şənbə'];
@@ -21,6 +18,8 @@ export const tagName = k => {
   return `${a[0].toUpperCase() + a.slice(1)}: ${TAGS[b] || b}`;
 };
 export const ERR = { article: 'artikl (a/an/the)', agreement: 'mübtəda-xəbər uzlaşması', tense: 'zamanlar', preposition: 'ön sözlər', plural: 'cəm forması', 'word-choice': 'söz seçimi', collocation: 'söz birləşmələri', spelling: 'yazılış', punctuation: 'durğu işarələri', 'word-order': 'söz sırası', sentence: 'cümlə quruluşu', register: 'üslub', pronunciation: 'tələffüz' };
+/* which lessons repair which kind of writing or speaking mistake */
+export const LESSONS = { article: ['n334', 'g19', 'g03'], agreement: ['g23', 'n511', 'n115', 'n215'], tense: ['g11', 'n417', 'n401', 'n203'], preposition: ['n335', 'g47', 'n415', 'g10'], plural: ['n332', 'n125', 'g07'], 'word-choice': ['n502', 'n514', 'g53'], collocation: ['g47', 'n335', 'n502'], spelling: ['n201', 'n125', 'n115'], punctuation: ['n512', 'g32', 'n232'], 'word-order': ['n101', 'g38', 'n315'], sentence: ['g52', 'n420', 'g18'], register: ['n514', 'g60', 'g29'] };
 export const weakList = () => Object.entries(S.stats).filter(([k, s]) => s.n >= 3 && k !== 'vocabulary').map(([k, s]) => ({ k, n: s.n, p: s.last.reduce((a, b) => a + b, 0) / s.last.length })).sort((a, b) => a.p - b.p);
 export const linkFor = k => {
   const [a, b] = k.split(':');
@@ -29,18 +28,14 @@ export const linkFor = k => {
   if (a === 'dictation') return '#/dictation';
   if (a === 'speaking') return { sounds: '#/pron/pairs', endings: '#/pron/ends', stress: '#/pron/stress', shadow: '#/pron/shadow' }[b] || '#/speaking';
   if (b === 'podcast') return '#/media';
-  if (a === 'error') return { article: '#/grammar/g19', agreement: '#/grammar/g23', tense: '#/grammar/g11', preposition: '#/grammar/g10', plural: '#/grammar/g07', punctuation: '#/grammar/g32', sentence: '#/grammar/g18' }[b] || '#/check';
-  return { tfng: '#/strategy/s-r2', ynng: '#/strategy/s-r2', headings: '#/strategy/s-r3', paragraph: '#/strategy/s-r3', features: a === 'listening' ? '#/strategy/s-l2' : '#/strategy/s-r3' }[b] || (a === 'listening' ? '#/strategy/s-l1' : '#/strategy/s-r4');
+  return `#/weak/fix/${encodeURIComponent(k)}`;
 };
 
 async function plan() {
   const d = day();
   if (S.plan.d === d) return S.plan.list;
   const n = Math.floor(Date.now() / 864e5), all = await tests();
-  const g = G, order = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
-  const from = Math.max(0, order.indexOf(S.level || 'B1') - 1);
-  const weakG = weakList().find(w => w.k.startsWith('grammar:') && w.p < 0.75)?.k.split(':')[1];
-  const topic = g.find(x => x.id === weakG) || g.find(x => order.indexOf(x.lvl) >= from && !S.stats[`grammar:${x.id}`]) || g[n % g.length];
+  const topic = nextLesson(), low = weakList().find(w => w.p < 0.8 && !w.k.startsWith('grammar:'));
   const skill = n % 2 ? 'reading' : 'listening';
   const open = all.filter(t => t.skill === skill).flatMap(t => t.parts.map((p, i) => ({ t, i }))).filter(x => !S.seen[`${x.t.id}:${x.i}`]);
   const pick = open.find(x => x.t.kind === 'full') || open[0];
@@ -50,6 +45,7 @@ async function plan() {
     pick ? { k: skill, h: `#/test/${pick.t.id}/${pick.i + 1}`, t: `${pick.t.title}, hissə ${pick.i + 1}`, s: `${skill === 'reading' ? 'Reading' : 'Listening'}, təxminən 20 dəqiqə`, need: 1 } : { k: skill, h: `#/${skill}`, t: 'AI ilə yeni test yarat', s: 'Hazır testlərin hamısını bitirmisən', need: 1 },
     n % 2 ? { k: 'writing', h: '#/writing', t: 'Bir esse yaz', s: 'Task 1 və ya Task 2, vaxtla', need: 1 } : { k: 'speaking', h: '#/speaking', t: 'Bir cue card danış', s: '1 dəqiqə hazırlıq, 2 dəqiqə danışıq', need: 1 },
     [{ k: 'phrases', h: '#/phrases/idioms/all/play', t: 'İdiom məşqi', s: '10 ifadə, üç mərhələ', need: 1 }, { k: 'pron', h: '#/pron/shadow', t: 'Cümlə təkrarı', s: 'Səsi dinlə, eyni ritmlə təkrarla', need: 1 }, { k: 'phrases', h: '#/phrases/colloc/all/play', t: 'Söz birləşmələri', s: 'Esse və Speaking üçün', need: 1 }, { k: 'podcast', h: '#/media', t: 'Bir podcast dinlə', s: 'Əvvəl mətnsiz, sonra mətnlə', need: 1 }][n % 4],
+    ...(low ? [{ k: 'fix', h: linkFor(low.k), t: `Düzəlt: ${tagName(low.k)}`, s: 'Ən zəif nöqtən, beş ardıcıl düz cavaba qədər', need: 1 }] : []),
     { k: 'errors', h: '#/weak/errors', t: 'Səhv dəftəri', s: 'Köhnə səhvləri yenidən həll et', need: 3 }
   ];
   S.plan = { d, list };

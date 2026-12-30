@@ -1,0 +1,383 @@
+# n501 | C1 | Modal fellərin incə mənaları | C12 C13 C14 C15
+| **will** xasiyyət | He **will** interrupt all the time. |
+| **would** nəzakət, məsafə | I **would** argue that... |
+| **may well** böyük ehtimal | Prices **may well** rise. |
+| **might as well** başqa yol yoxdur | We **might as well** go home. |
+| **can** bəzən olur | Winters **can** be harsh. |
+| **needn't / need not** | You **need not** apply in person. |
+> I would argue that exams are useful. = Mən iddia edərdim ki, imtahanlar faydalıdır.
+> The policy may well fail. = Siyasətin uğursuz olması çox mümkündür.
+> We might as well start without him. = Onsuz başlasaq da olar.
+> Living alone can be lonely. = Tək yaşamaq bəzən tənha olur.
+> You need not worry about it. = Bu barədə narahat olmağa ehtiyac yoxdur.
+! Essedə "This **can** solve all problems" çox əminlikdir. **could / may help to** daha akademik səslənir.
+Q This approach ___ prove effective. | may well* / well may be / can well to | May well + feil.
+Q It's late, so we ___ as well stay. | might* / should / must | Might as well.
+Q I ___ argue that the opposite is true. | would* / will to / shall to | Ehtiyatlı iddia.
+T Mountain roads ___ be dangerous in winter. (bəzən olur) | can | Ümumi mümkünlük.
+X Governments must to act. = Governments must act. | To yoxdur.
+X It mays be true. = It may be true. | Modala -s yoxdur.
+
+# n502 | C1 | Mütləq və güclü sifətlər: absolutely, very | C16 C18
+| dərəcəli | very / fairly / extremely | cold, important, tired |
+| mütləq (güclü) | absolutely / completely / utterly | freezing, essential, exhausted, unique |
+- "very essential, very unique, absolutely good" uyğun gəlmir.
+- Akademik gücləndiricilər: **highly** unlikely, **widely** used, **deeply** rooted, **strongly** opposed, **heavily** dependent.
+> It was absolutely freezing. = Hava dondurucu soyuq idi.
+> The region is heavily dependent on tourism. = Region turizmdən çox asılıdır.
+> This is highly unlikely. = Bunun ehtimalı çox azdır.
+> The method is widely used. = Metod geniş istifadə olunur.
+> I was completely exhausted. = Tamamilə tükənmişdim.
+! Lexical Resource üçün "very" əvəzinə uyğun cütlük öyrən: highly **effective**, deeply **concerned**, fully **aware**.
+Q The scenery was ___ stunning. | absolutely* / very / fairly | Güclü sifət.
+Q It is ___ unlikely that prices will fall. | highly* / absolutely / heavily | Highly unlikely.
+Q The country is ___ dependent on oil. | heavily* / widely / strongly | Heavily dependent.
+T I was very ___ : I'd worked all day. (exhausted / tired) | tired | Very + dərəcəli.
+X It is very essential to sleep. = It is absolutely essential to sleep. | Mütləq sifət.
+X The idea is very unique. = The idea is unique. | Unique dərəcələnmir.
+
+# n503 | C1 | Concession: however hard, much as, no matter | C30
+| **no matter** how / what / who | No matter **how hard** I try... |
+| **however** + sifət/zərf | **However** difficult it is, ... |
+| **whatever, whoever, wherever** | Whatever happens, ... |
+| sifət + **as / though** | **Rich as** he is, he isn't happy. |
+| **much as** | **Much as** I like you, I can't agree. |
+| **regardless of** + isim | regardless of age |
+> No matter how hard I tried, I couldn't open it. = Nə qədər çalışsam da, aça bilmədim.
+> However expensive it is, people buy it. = Nə qədər baha olsa da, insanlar alır.
+> Whatever you decide, I'll support you. = Nə qərar versən, səni dəstəkləyəcəyəm.
+> Regardless of income, everyone needs healthcare. = Gəlirdən asılı olmayaraq hamıya tibbi xidmət lazımdır.
+> Strange as it may seem, it works. = Qəribə görünsə də, işləyir.
+! however iki cürdür: "However, it is cheap" (lakin) və "However cheap it is" (nə qədər ucuz olsa da). Vergülə bax.
+Q ___ matter what they say, don't give up. | No* / Not / Any | No matter.
+Q ___ hard she studied, she failed. | However* / Although / Whatever | However + zərf.
+Q The rule applies to all, regardless ___ age. | of* / to / from | Regardless of.
+T ___ happens, stay calm. | Whatever | Nə olsa da.
+X No matter how it is difficult, try. = No matter how difficult it is, try. | How + sifət + cümlə.
+X However she is rich, she is sad. = However rich she is, she is sad. | However + sifət.
+
+# n504 | C1 | Inversion: never have I, not only did | C31 C32 C33
+İnkar və məhdudlaşdırıcı ifadə başa keçəndə sual sırası olur.
+| Never / Rarely / Seldom | **Never have I seen** such a crowd. |
+| Not only ... but | **Not only did he** win, but he also... |
+| Hardly ... when / No sooner ... than | **No sooner had we** left **than** it rained. |
+| Only then / Only by / Only when | **Only by working** together **can we** solve it. |
+| Under no circumstances | **Under no circumstances should** you open it. |
+| Yer (köməkçisiz) | **On the hill stands** a castle. |
+> Rarely do people read the instructions. = İnsanlar təlimatı nadir hallarda oxuyur.
+> Not only is it cheap, but it is also safe. = O, nəinki ucuzdur, həm də təhlükəsizdir.
+> Only when it broke did we notice the problem. = Yalnız xarab olanda problemi gördük.
+> No sooner had I sat down than the phone rang. = Oturan kimi telefon zəng çaldı.
+> In the corner stood an old piano. = Küncdə köhnə piano dururdu.
+! "Only when" cümləsində tərs sıra BİRİNCİ deyil, ikinci hissədədir: Only when **he left did I** understand.
+Q Never ___ such a beautiful place. | have I seen* / I have seen / did I saw | Tərs sıra.
+Q Not only ___ late, but he also forgot the tickets. | was he* / he was / did he | Be öndə.
+Q Only by reading widely ___ improve. | can you* / you can / do you can | Only by ... can.
+T No sooner had we arrived ___ the show started. | than | No sooner ... than.
+X Rarely we eat out. = Rarely do we eat out. | Tərs sıra: do we.
+X Hardly had I slept than the alarm rang. = Hardly had I slept when the alarm rang. | Hardly ... when.
+
+# n505 | C1 | Cleft: What I need is, It was ... that | C34
+| **It is / was ... that** | **It was Leyla that** (who) told me. |
+| **What ... is** | **What I like is** the silence. |
+| **All ... is** | **All you need is** a pen. |
+| **The reason why ... is that** | The reason why he left is **that** he was tired. |
+> It is education that changes lives. = Həyatları dəyişən məhz təhsildir.
+> What surprised me was the price. = Məni təəccübləndirən qiymət oldu.
+> All we can do is wait. = Edə biləcəyimiz tək şey gözləməkdir.
+> It was not until 1990 that the road was built. = Yol yalnız 1990-cı ildə tikildi.
+> What people need is clear advice. = İnsanlara lazım olan aydın məsləhətdir.
+! "The reason is **because**" təkrardır: The reason is **that**...
+Q ___ I love about Baku is the wind. | What* / That / Which | What ... is.
+Q It was my teacher ___ encouraged me. | who* / which / what | Adam: who/that.
+Q It was not ___ midnight that he came. | until* / by / since | Not until.
+T ___ you have to do is press this button. | All ~ What | All ... is.
+X What I need it is money. = What I need is money. | It artıqdır.
+X The reason he failed is because he was lazy. = The reason he failed is that he was lazy. | Is that.
+
+# n506 | C1 | Boş it: make it easy to, find it hard that | C43
+Uzun obyekt sona gedir, yerində **it** qalır.
+- **find / make / think / consider + it + sifət + to / that**
+- **take it for granted that**, **make it clear that**, **owe it to sb to**
+> The internet makes it easy to learn languages. = İnternet dil öyrənməyi asanlaşdırır.
+> I find it hard to believe him. = Ona inanmaq mənə çətin gəlir.
+> She made it clear that she was angry. = O, qəzəbli olduğunu aydın bildirdi.
+> We take it for granted that water is clean. = Biz suyun təmiz olmasını adi hal sayırıq.
+> Many consider it important to vote. = Çoxları səs verməyi vacib sayır.
+! "makes easy to learn" səhvdir: makes **it** easy to learn. Task 2-də texnologiya mövzusunda hər dəfə lazım olur.
+Q Apps make ___ easier to stay in touch. | it* / them / this | Boş obyekt.
+Q I find it difficult ___ early. | to wake up* / waking / wake up | It + sifət + to.
+Q He took it for ___ that we would help. | granted* / given / sure | Take it for granted.
+T She made it ___ (aydın) that she disagreed. | clear | Make it clear.
+X Computers make possible to work from home. = Computers make it possible to work from home. | It çatmır.
+X I think it's rude to be late is a problem. = I think it rude to be late. | Think it + sifət.
+
+# n507 | C1 | Subjunctive: suggest that he go | C44
+Tələb, təklif, vaciblik fellərindən sonra **sadə feil** (bütün şəxslərdə).
+- suggest, recommend, insist, demand, request, propose **that** he **go**
+- It is essential / vital / important **that** everyone **be** informed.
+- Britaniya variantı: that he **should go**.
+> The doctor recommended that she rest. = Həkim onun dincəlməsini tövsiyə etdi.
+> It is essential that every child learn to read. = Hər uşağın oxumağı öyrənməsi vacibdir.
+> They insisted that he pay immediately. = Onun dərhal ödəməsini tələb etdilər.
+> I suggest that the city should build more parks. = Təklif edirəm ki, şəhər daha çox park salsın.
+> It is vital that the law be changed. = Qanunun dəyişdirilməsi həyati vacibdir.
+! suggest-dən sonra **to** heç vaxt olmur: "suggest him to go" səhvdir.
+Q I recommend that he ___ a specialist. | see* / sees / to see | Sadə feil.
+Q It is vital that everyone ___ on time. | be* / is being / to be | Be.
+Q She suggested ___ a break. | taking* / to take / us to take | Suggest + ing.
+T The committee proposed that the rule ___ (be) changed. | be ~ should be | Subjunctive.
+X He suggested me to apply. = He suggested that I apply. | Suggest that.
+X They demanded that she leaves. = They demanded that she leave. | -s yoxdur.
+
+# n508 | C1 | İsim cümlələri: nominalisation ilə yığcamlıq |
+Feli və sifəti ismə çevir, cümlə akademikləşir:
+| grow → growth | decide → decision | rely → reliance |
+| reduce → reduction | able → ability | likely → likelihood |
+| People are moving to cities, so... | **The movement of people to cities** has led to... |
+> The rapid growth of cities has caused problems. = Şəhərlərin sürətli böyüməsi problemlər yaradıb.
+> The introduction of the tax led to a reduction in waste. = Verginin tətbiqi tullantının azalmasına səbəb oldu.
+> Our reliance on phones is increasing. = Telefonlardan asılılığımız artır.
+> The failure to act will have consequences. = Hərəkətsizliyin nəticələri olacaq.
+> There has been a decline in the quality of news. = Xəbərlərin keyfiyyəti aşağı düşüb.
+! Hər cümləni isimləşdirsən, mətn ağırlaşır. Paraqrafda 1-2 dəfə yetər. Reading-də isə sual felli, mətn isimli olur: grew = growth.
+Q The ___ of the factory cost 500 jobs. | closure* / close / closing down it | Close → closure.
+Q The ___ to work under pressure is essential. | ability* / able / ableness | Able → ability.
+Q There has been an ___ in house prices. | increase* / increasing / increased | İsim.
+T The government's ___ (decide) was unpopular. | decision | Decide → decision.
+T There is a strong ___ (likely) of rain. | likelihood | Likely → likelihood.
+X The grow of population is fast. = The growth of population is fast. | Growth.
+X His fail surprised us. = His failure surprised us. | Failure.
+
+# n509 | C1 | Infinitive cümlələri: to have done, to be done | C29
+| to do | eyni vaxt / sonra | He seems **to know**. |
+| to be doing | indi | He seems **to be waiting**. |
+| to have done | əvvəl | He seems **to have left**. |
+| to be done | passiv | She wants **to be chosen**. |
+- **only to** gözlənilməz nəticə: He ran home, **only to find** it empty.
+- **so ... as to**, **enough to**, **too ... to**
+> She seems to have forgotten my name. = Deyəsən, adımı unudub.
+> They appear to be enjoying the film. = Görünür, filmdən zövq alırlar.
+> I'm sorry to have kept you waiting. = Sizi gözlətdiyim üçün üzr istəyirəm.
+> He arrived at the station only to find that the train had left. = Stansiyaya çatdı, amma qatar getmişdi.
+> There is a lot of work to be done. = Görüləsi çox iş var.
+! "seems that to be" qarışıqdır: seems **to be** və ya It seems **that he is**.
+Q He claims ___ a ghost last year. | to have seen* / to see / seeing | Əvvəl olub.
+Q The report needs ___ by Friday. | to be finished* / to finish / finish | Passiv.
+Q She hurried home, ___ to find the door locked. | only* / just as / so | Only to find.
+T The prices seem to ___ (rise) at the moment. | be rising | İndi davam edir.
+X He seems like he to be ill. = He seems to be ill. | Seem to be.
+X She is believed to left the country. = She is believed to have left the country. | To have V3.
+
+# n510 | C1 | Not until, by the time, no sooner: vaxt incəlikləri | C7
+| **not until** | It was **not until** 2010 **that** it changed. |
+| **by the time** | By the time he **arrives**, we **will have left**. |
+| **the moment / the minute** | The moment I saw it... |
+| **once** | Once you **have learnt** it, you never forget. |
+| **since then / ever since** | ondan bəri |
+> By the time the ambulance arrived, he had recovered. = Təcili yardım gələnə qədər özünə gəlmişdi.
+> Once the snow melts, the road will open. = Qar əriyən kimi yol açılacaq.
+> The moment she walked in, everyone stopped talking. = O girən kimi hamı susdu.
+> He moved here in 2005 and has stayed ever since. = 2005-də bura köçüb və o vaxtdan qalır.
+> Not until the end did I understand the plot. = Süjeti yalnız sonda başa düşdüm.
+! by the time + indiki → əsas cümlədə **will have V3**; + keçmiş → **had V3**.
+Q By the time you read this, I ___ . | will have left* / left / had left | Gələcək.
+Q By the time we arrived, they ___ eating. | had finished* / have finished / finish | Keçmiş.
+Q ___ you get used to it, it's easy. | Once* / Until / By | Bir dəfə ... sonra.
+T It was not ___ he spoke that I recognised him. | until | Not until.
+X By the time I will finish, it will be dark. = By the time I finish, it will be dark. | Will yoxdur.
+X Not until yesterday I knew it. = Not until yesterday did I know it. | Tərs sıra.
+
+# n511 | C1 | Miqdar və razılıq: none of, a majority of, either of | I24
+| none of + cəm | is / are | None of them **is/are** ready. |
+| either / neither of + cəm | tək | Neither of the plans **works**. |
+| a majority of / plenty of / the rest of | ismə görə | The rest of the money **is** gone. |
+| one of the + cəm | tək | One of the reasons **is**... |
+| together with, as well as | birinciyə görə | The manager, as well as his staff, **is** ill. |
+| pul, vaxt, məsafə | tək | Ten years **is** a long time. |
+> One of the main causes is pollution. = Əsas səbəblərdən biri çirklənmədir.
+> Neither of the answers is correct. = Cavabların heç biri düz deyil.
+> The rest of the students were absent. = Qalan tələbələr yox idi.
+> Fifty dollars is too much. = Əlli dollar həddən çoxdur.
+> The quality of these products has improved. = Bu məhsulların keyfiyyəti yaxşılaşıb.
+! Feilə ən yaxın ismə yox, baş ismə bax: The **quality** of these products **has**... Bu, Writing-də ən çox rast gəlinən uyğunluq səhvidir.
+Q One of my friends ___ in Berlin. | lives* / live / are living | One: tək.
+Q The effects of climate change ___ serious. | are* / is / has | Baş isim: effects.
+Q Neither of my parents ___ . | smokes* / smoke / are smoking | Neither of: tək.
+T Three kilometres ___ not far. | is | Məsafə tək.
+X One of the biggest problem is noise. = One of the biggest problems is noise. | One of + cəm.
+X The number of cars are rising. = The number of cars is rising. | The number: tək.
+
+# n512 | C1 | Vergül, nöqtəli vergül, iki nöqtə, tire |
+| vergül | giriş ifadəsindən sonra, sadalamada, vergüllü relative | After lunch, we left. |
+| ; | iki bağlı tam cümlə | It was late; we left. |
+| : | izah, siyahı (tam cümlədən sonra) | One thing matters: time. |
+| defis | cümlə önündə birləşmiş sifət | a well-known writer |
+- Səhv: iki tam cümlə arasında tək vergül (comma splice).
+- Mübtəda ilə feil arasında vergül **olmaz**.
+> In many cities, traffic is a serious problem. = Çox şəhərdə tıxac ciddi problemdir.
+> He had one goal: to win. = Onun bir məqsədi var idi: qalib gəlmək.
+> Some people agree; others do not. = Bəziləri razıdır; başqaları yox.
+> It is a well-known fact. = Bu, yaxşı məlum olan faktdır.
+> However, this view is wrong. = Lakin bu fikir yanlışdır.
+! "Students who study hard**,** pass" səhvdir. Mübtəda nə qədər uzun olsa da, feildən əvvəl vergül yoxdur.
+Q Which is correct? ___ | It rained; we stayed in.* / It rained, we stayed in. / It rained we stayed in. | İki cümlə: ;
+Q Which is correct? ___ | People who smoke pay more.* / People who smoke, pay more. / People, who smoke pay more. | Vergül yoxdur.
+Q She is a ___ actress. | well-known* / well known, / well, known | Defis.
+X When I arrived everyone was asleep. = When I arrived, everyone was asleep. | Öndəki zaman cümləsi vergül alır.
+X There are three colours, red, blue and green. = There are three colours: red, blue and green. | Siyahı: iki nöqtə.
+X I like it, it is cheap. = I like it because it is cheap. | Comma splice.
+
+# n513 | C1 | Reported speech: hesabat felləri və zaman dəyişməsi | C46 C47 C48
+| that | claim, argue, state, point out, admit, deny, explain |
+| to | promise, offer, refuse, threaten, agree, claim |
+| kim + to | advise, warn, urge, persuade, remind |
+| -ing | admit, deny, suggest, recommend |
+| ön söz + -ing | apologise **for**, insist **on**, accuse sb **of** |
+- Fakt hələ doğrudursa, zaman dəyişməyə bilər: He said the Earth **is** round.
+> The writer argues that zoos are outdated. = Müəllif zooparkların köhnəldiyini iddia edir.
+> She denied taking the money. = Pulu götürdüyünü inkar etdi.
+> They urged the government to act. = Hökuməti hərəkətə çağırdılar.
+> He apologised for being late. = Gecikdiyi üçün üzr istədi.
+> The report points out that costs doubled. = Hesabat xərclərin iki dəfə artdığını qeyd edir.
+! Reading "Writer's claims" suallarında fel vacibdir: **suggests** (ehtimal), **claims** (iddia), **proves** (sübut).
+Q He insisted ___ paying for dinner. | on* / to / for | Insist on.
+Q She denied ___ the window. | breaking* / to break / break | Deny + ing.
+Q The author ___ that schools should change. | argues* / tells / speaks | Argue that.
+T He apologised ___ the mistake. | for | Apologise for.
+X She offered helping us. = She offered to help us. | Offer to.
+X He explained me the problem. = He explained the problem to me. | Explain to.
+
+# n514 | C1 | Akademik üslub: danışıqdan yazıya |
+| danışıq | yazı |
+| a lot of, lots of | many, a great deal of, numerous |
+| get better / worse | improve / deteriorate |
+| big / huge | considerable, substantial |
+| thing | factor, aspect, issue |
+| don't, can't | do not, cannot |
+| kids | children |
+| I think | It could be argued that / In my view |
+> A substantial number of people oppose the plan. = Xeyli sayda insan plana qarşıdır.
+> The situation has deteriorated since 2010. = 2010-cu ildən bəri vəziyyət pisləşib.
+> Several factors contribute to obesity. = Piylənməyə bir neçə amil səbəb olur.
+> It could be argued that tests cause stress. = İddia etmək olar ki, testlər stress yaradır.
+> This issue cannot be ignored. = Bu məsələ nəzərdən qaçırıla bilməz.
+! Speaking-də əksinə: idiom, qısaltma və danışıq dili normaldır. Yazı dilini danışığa daşısan, əzbər səslənir.
+Q Which is best for an essay? ___ | Many children lack exercise.* / Lots of kids don't move. / Kids are kinda lazy. | Akademik.
+Q Health services have ___ . | improved* / got better / gone up good | Bir sözlə.
+Q There are several ___ to consider. | factors* / things / stuffs | Akademik isim.
+T This ___ (can't, tam forma) be explained easily. | cannot | Qısaltmasız, bir söz.
+X There are a lot of good things in this idea. = This idea has several advantages. | Dəqiq akademik söz.
+X Kids gonna suffer. = Children will suffer. | Formal.
+
+# n515 | C1 | Inversion şərt və müqayisədə: were, as did, so | C21
+- **Were / Had / Should** + mübtəda (if-siz şərt)
+- **So + sifət + be ... that**: **So great was** the demand **that** prices doubled.
+- **as / than + köməkçi + mübtəda**: Cars pollute more **than do trains**. She loved music, **as did** her sister.
+- **Such was**: **Such was** the noise that nobody slept.
+> Were prices to rise, demand would fall. = Qiymətlər artsa, tələb azalardı.
+> So serious was the problem that the school closed. = Problem o qədər ciddi idi ki, məktəb bağlandı.
+> France voted against the plan, as did Italy. = Fransa plana qarşı səs verdi, İtaliya da.
+> Such was his fame that everyone knew him. = Şöhrəti elə idi ki, hamı onu tanıyırdı.
+> Should this trend continue, cities will suffer. = Bu tendensiya davam etsə, şəhərlər əziyyət çəkəcək.
+! Essedə bir dəfə inversion yetər. Hər paraqrafda işlətsən, süni görünür.
+Q So cold ___ that the lake froze. | was it* / it was / did it | So + sifət + be.
+Q ___ the plan to fail, thousands would lose jobs. | Were* / If / Had | Were ... to.
+Q Prices in Rome rose, as ___ those in Paris. | did* / were / had | As did.
+T Such ___ the damage that the bridge had to be closed. | was | Such was.
+X So was hot the day that we stayed in. = So hot was the day that we stayed in. | So + sifət + was.
+X Should this trend continues, we will suffer. = Should this trend continue, we will suffer. | Sadə feil.
+
+# n516 | C1 | Mürəkkəb isim ifadəsi |
+Reading mətnlərində mübtəda 10-15 söz ola bilər. Baş ismi tap, feli tap.
+- The **rapid increase** in the number of people working from home since 2020 **has changed** cities.
+- Baş isim ön sözdən ƏVVƏLKİ isimdir: increase (people, home yox).
+- Yazıda: önə 1-2 sifət, arxaya of / in / that / -ing.
+> The growing popularity of electric cars is good news. = Elektromobillərin artan populyarlığı yaxşı xəbərdir.
+> A lack of affordable housing in big cities forces people to move. = Böyük şəhərlərdə sərfəli mənzil çatışmazlığı insanları köçməyə məcbur edir.
+> The decision to close the library upset many residents. = Kitabxananı bağlamaq qərarı çox sakini məyus etdi.
+> The amount of time children spend online has doubled. = Uşaqların onlayn keçirdiyi vaxt iki dəfə artıb.
+> The views expressed in the article are controversial. = Məqalədə ifadə olunan fikirlər mübahisəlidir.
+! True/False/NG suallarında tələ: baş ismi yox, onu izah edən sözü oxuyursan. "The **cost** of the study" araşdırma haqqında deyil, xərc haqqındadır.
+Q The impact of these new laws ___ unclear. | is* / are / were being | Baş isim: impact.
+Q In "a shortage of trained nurses in rural areas", the main noun is ___ . | shortage* / nurses / areas | Of-dan əvvəlki.
+Q The books on the top shelf ___ to my father. | belong* / belongs / is belonging | Baş isim: books.
+T The rise in the cost of flights ___ (have) reduced tourism. | has | Baş isim: rise.
+X The problems caused by traffic in the city is serious. = The problems caused by traffic in the city are serious. | Problems are.
+X The reasons of this change is clear. = The reasons for this change are clear. | Reason for, cəm.
+
+# n601 | C2 | Ehtiyatlı və dəqiq iddia: tends to, appears to |
+| tam əmin | Technology **causes** stress. (riskli) |
+| ölçülü | Technology **can cause / may contribute to** stress. |
+| meyil | People **tend to** ignore warnings. |
+| görünür | The evidence **appears to suggest** that... |
+| məhdud | **to a large extent, in most cases, under certain conditions** |
+> People tend to underestimate risk. = İnsanlar riski az qiymətləndirməyə meyillidir.
+> The results appear to support this view. = Nəticələr, görünür, bu fikri dəstəkləyir.
+> This is, to a large extent, a question of money. = Bu, böyük ölçüdə pul məsələsidir.
+> It is by no means certain that the plan will work. = Planın işləyəcəyi heç də dəqiq deyil.
+> Such claims should be treated with caution. = Belə iddialara ehtiyatla yanaşmaq lazımdır.
+! Reading-də tələ: mətndə "**may** help", sualda "helps" varsa, cavab FALSE və ya NOT GIVEN ola bilər.
+Q Teenagers ___ to stay up late. | tend* / tendency / are tending | Tend to.
+Q The data ___ to indicate a link. | appear* / appear that / are appeared | Appear to.
+Q It is by ___ means certain. | no* / any / not | By no means.
+T To a large ___, this is true. | extent | To a large extent.
+X All people always spend too much. = Many people tend to spend too much. | Ümumiləşdirməni yumşalt.
+X It seems to that costs are rising. = It seems that costs are rising. | Seem that.
+
+# n602 | C2 | Ellipsis: artıq sözləri atmaq |
+- Köməkçi qalır: She can swim, but he **can't**. I haven't seen it, but Ali **has**.
+- to qalır: You can go if you want **to**.
+- so / not: I think **so**. I hope **not**.
+- Paralel cümlədə feil atılır: Some chose tea; others, coffee.
+- (when) **necessary**, (if) **possible**: Call me **if possible**.
+> He promised to come, but he didn't. = Gələcəyinə söz verdi, amma gəlmədi.
+> "Will it rain?" "I hope not." = "Yağış yağacaq?" "Ümid edirəm, yox."
+> I'd love to travel, but I can't afford to. = Səyahət etmək istərdim, amma imkanım yoxdur.
+> Use a dictionary only when necessary. = Lüğəti yalnız lazım olanda işlət.
+> Men preferred football; women, tennis. = Kişilər futbolu, qadınlar tennisi üstün tutdu.
+! "I hope so / I hope **not**" (I don't hope so yox), amma "I **don't think so**".
+Q "Is it closed?" "I think ___ ." | so* / it / yes that | I think so.
+Q I wanted to help but I wasn't able ___ . | to* / it / so | To qalır.
+Q My brother likes jazz and so ___ my sister. | does* / is / likes | So does.
+T "Will he fail?" "I hope ___ ." | not | I hope not.
+X I don't smoke, but he smokes does. = I don't smoke, but he does. | Bir köməkçi.
+X Come whenever is possible for. = Come whenever possible. | Ellipsis.
+
+# n603 | C2 | Vurğu və ritm: do, very, qısa cümlə |
+- **do / does / did** vurğu: I **do** agree. She **did** call.
+- **the very + isim**: the very idea.
+- **öndə qoymaq**: This I cannot accept.
+- Qısa cümlə uzundan sonra güclü səslənir: "The plan was praised, funded and launched within weeks. It failed."
+- **not so much A as B**: It is not so much a problem **as** an opportunity.
+> I do understand your point. = Fikrini həqiqətən başa düşürəm.
+> This is the very book I was looking for. = Bu, məhz axtardığım kitabdır.
+> It is not so much expensive as unnecessary. = Baha olmaqdan çox, lazımsızdır.
+> These ideas, few would reject. = Bu fikirləri az adam rədd edər.
+> If anything, the situation is worse. = Əksinə, vəziyyət daha da pisdir.
+! Vurğulu do ilə feil sadə qalır: "She did **called**" səhvdir: She did **call**.
+Q I ___ like your idea, honestly! | do* / am / did to | Vurğu.
+Q It's not so much a hobby ___ a passion. | as* / than / but | Not so much ... as.
+Q He was killed by the ___ gun he had sold. | very* / same as / real | Məhz o.
+T She did ___ (tell) me, but I forgot. | tell | Did + sadə feil.
+X He does knows the answer. = He does know the answer. | Does + sadə.
+X It's not so much hard than long. = It's not so much hard as long. | As.
+
+# n604 | C2 | Band 8 cümlə nümunələri: hamısını birləşdir |
+| İddia | **While it is true that** ..., **it does not follow that** ... |
+| Səbəb | **This is largely because** ..., **which in turn** ... |
+| Qarşı tərəf | **Those who argue that** ... **overlook the fact that** ... |
+| Nəticə | **thereby + -ing**: thereby reducing |
+| Yekun | **On balance, ... outweigh ...** |
+> While it is true that cars are useful, it does not follow that everyone needs one. = Maşınların faydalı olduğu doğrudur, amma buradan hamıya lazım olduğu çıxmır.
+> Costs rose, which in turn led to higher prices. = Xərclər artdı, bu da öz növbəsində qiymətləri qaldırdı.
+> The law limits speed, thereby reducing accidents. = Qanun sürəti məhdudlaşdırır və bununla qəzaları azaldır.
+> On balance, the benefits outweigh the drawbacks. = Ümumilikdə üstünlüklər çatışmazlıqlardan çoxdur.
+> Those who oppose the plan overlook its long-term value. = Plana qarşı çıxanlar onun uzunmüddətli dəyərini görmür.
+! Bu qəlibləri əzbər doldurma, öz fikrinlə doldur. Yoxlayıcı şablonu tanıyır, amma dəqiq məzmunu şablon saymır.
+Q The tax raised prices, thereby ___ demand. | reducing* / reduced / to reduce | Thereby + ing.
+Q The advantages ___ the disadvantages. | outweigh* / overweight / are outweigh | Outweigh.
+Q Rents rose, which in ___ pushed families out. | turn* / return / order | In turn.
+T Critics overlook the ___ that it saves money. | fact | The fact that.
+X It is true that it is cheap, it does not follow that it is good. = While it is true that it is cheap, it does not follow that it is good. | While lazımdır.
+X The benefits are outweigh the costs. = The benefits outweigh the costs. | Feldir.

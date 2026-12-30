@@ -1,9 +1,11 @@
 import { $, $$, esc, mmss, ask, toast } from '../util.js';
-import { S, save, track, result } from '../store.js';
+import { S, save, flush, track, result } from '../store.js';
 import { byId, lines, lineTimes } from '../tests.js';
 import { TAGS, groupHtml, bind, grade, record, toBand, paintResult, partNums } from '../quiz.js';
 import { player, reader } from '../player.js';
 import { coach } from '../coach.js';
+import { review } from '../review.js';
+import { autoNote } from '../auto.js';
 
 export default async function (el, [id, which = '1', mode]) {
   const T = await byId(id), mock = mode === 'mock';
@@ -14,7 +16,8 @@ export default async function (el, [id, which = '1', mode]) {
   const d = old ? { ans: old.ans, used: old.used, flag: [] } : (S.draft[key] ||= { ans: {}, left: exam && read ? 3600 : 0, used: 0, flag: [] });
   d.flag ||= [];
   const nums = idx.map(i => partNums(T.parts[i])), all = nums.flat();
-  let cur = idx[0], res = null, pl = null, tick, tail = 0, at = all[0], leaveCoach = null, dead = false;
+  let cur = idx[0], res = null, pl = null, tick, tail = 0, at = all[0], leaveCoach = null, leaveReview = null, dead = false;
+  const noteT = `${T.skill === 'reading' ? 'Reading' : 'Listening'}: ${exam ? T.title : T.parts[cur].title}`;
   const level = /A1|A2/.test(T.level);
 
   el.innerHTML = `<div class="exambar"><a class="btn ghost small" id="out" href="${mock ? '#/mock' : `#/${T.skill}`}">${exam ? 'Çıx' : 'Siyahı'}</a><h1 class="en">${esc(exam || T.parts.length > 1 ? T.title : T.parts[cur].title)}</h1><span class="sizes" role="group" aria-label="Mətn ölçüsü"><button class="ghost small" id="z-" aria-label="Mətni kiçilt">A-</button><button class="ghost small" id="z+" aria-label="Mətni böyüt">A+</button></span><span class="timer" role="timer"></span><button id="done">${exam ? 'Testi bitir' : 'Yoxla'}</button></div>
@@ -149,15 +152,16 @@ export default async function (el, [id, which = '1', mode]) {
   }
 
   function summary() {
-    const right = Object.values(res).filter(r => r.ok).length, b = toBand(T.skill, right, all.length), by = {}, bad = all.length - right;
+    const right = Object.values(res).filter(r => r.ok).length, b = toBand(T.skill, right, all.length), by = {};
     Object.values(res).forEach(r => { (by[r.tag] ||= [0, 0])[1]++; if (r.ok) by[r.tag][0]++; });
     $('#sum', el).innerHTML = `<div class="bands" style="max-width:900px;margin-top:16px"><div class="all"><b>${right}/${all.length}</b>düzgün cavab</div>${level ? '' : `<div><b>${b.toFixed(1)}</b>${all.length === 40 ? 'təxmini band' : 'bu hissəyə görə band'}</div>`}<div><b>${mmss(d.used)}</b>vaxt</div>${Object.entries(by).map(([t, [r, n]]) => `<div><b>${r}/${n}</b>${TAGS[t] || t}</div>`).join('')}</div>
-      ${bad ? `<div class="helper"><div><b>${bad} səhvi birlikdə təhlil edək</b><p>Köməkçi hər səhvdə səni mətnə qaytarır: cavab haradadır, hansı sözlə dəyişdirilib, tələ nə idi. Əvvəl özün tapırsan, sonra izahı görürsən.</p></div><button id="help">Köməkçi ilə başla</button></div>` : '<p><b>Hamısı düzdür.</b> Növbəti dəfə daha çətin test seç.</p>'}
-      <p class="row">${mock ? '<a class="btn" href="#/mock">Növbəti bölmə</a>' : `<a class="btn ghost" href="#/${T.skill}">Başqa test</a>`}<button class="ghost" id="redo">Yenidən həll et</button><a class="btn ghost" href="#/weak/errors">Səhv dəftəri</a></p>`;
-    $('#help')?.addEventListener('click', () => help());
+      <div id="rev"></div>
+      <p class="row">${S.mock?.[T.skill[0]] === id ? '<a class="btn" href="#/mock">Tam imtahana qayıt</a>' : ''}<a class="btn ghost" href="#/${T.skill}">Başqa test</a><button class="ghost" id="redo">Yenidən həll et</button><a class="btn ghost" href="#/weak/errors">Səhv dəftəri</a></p>`;
+    leaveReview = review($('#rev', el), { T, idx, res, id, key, title: noteT, coach: help, jump: async (n, loc) => { await show(idx.find((_, j) => nums[j].includes(n))); body.scrollIntoView({ block: 'start' }); locate(loc); } });
     $('#redo').onclick = () => { delete S.done[key]; delete S.draft[key]; save(); dispatchEvent(new HashChangeEvent('hashchange')); };
   }
   async function help(goal) {
+    leaveReview?.();
     const host = $('.qs', el);
     pl?.stop();
     pl = null;
@@ -176,7 +180,8 @@ export default async function (el, [id, which = '1', mode]) {
     res = {};
     idx.forEach(i => { const r = grade(T.parts[i], d.ans); record(T.skill, id, r, T.parts[i].title, `#/test/${id}/${i + 1}`); Object.assign(res, r); S.seen[`${id}:${i}`] = { r: Object.values(r).filter(x => x.ok).length, n: Object.keys(r).length }; });
     const right = Object.values(res).filter(r => r.ok).length, b = toBand(T.skill, right, all.length);
-    if (!level && all.length >= 8) result(T.skill, b, { id, full: all.length === 40, r: right, n: all.length });
+    if (!level && all.length >= 8) result(T.skill, b, { id, full: all.length === 40, r: right, n: all.length, go: `#/test/${id}/${which}`, t: noteT });
+    autoNote(`t:${key}`, `${noteT}: səhvlərim`, all.filter(n => !res[n].ok).map(n => ({ q: `${n}. ${res[n].q}`, your: res[n].your, right: res[n].right, loc: res[n].loc, pp: res[n].pp, ex: res[n].ex })), { src: `#/test/${id}/${which}` });
     track(T.skill, idx.length);
     delete S.draft[key];
     S.done[key] = { ans: { ...d.ans }, used: d.used, at: Date.now() };
@@ -185,6 +190,7 @@ export default async function (el, [id, which = '1', mode]) {
     save();
     pl?.stop();
     pl = null;
+    if (mock) { S.mock.go = true; await flush(); location.hash = '#/mock'; return; }
     await closed();
   }
   async function closed() {

@@ -15,7 +15,7 @@ export const FIX = {
   rush: 'Cavabı yazandan sonra 5 saniyə ayır: sualı bir də oxu və cavabını onun içində səssiz de.',
   form: 'Boşluğun qabağındakı sözə bax: "a" varsa tək, "many" varsa cəm. Sözü mətndən hərf-hərf köçür.'
 };
-const HOW = {
+export const HOW = {
   gap: 'Boşluğa hansı söz növü düşür: isim, sifət, yoxsa rəqəm? Boşluğun ətrafındakı fikri mətndə başqa sözlərlə axtar.',
   tfng: 'Hər ifadənin mətndə bir yeri var. Əvvəl mövzunun keçdiyi cümləni tap, sonra müqayisə et: eyni deyir, əks deyir, yoxsa susur?',
   ynng: 'Burada fakt yox, müəllifin fikri soruşulur. Müəllifin mövqeyi görünən cümləni tap.',
@@ -55,7 +55,7 @@ export function diagnose(r, source, word = 'mətndə') {
   return ['place', `"${r.your}" ${word} ümumiyyətlə yoxdur. Boşluq doldurmada söz dəyişdirilmədən olduğu kimi götürülür.`];
 }
 
-const splitS = t => t.match(/[^.!?]+(?:[.!?]+["”’')]*|$)\s*/g) || [t];
+export const splitS = t => t.match(/[^.!?]+(?:[.!?]+["”’')]*|$)\s*/g) || [t];
 export function sentences(box) {
   $$('p.en:not(.sub)', box).forEach((p, i) => {
     if (p.dataset.par) return;

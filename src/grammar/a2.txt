@@ -1,0 +1,606 @@
+# n201 | A2 | Past Simple: qaydalı fellər -ed | E32
+Bitmiş hərəkət: feil + **-ed**. Bütün şəxslərdə eyni.
+| çoxu | work → worked |
+| -e | live → lived |
+| samit + y | study → studied (play → played) |
+| qısa sait + samit | stop → stopped, plan → planned |
+Tələffüz: **/t/** worked, watched; **/d/** played, lived; **/ɪd/** yalnız t, d-dən sonra: wan**ted**, nee**ded**.
+> We walked to the beach. = Biz çimərliyə piyada getdik.
+> She studied law in London. = O, Londonda hüquq oxuyub.
+> The train stopped suddenly. = Qatar qəfil dayandı.
+> I wanted to call you. = Sənə zəng etmək istəyirdim.
+> They lived here ten years ago. = Onlar on il əvvəl burada yaşayırdı.
+! "worked" iki hecalı deyil: /wɜːkt/. "wantid, needid" isə düzgündür, çünki t və d-dən sonra /ɪd/ deyilir.
+Q They ___ the house last year. | painted* / paint / painteded | Last year: keçmiş.
+Q He ___ hard for the exam. | studied* / studyed / studid | y → ied.
+Q In which word is -ed a separate syllable? ___ | wanted* / worked / played | t-dən sonra /ɪd/.
+T The bus ___ (stop) near our house. | stopped | Samit ikiləşir.
+T We ___ (plan) the trip together. | planned | Samit ikiləşir.
+X I am work yesterday. = I worked yesterday. | Keçmiş -ed ilə.
+X She cryed all night. = She cried all night. | y → ied.
+
+# n202 | A2 | Past Simple: qaydasız fellər | E33 I5
+Ən çox işlənən fellər qaydasızdır. Qrup halında yadda saxla:
+| dəyişmir | cut, put, hit, cost, let, read (/red/) |
+| -ought / -aught | bring → brought, buy → bought, think → thought, teach → taught, catch → caught |
+| i → a | begin → began, drink → drank, swim → swam, sing → sang |
+| -ew | know → knew, grow → grew, fly → flew, throw → threw |
+| o | speak → spoke, write → wrote, drive → drove, choose → chose |
+| digər | go → went, see → saw, take → took, make → made, find → found, spend → spent |
+> I bought a new laptop last week. = Keçən həftə təzə noutbuk aldım.
+> She thought about it all day. = O, bütün gün bu barədə düşündü.
+> We flew to Istanbul in May. = Biz mayda İstanbula uçduq.
+> The course began in September. = Kurs sentyabrda başladı.
+> He spent all his money. = O, bütün pulunu xərclədi.
+! read keçmişdə də "read" yazılır, amma /red/ oxunur. "buyed, goed, thinked" yoxdur.
+Q She ___ a letter to the manager. | wrote* / writed / written | write → wrote.
+Q We ___ our friends at the airport. | met* / meeted / meet | meet → met.
+Q I ___ my keys on the table an hour ago. | put* / putted / puted | put dəyişmir.
+T They ___ (choose) the cheapest hotel. | chose | choose → chose.
+T He ___ (teach) maths for ten years. | taught | teach → taught.
+T Prices ___ (rise) last year. | rose | rise → rose. Task 1 üçün vacibdir.
+X I buyed a ticket. = I bought a ticket. | buy → bought.
+X The number falled in 2010. = The number fell in 2010. | fall → fell.
+
+# n203 | A2 | Past Simple: sual və inkar, did | E34 E35
+**did / didn't + sadə feil**. -ed və qaydasız forma itir.
+- She **didn't go**. **Did** you **see** it? Where **did** they **stay**?
+- Mübtəda soruşulanda did yoxdur: **Who called** you? **What happened**?
+> Did you sleep well? = Yaxşı yatdın?
+> I didn't understand the question. = Sualı başa düşmədim.
+> When did they arrive? = Onlar nə vaxt gəldilər?
+> Who broke the window? = Pəncərəni kim sındırdı?
+> What did you do at the weekend? = Həftəsonu nə etdin?
+! Keçmiş bir dəfə göstərilir. "I didn't went" səhvdir: I didn't **go**.
+Q ___ she call you last night? | Did* / Was / Does | Keçmiş sual: did.
+Q They didn't ___ the film. | like* / liked / likes | Didn't + sadə feil.
+Q Who ___ you English? | taught* / did teach / did taught | Mübtəda sualı.
+T Where did you ___ (buy) it? | buy | Did-dən sonra sadə.
+X Did you went there? = Did you go there? | Did + go.
+X What did happen? = What happened? | Mübtəda sualında did yoxdur.
+X I wasn't go to school. = I didn't go to school. | Feil üçün didn't.
+
+# n204 | A2 | Zaman cümlələri: before, after, when, while | E36 I61
+- Cümlə başda gələndə vergül: **When** I got home, I called her.
+- Sonda gələndə vergülsüz: I called her **when** I got home.
+- before / after + **-ing** də olar: **Before leaving**, check the door.
+- while + davam edən hərəkət: **While** I was cooking...
+> When I was a child, I lived in a village. = Uşaq olanda kənddə yaşayırdım.
+> She went out after she finished her work. = İşini bitirəndən sonra çölə çıxdı.
+> Wash your hands before you eat. = Yeməkdən əvvəl əllərini yu.
+> He called while I was sleeping. = Mən yatarkən o, zəng etdi.
+> After having lunch, we went for a walk. = Nahardan sonra gəzməyə getdik.
+! "After I finished, then I went" yox. after varsa, **then** yazılmır.
+Q ___ I saw him, he was smiling. | When* / While / Before that | Bir an: when.
+Q Turn off the lights before ___ . | leaving* / leave / to leave | Before + ing.
+Q I had breakfast ___ I went to work. | before* / after / while | Ardıcıllıq.
+T ___ we were waiting, it started to rain. | While ~ When ~ As | Davam edən hərəkət.
+X After I ate, and I slept. = After I ate, I slept. | And lazım deyil.
+X When I home, my mum was cooking. = When I got home, my mum was cooking. | Cümlədə feil olmalıdır.
+X Before to go out, take a coat. = Before going out, take a coat. | Before + ing.
+
+# n205 | A2 | Zaman cümləsində gələcək: when I finish | E42 I12 C7
+when, before, after, until, as soon as, if-dən sonra **will yazılmır**. Orada Present Simple işlənir.
+- I'll call you **when I arrive**. (will arrive yox)
+- Bitmə vurğusu: Present Perfect: as soon as I **have finished**.
+> I will tell you when I know. = Biləndə sənə deyəcəyəm.
+> Wait here until I come back. = Mən qayıdana qədər burada gözlə.
+> As soon as the rain stops, we'll leave. = Yağış kəsən kimi çıxacağıq.
+> She'll buy a car after she finds a job. = İş tapandan sonra maşın alacaq.
+> Before you go, sign this form. = Getməzdən əvvəl bu formanı imzala.
+! Azərbaycanca "gələndə" zaman bildirmir. İngiliscə "when he will come" səhvdir: when he **comes**.
+Q I'll cook dinner when I ___ home. | get* / will get / got | When-dən sonra indiki.
+Q We won't start until everybody ___ . | is here* / will be here / was here | Until + indiki.
+Q As soon as I ___ the result, I'll text you. | have* / will have / had | As soon as + indiki.
+T Call me when you ___ (arrive). | arrive ~ have arrived | Will yoxdur.
+X When I will finish, I'll help you. = When I finish, I'll help you. | Zaman cümləsində will olmur.
+X I'll wait until you will be ready. = I'll wait until you are ready. | Until + indiki.
+X After she will graduate, she will move. = After she graduates, she will move. | After + indiki.
+
+# n206 | A2 | Will: qərar, vəd, proqnoz | E37 I11
+**will + feil**. Qısa: I'll, she'll. İnkar: **won't**.
+- İndi verilən qərar: The phone's ringing. **I'll** get it.
+- Vəd, təklif: I**'ll** help you.
+- Fikrə əsaslanan proqnoz: I think it **will** rain.
+> I think she will win. = Məncə, o qalib gələcək.
+> Don't worry, I'll help you. = Narahat olma, kömək edərəm.
+> It won't take long. = Çox çəkməyəcək.
+> Will you marry me? = Mənimlə evlənərsən?
+> People will live longer in the future. = Gələcəkdə insanlar daha uzun yaşayacaq.
+! Əvvəlcədən qurulmuş plan üçün will təbii deyil: "I will visit my aunt tomorrow, we have agreed" yox, I**'m visiting** my aunt.
+Q "It's hot in here." "I ___ the window." | 'll open* / open / am opening | Anlıq qərar.
+Q I promise I ___ late. | won't be* / don't be / will not to be | Vəd.
+Q Do you think robots ___ teachers? | will replace* / are replace / will replaced | Proqnoz.
+T I'm sure you ___ (pass) the exam. | will pass ~ 'll pass | Proqnoz.
+X She will comes tomorrow. = She will come tomorrow. | Will + sadə feil.
+X I will to call you. = I will call you. | To yoxdur.
+X It doesn't will rain. = It won't rain. | İnkar: won't.
+
+# n207 | A2 | Be going to: niyyət və görünən nəticə | E38
+**am / is / are going to + feil**
+- Əvvəlcədən düşünülmüş niyyət: I'm **going to learn** French.
+- İndiki əlamətə görə proqnoz: Look at those clouds! It's **going to rain**.
+- Keçmişdə baş tutmayan plan: I **was going to** call you, but I forgot.
+> I'm going to look for a new job. = Yeni iş axtarmaq fikrindəyəm.
+> Look! He is going to fall. = Bax! O, indi yıxılacaq.
+> Are you going to apply for the course? = Kursa müraciət edəcəksən?
+> We aren't going to sell the house. = Biz evi satmaq fikrində deyilik.
+> I was going to email you, but I had no time. = Sənə yazacaqdım, amma vaxtım olmadı.
+! Danışıqda "gonna" eşidəcəksən, amma yazıda heç vaxt: **going to**.
+Q Watch out! The glass ___ . | is going to fall* / will to fall / falls | Görünən əlamət.
+Q I've decided. I ___ medicine. | 'm going to study* / study / will to study | Niyyət.
+Q What are you ___ do tonight? | going to* / going / will | Going to + feil.
+T She is going to ___ (be) a doctor. | be | Sadə feil.
+X I going to buy a car. = I am going to buy a car. | Am çatmır.
+X They are going to travelling. = They are going to travel. | To + sadə feil.
+X He is going to visits us. = He is going to visit us. | -s yoxdur.
+
+# n208 | A2 | Present Continuous ilə gələcək plan | E19
+Vaxtı, yeri razılaşdırılmış plan: **am/is/are + -ing** + gələcək vaxt.
+- I**'m meeting** Leyla at six. (razılaşmışıq)
+- Cədvəl (qatar, dərs) üçün Present Simple: The train **leaves** at 7:40.
+> I'm seeing the dentist tomorrow. = Sabah diş həkiminə gedirəm.
+> They are getting married in June. = Onlar iyunda evlənirlər.
+> What are you doing on Saturday? = Şənbə günü nə edirsən?
+> The film starts at eight. = Film səkkizdə başlayır.
+> We are flying to Rome next week. = Gələn həftə Romaya uçuruq.
+! Listening Part 1-də "I'm leaving on the 14th" gələcəkdir, indi baş verən iş deyil.
+Q We ___ dinner with my parents tonight. | are having* / have / having | Razılaşma.
+Q The lesson ___ at 9 every Monday. | starts* / is starting / start | Cədvəl.
+Q ___ anything this evening? | Are you doing* / Do you / Will you doing | Plan sualı.
+T My train ___ (leave) at 6:15 tomorrow. | leaves | Cədvəl: Present Simple.
+X I meeting him at five. = I am meeting him at five. | Am çatmır.
+X What do you do tonight? = What are you doing tonight? | Plan soruşulur.
+
+# n209 | A2 | Zaman ifadələri: ago, last, next, in, by, until | E39
+| keçmiş | yesterday, last week, two days **ago** |
+| gələcək | tomorrow, next week, **in** two days |
+| **by** Friday | ən gec cüməyə qədər (son tarix) |
+| **until** Friday | cüməyə kimi davam edir |
+- last / next / this / every-dən əvvəl in, on, at **olmur**: next Monday (on next Monday yox).
+> I met her three years ago. = Onunla üç il əvvəl tanış oldum.
+> The bus leaves in ten minutes. = Avtobus on dəqiqəyə çıxır.
+> Send it by Friday. = Cüməyə qədər göndər.
+> The shop is open until nine. = Mağaza doqquza kimi açıqdır.
+> We're moving next month. = Gələn ay köçürük.
+! **by** və **until** azərbaycanca hər ikisi "qədər"dir. Bir dəfəlik iş: **by**, davam edən hal: **until**.
+Q I'll be back ___ an hour. | in* / after / ago | Bir saatdan sonra: in.
+Q You must pay ___ 5 May. | by* / until / in | Son tarix.
+Q We stayed ___ midnight. | until* / by / in | Davam edən hal.
+T He left ten minutes ___ . | ago | Keçmiş.
+X I saw him before two days. = I saw him two days ago. | İki gün əvvəl: ago.
+X See you on next Friday. = See you next Friday. | Next-dən əvvəl on olmur.
+X I will call you after ten minutes. = I will call you in ten minutes. | İndidən hesablananda in.
+
+# n210 | A2 | Ehtimal: may, might, maybe | E41 I32
+- **may / might + feil**: bəlkə. İkisi demək olar eynidir, might bir az zəifdir.
+- İnkar: **may not / might not** (mayn't yox).
+- **maybe** zərfdir, cümlənin başında: **Maybe** he is ill. **may be** feldir: He **may be** ill.
+> It might rain later. = Sonra yağış yağa bilər.
+> She may not come today. = O, bu gün gəlməyə bilər.
+> Maybe they are lost. = Bəlkə, yollarını azıblar.
+> This may be the best option. = Bu, ən yaxşı seçim ola bilər.
+> I might go to the gym tonight. = Bu axşam idman zalına gedə bilərəm.
+! "He maybe come" səhvdir: **Maybe he will come** və ya He **may come**. Yazıda may/might çox lazımdır: This **may lead to** problems.
+Q Take an umbrella. It ___ rain. | might* / maybe / mights | Modal + feil.
+Q ___ she is on the bus. | Maybe* / May be / May | Başda bir söz: maybe.
+Q They ___ know the answer. | may not* / mayn't to / don't may | İnkar.
+T He ___ be at home. I'm not sure. | might ~ may ~ could | Ehtimal.
+X She might to be late. = She might be late. | To yoxdur.
+X He maybe is tired. = Maybe he is tired. | Maybe başda gəlir.
+X It may be rains. = It may rain. | May + sadə feil.
+
+# n211 | A2 | Can, could, be able to | E44 I31
+| indi | can | gələcək | will be able to |
+| keçmişdə ümumi bacarıq | could | digər formalar | have been able to |
+| keçmişdə bir dəfə bacardı | was able to / managed to | inkar | couldn't |
+> I could swim when I was five. = Beş yaşımda üzə bilirdim.
+> We were able to find a taxi. = Taksi tapa bildik.
+> You will be able to speak well soon. = Tezliklə yaxşı danışa biləcəksən.
+> I couldn't open the door. = Qapını aça bilmədim.
+> She managed to finish on time. = O, vaxtında bitirə bildi.
+! Bir dəfəlik uğur üçün could yox: "I looked for an hour and could find it" səhvdir, **was able to / managed to** find it.
+Q One day people ___ live on Mars. | will be able to* / will can / can to | Will-dən sonra can olmur.
+Q My grandfather ___ speak five languages. | could* / can to / was able | Keçmiş ümumi bacarıq.
+Q The door was locked, but we ___ get in. | managed to* / could to / can | Bir dəfəlik uğur.
+T I'm afraid I won't be ___ to come. | able | Be able to.
+X You will can travel. = You will be able to travel. | İki modal yan-yana olmur.
+X I could to read at four. = I could read at four. | To yoxdur.
+X She wasn't able find it. = She wasn't able to find it. | Able to.
+
+# n212 | A2 | Very, too, enough | E45 E46 E47
+- **very** = çox (problem yoxdur). **too** = həddən artıq (problem var).
+- **too + sifət + to**: too tired **to** drive.
+- sifət + **enough**: old **enough**. **enough** + isim: enough **money**.
+- too much + sayılmayan, too many + sayılan.
+> The coffee is too hot to drink. = Kofe içmək üçün həddən artıq istidir.
+> She isn't old enough to vote. = O, səs vermək üçün yaşca kiçikdir.
+> We have enough chairs. = Kifayət qədər stulumuz var.
+> The exam was very hard, but I passed. = İmtahan çox çətin idi, amma keçdim.
+> There are too many cars in the city. = Şəhərdə həddən artıq çox maşın var.
+! "The film was too good" tərif kimi səhvdir: **very** good. too mənfi məna verir.
+Q This bag is ___ heavy for me to carry. | too* / very / enough | Problem var.
+Q He isn't ___ to play basketball. | tall enough* / enough tall / too tall enough | Sifət + enough.
+Q Do we have ___ for everyone? | enough food* / food enough of / too food | Enough + isim.
+T It's ___ cold to swim today. We can't. | too | Həddən artıq.
+X I am enough strong to do it. = I am strong enough to do it. | Sifətdən sonra enough.
+X You are too kind person. = You are a very kind person. | Tərif: very.
+X There is too much people. = There are too many people. | Sayılan: too many.
+
+# n213 | A2 | Nəzakətli xahiş: could you, would you mind | E48 I33
+| mən edim | **Can / Could / May I** open the window? |
+| sən et | **Can / Could / Would you** open the window? |
+| çox nəzakətli | **Would you mind opening** the window? |
+- would you mind **+ -ing**. Razılıq cavabı: "**No**, not at all."
+> Could you repeat that, please? = Zəhmət olmasa, təkrar edə bilərsiniz?
+> May I ask a question? = Sual verə bilərəm?
+> Would you mind closing the door? = Qapını bağlasanız, narahat olmazsınız ki?
+> Could I have the bill, please? = Hesabı gətirə bilərsiniz?
+> Would you help me with this bag? = Bu çantada mənə kömək edərsiniz?
+! "Would you mind...?" sualına "Yes" desən, "bəli, narahat olaram" çıxır. Razısansa: **No, of course not**.
+Q ___ I borrow your pen? | Could* / Would / Do | Mən: Could I.
+Q Would you mind ___ a bit? | waiting* / to wait / wait | Mind + ing.
+Q ___ you mind if I sat here? | Would* / Could / May | Would you mind.
+T ___ you tell me the time, please? | Could ~ Can ~ Would | Xahiş.
+X May you help me? = Could you help me? | May yalnız I/we ilə.
+X Would you mind to open it? = Would you mind opening it? | Mind + ing.
+
+# n214 | A2 | İsim + isim: a bus ticket | E50 I26
+Birinci isim sifət kimi işləyir və adətən **tək** qalır: a **shoe** shop, a **five-minute** walk.
+- Ölçü ilə defis və tək: a **ten-year-old** boy, a **two-hour** lecture.
+- Amma sifətsiz: The boy is ten **years** old.
+> We bought two bus tickets. = İki avtobus bileti aldıq.
+> It's a ten-minute walk. = On dəqiqəlik piyada yoldur.
+> She has a six-year-old son. = Onun altı yaşlı oğlu var.
+> There is a shoe shop near here. = Yaxınlıqda ayaqqabı mağazası var.
+> I need a computer desk. = Mənə kompüter masası lazımdır.
+! "a ten-years-old boy" Writing-də çox rast gəlinən səhvdir: a ten-**year**-old boy.
+Q It was a ___ journey. | three-hour* / three-hours / three hours | Defis, tək.
+Q He works in a ___ factory. | car* / cars / car's | Birinci isim tək.
+Q The bridge is two hundred ___ long. | metres* / metre / metre's | Burada cəm.
+T a building with twenty floors = a twenty-___ building | floor ~ storey | Tək forma.
+X She has a five-years-old daughter. = She has a five-year-old daughter. | Tək: year.
+X I like vegetables soup. = I like vegetable soup. | Tək: vegetable.
+
+# n215 | A2 | Every, each, all | E53
+- **every / each + tək isim + tək feil**: Every student **has** a book.
+- **all + cəm**: All students **have** books. All **of the** students.
+- **each** ayrı-ayrı, 2 nəfər üçün də. **every** 3 və daha çox.
+- **every day** = hər gün, **everyday** = gündəlik (sifət), **all day** = bütün gün.
+> Every room has a window. = Hər otaqda pəncərə var.
+> Each of the boys got a prize. = Oğlanların hər biri mükafat aldı.
+> All my friends live here. = Bütün dostlarım burada yaşayır.
+> I worked all day. = Bütün gün işlədim.
+> The bus comes every ten minutes. = Avtobus hər on dəqiqədən bir gəlir.
+! "Every students have" iki səhvdir: Every **student has**. IELTS yazılarında çox bal aparır.
+Q Every ___ a name. | child has* / children have / child have | Tək + tək.
+Q ___ countries face this problem. | All* / Every / Each | Cəm: all.
+Q I drink coffee ___ . | every day* / everyday / all day every | Zərf iki sözdür.
+T Each of us ___ (have) a different opinion. | has | Each of + tək feil.
+X Every people needs sleep. = Everyone needs sleep. | Hər kəs: everyone.
+X All student must register. = All students must register. | All + cəm.
+
+# n216 | A2 | İki obyekt: give me the book, give it to me | E55
+| kim əvvəl | give **him** the book |
+| əşya əvvəl | give the book **to** him |
+- **to**: give, send, show, tell, lend, offer, write
+- **for**: buy, make, cook, find, get: I bought a gift **for** her.
+- Əşya it/them olanda yalnız ikinci variant: Give **it to me**.
+> She sent me an email. = O mənə e-məktub göndərdi.
+> I bought flowers for my mother. = Anama gül aldım.
+> Can you show me the photo? = Şəkli mənə göstərərsən?
+> He gave it to his brother. = Onu qardaşına verdi.
+> They offered him a job. = Ona iş təklif etdilər.
+! **explain, describe, suggest, say** bu quruluşu almır: "Explain me the rule" səhvdir, Explain the rule **to me**.
+Q Can you lend ___ ? | me some money* / to me some money / some money me | Kim + əşya.
+Q I made a cake ___ my sister. | for* / to / at | Make for.
+Q Please explain ___ . | the problem to me* / me the problem / to me the problem it | Explain sth to sb.
+T Send the report ___ your manager. | to | Send to.
+X He said me the truth. = He told me the truth. | Tell sb sth.
+X Give me it. = Give it to me. | It olanda to.
+X She suggested me a good book. = She suggested a good book to me. | Suggest sth to sb.
+
+# n217 | A2 | Məqsəd: to və for | E56
+- **to + feil**: I came here **to study**.
+- **for + isim**: I came here **for a job**.
+- Əşyanın təyinatı: for + -ing: a knife **for cutting** bread.
+- Formal: **in order to, so as to**. İnkar: **in order not to / so as not to**.
+> I went to the shop to buy milk. = Süd almaq üçün mağazaya getdim.
+> She is saving money for a car. = Maşın üçün pul yığır.
+> This is a machine for making coffee. = Bu, kofe hazırlamaq üçün maşındır.
+> He left early in order not to be late. = Gecikməmək üçün tez çıxdı.
+> We stopped for a rest. = Dincəlmək üçün dayandıq.
+! "for to buy" və "for buy" yoxdur. "-maq üçün" = sadəcə **to** + feil.
+Q I'm learning English ___ abroad. | to study* / for study / for to study | Məqsəd: to + feil.
+Q We went out ___ a walk. | for* / to / at | For + isim.
+Q She spoke quietly ___ wake the baby. | so as not to* / to not for / for not | İnkar məqsəd.
+T He called me ___ ask for help. | to ~ in order to | To + feil.
+X I came here for learn. = I came here to learn. | To + feil.
+X She went to Baku for to see her aunt. = She went to Baku to see her aunt. | For lazım deyil.
+
+# n218 | A2 | The same, similar, different, like, alike | E57 I57
+| the same **as** | eynisi | This is the same **as** mine. |
+| similar **to** | oxşar | Baku is similar **to** Izmir. |
+| different **from** | fərqli | It's different **from** the photo. |
+| like (ön söz) | kimi | She looks **like** her mother. |
+| alike (sonda) | bir-birinə bənzər | They look **alike**. |
+> Your phone is the same as mine. = Telefonun mənimki ilə eynidir.
+> The two charts are similar. = İki diaqram oxşardır.
+> Life here is different from life in a village. = Buradakı həyat kənd həyatından fərqlidir.
+> The twins look alike. = Əkizlər bir-birinə bənzəyir.
+> It tastes like honey. = Dadı bal kimidir.
+! the same həmişə **the** ilə. "same like" yoxdur: the same **as**.
+Q My bag is ___ yours. | the same as* / same like / the same like | The same as.
+Q The results are similar ___ last year's. | to* / with / as | Similar to.
+Q My sister and I look ___ . | alike* / like / same | Sonda alike.
+T This word is different ___ that one. | from ~ to | Different from.
+X We have same teacher. = We have the same teacher. | The lazımdır.
+X It is similar with our system. = It is similar to our system. | Similar to.
+
+# n219 | A2 | As ... as və less | E59
+- Bərabər: **as + sifət + as**: He is **as tall as** his father.
+- Bərabər deyil: **not as / so ... as**: Trains aren't **as fast as** planes.
+- **less + sifət + than**: less expensive than.
+- Dəfələr: **twice as** big **as**, three times **as** many **as**.
+> My room is as big as yours. = Otağım səninki qədər böyükdür.
+> The film isn't as good as the book. = Film kitab qədər yaxşı deyil.
+> This question is less difficult than the last one. = Bu sual əvvəlkindən asandır.
+> China is about three times as large as India. = Çin Hindistandan təxminən üç dəfə böyükdür.
+> There were twice as many visitors as in 2010. = 2010-cu ildəkindən iki dəfə çox ziyarətçi var idi.
+! Task 1-in qızıl quruluşu: **twice as many** (sayılan) / **twice as much** (sayılmayan) **as**.
+Q She is as ___ as you. | clever* / cleverer / more clever | Sadə sifət.
+Q The new model is ___ expensive than the old one. | less* / as / fewer | Less + sifət.
+Q The figure was three times ___ high as in 1990. | as* / so / more | Times as ... as.
+T My car isn't as fast ___ yours. | as | As ... as.
+X He is as taller as me. = He is as tall as me. | Sadə sifət.
+X It is not so cold than yesterday. = It is not as cold as yesterday. | As ilə.
+
+# n220 | A2 | Zərflər: quickly, well, hard | E61 C16
+Sifət ismi, zərf feli izah edir: a **quick** answer, answer **quickly**.
+| çoxu | slow → slowly |
+| -y | easy → easily |
+| -ic | automatic → automatically |
+| eyni qalır | fast, hard, early, late |
+| fərqli | good → **well** |
+- **hardly** = demək olar yox, **lately** = son vaxtlar. Məna dəyişir!
+- look, feel, sound, seem, smell, taste-dən sonra **sifət**: It sounds **good**.
+> She drives carefully. = O, ehtiyatla maşın sürür.
+> He speaks English well. = O, ingiliscə yaxşı danışır.
+> They work very hard. = Onlar çox işləyirlər.
+> I hardly know him. = Onu demək olar tanımıram.
+> The soup smells delicious. = Şorbadan dadlı iy gəlir.
+! "He works hardly" = demək olar işləmir. "Çox işləyir" = works **hard**.
+Q You speak very ___ . | clearly* / clear / clearness | Feil + zərf.
+Q The music sounds ___ . | beautiful* / beautifully / beauty | Sound + sifət.
+Q I didn't sleep ___ last night. | well* / good / goodly | Good → well.
+T Prices rose ___ (sharp) in 2020. | sharply | Task 1: feil + zərf.
+X She sings good. = She sings well. | Zərf lazımdır.
+X He runs very fastly. = He runs very fast. | Fast dəyişmir.
+X I feel happily. = I feel happy. | Feel + sifət.
+
+# n221 | A2 | Zərflərin müqayisəsi | E62
+- -ly zərfləri: **more / most** quickly.
+- Bir hecalı: **faster, harder, earlier, later, sooner**.
+- Qaydasız: well → **better** → best, badly → **worse** → worst, far → further → furthest.
+> Please speak more slowly. = Zəhmət olmasa, daha yavaş danışın.
+> She works harder than anyone. = O, hamıdan çox işləyir.
+> He arrived earlier than expected. = Gözlənildiyindən tez gəldi.
+> I sing worse than you. = Mən səndən pis oxuyuram.
+> The number grew more rapidly after 2000. = 2000-ci ildən sonra say daha sürətlə artdı.
+! "more faster, more better" ikiqatdır: **faster, better**.
+Q You need to drive ___ . | more carefully* / carefuller / more careful | -ly: more.
+Q He plays ___ than me. | better* / gooder / more well | Well → better.
+Q Could you come a little ___ ? | earlier* / more early / earlyer | Early → earlier.
+T She runs ___ (fast) than her brother. | faster | Fast → faster.
+X He speaks more better than me. = He speaks better than me. | Bir dərəcə kifayətdir.
+X It grew quicklier. = It grew more quickly. | -ly: more.
+
+# n222 | A2 | Məsləhət: should, shouldn't | E63 I34
+**should + feil**: yaxşı olar ki. Əmr deyil, fikirdir.
+- I think you **should** see a doctor. You **shouldn't** smoke.
+- Sual: What **should** I do?
+- Esse üçün əsas modal: Governments **should invest** in public transport.
+> You should drink more water. = Daha çox su içməlisən.
+> We shouldn't waste food. = Biz yeməyi israf etməməliyik.
+> Should I call him now? = İndi ona zəng edim?
+> Children should play outside more. = Uşaqlar bayırda daha çox oynamalıdır.
+> You shouldn't have said that. = Bunu deməməli idin.
+! must çox sərtdir. Essedə fikir üçün **should** daha uyğundur, **must** qanun və məcburiyyət üçündür.
+Q You look tired. You ___ to bed. | should go* / should to go / should going | Should + feil.
+Q What ___ I wear? | should* / do / am | Məsləhət sualı.
+Q People ___ drive so fast here. | shouldn't* / don't should / should no | İnkar.
+T Schools ___ teach cooking, in my opinion. | should | Fikir.
+X He should to rest. = He should rest. | To yoxdur.
+X She shoulds be careful. = She should be careful. | Modala -s qoşulmur.
+
+# n223 | A2 | Have to, must, mustn't, don't have to | E65 E66 I35
+| have to | qayda, kənardan məcburiyyət | I **have to** wear a uniform. |
+| must | güclü şəxsi məcburiyyət, yazılı qayda | You **must** stop. |
+| **mustn't** | QADAĞA | You **mustn't** park here. |
+| **don't have to** | lazım deyil, istəsən olar | You **don't have to** come. |
+- Keçmiş hər ikisi üçün **had to**.
+> I have to get up at six tomorrow. = Sabah altıda durmalıyam.
+> You mustn't use your phone in the exam. = İmtahanda telefon işlətmək olmaz.
+> We don't have to pay. It's free. = Ödəməyə ehtiyac yoxdur. Pulsuzdur.
+> Did you have to wait long? = Çox gözləməli oldun?
+> She had to leave early. = O, tez getməli oldu.
+! mustn't və don't have to əks mənadadır. Listening-də bu cütlük tələdir: "You **don't have to** book" = bron vacib deyil.
+Q It's Sunday. I ___ get up early. | don't have to* / mustn't / haven't to | Ehtiyac yoxdur.
+Q You ___ touch that! It's dangerous. | mustn't* / don't have to / haven't | Qadağa.
+Q ___ you have to work yesterday? | Did* / Had / Must | Keçmiş sual: did.
+T Last night we ___ to walk home. | had | Keçmiş: had to.
+X She have to study. = She has to study. | She has to.
+X I must to go. = I must go. | Must-dan sonra to yoxdur.
+X He hadn't to pay. = He didn't have to pay. | İnkar: didn't have to.
+
+# n224 | A2 | Present Perfect: başlanğıc | E69 I7
+**have / has + V3**. İndi ilə bağlı keçmiş.
+- Təcrübə: I **have been** to Turkey. **Have** you **ever eaten** sushi?
+- Yeni xəbər: She has **just** arrived. I've **already** done it. He hasn't come **yet**.
+- Davam edən: I **have lived** here **for** 5 years / **since** 2020.
+| just, already | have ilə V3 arasında |
+| yet | sonda, inkar və sualda |
+> I have never seen snow. = Mən heç vaxt qar görməmişəm.
+> Have you finished yet? = Artıq bitirdin?
+> She has already left. = O, artıq gedib.
+> We have known each other since school. = Biz bir-birimizi məktəbdən tanıyırıq.
+> He hasn't called me yet. = O, hələ mənə zəng etməyib.
+! Dəqiq keçmiş vaxtla (yesterday, in 2019, ago) Present Perfect **olmaz**: I **saw** him yesterday.
+Q I ___ never been to London. | have* / has / am | I have.
+Q She has lived here ___ 2015. | since* / for / from | Başlanğıc nöqtəsi.
+Q Have you done your homework ___ ? | yet* / already since / ago | Sualda yet.
+T They have ___ (go) home. | gone | go → gone.
+T I haven't ___ (see) this film. | seen | see → seen.
+X I have seen her yesterday. = I saw her yesterday. | Dəqiq vaxt: Past Simple.
+X He has just finish. = He has just finished. | V3 lazımdır.
+
+# n225 | A2 | Birinci şərt: if it rains | E43 E70
+**If + Present Simple, will + feil**: real ehtimal.
+- if-dən sonra will **yoxdur**: If it **rains**, we**'ll stay** home.
+- Həmişə doğru olan fakt (zero): If you **heat** ice, it **melts**.
+- **unless** = if not: You'll be late **unless** you hurry.
+> If you study, you will pass. = Oxusan, keçəcəksən.
+> If I have time, I'll call you. = Vaxtım olsa, sənə zəng edəcəyəm.
+> If you mix blue and yellow, you get green. = Mavi ilə sarını qarışdırsan, yaşıl alınar.
+> We won't go unless it stops raining. = Yağış kəsməsə, getməyəcəyik.
+> What will you do if you miss the bus? = Avtobusu qaçırsan, nə edəcəksən?
+! unless özü inkardır: "unless you don't hurry" səhvdir.
+Q If she ___ , tell her I'm out. | calls* / will call / called | If + indiki.
+Q We ___ late if we don't leave now. | will be* / are be / would been | Nəticə: will.
+Q You can't enter ___ you have a ticket. | unless* / if / when | Unless = if not.
+T If it ___ (be) sunny, we'll go to the beach. | is | If + indiki.
+X If I will see him, I'll tell him. = If I see him, I'll tell him. | If-dən sonra will olmur.
+X Unless you don't work, you will fail. = Unless you work, you will fail. | İkiqat inkar.
+
+# n226 | A2 | Tag suallar: isn't it? | E71 I19
+Cümlə müsbətdirsə, quyruq inkar olur, inkardırsa, müsbət.
+- It**'s** cold, **isn't it**? You **don't** smoke, **do you**?
+- Köməkçi feil təkrarlanır: She **can** swim, **can't** she? He **went**, **didn't** he?
+- Xüsusi: I am late, **aren't I**? Let's go, **shall we**? Nobody came, **did they**?
+> You are from Baku, aren't you? = Sən Bakıdansan, elə deyil?
+> She doesn't eat meat, does she? = O, ət yemir, düzdür?
+> They won, didn't they? = Onlar uddular, hə?
+> You haven't seen it, have you? = Sən onu görməmisən, eləmi?
+> Let's have a break, shall we? = Fasilə edək, hə?
+! Azərbaycanca hamısı üçün "elə deyil?" kifayətdir. İngiliscə quyruq köməkçi felə uyğun dəyişir.
+Q He works here, ___ ? | doesn't he* / isn't he / don't he | Works → does.
+Q You can't drive, ___ ? | can you* / can't you / do you | İnkardan sonra müsbət.
+Q They were late, ___ ? | weren't they* / didn't they / were they | Were → weren't.
+T It isn't difficult, ___ it? | is | İnkar → müsbət.
+X You like tea, isn't it? = You like tea, don't you? | Like → do.
+X She has left, didn't she? = She has left, hasn't she? | Has → hasn't.
+
+# n227 | A2 | Which, what kind of, how long, how far | I16 I17
+| Which | məhdud seçim | **Which** colour, red or blue? |
+| What kind of | növ | **What kind of** music do you like? |
+| How long | müddət | **How long** does it take? |
+| How far | məsafə | **How far** is it to the station? |
+| How often | tezlik | **How often** do you run? |
+| How + sifət | dərəcə | **How old / tall / deep** is it? |
+> How long does the course last? = Kurs nə qədər davam edir?
+> How far is your home from here? = Evin buradan nə qədər uzaqdır?
+> What kind of books do you read? = Hansı növ kitablar oxuyursan?
+> Which of these is yours? = Bunlardan hansı sənindir?
+> How long have you been waiting? = Nə qədərdir gözləyirsən?
+! "It takes" quruluşunu yadda saxla: How long **does it take** to get there? **It takes** ten minutes.
+Q ___ is the river? 80 metres. | How wide* / How far / How many | Ölçü: how + sifət.
+Q How long does it ___ to learn English? | take* / need / last to | It takes.
+Q ___ bus goes to the centre, 5 or 18? | Which* / What kind / How | Məhdud seçim.
+T How ___ do you see your parents? Once a week. | often | Tezlik.
+X How much time it takes? = How long does it take? | Sual sırası.
+X How many kilometres is far? = How far is it? | Məsafə: how far.
+
+# n228 | A2 | Other, another, the others | I22 I23
+| another + tək | daha bir | **another** cup |
+| other + cəm | başqa | **other** people |
+| the other + tək | ikisindən o biri | one is red, **the other** is blue |
+| others (isimsiz) | başqaları | Some agree, **others** don't. |
+| the others | qalanların hamısı | Two left, **the others** stayed. |
+- **another** + say + cəm: another **two weeks**.
+- each other = bir-birini, on the other hand = digər tərəfdən.
+> Would you like another coffee? = Daha bir kofe istəyirsən?
+> Some people like cities; others prefer villages. = Bəzi insanlar şəhəri sevir, başqaları kəndi üstün tutur.
+> One twin is a doctor, the other is a lawyer. = Əkizlərin biri həkim, o biri hüquqşünasdır.
+> We need another ten minutes. = Bizə daha on dəqiqə lazımdır.
+> They help each other. = Onlar bir-birinə kömək edir.
+! "others people" səhvdir. İsim gəlirsə -s yoxdur: **other people**.
+Q Some students walk; ___ take the bus. | others* / other / another | İsimsiz cəm.
+Q I don't like this shirt. Show me ___ one. | another* / other / others | Tək: another.
+Q I have two cats. One is black, ___ is white. | the other* / another / other | İkisindən o biri.
+T Many ___ countries have the same problem. | other | Other + cəm.
+X In others countries it is legal. = In other countries it is legal. | İsimdən əvvəl other.
+X We waited for other two hours. = We waited for another two hours. | Another + say.
+
+# n229 | A2 | Mine, yours, hers: yiyəlik əvəzlikləri |
+| my book | mine | | our | ours |
+| your | yours | | their | theirs |
+| his | his | | her | hers |
+- Arxasında isim olmur, apostrof yazılmır: This is **hers** (her's yox).
+- a friend of **mine** = bir dostum.
+> This seat is mine. = Bu yer mənimdir.
+> Is this car yours or theirs? = Bu maşın sənindir, yoxsa onların?
+> A friend of mine lives in Canada. = Bir dostum Kanadada yaşayır.
+> Our flat is smaller than hers. = Bizim mənzil onunkundan kiçikdir.
+> Her answer was right; mine was wrong. = Onun cavabı düz idi, mənimki səhv.
+! "a friend of me" yox: a friend of **mine**.
+Q That umbrella isn't ___ . | mine* / my / me | İsim yoxdur.
+Q ___ house is bigger than ours. | Their* / Theirs / Them | İsim var.
+Q She is a colleague of ___ . | his* / him / he | Of + yiyəlik.
+T This pen is ___ (you). | yours | İsimsiz.
+X The blue bag is her. = The blue bag is hers. | Hers.
+X This is ours car. = This is our car. | İsimdən əvvəl our.
+
+# n230 | A2 | Myself, yourself: qayıdış əvəzlikləri |
+myself, yourself, himself, herself, itself, ourselves, yourselves, themselves.
+- Kim və kimi eyni adamdır: She cut **herself**.
+- Vurğu: I did it **myself** (özüm).
+- **by myself** = tək, on my own.
+- wash, dress, feel, relax, concentrate adətən bunsuz: I **feel** good.
+> He hurt himself playing football. = Futbol oynayanda özünü zədələdi.
+> Help yourself to some cake. = Tortdan götür (çəkinmə).
+> We painted the house ourselves. = Evi özümüz rənglədik.
+> I live by myself. = Tək yaşayıram.
+> They enjoyed themselves at the party. = Onlar məclisdə yaxşı vaxt keçirdilər.
+! "hisself, theirselves" yoxdur. "I feel myself tired" səhvdir: I **feel tired**.
+Q Be careful! Don't cut ___ . | yourself* / you / your | Özünü.
+Q They built it ___ . | themselves* / theirselves / them | Themselves.
+Q She travels by ___ . | herself* / her / she | By herself = tək.
+T I taught ___ to play the guitar. | myself | Özüm özümə.
+X I feel myself good today. = I feel good today. | Feel ilə myself olmur.
+X He made it by him. = He made it by himself. | By himself.
+
+# n231 | A2 | Phrasal verbs və obyektin yeri |
+- Ayrılan: turn on, pick up, put off, fill in, take off. İsim ortada da, sonda da olar: turn **the light** on = turn on **the light**.
+- Əvəzlik yalnız **ortada**: turn **it** on (turn on it yox).
+- Ayrılmayan: look after, look for, get on, run into: look after **him**.
+> Please fill in this form. = Zəhmət olmasa, bu formanı doldurun.
+> It's cold. Put your coat on. = Soyuqdur. Paltonu geyin.
+> The light is on. Turn it off. = İşıq yanır. Söndür.
+> Who looks after your cat? = Pişiyinə kim baxır?
+> They called off the meeting. = Görüşü ləğv etdilər.
+! Əvəzlik (it, them, him) həmişə ortada: pick **them** up.
+Q The music is loud. Turn ___ . | it down* / down it / down | Əvəzlik ortada.
+Q I'm looking ___ my glasses. | for* / after / at to | Axtarmaq: look for.
+Q Your shoes are dirty. Take ___ off. | them* / it / they | Cəm: them.
+T Can you fill ___ this form? | in ~ out | Fill in.
+X Pick up it, please. = Pick it up, please. | Əvəzlik ortada.
+X I look my sister after. = I look after my sister. | Ayrılmır.
+X She put on it. = She put it on. | Əvəzlik ortada.
+
+# n232 | A2 | Cümlə quruluşu: böyük hərf, nöqtə, vergül |
+- Böyük hərf: cümlə başı, **I**, adlar, ölkə, dil, millət, gün, ay: **E**nglish, **M**onday, **M**ay.
+- Böyük hərf YOX: fəsillər, fənlər (dillərdən başqa): summer, biology.
+- Sadalama: apples, pears **and** plums.
+- Apostrof: it**'s** = it is; **its** = onun.
+> We study English and history. = Biz ingilis dili və tarix öyrənirik.
+> The dog hurt its leg. = İt ayağını zədələyib.
+> It's a sunny Monday in May. = Mayın günəşli bir bazar ertəsidir.
+> She speaks French, German and Russian. = O, fransız, alman və rus dillərində danışır.
+> However, the figures fell. = Lakin rəqəmlər azaldı.
+! Azərbaycanca dillər, aylar, günlər kiçik hərflə yazılır, ingiliscə **böyük**. Listening-də "monday" yazsan, orfoqrafiya səhvi sayıla bilər.
+Q Which is correct? ___ | I was born in July.* / I was born in july. / i was born in July. | Ay böyük hərflə.
+Q The company changed ___ name. | its* / it's / its' | Yiyəlik: its.
+Q ___ raining again. | It's* / Its / Its' | It is.
+T My favourite subject is ___ (ingilis dili). | English | Böyük E.
+X she lives in turkey. = She lives in Turkey. | Cümlə başı və ölkə.
+X The cat is eating it's food. = The cat is eating its food. | Yiyəlik: its.

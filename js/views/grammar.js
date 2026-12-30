@@ -1,51 +1,69 @@
-import { $, $$, esc, md, toast, uid } from '../util.js';
-import { S, save, mark, addError, track } from '../store.js';
-import g1 from '../../data/grammar1.js';
-import g2 from '../../data/grammar2.js';
-import g3 from '../../data/grammar3.js';
-import { clean } from '../quiz.js';
+import { $, $$, esc, md, uid, shuffle } from '../util.js';
+import { S, save, result } from '../store.js';
+import { G, SECTIONS, LEVELS, lesson, progress, qkey } from '../grammar.js';
+import { drill } from '../drill.js';
+import { autoNote } from '../auto.js';
 import * as ai from '../ai.js';
 
-const L = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
-const G = [...g1, ...g2, ...g3].sort((a, b) => L.indexOf(a.lvl) - L.indexOf(b.lvl));
-const norm = s => clean(s).replace(/[.,!?]/g, '');
+const pct = p => `${Math.round(p * 100)}%`;
+const film = v => `<div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/${v.id}?rel=0" title="${esc(v.t)}" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`;
+export const nextLesson = () => { const at = Math.max(0, LEVELS.indexOf(S.level || 'A1') - 1); return G.find(g => progress(g).due) || G.find(g => { const p = progress(g); return p.seen && p.p < 1; }) || G.find(g => LEVELS.indexOf(g.lvl) >= at && !progress(g).seen) || G.find(g => progress(g).p < 1) || G[0]; };
 
-export default function (el, [id]) {
-  const g = G.find(x => x.id === id);
+export default function (el, [id, sub]) {
+  const g = lesson(id);
   if (g) return topic(el, g);
-  el.innerHTML = `<header class="top"><h1>Qrammatika</h1><p>A1-dən C2-yə ${G.length} mövzu. İzah azərbaycancadır, hər mövzuda bizim dildən gələn tipik səhv göstərilir.</p></header><div class="grid2">${L.map(l => `<section class="blk"><h2>${l}</h2><ul class="list">${G.filter(x => x.lvl === l).map(x => { const s = S.stats[`grammar:${x.id}`], p = s && s.last.reduce((a, b) => a + b, 0) / s.last.length; return `<li class="${p >= 0.8 ? 'done' : ''}"><a class="item" href="#/grammar/${x.id}"><span class="check"></span><span class="t"><b>${esc(x.t)}</b></span>${s ? `<span class="score">${Math.round(p * 100)}%</span>` : ''}</a></li>`; }).join('')}</ul></section>`).join('')}</div>`;
+  if (id === 'test' && LEVELS.includes(sub)) return exam(el, sub);
+  let lvl = LEVELS.includes(id) ? id : S.set.glvl || S.level || 'A1', q = '';
+  const all = G.map(progress), done = all.filter(p => p.p === 1).length, n = nextLesson();
+  el.innerHTML = `<header class="top"><h1>Qrammatika</h1><p>${G.length} dərs, A1-dən C2-yə. Hər dərsdə izah, cədvəl, video və ${Math.round(all.reduce((s, p) => s + p.n, 0) / G.length)}-ə yaxın məşq var. Dərs 100% olana qədər istədiyin qədər qayıdıb işləyə bilərsən.</p>
+    <p class="row"><a class="btn" href="#/grammar/${n.id}">${progress(n).due ? 'Təkrar et' : progress(n).seen ? 'Davam et' : 'Başla'}: ${esc(n.t)}</a><span class="mute">${done} / ${G.length} dərs 100%</span></p></header>
+    <div class="tags lv" role="group" aria-label="Səviyyə">${LEVELS.map(l => { const x = G.filter(g => g.lvl === l).map(progress); return `<button data-l="${l}">${l} <small>${x.filter(p => p.p === 1).length}/${x.length}</small></button>`; }).join('')}</div>
+    <input type="search" id="q" placeholder="Mövzu axtar: passive, since, artikl" aria-label="Mövzu axtar" style="max-width:420px;margin:12px 0"><div id="l"></div>`;
+  const row = g => { const p = progress(g), s = S.stats[`grammar:${g.id}`]; return `<li class="${p.p === 1 ? 'done' : ''}"><a class="item" href="#/grammar/${g.id}"><span class="check"></span><span class="t"><b>${esc(g.t)}</b><small>${p.due ? 'təkrar vaxtıdır' : p.seen && p.p < 1 ? `${p.right} / ${p.n} düz${p.wrong ? `, ${p.wrong} səhv qalıb` : ''}` : !p.seen && s ? `əvvəlki nəticə ${pct(s.last.reduce((a, b) => a + b, 0) / s.last.length)}, yeni suallar var` : `${p.n} məşq${g.v.length ? ', video' : ''}`}</small></span><span class="score">${p.seen ? pct(p.p) : ''}</span></a></li>`; };
+  const draw = () => {
+    $$('[data-l]', el).forEach(b => b.setAttribute('aria-pressed', !q && b.dataset.l === lvl));
+    if (q) { const f = G.filter(g => `${g.t} ${g.exp} ${g.v.map(v => v.t).join(' ')}`.toLowerCase().includes(q)); $('#l').innerHTML = f.length ? `<ul class="list">${f.map(row).join('')}</ul>` : '<p class="mute">Belə mövzu tapılmadı. Müəllimdən soruşa bilərsən.</p>'; return; }
+    $('#l').innerHTML = `<div class="grid2">${SECTIONS.find(s => s.lvl === lvl).parts.map(p => `<section class="blk"><h2>${p.t}</h2><ul class="list">${p.list.map(row).join('')}</ul></section>`).join('')}<section class="blk"><h2>${lvl} yekun testi</h2><p>Bu səviyyənin bütün dərslərindən qarışıq 30 sual. Zəif mövzular sonda ayrıca göstərilir.</p><p><a class="btn ghost" href="#/grammar/test/${lvl}">Testə başla</a></p></section></div>`;
+  };
+  $$('[data-l]', el).forEach(b => (b.onclick = () => { lvl = S.set.glvl = b.dataset.l; q = $('#q').value = ''; save(); draw(); }));
+  $('#q').oninput = e => { q = e.target.value.toLowerCase().trim(); draw(); };
+  draw();
 }
 
-export function drill(host, items, { tag, src, done }) {
-  let right = 0, n = 0;
-  host.innerHTML = items.map((q, i) => `<div class="q" data-i="${i}"><p class="en" style="font-size:18px"><b>${i + 1}</b> ${esc(q.s).replace('___', '<span class="gap">______</span>')}</p>${q.o ? `<div class="seg">${q.o.map((o, k) => `<button class="ghost small en" data-k="${k}">${esc(o)}</button>`).join('')}</div>` : `<form class="row"><input type="text" style="max-width:260px" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Cavab ${i + 1}"><button class="small">Yoxla</button></form>`}</div>`).join('');
-  $$('.q', host).forEach(box => {
-    const q = items[+box.dataset.i];
-    const end = (ok, your, rightTxt) => {
-      n++;
-      if (ok) right++;
-      mark(tag, ok ? 1 : 0);
-      if (!ok) addError({ src, kind: 'grammar', tag, q: q.s, o: q.o, your, right: rightTxt, ex: q.why });
-      $('.gap', box) && ($('.gap', box).outerHTML = `<mark>${esc(rightTxt)}</mark>`);
-      $$('button,input', box).forEach(b => (b.disabled = true));
-      box.classList.add(ok ? 'right' : 'wrong');
-      box.insertAdjacentHTML('beforeend', `<div class="verdict"><b>${ok ? 'Düz' : 'Səhv'}</b> ${esc(q.why)}</div>`);
-      if (n === items.length) { track('grammar'); done?.(right, n); }
-    };
-    if (q.o) $$('[data-k]', box).forEach(b => (b.onclick = () => { const ok = +b.dataset.k === q.a; if (!ok) b.classList.add('bad'); end(ok, q.o[+b.dataset.k], q.o[q.a]); }));
-    else $('form', box).onsubmit = e => { e.preventDefault(); const v = $('input', box).value; if (!v.trim()) return; const l = q.a.split('|'); end(l.some(x => norm(x) === norm(v)), v, l[0]); };
-  });
-}
+const wrongList = bad => `<ul class="plain">${bad.map(q => `<li><span class="en">${esc(q.order || q.fix || q.s.replace(/___/, q.o ? q.o[q.a] : q.a.split('|')[0]))}</span>${q.why ? `<br><small class="mute">${esc(q.why)}</small>` : ''}</li>`).join('')}</ul>`;
 
 function topic(el, g) {
-  const i = G.indexOf(g), key = `grammar:${g.id}`, saved = S.gen.filter(x => x.skill === 'drill' && x.topic === g.id);
-  el.innerHTML = `<header class="top"><p class="row"><span class="lvl">${g.lvl}</span><a href="#/grammar">Bütün mövzular</a></p><h1>${esc(g.t)}</h1></header><div class="work"><div class="prose">${md(g.exp)}<h3 style="margin:22px 0 8px">Nümunələr</h3><table class="two">${g.s.map(([a, b]) => `<tr><td class="en">${esc(a)}</td><td>${esc(b)}</td></tr>`).join('')}</table><div class="trap"><b>Tipik səhv.</b> ${md(g.trap).replace(/^<p>|<\/p>$/g, '')}</div></div>
-  <div><h2>Məşq</h2><div id="ex"></div><div id="res"></div><section class="blk" style="margin-top:26px"><h3 style="margin-bottom:8px">Daha çox məşq</h3><p class="row"><button id="more">AI ilə 10 yeni sual</button><button class="ghost" id="again">Bu sualları təkrar et</button></p>${saved.length ? `<p>Saxlanmış dəstlər: ${saved.map((s, k) => `<button class="link" data-s="${s.id}">Dəst ${saved.length - k}</button>`).join(' ')}</p>` : ''}<div id="msg"></div></section>${G[i + 1] ? `<p><a href="#/grammar/${G[i + 1].id}">Növbəti: ${esc(G[i + 1].t)}</a></p>` : ''}</div></div>`;
-  const play = items => { $('#res').innerHTML = ''; drill($('#ex'), items, { tag: key, src: key, done: (r, n) => { $('#res').innerHTML = `<h3>${r} / ${n} düz. ${r / n >= 0.8 ? 'Mövzunu yaxşı bilirsən.' : 'İzahı bir də oxu və yeni suallarla yoxla.'}</h3>`; } }); };
-  const own = g.q.map(q => (Array.isArray(q[1]) ? { s: q[0], o: q[1], a: q[2], why: q[3] } : { s: q[0], a: q[1], why: q[2] }));
-  play(own);
-  $('#again').onclick = () => { play(own); $('#ex').scrollIntoView(); };
-  $$('[data-s]', el).forEach(b => (b.onclick = () => { play(S.gen.find(x => x.id === b.dataset.s).items); $('#ex').scrollIntoView(); }));
+  const i = G.indexOf(g), key = `grammar:${g.id}`;
+  el.innerHTML = `<header class="top"><p class="row"><span class="lvl">${g.lvl}</span><a href="#/grammar/${g.lvl}">Bütün dərslər</a></p><h1>${esc(g.t)}</h1><div id="pg"></div></header><div class="work"><div class="prose">${g.v.length ? `<div id="vd">${g.v.map((v, k) => `<button class="ghost small" data-v="${k}">Videoya bax: <span class="en">${esc(v.t)}</span></button>`).join(' ')}<p class="mute">MyECO kanalı, izah türkcə</p></div>` : ''}${md(g.exp)}<h3 style="margin:22px 0 8px">Nümunələr</h3><table class="two">${g.s.map(([a, b]) => `<tr><td class="en">${esc(a)}</td><td>${esc(b)}</td></tr>`).join('')}</table><div class="trap"><b>Tipik səhv.</b> ${md(g.trap).replace(/^<p>|<\/p>$/g, '')}</div></div>
+  <div><div id="ex"></div><section class="blk" style="margin-top:26px"><h3 style="margin-bottom:8px">Daha çox məşq</h3><p class="row"><button class="ghost" id="more">AI ilə 10 yeni sual</button><button class="ghost" id="nt">Qaydanı dəftərə yaz</button></p><p id="sv"></p><div id="msg"></div></section><p class="row between">${G[i - 1] ? `<a href="#/grammar/${G[i - 1].id}">Əvvəlki: ${esc(G[i - 1].t)}</a>` : '<span></span>'}${G[i + 1] ? `<a href="#/grammar/${G[i + 1].id}">Növbəti: ${esc(G[i + 1].t)}</a>` : ''}</p></div></div>`;
+  $$('[data-v]', el).forEach(b => (b.onclick = () => { $('#vd').innerHTML = navigator.onLine ? film(g.v[b.dataset.v]) : '<p class="trap">Video üçün internet lazımdır. İzah və məşqlər offline işləyir.</p>'; }));
+  const bar = () => { const p = progress(g); $('#pg').innerHTML = `<div class="prog" role="img" aria-label="${pct(p.p)}"><i style="width:${p.p * 100}%"></i></div><p class="mute">${p.p === 1 ? 'Bu dərs 100%-dir. Unutmamaq üçün yenə də təkrar edə bilərsən.' : p.seen ? `${pct(p.p)}: ${p.n} məşqdən ${p.right}-i düz${p.wrong ? `, ${p.wrong} səhv` : ''}${p.n - p.right - p.wrong ? `, ${p.n - p.right - p.wrong} hələ baxılmayıb` : ''}` : `${p.n} məşq`}</p>`; };
+  const at = q => S.gram[g.id]?.q[qkey(q)];
+  const play = (items, own = true) => {
+    drill($('#ex'), items, { tag: key, src: key, done: (r, n, bad) => {
+      bar();
+      const p = progress(g);
+      if (bad.length) autoNote(`g:${g.id}`, `Qrammatika: ${g.t}`, bad.map(q => ({ q: q.s, right: q.order || q.fix || (q.o ? q.o[q.a] : q.a.split('|')[0]), ex: q.why })), { rule: g.trap });
+      $('#ex').innerHTML = `<div class="card"><h2>${r} / ${n} ilk cəhddə düz</h2>${bad.length ? `<p>Səhvləri dərhal düzəltdin. Onlar qeyd dəftərinə və səhv dəftərinə yazıldı.</p>${wrongList(bad)}` : '<p>Səhv yoxdur.</p>'}</div>`;
+      if (own) menu(true); else { $('#ex').insertAdjacentHTML('beforeend', '<p class="row"><button id="bk">Dərsin məşqlərinə qayıt</button></p>'); $('#bk').onclick = () => { $('#ex').innerHTML = ''; menu(); }; }
+      if (p.p === 1 && own) $('#ex .card').insertAdjacentHTML('beforeend', '<p><b>Dərs 100%-dir.</b></p>');
+    } });
+    $('#ex').scrollIntoView({ block: 'nearest' });
+  };
+  const menu = keepTop => {
+    const bad = g.pool.filter(q => at(q) === 0), fresh = g.pool.filter(q => at(q) === undefined), p = progress(g);
+    const b = [[bad.length, `Səhvləri düzəlt (${bad.length})`, () => play(shuffle(bad))], [fresh.length, `${p.seen ? 'Qalan suallar' : 'Məşqə başla'} (${Math.min(12, fresh.length)})`, () => play(fresh.slice(0, 12))], [p.seen, `Hamısını yenidən (${g.pool.length})`, () => play(shuffle(g.pool))], [p.seen, 'Sürətli təkrar (8)', () => play(shuffle(g.pool).slice(0, 8))]].filter(x => x[0]);
+    const box = document.createElement('div');
+    box.innerHTML = `${keepTop ? '' : '<h2>Məşq</h2>'}<p class="row">${b.map((x, k) => `<button class="${k ? 'ghost' : ''}" data-b="${k}">${x[1]}</button>`).join('')}</p>`;
+    if (!keepTop) $('#ex').innerHTML = '';
+    $('#ex').append(box);
+    $$('[data-b]', box).forEach(x => (x.onclick = b[x.dataset.b][2]));
+  };
+  const saved = () => { const s = S.gen.filter(x => x.skill === 'drill' && x.topic === g.id); $('#sv').innerHTML = s.length ? `Saxlanmış AI dəstləri: ${s.map((x, k) => `<button class="link" data-s="${x.id}">Dəst ${s.length - k}</button>`).join(' ')}` : ''; $$('[data-s]', el).forEach(b => (b.onclick = () => play(S.gen.find(x => x.id === b.dataset.s).items, false))); };
+  bar();
+  saved();
+  progress(g).seen ? menu() : play(g.pool.slice(0, 12));
+  $('#nt').onclick = e => { S.notes.unshift({ id: uid(), t: `Qayda: ${g.t}`, d: new Date().toISOString().slice(0, 10), src: location.hash, b: `${g.exp.replace(/\*\*/g, '')}\n\nNümunələr\n${g.s.map(x => x.join(' = ')).join('\n')}\n\nTipik səhv: ${g.trap.replace(/\*\*/g, '')}\n#qrammatika` }); save(); e.target.disabled = true; e.target.textContent = 'Dəftərə yazıldı'; };
   $('#more').onclick = async e => {
     e.target.disabled = true;
     $('#msg').innerHTML = '<p class="mute">Suallar yazılır</p>';
@@ -54,12 +72,25 @@ function topic(el, g) {
       S.gen.unshift({ id: 'D' + uid(), skill: 'drill', topic: g.id, title: g.t, items });
       save();
       $('#msg').innerHTML = '';
-      play(items);
-      $('#ex').scrollIntoView();
-    } catch (x) { $('#msg').innerHTML = `<p class="bad">${esc(x instanceof SyntaxError ? 'AI səhv formatda cavab verdi. Yenidən yoxla.' : x.message)}</p>`; }
+      saved();
+      play(items, false);
+    } catch (x) { $('#msg').innerHTML = `<p class="bad">${esc(x instanceof SyntaxError ? 'AI səhv formatda cavab verdi. Yenidən yoxla.' : x.message)}${ai.ready() ? '' : ' <a href="#/settings">Ayarlar</a>'}</p>`; }
     e.target.disabled = false;
   };
 }
+
+function exam(el, lvl) {
+  const pool = G.filter(g => g.lvl === lvl).flatMap(g => shuffle(g.pool.filter(q => !q.order)).slice(0, 3));
+  el.innerHTML = `<header class="top"><p><a href="#/grammar/${lvl}">Bütün dərslər</a></p><h1>${lvl} yekun testi</h1></header><div id="ex" style="max-width:760px"></div>`;
+  drill($('#ex'), shuffle(pool).slice(0, 30), { tag: q => `grammar:${q.id}`, done: (r, n, bad) => {
+    const by = {};
+    bad.forEach(q => (by[q.id] = (by[q.id] || 0) + 1));
+    result('grammar', null, { lvl, r, n });
+    $('#ex').innerHTML = `<div class="card"><h2>${r} / ${n}</h2><p>${r / n >= 0.9 ? `${lvl} qrammatikasını yaxşı bilirsən.` : 'Aşağıdakı dərsləri aç və səhvləri düzəlt, sonra testi təkrarla.'}</p>${bad.length ? `<ul class="list">${Object.keys(by).map(id => `<li><a class="item" href="#/grammar/${id}"><span class="t"><b>${esc(lesson(id).t)}</b></span><span class="score">${by[id]} səhv</span></a></li>`).join('')}</ul>` : ''}<p class="row"><button id="re">Yeni suallarla yenidən</button></p></div>`;
+    $('#re').onclick = () => exam(el, lvl);
+  } });
+}
+
 export async function newDrill(t, lvl) {
   const j = await ai.makeDrill(t, lvl);
   const items = (Array.isArray(j) ? j : j.items || []).filter(q => q.s?.includes('___') && q.o?.length >= 2 && q.o[q.a] !== undefined && new Set(q.o).size === q.o.length);

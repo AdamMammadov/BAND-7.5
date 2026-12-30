@@ -2,7 +2,7 @@ import { day, addDays, uid } from './util.js';
 
 const DEF = {
   set: { key: '', key2: '', model: '', theme: 'auto', target: 7.5, exam: '', name: '', newWords: 15, voice: 'en-GB', rate: 1, size: 18 },
-  hist: [], stats: {}, errors: [], cards: {}, notes: [], draft: {}, log: {}, essays: [], talks: [], chat: [], gen: [], tr: {}, seen: {}, read: {}, done: {}, why: {}, heard: {}, level: '', mock: null, plan: {}
+  hist: [], stats: {}, errors: [], cards: {}, notes: [], draft: {}, log: {}, essays: [], talks: [], chat: [], gen: [], tr: {}, seen: {}, read: {}, done: {}, why: {}, heard: {}, level: '', mock: null, plan: {}, gram: {}
 };
 export const S = structuredClone(DEF);
 
@@ -24,6 +24,8 @@ export async function load() {
     db = await open();
     const s = await req('kv', 'readonly', o => o.get('state'));
     if (s) merge(s);
+    const x = localStorage.getItem('band75-tail');
+    if (x) { merge(JSON.parse(x)); save(); }
     navigator.storage?.persist?.();
   } catch (e) {
     console.warn('IndexedDB', e);
@@ -34,10 +36,16 @@ function merge(s) {
 }
 
 let t;
-const flush = () => { t = 0; if (db) req('kv', 'readwrite', o => o.put(structuredClone(S), 'state')).catch(console.warn); };
+export const flush = () => { clearTimeout(t); t = 0; localStorage.removeItem('band75-tail'); return db ? req('kv', 'readwrite', o => o.put(structuredClone(S), 'state')).catch(console.warn) : null; };
 export function save() { if (!t) t = setTimeout(flush, 250); }
-addEventListener('pagehide', () => t && flush());
-document.addEventListener('visibilitychange', () => document.hidden && t && flush());
+/* a write to IndexedDB can be cut when the page closes, so the last change also goes to localStorage */
+const bye = () => {
+  if (!t) return;
+  flush();
+  for (const x of [S, { draft: S.draft, mock: S.mock }]) try { localStorage.setItem('band75-tail', JSON.stringify(x)); return; } catch { /* too big, keep only the drafts */ }
+};
+addEventListener('pagehide', bye);
+document.addEventListener('visibilitychange', () => document.hidden && bye());
 
 export const files = {
   put: (id, v) => req('files', 'readwrite', o => o.put(v, id)),
@@ -89,8 +97,8 @@ export function mark(tag, right, total = 1) {
 }
 export function addError(e) {
   const old = S.errors.find(x => x.q === e.q && x.src === e.src);
-  if (old) Object.assign(old, { your: e.your, box: 0, due: addDays(1), date: day(), times: (old.times || 1) + 1 });
-  else S.errors.unshift({ id: uid(), box: 0, due: addDays(1), date: day(), times: 1, ...e });
+  if (old) Object.assign(old, { ...e, box: 0, due: day(), date: day(), times: (old.times || 1) + 1 });
+  else S.errors.unshift({ id: uid(), box: 0, due: day(), date: day(), times: 1, ...e });
   S.errors = S.errors.slice(0, 600);
   save();
 }

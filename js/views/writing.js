@@ -6,6 +6,7 @@ import { chart } from '../charts.js';
 import { check, marked, fixes, gradeHtml, learn } from '../check.js';
 import { style } from '../rules.js';
 import { coachText } from '../coach.js';
+import { aiBox } from '../review.js';
 import { speak, hush } from '../speech.js';
 import * as ai from '../ai.js';
 import { openDock } from '../dock.js';
@@ -18,7 +19,7 @@ const label = t => (t.n === 1 ? KIND[t.kind] : t.n === 2 ? kindOf(t) : t.kind);
 export default async function (el, [id = '', sub]) {
   if (id === 'essay') return essay(el, sub);
   if (id === 'model') return model(el, sub);
-  if (id && !(id in TABS)) return task(el, id, sub);
+  if (id && !(id in TABS)) return task(el, id);
   const all = await tasks(), last = k => S.essays.find(e => e.task === k), tail = /\s*(To what extent do you agree or disagree\?|Discuss both (these )?views and give your own opinion\.|Do you agree or disagree\?)$/, short = q => q.replace(tail, '');
   const row = t => { const e = last(t.id), d = S.draft[`w:${t.id}`]; return `<li class="${e ? 'done' : ''}"><a class="item" href="#/writing/${id === 'essays' ? 'model/' : ''}${t.id}"><span class="check"></span><span class="t"><b class="en">${esc(t.t || short(t.q))}</b><small>${esc(label(t))}${TOPIC[t.topic] ? `, ${TOPIC[t.topic]}` : ''}${t.has && id !== 'essays' ? ', model cavab var' : ''}${d?.text ? `, qaralama: ${words(d.text)} söz` : ''}</small></span>${e?.grade ? `<span class="score">${Number(e.grade.overall).toFixed(1)}</span>` : ''}</a></li>`; };
   const n2 = all.filter(t => t.n === 2).length, n1 = all.filter(t => t.n === 1).length;
@@ -58,17 +59,17 @@ async function model(el, id) {
   return () => { on = false; hush(); };
 }
 
-async function task(el, id, mock) {
+async function task(el, id) {
   const key = `w:${id}`;
   let t = await taskBy(id);
   if (!t && S.draft[key]?.q) t = { id, n: 2, kind: 'Öz mövzun', q: S.draft[key].q };
   if (!t) throw new Error('Belə tapşırıq yoxdur.');
   const d = (S.draft[key] ||= { text: '', used: 0 }), lim = t.n === 2 ? 2400 : 1200;
   let on = false, busy = false;
-  el.innerHTML = `<div class="exambar"><h1>${t.n === 2 ? 'Writing Task 2' : t.n === 1 ? 'Writing Task 1' : 'General Task 1'}</h1><span class="timer" role="timer"></span><button id="fin">${mock ? 'Təslim et' : 'Bitir və saxla'}</button></div>
+  el.innerHTML = `<div class="exambar"><h1>${t.n === 2 ? 'Writing Task 2' : t.n === 1 ? 'Writing Task 1' : 'General Task 1'}</h1><span class="timer" role="timer"></span><button id="fin">Bitir və saxla</button></div>
   <div class="partline en">You should spend about ${t.n === 2 ? 40 : 20} minutes on this task. Write at least ${min(t)} words.</div><div class="work"><div><div class="prompt en">${esc(t.q)}</div>${t.n === 1 ? chart(t) : ''}
-    ${mock ? '' : `<p class="row">${t.has ? '<button class="ghost small" id="mod">Model cavab</button>' : ''}<a class="btn ghost small" href="#/strategy/${t.n === 2 ? 's-w2' : 's-w1'}">Strategiya</a><button class="ghost small" id="idea">Fikir tapmağa kömək</button></p><div id="model"></div>`}</div>
-  <div><textarea id="essay" class="en" spellcheck="false" aria-label="Cavabın" placeholder="Cavabını bura yaz">${esc(d.text)}</textarea><p class="row between"><span id="cnt"></span>${mock ? '' : '<span class="row"><button class="ghost small" id="chk">Səhvləri yoxla</button><button class="small" id="ai">AI ilə qiymətləndir</button></span>'}</p><div id="out" aria-live="polite"></div></div></div>`;
+    <p class="row">${t.has ? '<button class="ghost small" id="mod">Model cavab</button>' : ''}<a class="btn ghost small" href="#/strategy/${t.n === 2 ? 's-w2' : 's-w1'}">Strategiya</a><button class="ghost small" id="idea">Fikir tapmağa kömək</button></p><div id="model"></div></div>
+  <div><textarea id="essay" class="en" spellcheck="false" aria-label="Cavabın" placeholder="Cavabını bura yaz">${esc(d.text)}</textarea><p class="row between"><span id="cnt"></span><span class="row"><button class="ghost small" id="chk">Səhvləri yoxla</button><button class="small" id="ai">AI ilə qiymətləndir</button></span></p><div id="out" aria-live="polite"></div></div></div>`;
   const ta = $('#essay'), tm = $('.timer', el), out = $('#out');
   const paint = () => {
     const n = words(d.text), left = lim - d.used;
@@ -78,7 +79,7 @@ async function task(el, id, mock) {
   };
   paint();
   ta.oninput = () => { d.text = ta.value; on = true; save(); paint(); };
-  const tick = setInterval(() => { if (on || mock) { d.used++; paint(); if (d.used % 10 === 0) save(); if (mock && d.used >= lim) { toast('Vaxt bitdi'); submit(null, true); } } }, 1000);
+  const tick = setInterval(() => { if (on) { d.used++; paint(); if (d.used % 10 === 0) save(); } }, 1000);
   paint();
   const keep = grade => {
     const e = { id: uid(), task: id, n: t.n, q: t.q, text: d.text, date: day(), used: d.used, grade };
@@ -94,10 +95,9 @@ async function task(el, id, mock) {
     if (!force && words(d.text) < min(t) && !await ask(`Cəmi ${words(d.text)} söz var, minimum ${min(t)}. Yenə də bitirək?`, 'Bitir', 'Davam et')) return;
     clearInterval(tick);
     const e = keep(grade);
-    if (mock) { if (S.mock) { S.mock[t.n === 2 ? 'w2' : 'w1'] = e.id; save(); } location.hash = '#/mock'; } else location.hash = `#/writing/essay/${e.id}`;
+    location.hash = `#/writing/essay/${e.id}`;
   }
   $('#fin').onclick = () => submit();
-  if (mock) return () => clearInterval(tick);
   $('#mod')?.addEventListener('click', async () => {
     if ($('#model').innerHTML) return void ($('#model').innerHTML = '');
     if (words(d.text) < 80 && !await ask('Əvvəl özün yazsan, model cavab daha çox öyrədər. Yenə də açaq?', 'Aç', 'Əvvəl yazım')) return;
@@ -147,7 +147,8 @@ async function essay(el, id) {
     const errs = e.grade?.errors?.length || 0;
     $('#tx').innerHTML = e.grade ? marked(e.text, (e.grade.errors || []).filter(x => x.wrong).map(x => { const a = e.text.indexOf(x.wrong); return { ...x, a, b: a + x.wrong.length }; }).filter(x => x.a >= 0).sort((x, y) => x.a - y.a)) : esc(e.text);
     $('#hp').innerHTML = e.grade ? `<div class="helper"><div><b>${errs ? `${errs} səhvi birlikdə düzəldək` : 'Esseni gücləndirək'}</b><p>Köməkçi hər səhvi öz cümləndə göstərir, əvvəl özün düzəldirsən, sonra qaydanı görürsən. Sonda ən zəif abzası yenidən yazırsan.</p></div><button id="help">Köməkçi ilə başla</button></div>` : '';
-    $('#g').innerHTML = e.grade ? gradeHtml(e.grade) : '<p>Bu esse hələ qiymətləndirilməyib.</p><button id="ai">AI ilə qiymətləndir</button><div id="msg"></div>';
+    $('#g').innerHTML = e.grade ? `<h2>AI ilə işlə</h2>${gradeHtml(e.grade)}` : '<p>Bu esse hələ qiymətləndirilməyib.</p><button id="ai">AI ilə qiymətləndir</button><div id="msg"></div>';
+    if (e.grade) aiBox($('#g'), { title: 'Bu esse haqqında soruş', keep: { key: `e:${e.id}`, title: `Writing Task ${e.n}: AI məsləhətləri` }, quick: ['Balım niyə bu qədərdir?', 'Girişimi band 8 səviyyəsində necə yazım?', 'Ən zəif arqumentimi gücləndir', '7.5 üçün nə çatmır?'], ctx: () => `IELTS Writing Task ${e.n}. TASK: ${e.q}\nSTUDENT ESSAY: ${e.text}\nGRADE: ${JSON.stringify(e.grade.bands)} overall ${e.grade.overall}. ${e.grade.summary}` });
     $('#help')?.addEventListener('click', () => { $('#hp').innerHTML = ''; coachText($('#g'), { errors: e.grade.errors, upgrade: e.grade.upgrade, text: e.text, rewrite: e.grade.rewrite, close: show }); $('#g').scrollIntoView({ block: 'start', behavior: 'smooth' }); });
     $('#ai')?.addEventListener('click', async b => {
       b.target.disabled = true;

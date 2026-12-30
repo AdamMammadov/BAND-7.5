@@ -1,5 +1,6 @@
 import { esc } from './util.js';
 import { addError, mark, save } from './store.js';
+import { autoNote } from './auto.js';
 import { rules } from './rules.js';
 import { ERR } from './views/home.js';
 
@@ -46,5 +47,6 @@ export function learn(j, kind, src) {
     addError({ src, kind, tag: e.tag, q: e.wrong, your: e.wrong, right: e.right, ex: e.why, fix: true });
   }
   for (const t of Object.keys(ERR)) if (t !== 'pronunciation' || kind === 'speaking') mark(`error:${t}`, seen.has(t) ? 0 : 1);
+  autoNote(`x:${src}:${j.overall}`, `${kind === 'speaking' ? 'Speaking' : 'Writing'}: səhvlərim, band ${Number(j.overall).toFixed(1)}`, [...(j.errors || []).filter(e => e.wrong && e.right).map(e => ({ q: e.wrong, right: e.right, ex: e.why })), ...(j.upgrade || []).map(u => ({ q: u.from, right: u.to, ex: `daha güclü: ${u.az}` }))], { rule: (j.next || []).join(' ') });
   save();
 }

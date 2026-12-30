@@ -1,0 +1,374 @@
+# g01 | E3
+Q My friends and I ___ students. | are* / am / is | Biz = are.
+Q ___ your name Ali? | Is* / Are / Do | Your name = it.
+T I ___ from Azerbaijan. | am ~ 'm | I + am.
+X He are my cousin. = He is my cousin. | He + is.
+X You is very kind. = You are very kind. | You + are.
+X We not are ready. = We are not ready. | Be + not.
+# g02 | E12
+Q Water ___ at zero degrees. | freezes* / freeze / is freeze | Fakt, it + s.
+Q My parents ___ in a village. | live* / lives / living | They, -s yox.
+T The shop ___ (open) at nine every day. | opens | It + s.
+T She ___ (not / like) spicy food. | doesn't like ~ does not like | Doesn't + feil.
+X He work in a hospital. = He works in a hospital. | He + -s.
+X Do she live here? = Does she live here? | She + does.
+# g03 | E29
+Q She is ___ honest person. | an* / a / the | H oxunmur: an.
+Q ___ Moon goes round the Earth. | The* / A / - | Tək olan.
+T I have ___ idea! | an | Sait səs, ilk dəfə.
+T Can you close ___ door, please? | the | Hansı qapı olduğu məlumdur.
+X I am student. = I am a student. | Peşə və statusdan əvvəl a.
+X She has a oranges. = She has oranges. | Cəmdə a olmur.
+# g04 | E24
+Q There ___ three bedrooms in the flat. | are* / is / have | Cəm: are.
+Q Is there ___ milk in the fridge? | any* / some of / a | Sualda any.
+Q There aren't ___ chairs. | any* / some / no | İnkarda any.
+T There ___ a problem with my computer. | is ~ 's | Tək: is.
+X There is two windows in the room. = There are two windows in the room. | Cəm: are.
+X It is a bank near my house. = There is a bank near my house. | Mövcudluq: there is.
+X In my city have many parks. = There are many parks in my city. | "Var" = there are.
+# g36 | E26 I20
+Q Please call ___ tonight. | me* / I / my | Obyekt: me.
+Q ___ love their children. | They* / Them / Their | Mübtəda.
+T This is Aysel. Do you know ___ ? | her | Obyekt.
+X Me and my brother went home. = My brother and I went home. | Mübtəda: I.
+X I saw he yesterday. = I saw him yesterday. | Obyekt: him.
+# g05 | E33
+Q We ___ to the cinema last night. | went* / go / gone | Go → went.
+Q ___ you finish your homework yesterday? | Did* / Were / Do | Keçmiş sual.
+T She ___ (not / come) to class on Monday. | didn't come ~ did not come | Didn't + feil.
+T I ___ (meet) my best friend in 2015. | met | Meet → met.
+X He didn't came. = He didn't come. | Didn't + sadə.
+X Yesterday I go to the dentist. = Yesterday I went to the dentist. | Keçmiş.
+# g06 | E17
+Q She usually walks, but today she ___ the bus. | is taking* / takes / take | Today: müvəqqəti.
+Q I ___ coffee every morning. | drink* / am drinking / drinks | Vərdiş.
+T Quiet! The baby ___ (sleep). | is sleeping ~ 's sleeping | İndi.
+T My uncle ___ (drive) a taxi for a living. | drives | Peşə, daimi.
+X I am going to school every day. = I go to school every day. | Vərdiş.
+X What do you do now? You look busy. = What are you doing now? You look busy. | İndi.
+# g07 | E28
+Q Can I have ___ water, please? | some* / a / many | Sayılmayan.
+Q There are too ___ people here. | many* / much / a lot | Sayılan.
+T How ___ rice do we need? | much | Sayılmayan.
+T I'd like two ___ of tea, please. (fincan) | cups | Ölçü sözü cəm olur.
+X I need an information. = I need some information. | Sayılmayan.
+X We ate a bread. = We ate some bread. | Sayılmayan.
+# g08 | E58 E60 I59
+Q This is the ___ hotel in the city. | cheapest* / cheaper / most cheap | Superlative.
+Q My brother is ___ than me. | taller* / more tall / tallest | Bir heca: -er.
+T Today is ___ (hot) than yesterday. | hotter | Samit ikiləşir.
+T It was the ___ (bad) film I have ever seen. | worst | Bad → worst.
+X She is more smarter than him. = She is smarter than him. | İkiqat müqayisə olmaz.
+X He is the most tallest boy. = He is the tallest boy. | İkiqat superlative olmaz.
+# g09 | E37 E38
+Q Look at the sky! It ___ . | 's going to snow* / will snows / snows | Görünən əlamət.
+Q I'm thirsty. I ___ some water. | 'll get* / am getting / get | Anlıq qərar.
+T They are ___ to move next year. | going | Going to.
+T I promise I ___ (not / tell) anyone. | won't tell ~ will not tell | Vəd.
+X She will to study law. = She will study law. | To yoxdur.
+X I going to cook tonight. = I am going to cook tonight. | Am çatmır.
+# g10 | E25 E39
+Q My exam is ___ 15 May. | on* / in / at | Tarix: on.
+Q We always have lunch ___ noon. | at* / on / in | Saat: at.
+Q I was born ___ 2005. | in* / on / at | İl: in.
+T See you ___ Friday! | on | Gün: on.
+T She lives ___ the third floor. | on | Mərtəbə: on.
+X I wake up in 7 o'clock. = I wake up at 7 o'clock. | Saat: at.
+X We go there at summer. = We go there in summer. | Fəsil: in.
+# g37 | I15 E40
+Q ___ does she go to work? By train. | How* / What / Where | Necə.
+Q What ___ you do last weekend? | did* / do / are | Keçmiş.
+T ___ long have you known him? | How | How long.
+X Where does he works? = Where does he work? | Does + sadə.
+X Why you are late? = Why are you late? | Be öndə.
+# g38 | E13
+Q I ___ late for class. | am never* / never am / don't never | Be-dən sonra.
+Q They ___ fish on Fridays. | usually eat* / eat usually / usually eats | Feldən əvvəl.
+T He speaks French ___ (yaxşı). | well | Zərf sonda.
+X She likes very much chocolate. = She likes chocolate very much. | Feil + obyekt ayrılmır.
+X I yesterday saw him. = I saw him yesterday. | Vaxt sonda.
+# g39 | E45 C35
+Q The bag was ___ heavy to lift. | too* / so / such | Too ... to.
+Q It was ___ a lovely evening. | such* / so / too | Such a + isim.
+T He isn't tall ___ to reach the shelf. | enough | Sifət + enough.
+X The soup is so hot to eat. = The soup is too hot to eat. | Too ... to.
+X She is such clever. = She is so clever. | İsim yoxdur: so.
+# g11 | I7 E69
+Q ___ to the new café yet? | Have you been* / Did you go / Were you | Yet: Present Perfect.
+Q I ___ him two days ago. | saw* / have seen / see | Ago: Past Simple.
+T She ___ (live) here since 2018. | has lived ~ has been living ~ 's lived | Since.
+T When ___ you buy this phone? | did | When: Past Simple.
+X I have finished it an hour ago. = I finished it an hour ago. | Ago.
+X Did you ever eat sushi in your life? = Have you ever eaten sushi in your life? | Təcrübə.
+# g12 | I6 E67
+Q While I ___, someone knocked. | was sleeping* / slept / am sleeping | Fon.
+Q I ___ my leg while I was skiing. | broke* / was breaking / have broken | Bir an.
+T What ___ you doing at 8 p.m. yesterday? | were | You + were.
+T It ___ (rain) when we left. | was raining | Fon.
+X When he called, I am eating. = When he called, I was eating. | Keçmiş fon.
+X I was knowing the answer. = I knew the answer. | Hal feli.
+# g13 | I64 I71 C19
+Q If you ___ ice, it melts. | heat* / will heat / heated | Fakt.
+Q If I ___ you, I'd apologise. | were* / am / will be | İkinci şərt.
+T If it rains, we ___ (stay) at home. | will stay ~ 'll stay | Birinci şərt.
+T If I ___ (win) the lottery, I would travel. | won | Xəyal.
+X If I will have time, I'll come. = If I have time, I'll come. | Will olmur.
+X If he would study, he would pass. = If he studied, he would pass. | Would olmur.
+# g14 | E44 I31
+Q You ___ smoke in the hospital. | mustn't* / don't have to / needn't | Qadağa.
+Q He ___ be at work; his car is outside his office. | must* / can / should to | Dəlil.
+T You look ill. You ___ see a doctor. | should ~ must | Məsləhət.
+T We ___ have to hurry. We have plenty of time. | don't | Ehtiyac yoxdur.
+X She musts work today. = She must work today. | Modala -s yoxdur.
+X Can you to help me? = Can you help me? | To yoxdur.
+# g15 | I76
+Q She avoided ___ my question. | answering* / to answer / answer | Avoid + ing.
+Q We decided ___ a taxi. | to take* / taking / take | Decide + to.
+T He finished ___ (write) the report. | writing | Finish + ing.
+T I hope ___ (see) you soon. | to see | Hope + to.
+X I enjoy to cook. = I enjoy cooking. | Enjoy + ing.
+X She agreed helping me. = She agreed to help me. | Agree + to.
+# g16 | I52 C25
+Q The girl ___ sits next to me is Polish. | who* / which / whose | Adam.
+Q The film ___ we watched was long. | that* / who / what | Əşya.
+T That's the shop ___ sells old books. | which ~ that | Əşya.
+X The man which called is my uncle. = The man who called is my uncle. | Adam: who.
+X This is the bag what I bought. = This is the bag that I bought. | What olmaz.
+X The book that I read it was good. = The book that I read was good. | It artıqdır.
+# g17 | I44
+Q These cars ___ in Germany. | are made* / make / made | Məchul.
+Q The window ___ last night. | was broken* / broke by / is broken | Keçmiş məchul.
+T Coffee ___ grown in Brazil. | is | Sayılmayan, tək.
+T The thief has been ___ (catch). | caught | V3.
+X The book written by Orwell in 1949. = The book was written by Orwell in 1949. | Was çatmır.
+X Rice is grew in Asia. = Rice is grown in Asia. | V3: grown.
+# g18 | I61
+Q ___ it was late, we kept working. | Although* / Because / So | Ziddiyyət.
+Q She was tired, ___ she went to bed. | so* / because / although | Nəticə.
+T I'll wait here ___ you come back. (qədər) | until ~ till | Until.
+X Despite it was cold, we swam. = Although it was cold, we swam. | Cümlə: although.
+X He is rich, but although he is sad. = Although he is rich, he is sad. | Bir bağlayıcı.
+# g40 | E68 I41
+Q I'm not used to ___ so early. | getting up* / get up / got up | Be used to + ing.
+T My father ___ to smoke, but he stopped. | used | Köhnə vərdiş.
+T Every summer we ___ visit our grandparents. (təkrar hərəkət) | would ~ used to | Would.
+X Did you used to live here? = Did you use to live here? | Did + use.
+# g41 | E52 I29
+Q ___ of my friends speak Russian. | Most* / Most the / The most | Most of.
+Q There is ___ hope left. | little* / few / many | Sayılmayan.
+T ___ people like getting up early. (demək olar heç kim) | Few | Mənfi az.
+X Most of people agree. = Most people agree. | Of the və ya of-suz.
+X I have less friends than you. = I have fewer friends than you. | Sayılan: fewer.
+# g42 | I49
+Q Could you tell me where ___ ? | the station is* / is the station / the station | Düz sıra.
+T I don't know ___ or not he agrees. | whether | Whether or not.
+X Do you know what does it mean? = Do you know what it means? | Does itir.
+X I asked him where was he from. = I asked him where he was from. | Düz sıra.
+# g43 | E51 I48
+Q We heard some ___ news. | shocking* / shocked / shock | Səbəb.
+Q a ___ table | large round wooden* / wooden large round / round wooden large | Ölçü, forma, material.
+T I was ___ (disappoint) with my result. | disappointed | Hiss.
+X She is interesting in art. = She is interested in art. | Hiss: -ed.
+# g44 | I63 I68
+Q ___ being expensive, it sells well. | Despite* / Although / However | Despite + ing.
+Q I was ill. ___, I went to work. | However* / Although / Despite | Yeni cümlə.
+T ___ though he was tired, he kept running. | Even | Even though.
+X However it was raining, we went out. = Although it was raining, we went out. | Bağlayıcı: although.
+# g45 | I70
+Q ___ of them knows the answer. (iki nəfər, heç biri) | Neither* / Both / Either | Neither.
+T He is ___ rich nor famous. | neither | Neither ... nor.
+X Both my brother and my sister is here. = Both my brother and my sister are here. | Cəm.
+X Not only she sings, but also dances. = Not only does she sing, but she also dances. | Tərs sıra.
+# g19 | C11
+Q ___ elderly often live alone. | The* / - / An | Qrup: the + sifət.
+Q He plays ___ football on Sundays. | -* / the / a | İdman: boş.
+Q She was sent to ___ prison for theft. | -* / the / a | Təyinatı üzrə: boş.
+T We crossed ___ Atlantic Ocean. | the | Okean: the.
+T ___ unemployed need more support. | The | Qrup.
+X The happiness cannot be bought. = Happiness cannot be bought. | Ümumi anlayış.
+X He is best player in the team. = He is the best player in the team. | Superlative: the.
+# g20 | I71 I72
+Q If I had saved more, I ___ a house now. | would have* / would have had / will have | Qarışıq: indiki nəticə.
+Q If she ___ the email, she would have replied. | had seen* / saw / has seen | Üçüncü şərt.
+T If you had asked, I would have ___ (help). | helped | Would have V3.
+X If he had been careful, he wouldn't broke it. = If he had been careful, he wouldn't have broken it. | Have V3.
+X If I would have known, I'd have called. = If I had known, I'd have called. | Would olmur.
+# g21 | I9 E72
+Q She told me she ___ her keys. | had lost* / has lost / loses | Daha əvvəl.
+Q By 2000, the company ___ ten shops. | had opened* / has opened / opens | By + il.
+T It was the best meal I ___ ever eaten. | had | Keçmişdə təcrübə.
+T When I arrived, the shop had ___ (close). | closed | V3.
+X After he had ate, he slept. = After he had eaten, he slept. | V3.
+# g22 | I51 C46 C48
+Q She said she ___ me the next day. | would call* / will call / calls | Will → would.
+Q He denied ___ the vase. | breaking* / to break / that break | Deny + ing.
+T They said they had been there the day ___ . (yesterday) | before | The day before.
+X She told that she was ill. = She said that she was ill. | Tell + kim.
+X He asked me that was I ready. = He asked me if I was ready. | If + düz sıra.
+# g23 | I24
+Q Mathematics ___ my favourite subject. | is* / are / were | -ics tək.
+Q Each of the houses ___ a garden. | has* / have / are having | Each of: tək.
+Q The police ___ looking for him. | are* / is / was | Police cəm.
+T Neither the students nor the teacher ___ ready. (indi) | is | Yaxındakına görə.
+T Two hours ___ too long to wait. | is | Vaxt tək.
+X Everyone have a phone. = Everyone has a phone. | Tək.
+# g24 | C17
+Q Sales ___ dramatically in 2008. | fell* / fell down of / were fell | Feil + zərf.
+Q There was a ___ rise in exports. | sharp* / sharply / sharpness | Sifət + isim.
+T The figure remained ___ (stability). | stable | Remain + sifət.
+T Prices rose ___ (gradual) over the decade. | gradually | Zərf.
+X There was a steadily increase. = There was a steady increase. | İsimdən əvvəl sifət.
+X The numbers were increased slightly. = The numbers increased slightly. | Aktiv.
+# g25 | I8 I10 I14
+Q By June I ___ here for ten years. | will have been working* / am working / have worked | Gələcəkdə müddət.
+Q How long ___ for me? | have you been waiting* / do you wait / are you waiting | Müddət.
+T He was tired because he ___ been driving all day. | had | Keçmiş.
+T I have been ___ (try) to call you all day. | trying | Been + ing.
+X I have been knowing her for years. = I have known her for years. | Hal feli.
+# g26 | I36 I42
+Q He didn't answer. He ___ asleep. | must have been* / must be / should have been | Keçmiş ehtimal.
+Q I ___ have studied more. I failed. | should* / must / can | Peşmanlıq.
+T She can't ___ seen us. She didn't wave. | have | Can't have V3.
+T They might have ___ (miss) the train. | missed | V3.
+X You should told me. = You should have told me. | Have.
+X He must has left. = He must have left. | Have dəyişmir.
+# g46 | I13 I14
+Q This time tomorrow I ___ on a beach. | will be lying* / will lie / lie | Davam edən gələcək.
+Q By 2050 the city ___ in size. | will have doubled* / will double have / doubles | Gələcəkdə bitmiş.
+T By next May she will have ___ (finish) her course. | finished | Will have V3.
+X By Friday I will finish all the work already. = By Friday I will have finished all the work. | By + gələcək.
+# g47 | C16
+Q She congratulated me ___ passing. | on* / for / of | Congratulate on.
+Q He is capable ___ doing better. | of* / to / for | Capable of.
+T I'm not aware ___ any problems. | of | Aware of.
+X It consists from three parts. = It consists of three parts. | Consist of.
+X I am agree to you. = I agree with you. | Agree with.
+# g48 | C9
+Q I ___ my eyes tested last week. | had* / did / made | Have sth done.
+T She is having her kitchen ___ (paint). | painted | V3.
+X I cut my hair at the barber's. = I had my hair cut at the barber's. | Başqası edib.
+X We got fixed the car. = We got the car fixed. | Get + əşya + V3.
+# g49 | I73 C22 C24
+Q I wish I ___ to bed earlier last night. | had gone* / went / would go | Keçmiş.
+T If only I ___ (have) a bigger flat now! | had | İndiki xəyal.
+X I wish I would be rich. = I wish I were rich. | Özün üçün would olmaz.
+X It's time we go home. = It's time we went home. | It's time + keçmiş.
+# g50 | I58 C17 C18
+Q Women read twice as ___ books as men. | many* / much / more | Sayılan.
+T This is by ___ the largest group. | far | By far.
+T Fewer people cycled in 2010 ___ in 2000. | than | Than.
+X The rate was the same than in 1990. = The rate was the same as in 1990. | The same as.
+# g51 | I44
+Q The factory was ___ by a park. | replaced* / replacing / replace | Məchul.
+T A new road has been ___ (build) to the north of the river. | built | V3.
+T The mixture is ___ (heat) to 90 degrees. | heated | Proses.
+X The trees were cut and in their place built a hotel. = The trees were cut down and a hotel was built in their place. | Məchul.
+# g52 | I61
+Q Which is a complete sentence? ___ | Many people drive because it is quick.* / Because it is quick. / Many people driving to work. | Tam cümlə.
+T It was cheap; ___ , nobody bought it. (lakin) | however | ; however,
+X Although many people disagree. = However, many people disagree. | Although yarımçıq qalır.
+X Cars are useful they are fast. = Cars are useful because they are fast. | Run-on.
+# g53 | C16
+Q The ___ of the plan was a surprise. | success* / succeed / successful | İsim.
+T Her speech was very ___ (persuade). | persuasive | Sifət.
+T We need to ___ (strong) the law. | strengthen | Feil.
+X He is a high qualified teacher. = He is a highly qualified teacher. | Zərf.
+# g27 | C31 C32 C33
+Q Seldom ___ such courage. | do we see* / we see / we do see | Tərs sıra.
+Q Not until he left ___ how much I needed him. | did I realise* / I realised / I did realise | İkinci hissədə.
+Q Under no circumstances ___ this door be opened. | should* / it should / to | Modal öndə.
+T Little ___ he know what was coming. | did | Little did he know.
+X Never I have been so happy. = Never have I been so happy. | Have öndə.
+X Not only he lied, but he also stole. = Not only did he lie, but he also stole. | Did + sadə.
+# g28 | C28 I65
+Q ___ from above, the city looks tiny. | Seen* / Seeing / Having seen | Passiv.
+Q ___ finished the test, she left the room. | Having* / Have / Been | Əvvəl bitib.
+T The road was closed, ___ (cause) long delays. | causing | Nəticə.
+T Generally ___ (speak), women live longer. | speaking | Sabit.
+X Having been late, the teacher shouted at me. = As I was late, the teacher shouted at me. | Mübtəda fərqlidir.
+X Written in 1850, I like this book. = Written in 1850, this book is still popular. | Eyni mübtəda.
+# g29 | C16
+Q The ___ of waste has increased. | production* / produce / producing of | Feil → isim.
+Q There is little ___ that it works. | evidence* / evident / evidently | İsim.
+T The ___ (destroy) of forests is alarming. | destruction | Destroy → destruction.
+T We need a clear ___ (explain). | explanation | Explain → explanation.
+X The rise of prices is cause problems. = The rise in prices is causing problems. | Rise in.
+# g30 | C12 C13
+Q This ___ suggest that diet matters. | may* / is / does may | Ehtiyat.
+Q It is ___ that sales will recover. | likely* / probably / maybe | It is likely that.
+T The findings ___ (appear) to support the theory. | appear | Cəm mübtəda.
+T There is a ___ (tend) to blame parents. | tendency | İsim.
+X This proves that all children are happy. = This suggests that many children are happy. | Yumşalt.
+X It is probably that he will win. = It is probable that he will win. | Sifət: probable.
+# g31 | C34
+Q It was in 1969 ___ people first walked on the Moon. | that* / when that / which | It was ... that.
+Q What matters ___ the result. | is* / it is / are | What ... is.
+T The thing ___ annoys me is the noise. | that ~ which | The thing that.
+T ___ I want is a quiet place to study. | What ~ All | What ... is.
+X It was him which told me. = It was him who told me. | Adam: who.
+X What I like it is the food. = What I like is the food. | It artıqdır.
+# g32 | C30
+Q Which is correct? ___ | My brother, who lives in Rome, is a chef.* / My brother who lives in Rome, is a chef. / My brother, who lives in Rome is a chef. | İki vergül.
+Q Which is correct? ___ | He failed; however, he tried again.* / He failed, however he tried again. / He failed however; he tried again. | ; however,
+X The childrens toys are here. = The children's toys are here. | Apostrof.
+X Its a good idea. = It's a good idea. | It is.
+X I bought apples pears and bread. = I bought apples, pears and bread. | Sadalama.
+# g54 | C25 C26 C27
+Q She has written six books, none ___ I have read. | of which* / of them / which | None of which.
+Q the country ___ economy grew fastest | whose* / which / its | Yiyəlik.
+T The way in ___ he speaks is strange. | which | In which.
+X He lied to me, that was a shock. = He lied to me, which was a shock. | Which.
+# g55 | C8
+Q He is thought ___ the country in 2010. | to have left* / to leave / that he left | Keçmiş.
+T It has been ___ (show) that sleep helps memory. | shown | V3.
+X It is claimed him to be rich. = He is claimed to be rich. | Mübtəda + to.
+X It said that the king was cruel. = It is said that the king was cruel. | Passiv.
+# g56 | C47
+Q Many people skip breakfast. ___ habit is harmful. | This* / It / These | This + isim.
+T Lions and tigers are both cats, but the ___ (ikincisi) are larger. | latter | The latter.
+X Such a measures are needed. = Such measures are needed. | Cəmdə a yoxdur.
+X People work too much. These is a problem. = People work too much. This is a problem. | Tək: this.
+# g57 | I70
+Q She likes reading, cooking and ___ . | swimming* / to swim / swim | Paralel.
+T It is better to try than ___ (give) up. | to give | Paralel to.
+X He is kind, honest and has patience. = He is kind, honest and patient. | Üç sifət.
+X The job is not only hard but also it is boring. = The job is not only hard but also boring. | Paralel.
+# g58 | C43
+Q ___ is no doubt that prices will rise. | There* / It / This | There is no doubt.
+Q It is worth ___ that costs fell. | noting* / to note / note | Worth + ing.
+T It ___ (seem) that nobody knew. | seems ~ seemed | It seems that.
+X It is necessary study hard. = It is necessary to study hard. | To.
+X Is difficult to find work. = It is difficult to find work. | It çatmır.
+# g59 | E61 C16
+Q ___, the plan failed. | Unfortunately* / Unfortunate / By unfortunate | Rəy zərfi.
+Q He has ___ finished. | almost* / almostly / most | Have-dən sonra.
+T I ___ agree with this view. (tamamilə) | completely ~ totally ~ fully ~ strongly | Feldən əvvəl.
+X She drives always carefully. = She always drives carefully. | Tezlik feldən əvvəl.
+X Honest speaking, I hate it. = Honestly speaking, I hate it. | Zərf.
+# g33 | C44
+Q It is crucial that he ___ informed. | be* / is being / was | Subjunctive.
+Q ___ it from me to judge, but... | Far be* / Far is / Far was | Sabit ifadə.
+T They insisted that she ___ (stay) for dinner. | stay ~ should stay | Sadə feil.
+X I suggest you to read this. = I suggest you read this. | To yoxdur.
+X If I was in your position, I would refuse. = If I were in your position, I would refuse. | Were.
+# g34 | C36
+Q "Are you coming?" "I'd like ___ ." | to* / it / so | To qalır.
+Q I've never been to Rome, but my sister ___ . | has* / did / is | Has.
+T "Is he right?" "I believe ___ ." | so | I believe so.
+T I haven't eaten, and ___ has Ali. | neither ~ nor | Neither has.
+X I like tea and she likes too. = I like tea and she does too. | Köməkçi feil.
+X "Can you drive?" "Yes, I drive." = "Can you drive?" "Yes, I can." | Eyni köməkçi.
+# g35 | C28 C29
+Q The law was passed, ___ protecting workers. | thereby* / there / therefore of | Thereby + ing.
+Q ___ popular the idea may be, it is wrong. | However* / Although / Despite | However + sifət.
+T On balance, the benefits ___ (üstələyir) the costs. | outweigh | Outweigh.
+T This is ___ because rents are high. (əsasən) | largely ~ mainly ~ mostly | Largely because.
+X Despite of having money, he is unhappy. = Despite having money, he is unhappy. | Of yoxdur.
+X Not only cities are noisy, but they are also dirty. = Not only are cities noisy, but they are also dirty. | Tərs sıra.
+# g60 | C50
+Q Which is formal? ___ | We regret to inform you that the event is cancelled.* / Sorry, it's off. / Bad news, guys. | Formal məktub.
+Q In an essay, "kids" should be ___ . | children* / guys / childs | Formal.
+T formal: "get" a letter = ___ a letter | receive | Get → receive.
+T formal: "ask for" = to ___ | request | Ask for → request.
+X I'm writing cos I want info. = I am writing to request information. | Formal.

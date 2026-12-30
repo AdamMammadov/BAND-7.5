@@ -1,5 +1,6 @@
 import { $, esc, icon, toast, md, day, uid } from './util.js';
 import { S, save, addCard, track } from './store.js';
+import { autoWord } from './auto.js';
 import { lookup, entryHtml, online } from './dict.js';
 import { translate } from './translate.js';
 import { speak } from './speech.js';
@@ -80,6 +81,7 @@ async function showWord({ word, r }) {
   };
   draw();
   if (!e) { az = (await translate(word)).t; if (range !== r) return; draw(); }
+  if (autoWord(e?.w || word, az, ctx)) draw();
   box.onclick = async ev => {
     const a = ev.target.closest('button')?.dataset.a;
     if (!a) return;
