@@ -8,6 +8,7 @@ const TABS = { '': 'Podcastlar', read: 'Məqalə və hekayə', bbc: 'BBC podcast
 const json = (u, m) => fetch(u).then(r => { if (!r.ok) throw new Error(m); return r.json(); });
 const head = tab => `<header class="top"><h1>Podcast və səsli kitab</h1><p>${{ '': 'IELTS tələbəsi üçün yazılmış söhbətlər: mətni, sözləri və sualları ilə. Offline da işləyir.', read: 'Səslə oxunan məqalələr, hekayələr və şəxsi esselər. Oxuya-oxuya dinlə, sözə toxun.', bbc: 'Buraxılışlar birbaşa BBC-dən gəlir, siyahı özü yenilənir. İnternet lazımdır.', books: 'LibriVox könüllülərinin oxuduğu klassik əsərlər. Pulsuzdur, internet lazımdır.', links: 'Bu səhifələr öz saytında açılır.' }[tab]}</p></header><div class="tags">${Object.entries(TABS).map(([k, t]) => `<a class="btn small ${k === tab ? '' : 'ghost'}" href="#/media${k && `/${k}`}">${t}</a>`).join('')}</div>`;
 
+const when = d => `${d.getDate()} ${['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', 'avqust', 'sentyabr', 'oktyabr', 'noyabr', 'dekabr'][d.getMonth()]} ${d.getFullYear()}`;
 export default async function (el, [a = '', b, c]) {
   if (/^[PAS]\d/.test(a)) return episode(el, a);
   if (a === 'bbc') return b ? feed(el, b) : show(el, 'bbc', feeds.map(f => ({ h: `bbc/${f.id}`, t: f.t, s: f.az, lvl: f.lvl })));
@@ -79,7 +80,7 @@ async function feed(el, id) {
     }).filter(x => x.u);
   } catch { $('#w').innerHTML = `Siyahı açılmadı. <a href="https://www.bbc.co.uk/programmes/${id}/episodes/downloads" target="_blank" rel="noopener">BBC səhifəsində aç</a>`; return; }
   $('#w').remove();
-  return stream(el, cache[id].map(x => ({ key: x.u.match(/vpid\/(\w+)/)?.[1] || x.u, t: x.t, s: x.s, m: `${isNaN(x.d) ? '' : x.d.toLocaleDateString('az-AZ', { day: 'numeric', month: 'short', year: 'numeric' })}${x.sec ? `, ${hours(x.sec)}` : ''}`, u: x.u, web: x.web })), `pod:${id}`);
+  return stream(el, cache[id].map(x => ({ key: x.u.match(/vpid\/(\w+)/)?.[1] || x.u, t: x.t, s: x.s, m: `${isNaN(x.d) ? '' : when(x.d)}${x.sec ? `, ${hours(x.sec)}` : ''}`, u: x.u, web: x.web })), `pod:${id}`);
 }
 async function listen(el, k) {
   const b = (await json('data/audiobooks.json', 'Siyahı yüklənmədi.')).find(x => x.k === k);

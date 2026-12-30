@@ -4,6 +4,16 @@ Some people think that schools should teach practical skills such as cooking and
 Exams are the best way to measure what students have learned. To what extent do you agree or disagree?
 # Opinion | edu
 Some people believe that children should start learning a foreign language in primary school rather than in secondary school. Do the advantages of this outweigh the disadvantages?
+= In many countries pupils now meet a foreign language at the age of six or seven, whereas their parents had to wait until they were eleven. Although this change creates some practical difficulties, I believe that its benefits are clearly greater.
+The strongest argument for an early start is the way in which young children learn. They imitate sounds without embarrassment, and they are happy to sing the same song twenty times. As a result, those who begin early often develop a natural accent, which is far harder to acquire later. Time is on their side as well. A pupil who starts at seven has ten or eleven years of lessons before leaving school, so there is room for mistakes, games and stories, and not only for grammar rules.
+An early start also shapes attitudes. Children who discover that a dog has another name in another country learn that their own language is one among many. This curiosity is likely to stay with them, whereas teenagers who meet a foreign language for the first time are often afraid of sounding silly in front of their classmates.
+There are, admittedly, some drawbacks. Primary school teachers are rarely trained in languages, and a child who copies a poor accent for four years may gain little. The new subject must also find a place in a timetable that is already full, and some parents worry that reading and arithmetic will suffer. However, these are weaknesses of organisation and not of the idea itself. They can be solved by training teachers properly and by using short lessons of twenty minutes instead of long ones.
+In conclusion, learning a language at primary school gives children more time, better pronunciation and a more open mind. Since the disadvantages can be reduced by careful planning, I am convinced that the advantages outweigh them.
+* Sual "outweigh" soruşur: girişdə və nəticədə cavab eynidir, mənfi tərəf də ədalətlə verilib.
+* "these are weaknesses of organisation and not of the idea itself": əks fikri zəiflədən güclü cümlə.
+* Konkret detal: "sing the same song twenty times", "lessons of twenty minutes". Ümumi sözdən yaxşıdır.
+* Collocation: develop a natural accent, find a place in a timetable, shape attitudes.
+
 # Discussion | edu
 Some people think that children should be allowed to decide which subjects they study at school. Others believe that this should be decided by teachers and parents. Discuss both these views and give your own opinion.
 # Discussion | edu
@@ -77,6 +87,16 @@ Many people read the news only on social media. Why do they prefer it? Is this a
 In some shops and restaurants customers can no longer pay with cash. Do the advantages of a society without cash outweigh the disadvantages?
 # Opinion | tech
 Parents should limit the time that their children spend in front of a screen. To what extent do you agree or disagree?
+= The sight of a child of three who is staring at a tablet in a restaurant has become so ordinary that hardly anybody notices it. I agree that parents should set limits on screen time, although I think that the number of hours is less important than what the child does with them.
+The main reason for a limit is that time is not elastic. An hour in front of a screen is an hour that is not spent on running, reading, drawing or simply being bored, and all of these are necessary for a child to grow up healthy. Sleep suffers as well. Many children take a phone to bed, and it is unrealistic to expect a ten-year-old to switch it off voluntarily when each video is followed at once by another one. Adults find this difficult enough.
+A second reason is that nobody else will do it. The companies which produce games and applications earn money from attention, so they have little interest in sending their users outside to play. Schools can explain the risks, but they do not see what happens at ten in the evening. The responsibility therefore falls on parents.
+Nevertheless, a limit which consists only of a number seems too simple to me. A girl who spends two hours on editing a film about her grandparents is creating something, while a boy who watches strangers open presents for the same two hours is not. Sensible parents will treat these activities differently. They will also remember that children copy what they see, and that a rule is hard to defend if the father answers messages throughout dinner.
+To sum up, I largely agree that children need limits, because they cannot be expected to set their own. Yet the best rules take account of quality as well as quantity, and they apply to the whole family.
+* Mövqe dəqiqdir: "I agree..., although...". Bu, Task Response üçün 7+ səviyyəsidir.
+* "time is not elastic": qısa topic sentence, sonra izah.
+* İki misalın müqayisəsi (a girl who..., while a boy who...) fikri sübut edir.
+* "it is unrealistic to expect a ten-year-old to...": hyphen və tək formaya diqqət et.
+
 # Problem | tech
 Personal information that people put on the internet is often misused. What problems does this cause, and how can they be solved?
 # Discussion | tech
@@ -134,6 +154,15 @@ In conclusion, although closing a city centre to cars demands some adjustment, t
 Zoos are cruel and should be closed. To what extent do you agree or disagree?
 # Problem | env
 In many parts of the world there is a shortage of clean water. What problems does this cause? What solutions can you suggest?
+= Water comes out of the tap so easily in rich countries that it is difficult to imagine life without it. For hundreds of millions of people, however, clean water is scarce. This essay will describe the consequences of the shortage and propose some ways of dealing with it.
+The most serious effect is on health. When people have no choice but to drink from a dirty river, diseases such as cholera spread quickly, and small children are the first to die. There is also an effect that is less visible. In many villages it is women and girls who fetch water, and some of them walk for several hours a day to do so. A girl who carries a bucket all morning cannot sit in a classroom, so the shortage of water today becomes a shortage of teachers and nurses tomorrow. Finally, where a river is shared by two regions or two states, a dry year may lead to conflict.
+Several measures could improve the situation. In the countryside, simple solutions are often the best ones. A deep well with a hand pump, or a tank that collects rain from the roof of a school, costs relatively little and can be repaired by local people. In cities the priority should be the pipes, since in some places a third of the water leaks away before it reaches a home. Above all, attention must be paid to farming, which uses far more water than households do. If governments helped farmers to replace open channels with systems that deliver water directly to the roots, enormous quantities would be saved.
+In conclusion, a lack of clean water damages health, education and even peace. Wells, better pipes and more careful farming would not solve the problem overnight, but together they could bring safe water to most of those who need it.
+* Problem/solution: ikinci abzas yalnız problemlər, üçüncü yalnız həllər. Qarışdırma.
+* Səbəb-nəticə zənciri: "the shortage of water today becomes a shortage of teachers and nurses tomorrow".
+* "If governments helped..., enormous quantities would be saved": second conditional həll təklifi üçün idealdır.
+* Collocation: have no choice but to, a dry year, solve the problem overnight.
+
 # Opinion | env
 The best way to reduce the amount of rubbish is to make households pay for what they throw away. To what extent do you agree or disagree?
 # Discussion | env
@@ -155,12 +184,31 @@ In many countries people live longer than ever before. What effects does this ha
 Some people think that the best way to improve public health is to build more sports facilities. Others believe that this has little effect and that other measures are needed. Discuss both views and give your own opinion.
 # Problem | health
 More and more people suffer from stress. What are the reasons for this, and what can be done about it?
+= Doctors in many countries report that more and more of their patients complain of stress. In my view this is mainly a result of the way in which we work and communicate, and both employers and individuals can do something about it.
+One cause is the disappearance of the border between work and private life. Thirty years ago an office worker closed the door at five o'clock and could not be reached until the next morning. Nowadays messages arrive during dinner, at weekends and even on the beach, and many employees feel that they have to answer. Money is another source of worry. In large cities rents have risen faster than wages, so that a sudden bill can upset the plans of an entire family. To this must be added the habit of comparing ourselves with others. Social media shows us the holidays and the successes of our friends, but rarely their quarrels and their debts, and it is easy to conclude that everybody else is doing better.
+What can be done? The most effective step would be to limit work messages outside office hours. Some firms have already introduced such a rule, and they have found that people who have rested make fewer mistakes. Governments could support those who are under financial pressure, for instance by building more homes that ordinary people can afford. Individuals are not helpless either. Regular exercise, enough sleep and a conversation with a friend are cheap remedies whose value has been demonstrated many times. When these are not sufficient, visiting a psychologist should be regarded as no more shameful than visiting a dentist.
+In conclusion, constant availability, financial insecurity and comparison with others explain much of the stress of modern life. Clear rules at work, affordable housing and simple healthy habits would not remove it completely, but they would make it bearable.
+* Hər iki suala cavab var: səbəblər (2-ci abzas), həllər (3-cü abzas).
+* Səbəblər üç müxtəlif keçidlə bağlanır: One cause is..., ...is another source of..., To this must be added...
+* "no more shameful than visiting a dentist": müqayisə ilə inandırmaq.
+* Collocation: financial pressure, office hours, cheap remedies.
+
 # Opinion | health
 Doctors should be allowed to refuse treatment to patients whose illness is caused by their own behaviour, such as smoking. To what extent do you agree or disagree?
 # Advantages | health
 Many people today take part in dangerous sports such as climbing and parachuting. Do the advantages of these activities outweigh the disadvantages?
 # Opinion | health
 Preventing illness is more important than treating it, and governments should spend more on prevention. To what extent do you agree or disagree?
+= Hospitals receive the greater part of the money that is spent on health, while campaigns that keep people out of hospital have to be content with very little. I believe that this balance should change, although treatment can never be neglected.
+There is, first of all, an economic argument for prevention. A vaccine costs a few dollars and protects a child for years, whereas weeks of intensive care cost thousands. The same is true of many diseases of adults. If a patient with high blood pressure is identified early, a cheap tablet every morning may be enough. If nobody notices the problem, the result can be a stroke, followed by years of care that both the family and the state have to pay for.
+More important than money, however, is the quality of life. A person who has been cured of a serious illness has still been through pain, fear and months away from work. A person who never became ill has been spared all this. Some of the greatest successes in the history of medicine were in fact achieved outside hospitals, by clean water, by safe food and by the laws against smoking in public places.
+On the other hand, it would be wrong to regard the two as competitors. Accidents happen, some diseases are inherited, and people who exercise and eat sensibly fall ill as well. A government that closed hospital beds in order to pay for posters about vegetables would soon be punished by its voters, and rightly so. The money for prevention should therefore be added gradually, as the number of patients begins to fall.
+In conclusion, I agree that preventing illness is better than treating it, since it saves both money and suffering. Governments should invest considerably more in it, but they should not do so at the expense of those who are already ill.
+* "To what extent": əsasən razı, amma şərtlə. Şərt axırıncı əsas abzasda izah olunub.
+* If cümlələri cüt işlənib: erkən tapılsa / tapılmasa. Bu, əlaqəni çox aydın edir.
+* "has been spared all this", "at the expense of": band 7+ ifadələr.
+* Misallar real və yoxlanıla biləndir: vaccine, blood pressure, smoking laws.
+
 # Two-part | health
 In many cities people take less exercise than they used to. What are the causes of this? What can be done to encourage them to be more active?
 # Opinion | work
@@ -181,6 +229,15 @@ Some people believe that success in life comes from hard work, while others thin
 Job satisfaction is more important than a high salary. To what extent do you agree or disagree?
 # Two-part | work
 In many countries people have to work until a much older age than before. Why is this happening? Is it a positive or a negative development?
+= Not long ago many people could look forward to retiring at sixty or even earlier. In a growing number of countries this has become a dream, and employees are told that they will work until sixty-seven or longer. The reasons are mostly financial, and I regard the change as acceptable on one condition.
+The explanation lies in simple arithmetic. People live much longer than they did when pension systems were invented, so a pension that used to be paid for ten years must now be paid for twenty or more. At the same time families have become smaller, and there are fewer young workers whose contributions support the old. Governments can therefore raise taxes, reduce pensions or ask citizens to work longer, and the last of these is usually the least unpopular. In addition, some firms cannot find enough skilled staff, and they are glad to keep an engineer with forty years of experience.
+Is this a positive development? For many people it can be. Work provides not only money but also company and a sense of purpose, and quite a few pensioners fall into a kind of emptiness after their last day at the office. Those who sit at a desk are often perfectly able to continue, especially if they may reduce their hours. The situation is completely different for somebody who has carried bricks or lifted patients since the age of eighteen. For such people five additional years may mean ruined health. A single age for everybody is therefore unfair.
+In conclusion, people have to work longer because they live longer and because there are fewer young people to pay for their pensions. I consider this to be a reasonable development, provided that those who do heavy physical work are allowed to stop earlier.
+* İki sual var: "Why?" 2-ci abzasda, "positive or negative?" 3-cü abzasda cavablanır.
+* Sual cümləsi ilə keçid ("Is this a positive development?") bir dəfə işlənsə, təsirlidir.
+* "provided that...": şərti mövqeni dəqiq ifadə edir.
+* Collocation: look forward to retiring, a sense of purpose, skilled staff, heavy physical work.
+
 # Discussion | work
 Some people think that young people should follow the career that their parents have chosen for them. Others believe that they should decide for themselves. Discuss both these views and give your own opinion.
 # Problem | work
@@ -200,6 +257,16 @@ Men and women should have the same amount of paid leave when they have a child. 
 Some companies allow customers and employees from all over the world to work together only by video. Do the advantages of this outweigh the disadvantages?
 # Opinion | work
 It is better for a country if people start working as early as possible than if they spend many years studying. To what extent do you agree or disagree?
+= Young people today often remain students until the age of twenty-five or later, and some politicians complain that the economy loses years of their work. I disagree with the idea that an early start is generally better for a country, even though I accept that not everybody belongs at university.
+A modern economy depends on knowledge. The countries which are now the richest did not become so because their citizens left school at fifteen, but because they produced engineers, chemists and programmers in large numbers. Such people cannot be trained in a few months. A surgeon who studies for ten years pays little tax during that time, but over the next thirty years he or she will repay the investment many times. Moreover, educated workers adapt more easily. When a factory closes, those who have only learned one task are in serious trouble, while those who have learned how to learn can move to a new field.
+Long studies also have value beyond the labour market. Voters who are able to check a claim are harder to deceive, and parents who read tend to raise children who read. A country gains from this, although it does not appear in any statistics on growth.
+It is true, however, that long studies are not the right path for everyone. A young man who is bored by lectures but loves repairing engines will be happier, and more useful, as an apprentice of eighteen than as an unwilling student of twenty-three. Many countries also have a shortage of electricians and nurses while thousands of graduates look for work. The solution is not to shorten education but to offer different kinds of it, including training that combines a job with a classroom.
+To sum up, I do not believe that an early start benefits a country as a whole. What it needs is a variety of good courses, some long and some short, so that people enter work with the skills that their job demands.
+* Razı deyil, amma qarşı tərəfin haqlı hissəsini qəbul edir. Bu, mövqeni zəiflətmir.
+* "did not become so because..., but because...": təzadlı quruluş.
+* "those who have learned how to learn": yadda qalan ifadə.
+* Collocation: repay the investment, labour market, adapt easily, a shortage of electricians.
+
 # Discussion | society
 Some people think that older people should live with their families, while others believe that they are better cared for in special homes. Discuss both these views and give your own opinion.
 # Opinion | society
@@ -237,6 +304,16 @@ In conclusion, both sides raise important points. Culture deserves to be support
 It is the responsibility of the state, and not of parents, to look after small children while their parents are working. To what extent do you agree or disagree?
 # Opinion | society
 Everyone should be obliged to vote in elections. To what extent do you agree or disagree?
+= In Australia a citizen who stays at home on election day has to pay a fine, whereas in most other democracies voting is a free choice. Although a duty to vote has some real advantages, I am on the whole opposed to it.
+Those who support the idea point out that a parliament should represent the whole nation. Where voting is voluntary, the elderly and the wealthy go to the polls more often than the young and the poor, and politicians know this very well. They promise higher pensions and forget about student loans. If everybody voted, parties would have to listen to everybody. Supporters add that a visit to a polling station every few years is a very small burden compared with paying taxes or serving on a jury, which are also required by law.
+These arguments are serious, but they do not convince me. A vote is meant to express an opinion, and a person who is forced to give one may simply tick the first name on the list. Such votes make the result more complete on paper, yet they do not make it wiser. Besides, the freedom to choose surely includes the freedom to remain silent. Somebody who finds all the candidates unacceptable is also sending a message, and a low turnout tells politicians that something is wrong. A fine would hide this warning sign instead of removing its cause.
+A better approach would be to make voting easy and meaningful. Elections could be held on a Sunday, postal votes could be allowed, and schools could teach how a parliament works. People who understand what is at stake usually do not need to be threatened.
+In conclusion, compulsory voting raises the number of voters but not necessarily the quality of the decision. For this reason I disagree with it, and I would prefer to see citizens persuaded and not obliged.
+* Giriş real misalla başlayır (Australia), sonra mövqe: "on the whole opposed to it".
+* Qarşı fikir tam bir abzas alır, sonra "These arguments are serious, but they do not convince me" ilə cavablanır.
+* Mövzu sözləri: go to the polls, turnout, candidate, polling station, compulsory voting.
+* Nəticədə yeni fikir yoxdur, mövqe başqa sözlərlə təkrar olunur.
+
 # Advantages | society
 In many countries people move from the countryside to big cities. Do the advantages of this development outweigh the disadvantages?
 # Opinion | crime
@@ -256,6 +333,16 @@ Some people think that young criminals should be punished in the same way as adu
 In some countries crime among young people is increasing. What are the causes? What solutions can you suggest?
 # Opinion | crime
 Cameras in public places make cities safer and should be installed everywhere. To what extent do you agree or disagree?
+= Cameras now watch over stations, squares and shopping streets in almost every large city. I accept that they are useful in certain places, but I do not agree that they should be installed everywhere.
+There is no doubt that cameras can help the police. After a robbery or an attack, a recording may show who was involved and in which direction they escaped, and it can also prove that a suspect is innocent. In some places cameras seem to prevent crime as well. In car parks, for example, thefts have often fallen after they were introduced, because a thief who breaks a window there has to stay in front of the lens for some time. In locations such as these the benefit is clear and few people object.
+The effect on other crimes, however, is much weaker. A person who is drunk or furious does not look up to see whether he is being filmed. It is also common for crime simply to move to the next street, where there is no camera. A city that relied on technology alone would thus spend millions and achieve little. In many cases better street lighting or a police officer whom the residents know by name would be more effective.
+Finally, there is the question of privacy. Most of us have nothing criminal to hide, yet we would not like a stranger to know which doctor we visit, whom we meet and which demonstration we attend. Where every step is recorded, such information exists, and we have to trust that it will never be stolen or misused. History does not encourage such trust.
+In conclusion, cameras are a sensible tool in car parks, stations and other places with a particular risk. As they do little against many crimes and threaten the privacy of everybody, I am against installing them in every public place.
+* "everywhere" sözünə diqqət et: mövqe məhz bu sözlə razılaşmır.
+* Hər abzas bir sual cavablayır: harada işləyir, harada işləmir, nəyi təhlükəyə atır.
+* "whether he is being filmed", "whom we meet and which demonstration we attend": mürəkkəb quruluş, amma aydın.
+* Collocation: prevent crime, street lighting, threaten the privacy, a particular risk.
+
 # Discussion | crime
 Some people think that criminals should be sent to prison, while others believe that unpaid work in the community is a better punishment. Discuss both views and give your own opinion.
 # Opinion | culture
@@ -291,6 +378,16 @@ Old buildings in cities should be protected, even if this means that fewer moder
 Every year more people travel to other countries to live and work there. Do the advantages of this outweigh the disadvantages?
 # Opinion | culture
 Learning about art and music at school is as important as learning mathematics. To what extent do you agree or disagree?
+= When schools have to save money, the music room is usually closed long before the mathematics classroom. Many people find this natural. In my opinion art and music deserve much more respect than they receive, even if I hesitate to call them equally important in every respect.
+Mathematics certainly has a special place. Without it a pupil cannot understand a bank loan, a medical statistic or a building plan, and whole careers, from engineering to economics, are closed to those who gave it up too early. It also depends on every previous step. Somebody who has missed two years of it will find it extremely hard to catch up, whereas it is possible to start painting at any age. This justifies the number of lessons that it is given.
+Nevertheless, the arts teach things that mathematics does not. A pupil who learns the violin discovers that progress comes slowly, after hundreds of dull repetitions, and that a mistake in front of an audience is not the end of the world. In an orchestra or a school play, thirty people have to listen to one another, which is precisely what employers mean when they ask for teamwork. For some children, moreover, the art lesson is the only hour of the week in which they are successful, and that hour can persuade them not to give up school altogether.
+It should also be remembered that not all families can pay for private lessons. If schools abandon the arts, they do not disappear. They merely become a privilege of the wealthy.
+To conclude, I agree that art and music are an essential part of education and should never be treated as a luxury. Mathematics may need more hours in the timetable, but this does not mean that the other subjects matter less for the person that a child will become.
+* Mövqe incədir: dərs saatı fərqli ola bilər, əhəmiyyət isə aşağı deyil. Nəticədə eyni fikir qorunur.
+* "They merely become a privilege of the wealthy": qısa cümlə uzun cümlədən sonra güclü səslənir.
+* Müqayisə bağlayıcıları: whereas, nevertheless, moreover, not all... if.
+* Collocation: catch up, deserve respect, treat as a luxury, private lessons.
+
 # Two-part | culture
 Fewer young people read books for pleasure than in the past. Why is this? What can be done to change it?
 # Opinion | media
@@ -332,6 +429,16 @@ Some people prefer to live in a flat in the city, while others want a house in t
 Public transport should be free for everyone. To what extent do you agree or disagree?
 # Advantages | city
 In many cities more and more very tall buildings are being built. Do the advantages of this outweigh the disadvantages?
+= The skylines of cities from Dubai to London have been transformed by towers of forty, sixty or even a hundred floors. This way of building has obvious attractions, but in my view its disadvantages are greater when it comes to homes.
+The main advantage is that land is used efficiently. A single tower can hold a thousand offices on an area that would otherwise be occupied by a few dozen houses. This allows a city to grow without swallowing the fields around it, and it makes public transport profitable, since many passengers live or work close to one station. Tall buildings can also give a city an image that attracts tourists and investors. For offices and hotels in the centre, therefore, they often make sense.
+As places to live, on the other hand, they have serious weaknesses. Parents on the thirtieth floor cannot simply send a child down to play and keep an eye on her from the kitchen window. Neighbours meet only in the lift, where they look at their phones, so a building with two thousand residents can be a lonely place. Safety is a further concern, because it is hard to leave a tower quickly in a fire. Moreover, tall buildings are expensive to construct and to maintain, and as a result the flats in them are often bought as investments and stand empty while ordinary families search for a home.
+The street suffers as well. Towers throw long shadows and create strong winds at ground level, which hardly invites people to sit outside. Many of the most popular quarters of Europe have buildings of five or six floors, and they house a surprisingly large number of people in spite of this.
+In conclusion, very tall buildings save land and may suit business districts. For housing, however, they create problems of isolation, cost and safety which, I believe, outweigh the benefits.
+* Fikir bölünüb: ofis üçün uyğun, ev üçün yox. Bu dəqiqlik balı qaldırır.
+* "swallowing the fields around it", "throw long shadows": canlı, amma akademik üsluba uyğun.
+* "stand empty while ordinary families search for a home": təzad yaradan while.
+* Collocation: keep an eye on, business district, public transport, ground level.
+
 # Two-part | city
 In many cities green areas are disappearing. Why is this happening? What effects does it have on the people who live there?
 # Opinion | city
@@ -348,6 +455,16 @@ People should eat less meat in order to protect their health and the environment
 In many countries large amounts of food are thrown away. Why does this happen? What can be done to reduce the waste?
 # Advantages | food
 Many kinds of food are now transported over very long distances before they are eaten. Do the advantages of this outweigh the disadvantages?
+= A supermarket in Norway may sell beans from Kenya, grapes from Chile and lamb from New Zealand on the same day. This global trade in food brings undeniable benefits, but some of its forms are hard to justify. On balance I believe that the advantages are slightly greater.
+For consumers the gain is easy to see. A century ago an orange in winter was a present for a child, whereas today fresh fruit is available all year round at a moderate price, and this has improved the diet of millions. Trade also protects against hunger. When a harvest fails in one region, grain can be brought from another one, and prices rise less sharply than they would otherwise. In addition, the export of coffee, flowers or vegetables provides an income for farmers in poorer countries who would hardly be able to earn it at home.
+The critics point to the environment, and in one respect they are right. Food that travels by plane, such as fresh berries or fish, causes very high emissions for each kilogram. Ships, however, are remarkably efficient, and tomatoes that were grown under the sun in the south may do less harm than those from a heated greenhouse next door. Distance alone, in other words, tells us little. A more convincing objection is that countries which import most of their food become dependent on others, as many of them discovered when ports were closed during the pandemic.
+These problems call for correction and not for an end to the trade. A tax on air transport would remove its most wasteful part, and governments could make sure that a basic amount of food is still produced at home.
+To sum up, transporting food over long distances offers variety, security and income. Since its worst effects can be limited by sensible rules, I consider it to be, on the whole, an advantage.
+* "On balance... slightly greater": outweigh sualında dərəcəni göstərmək mövqeni dəqiqləşdirir.
+* Gözlənilən arqument (emissions) yoxlanır və dəqiqləşdirilir. İmtahançı bunu tənqidi düşüncə sayır.
+* "Distance alone, in other words, tells us little": qısa ümumiləşdirmə cümləsi.
+* Collocation: all year round, a moderate price, a harvest fails, dependent on.
+
 # Opinion | food
 Fast food restaurants should not be allowed near schools. To what extent do you agree or disagree?
 # Opinion | family
@@ -364,18 +481,48 @@ Some people think that scientific research should be paid for by private compani
 It is wrong to use animals in experiments. To what extent do you agree or disagree?
 # Opinion | science
 Scientists should be free to study whatever they want, without any limits set by governments. To what extent do you agree or disagree?
+= Research has given us both antibiotics and the atomic bomb, so it is hardly surprising that people disagree about how free scientists should be. I believe that they should have a wide choice of questions, but that society is entitled to set limits on their methods and on some very dangerous projects.
+Freedom matters because nobody can predict which research will prove useful. The scientists who first examined the strange behaviour of bacteria in salty lakes had no practical aim, and yet their work helped to produce the tools with which genes are edited today. If governments had paid only for projects with an obvious benefit, discoveries of this kind would have been made much later or not at all. Political control has another disadvantage. Where ministers decide what may be studied, uncomfortable subjects tend to disappear, for instance the effects of pollution or the failures of the government itself.
+Complete freedom, however, would be irresponsible. In the past, experiments were carried out on prisoners and patients who had never been asked, sometimes with terrible results. It is thanks to laws, and not only to the conscience of researchers, that this is forbidden nowadays. There are also a few fields, such as the creation of more infectious viruses, in which a single accident in a laboratory might harm people on the other side of the world. Those who would bear the risk have a right to be heard.
+The best solution, in my view, is supervision by independent committees in which scientists, lawyers and ordinary citizens are represented. They should ask how a study is done and how safe it is, but not whether its results will please anyone.
+In conclusion, I agree with the statement only in part. Scientists should be free to choose their questions, but not to ignore the safety and the dignity of others.
+* Mövqe iki yerə bölünür: sual seçmək azad, üsul və təhlükə nəzarətli.
+* Üçüncü conditional: "If governments had paid only for..., discoveries would have been made much later".
+* "It is thanks to laws, and not only to..., that...": cleft cümlə, vurğu üçün.
+* Collocation: practical aim, bear the risk, carry out experiments, independent committee.
+
 # Opinion | money
 Shopping has become the favourite free-time activity of many young people. Is this a positive or a negative development?
 # Discussion | money
 Some people think that people should save money for the future, while others believe that they should enjoy it now. Discuss both views and give your own opinion.
 # Opinion | money
 The gap between rich and poor is the greatest problem of our time. To what extent do you agree or disagree?
+= The news regularly reports that a handful of billionaires own as much as half of humanity. Such inequality is certainly alarming. Whether it is the greatest problem of our time, however, seems doubtful to me, because at least one other danger is even more fundamental.
+A wide gap between rich and poor does real damage. In very unequal societies children from poor districts attend worse schools and die earlier, although they are no less talented than others. The rich, on the other hand, can use their wealth to influence newspapers and politicians, so that the rules are written in their favour. When people come to feel that hard work does not pay, they lose trust in their institutions, and some of them turn to leaders who offer simple answers. Inequality is thus not only a question of money but also a threat to democracy.
+Nevertheless, I would place climate change above it. A society can reduce inequality within a generation if it chooses to do so, through taxes, education and fair wages, and several European countries did precisely this after 1945. Ice that has melted and species that have died out, by contrast, cannot be brought back by any law. What is more, rising temperatures make the gap wider, since the poor often live where floods and droughts are worst and have no savings with which to start again.
+For this reason it would be a mistake to treat the two as rivals. Money that is invested in insulating the homes of poor families, for example, lowers their bills and emissions at the same time.
+In conclusion, I agree that the gap between rich and poor is one of the most serious problems that we face, but not that it is the greatest. That place belongs to the changing climate, which cannot be reversed and which hits the poor first.
+* "the greatest" iddiasını yoxlamaq üçün başqa bir problemlə müqayisə lazımdır. Esse məhz bunu edir.
+* "What is more", "by contrast", "for this reason": hər keçid real məntiqi əlaqə göstərir.
+* Son cümlə iki abzasın fikrini birləşdirir.
+* Collocation: do damage, lose trust in, die out, fair wages, hit the poor first.
+
 # Two-part | money
 Many young people today leave school without knowing how to manage their money. Why is this a problem? What can be done about it?
 # Opinion | life
 People have more things today than in the past, but they are not happier. To what extent do you agree or disagree?
 # Discussion | life
 Some people like to do the same things every day, while others prefer change. Discuss both these views and give your own opinion.
+= Some people eat the same breakfast for forty years and are perfectly content, whereas others become restless if two weekends in a row look alike. Both ways of life have their merits, but I believe that a stable routine with some room for change is the most satisfying.
+People who love routine often say that it sets them free. When the hour for sport or study is fixed, no energy is wasted on deciding, and difficult things get done almost by themselves. It is no accident that many writers sat down at the same desk at the same hour every morning. Habits also give a feeling of safety, which is especially valuable for small children, for old people and for anybody who is going through a hard time. If everything else is uncertain, the familiar walk around the park remains.
+Those who prefer change would reply that a life without surprises passes too quickly. We remember the summer when we travelled or learned to ride a horse, but not the two hundred ordinary Tuesdays before it. New situations also force us to learn. An employee who has worked in three departments understands a company better than a colleague who has spent the same years at one desk, and he or she will be less frightened when that desk disappears.
+In my opinion the two attitudes need each other. Someone who changes jobs, friends and cities every year seldom becomes really good at anything, since skill requires repetition. On the other hand, a routine that is never questioned turns into a cage. I would therefore keep fixed habits for the things that matter, such as sleep, work and family meals, and use the time that is left for something unfamiliar.
+To conclude, routine provides strength and change provides growth. A person who wants both should build the week on habits and leave a few windows open.
+* Discussion: iki tərəfə bərabər yer, sonra öz mövqe ayrıca abzasda. Mövqe girişdə də var.
+* "the two hundred ordinary Tuesdays before it": kiçik, konkret detal essenin yadda qalmasını təmin edir.
+* Bənzətmə (a cage, leave a few windows open) az işlənəndə yaxşıdır, hər cümlədə olmasın.
+* Collocation: in a row, go through a hard time, require repetition, a feeling of safety.
+
 # Two-part | life
 Many people today feel that they never have enough time. Why is this? What can they do about it?
 # Opinion | life

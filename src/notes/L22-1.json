@@ -1,0 +1,82 @@
+{
+"1": {
+"ex": "\"6th of September\" tarixi birbaşa göstərir. \"Date of wedding\" sualı ilə \"When's the wedding\" ifadəsi eyni mənanı daşıyır.",
+"pp": [
+[
+"Date of wedding",
+"When's the wedding"
+]
+]
+},
+"2": {
+"ex": "\"Around 90\" qonaq sayını bildirir. \"120\" əvvəlki plandır, yəni tələdir.",
+"pp": [
+[
+"Number of guests",
+"How many guests are there going to be"
+]
+]
+},
+"3": {
+"ex": "\"They both love lemon\" dadı müəyyən edir. \"Raspberries\" isə əlavə tərkib hissəsidir.",
+"pp": [
+[
+"Flavour",
+"ideas about the flavour"
+]
+]
+},
+"4": {
+"ex": "\"made of sugar\" materialı birbaşa göstərir. \"Colour\" sualı ilə \"what about the outside\" ifadəsi eyni mənanı daşıyır.",
+"pp": [
+[
+"Colour",
+"what about the outside"
+]
+]
+},
+"5": {
+"ex": "\"small aeroplane on the top\" cavabı birbaşa təqdim edir.",
+"pp": []
+},
+"6": {
+"ex": "\"restaurant called the Boathouse\" məkana işarə edir. \"Deliver to\" sualı ilə \"shall we deliver it\" ifadəsi eyni mənanı daşıyır.",
+"pp": [
+[
+"Deliver to",
+"shall we deliver it"
+]
+]
+},
+"7": {
+"ex": "\"let's say 12:30\" çatdırılma vaxtını dəqiqləşdirir. \"2\" qonaqların gəliş vaxtıdır, yəni tələdir. \"Time\" sualı ilə \"What time do you want it\" ifadəsi eyni mənanı daşıyır.",
+"pp": [
+[
+"Time",
+"What time do you want it"
+]
+]
+},
+"8": {
+"ex": "\"is there a fridge there\" tortun saxlanması üçün lazım olan avadanlığı göstərir.",
+"pp": []
+},
+"9": {
+"ex": "\"That would be £275\" son qiymətdir. \"340\" ilkin qiymətdir, yəni tələdir. \"Price\" sualı ilə \"what's it going to cost\" ifadəsi eyni mənanı daşıyır.",
+"pp": [
+[
+"Price",
+"what's it going to cost"
+]
+]
+},
+"10": {
+"ex": "\"without eggs\" xüsusi diyetə ehtiyacı olan qonaqlar üçün nəzərdə tutulub. \"An extra cake\" ilə \"a small cake\" ifadələri eyni mənanı daşıyır.",
+"pp": [
+[
+"An extra cake",
+"a small cake"
+]
+]
+}
+}

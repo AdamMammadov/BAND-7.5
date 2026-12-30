@@ -1,0 +1,96 @@
+{
+"21": {
+"ex": "\"number of visitors has gone up\" və \"number of books that are borrowed has gone down\" ifadələri ziyarətçilərin artdığını, lakin kitab oxuyanların azaldığını dəqiq göstərir.",
+"pp": [
+[
+"More people visit",
+"number of visitors has gone up"
+],
+[
+"borrow fewer books",
+"number of books that are borrowed has gone down"
+]
+]
+},
+"22": {
+"ex": "Amelia \"work better when other people around me are working\" deyərək başqalarının işlədiyini görməyin onun məhsuldarlığını artırdığını vurğulayır.",
+"pp": [
+[
+"helps her to see others working",
+"work better when other people around me are working"
+]
+]
+},
+"23": {
+"ex": "\"take a picture every time they sit down to study\" tapşırığı tələbələrin harada oxuduqlarını qeyd etmələri üçün bir üsuldur.",
+"pp": [
+[
+"record the places where they study",
+"take a picture every time they sit down to study"
+]
+]
+},
+"24": {
+"ex": "Tələbələr \"weeks before the exams\" dövründən qaçırlar, çünki \"a normal week\" axtarırlar.",
+"pp": [
+[
+"at a time when there are no exams",
+"a normal week"
+]
+]
+},
+"25": {
+"ex": "\"There was a study on that two years ago\" cümləsi səs-küyün artıq araşdırıldığını və yeni ölçməyə ehtiyac olmadığını bildirir.",
+"pp": [
+[
+"The information already exists",
+"There was a study on that two years ago"
+]
+]
+},
+"26": {
+"ex": "\"working in groups\" ifadəsi birinci mərtəbənin komanda işi üçün əlverişli olduğunu təsdiqləyir.",
+"pp": [
+[
+"good for teamwork",
+"working in groups"
+]
+]
+},
+"27": {
+"ex": "\"Hardly anyone was using them\" kompüterlərin artıq istifadə olunmadığını və lazımsız olduğunu göstərir.",
+"pp": [
+[
+"things that people do not use",
+"Hardly anyone was using them"
+]
+]
+},
+"28": {
+"ex": "\"there wasn't a single free seat\" ifadəsi ikinci mərtəbənin tamamilə dolu olduğunu bildirir.",
+"pp": [
+[
+"completely full",
+"there wasn't a single free seat"
+]
+]
+},
+"29": {
+"ex": "\"6 of them were asleep\" üçüncü mərtəbədə insanların dincəlmək üçün oturduqlarını sübut edir.",
+"pp": [
+[
+"People go there to rest",
+"6 of them were asleep"
+]
+]
+},
+"30": {
+"ex": "\"Nobody can reach her\" ifadəsi zirzəmidə telefon siqnalı olmadığı üçün heç kimin onu narahat edə bilməyəcəyini göstərir.",
+"pp": [
+[
+"Nobody can disturb you there",
+"Nobody can reach her"
+]
+]
+}
+}

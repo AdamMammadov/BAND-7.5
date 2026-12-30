@@ -115,7 +115,7 @@ export default async function (el, [id, which = '1', mode]) {
   let wait = 0;
   const pause = (n, en, f) => {
     clearInterval(wait);
-    const p = () => { const m = $('#pl .tm', el); if (m) m.textContent = `${en} ${n}`; };
+    const p = () => { const m = $('#pl .tm', el); if (m) m.textContent = `${en} ${mmss(n)}`; };
     p();
     wait = setInterval(() => { if (dead || res) return clearInterval(wait); n--; p(); if (n <= 0) { clearInterval(wait); f(); } }, 1000);
   };
@@ -126,7 +126,7 @@ export default async function (el, [id, which = '1', mode]) {
       else { tail = 120; toast('Səs bitdi. Yoxlama üçün 2 dəqiqən var.'); }
     } });
     const b = $('.pp', host), start = () => { b.textContent = 'Səslənir'; pl.audio.play().catch(() => { b.disabled = false; b.textContent = 'Davam et'; b.onclick = () => pl.audio.play(); }); };
-    const read_ = () => { b.disabled = true; b.textContent = 'Oxu vaxtı'; pause(first ? 30 : 25, `You now have some time to look at questions ${ns[0]}-${ns.at(-1)}.`, start); };
+    const read_ = () => { b.disabled = true; pause(first ? 30 : 25, `You now have some time to look at questions ${ns[0]}-${ns.at(-1)}.`, start); b.textContent = 'Oxu vaxtı'; };
     if (first) b.onclick = () => { pl.audio.muted = true; pl.audio.play().then(() => { pl.audio.pause(); pl.audio.currentTime = 0; pl.audio.muted = false; }).catch(() => { pl.audio.muted = false; }); read_(); };
     else read_();
   }
@@ -146,7 +146,7 @@ export default async function (el, [id, which = '1', mode]) {
     pl = null;
     leaveCoach?.();
     el.classList.add('coaching');
-    body.scrollIntoView({ block: 'start' });
+    scrollTo(0, 0);
     leaveCoach = await coach(host, { T, idx, res, goal, show: async i => { await show(i); return $('.qs', el); }, close: async () => { leaveCoach = null; el.classList.remove('coaching'); await show(cur); } });
   }
   async function finish(force) {

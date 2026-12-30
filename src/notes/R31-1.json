@@ -1,0 +1,109 @@
+{
+"1": {
+"ex": "Mətndə kömürün şəhərə daşınmasının \"so expensive\" olduğu qeyd olunur, bu da xərcləri azaltmaq istəyini məntiqli edir.",
+"pp": [
+[
+"transporting coal",
+"carry the coal"
+]
+]
+},
+"2": {
+"ex": "Mətndə Brindley-nin savad səviyyəsindən bəhs edilir, lakin onun əvvəlki iş təcrübəsi barədə heç bir məlumat yoxdur.",
+"pp": []
+},
+"3": {
+"ex": "Çinlilərin qayıqları sürüşkən yollarla çəkdiyi zaman \"many of them broke\" ifadəsi onların zədələndiyini təsdiqləyir.",
+"pp": [
+[
+"Boats were sometimes damaged",
+"many of them broke"
+]
+]
+},
+"4": {
+"ex": "Mətndə Wedgwood-un mallarının \"a third\" hissəsinin yolla göndərilərkən \"arrived in pieces\" olduğu deyilir, bu da onun yolu seçmədiyini göstərir.",
+"pp": [
+[
+"send his goods by road",
+"sent by road"
+]
+]
+},
+"5": {
+"ex": "Dəmiryolları gəldikdə kanallar \"could not carry enough to compete with them\", yəni uğursuz oldular.",
+"pp": [
+[
+"after the arrival of the railways",
+"When the railways came"
+]
+]
+},
+"6": {
+"ex": "Mətndə \"more boats on the British canals than at the height of the Industrial Revolution\" ifadəsi ilə bugünkü vəziyyət keçmişlə müqayisə edilir.",
+"pp": [
+[
+"more boats on British canals now",
+"more boats on the British canals"
+]
+]
+},
+"7": {
+"ex": "Mətndə Falkirk-dəki çarxın açılışı haqqında məlumat verilir, lakin onun qiyməti və ya kilidlərlə müqayisəsi barədə heç nə deyilmir.",
+"pp": []
+},
+"8": {
+"ex": "Mətndə \"A lock is a chamber\" cümləsi birbaşa cavabı verir.",
+"pp": [
+[
+"the lock",
+"A lock"
+]
+]
+},
+"9": {
+"ex": "Mətndə suyun daxil olmasına imkan verən \"small openings\" hissəsinin \"paddles\" adlandırıldığı qeyd olunur.",
+"pp": [
+[
+"openings in the gate",
+"small openings near the bottom of the upper gates"
+]
+]
+},
+"10": {
+"ex": "Mətndə suyun səviyyəsinin \"upper canal\" ilə eyni olması qeyd olunur.",
+"pp": [
+[
+"the upper",
+"the upper canal"
+]
+]
+},
+"11": {
+"ex": "Leonardo da Vinçinin qapıları \"in the form of a V\" şəklində dizayn etdiyi bildirilir.",
+"pp": [
+[
+"shape of a",
+"form of a"
+]
+]
+},
+"12": {
+"ex": "Qapını açmaq üçün istifadə olunan \"long wooden beam\" hissəsi bir nəfərin onu itələməsinə imkan verir.",
+"pp": [
+[
+"wooden",
+"wooden beam"
+]
+]
+},
+"13": {
+"ex": "Mətndə suyun çox istifadə olunması səbəbindən \"every canal that crosses a hill needs a reservoir at its highest point\" deyilir.",
+"pp": [
+[
+"highest point of a canal",
+"at its highest point"
+]
+]
+}
+}

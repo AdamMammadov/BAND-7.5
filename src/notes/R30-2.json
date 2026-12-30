@@ -1,102 +1,117 @@
 {
 "14": {
-"ex": "İşıq miqdarının müqayisəsi ofis və çöl işığını qarşılaşdırır: \"500 lux\" və \"10,000\" rəqəmləri fərqi göstərir.",
-"pp": []
-},
-"15": {
-"ex": "Gözün funksiyasının kəşfi yeni bir hüceyrə növünün tapılmasıdır: \"new kind of cell\" və \"measure how bright it is\" bu funksiyanı izah edir.",
-"pp": []
-},
-"16": {
-"ex": "İnkişaf etdirilən məhsullar araşdırmadan sonra yaranan əşyalardır: \"spectacles\", \"special lamps\" və \"night mode\" birbaşa nümunələrdir.",
-"pp": []
-},
-"17": {
-"ex": "İnsanların niyə gec yatmasının səbəbi məzmunun insanı saxlamasıdır: \"always another one\" ifadəsi filmlərin və oyunların davamlı olduğunu bildirir.",
+"ex": "Mətn \"in an office\" və \"outside\" yerlərindəki işıq miqdarını \"500 lux\" və \"more than 10,000\" rəqəmləri ilə müqayisə edir.",
 "pp": [
 [
-"reason why people go to bed later",
+"a comparison of the amount of light in different places",
+"In an office there are about 500 lux, and outside, even under a cloudy sky, more than 10,000"
+]
+]
+},
+"15": {
+"ex": "Gözün funksiyası \"measure how bright it is\" və \"report it to the clock in the brain\" cümlələri ilə izah olunur.",
+"pp": [
+[
+"the discovery of a function of the eye",
+"They measure how bright it is, and report it to the clock in the brain"
+]
+]
+},
+"16": {
+"ex": "Tədqiqatdan sonra yaranan məhsullar \"spectacles with yellow glasses\" və \"special lamps\" kimi qeyd olunur.",
+"pp": [
+[
+"products that were developed as a result of research",
+"spectacles with yellow glasses, special lamps"
+]
+]
+},
+"17": {
+"ex": "İnsanların gec yatmasının səbəbi \"films, games and news\" məzmununun \"always another one\" prinsipi ilə hazırlanmasıdır.",
+"pp": [
+[
+"a reason why people go to bed later than they intended",
 "Films, games and news are made in such a way that there is always another one"
 ]
 ]
 },
 "18": {
-"ex": "Görmə ilə əlaqəsi olmayan hüceyrələr görmə funksiyasını yerinə yetirmir: \"do not take part in seeing\" ifadəsi bunu təsdiqləyir.",
+"ex": "David Berson \"cells that do not take part in seeing\" funksiyasını kəşf edərək görmə ilə əlaqəsi olmayan hüceyrələri təsvir edir.",
 "pp": [
 [
-"nothing to do with vision",
-"do not take part in seeing"
+"Some cells in the eye have nothing to do with vision",
+"a few thousand cells that do not take part in seeing"
 ]
 ]
 },
 "19": {
-"ex": "Yuxunu gecikdirmək ekran oxumağın təsiridir: \"took them longer to fall asleep\" eyni mənaya gəlir.",
+"ex": "Elektron kitab oxumağın yuxuya təsiri \"took them longer to fall asleep\" ifadəsi ilə göstərilir.",
 "pp": [
 [
-"delayed sleep",
+"Reading from a screen delayed sleep by a short time",
 "took them longer to fall asleep"
 ]
 ]
 },
 "20": {
-"ex": "Əvvəlki fəaliyyətdən asılıdır gün ərzindəki vəziyyəti vurğulayır: \"been out of doors\" günün əvvəlindəki fəaliyyəti göstərir.",
+"ex": "Jamie Zeitzer ekranın təsirinin insanın gün ərzindəki fəaliyyətindən asılı olduğunu \"out of doors\" olanların \"well protected\" olması ilə izah edir.",
 "pp": [
 [
-"depends on what people have done earlier",
+"The effect of a screen depends on what people have done earlier",
 "Someone who has been out of doors for some hours is well protected"
 ]
 ]
 },
 "21": {
-"ex": "Yuxunu yaxşılaşdırmadı ekran rənginin təsirsiz olduğunu göstərir: \"no difference\" müqayisə olunan qruplar arasında fərq olmadığını bildirir.",
+"ex": "Chad Jensen-in araşdırmasında \"night mode\" istifadə edənlər ilə normal istifadə edənlər arasında \"no difference\" olduğu vurğulanır.",
 "pp": [
 [
-"did not improve sleep",
+"Changing the colour of a screen did not improve sleep",
 "There was no difference between the first two"
 ]
 ]
 },
 "22": {
-"ex": "\"most sensitive to blue light\" gözün mavi işığa qarşı həssaslığını bildirir.",
+"ex": "Mətn gözün \"most sensitive to blue light\" olduğunu bildirir.",
 "pp": [
 [
-"react most strongly to",
-"most sensitive to"
+"Cells in the retina react most strongly to blue light",
+"most sensitive to blue light"
 ]
 ]
 },
 "23": {
-"ex": "\"hormone\" melatonin maddəsini izah edir: \"releases a hormone called melatonin\" cümləsində qeyd olunur.",
+"ex": "Melatonin \"hormone called melatonin\" olaraq təsvir edilir.",
 "pp": [
 [
-"a ... that prepares the body for sleep",
-"a hormone called melatonin, which tells the body that it is night"
+"melatonin, a hormone that prepares the body for sleep",
+"hormone called melatonin"
 ]
 ]
 },
 "24": {
-"ex": "\"fire\" keçmişdəki işıq mənbəyini təsvir edir: \"only light in the evening comes from a fire\" ifadəsi ilə müqayisə edilir.",
+"ex": "Keçmişdəki işıq mənbəyi \"comes from a fire\" kimi göstərilir.",
 "pp": [
 [
-"light of a",
-"light in the evening comes from a fire"
+"the light of a fire is different from that of a screen",
+"comes from a fire"
 ]
 ]
 },
 "25": {
-"ex": "\"morning\" günün əvvəlində çölə çıxmağı tövsiyə edir: \"Go out in the morning\" mətnin son hissəsindədir.",
+"ex": "Müəllif \"Go out in the morning\" məsləhətini verir.",
 "pp": [
 [
-"spending time outside in the",
+"spending time outside in the morning",
 "Go out in the morning"
 ]
 ]
 },
 "26": {
-"ex": "\"room\" telefonun saxlanılacağı yeri bildirir: \"Put the telephone in another room\" birbaşa tövsiyədir.",
+"ex": "Telefonu \"in another room\" qoymaq tövsiyə olunur.",
 "pp": [
 [
-"leaving the telephone in another",
+"leaving the telephone in another room",
 "Put the telephone in another room"
 ]
 ]

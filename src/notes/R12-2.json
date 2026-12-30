@@ -80,11 +80,15 @@
 ]
 },
 "22": {
-"ex": "Himba xalqının fotoşəkillərdəki şəxslərin etdiklərini təsvir etməsi \"what the person was doing\" onların hərəkətlərinə işarədir.",
+"ex": "\"Named the actions of the person they saw\" ifadəsi Himba iştirakçılarının hissi yox, hərəkəti dediyini göstərir. \"Named\" sualda \"described\" ilə, \"the person they saw\" isə \"people in the photographs\" ilə əvəz olunub.",
 "pp": [
 [
-"actions",
-"what the person was doing"
+"described",
+"named"
+],
+[
+"people in the photographs",
+"the person they saw"
 ]
 ]
 },

@@ -1,6 +1,6 @@
 {
 "14": {
-"ex": "\"An explanation\" mətndə \"a reason\" kimi verilib. İnsanların qorxusunu izah etmək üçün şayiənin necə bir səbəb yaratdığını göstərir.",
+"ex": "\"An explanation\" mətndə \"a reason\" kimi qeyd olunub, çünki şayiə insanların qorxusuna bir səbəb gətirirdi.",
 "pp": [
 [
 "An explanation",
@@ -9,43 +9,43 @@
 ]
 },
 "15": {
-"ex": "Şayiənin ötürülmə prosesi zamanı hekayənin \"shorter and simpler\" olması onun dəyişdiyini sübut edir.",
+"ex": "\"Changes\" mətndə \"become shorter and simpler\" ifadəsi ilə əvəz olunub, hekayənin ötürülmə prosesində dəyişdiyini göstərir.",
 "pp": [
 [
-"How a message changes",
-"the story had become shorter and simpler"
+"changes",
+"become shorter and simpler"
 ]
 ]
 },
 "16": {
-"ex": "\"A rumour is strong if\" ifadəsi şayiənin yaranması üçün lazım olan \"conditions\" (şərtlər) haqqında məlumat verir.",
+"ex": "\"Conditions\" mətndə \"a formula\" kimi təsvir olunur, hansı ki, şayiənin güclü olması üçün lazım olan şərtləri müəyyən edir.",
 "pp": [
 [
-"The conditions",
-"a rumour is strong if"
+"conditions",
+"formula"
 ]
 ]
 },
 "17": {
-"ex": "Yalan xəbərlərin \"more novel\" (yəni daha yeni və maraqlı) olması onların niyə cəlbedici olduğunu və sürətlə yayıldığını izah edir.",
+"ex": "\"Attraction\" yalan hekayələrin \"more novel\" (daha yeni) olması ilə izah olunur, bu da insanların marağını cəlb edir.",
 "pp": [
 [
-"The attraction",
+"attraction",
 "more novel"
 ]
 ]
 },
 "18": {
-"ex": "İnsanları düşünməyə vadar etmək (\"making people think\") onların daha diqqətli (\"noticeably more careful\") olmasına səbəb olur.",
+"ex": "İnsanları düşünməyə vadar etmək (\"making people think\") onları \"noticeably more careful\" (nəzərəçarpacaq dərəcədə daha diqqətli) edir.",
 "pp": [
 [
 "making people think",
-"make people noticeably more careful"
+"noticeably more careful"
 ]
 ]
 },
 "19": {
-"ex": "Şayiəni aradan qaldırmaq üçün \"something better\" təklif etmək, yəni onu başqa bir hekayə ilə əvəz etmək lazımdır.",
+"ex": "Şayiəni aradan qaldırmaq üçün \"offer something better to put in its place\" (yerinə daha yaxşı bir şey təklif etmək) lazımdır, bu da bir hekayəni digəri ilə əvəz etmək deməkdir.",
 "pp": [
 [
 "Replacing one story",
@@ -54,7 +54,7 @@
 ]
 },
 "20": {
-"ex": "Şayiəni \"a question that nobody has answered yet\" kimi görmək, insanların dediklərindən öyrənməyin bir yoludur.",
+"ex": "\"Learning from what people say\" \"listen at markets and in buses\" ilə eynidir, çünki şayiə izləyiciləri insanların dediklərini dinləyərək öyrənirlər.",
 "pp": [
 [
 "Learning from what people say",
@@ -63,7 +63,7 @@
 ]
 },
 "21": {
-"ex": "Şayiə qorxunu yaratmır, sadəcə insanların artıq hiss etdiyi qorxuya (\"afraid already\") bir səbəb (\"reason\") tapır.",
+"ex": "Festinger insanların artıq qorxduğunu (\"were afraid already\") və şayiənin sadəcə bu qorxuya bir \"reason\" (səbəb) verdiyini qeyd edir.",
 "pp": [
 [
 "explaining feelings",
@@ -72,7 +72,7 @@
 ]
 },
 "22": {
-"ex": "Hekayənin insanların gözləntilərinə uyğun (\"agreed with what people expected\") dəyişdirilməsi bu fikri təsdiqləyir.",
+"ex": "Mətnə görə, təfərrüatlar \"agreed with what people expected\" (insanların gözlədikləri ilə razılaşacaq şəkildə) dəyişdirilirdi.",
 "pp": [
 [
 "in accordance with their expectations",
@@ -81,34 +81,34 @@
 ]
 },
 "23": {
-"ex": "Kompüter proqramlarını çıxardıqda nəticənin dəyişməməsi (\"result remained the same\") yalan xəbərlərin yayılmasında insanların əsas rol oynadığını göstərir.",
+"ex": "Müəlliflər kompüter proqramlarını (\"removed these\") çıxardıqdan sonra nəticə dəyişmədi, bu da insanların məsuliyyət daşıdığını sübut edir.",
 "pp": [
 [
 "not machines",
-"removed these from their figures the result remained the same"
+"removed these from their figures"
 ]
 ]
 },
 "24": {
-"ex": "İnsanların paylaşarkən həqiqəti düşünməməsi (\"had not thought of it\") onların doğruluğa əhəmiyyət vermədiyini göstərir.",
+"ex": "İnsanlar paylaşarkən doğruluğu düşünmürlər, çünki \"truth hardly mattered\" (həqiqət demək olar ki, əhəmiyyət kəsb etmirdi).",
 "pp": [
 [
 "do not always consider whether something is true",
-"the truth hardly mattered"
+"truth hardly mattered"
 ]
 ]
 },
 "25": {
-"ex": "Menecerin \"We do not know yet\" deməsi, yəni bilmədiyi bir şeyi etiraf etməsi şayiələrin qarşısını almaq üçün effektivdir.",
+"ex": "\"Manager\" sözü cümlədə \"We do not know yet\" (hələ bilmirik) deyərək bilmədiklərini etiraf edən şəxs kimi göstərilir.",
 "pp": [
 [
 "admits that something is not yet known",
-"We do not know yet"
+"says openly, \"We do not know yet"
 ]
 ]
 },
 "26": {
-"ex": "İnsanların \"went on believing in the paint\" ifadəsi, fərqli izahat eşidənə qədər həmin yanlış fikrə inandıqlarını göstərir.",
+"ex": "İnsanlar \"went on believing in the paint\" (boyaya inanmağa davam etdilər) ifadəsi ilə qeyd olunur, bu da yanğının səbəbi kimi boyaya inandıqlarını göstərir.",
 "pp": [
 [
 "continued to believe",

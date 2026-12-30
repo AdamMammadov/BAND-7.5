@@ -2,8 +2,8 @@ import { S, save } from './store.js';
 import { words } from './util.js';
 
 const URL_ = 'https://generativelanguage.googleapis.com/v1beta/models/';
-const MAIN = ['gemini-3-flash-preview', 'gemini-3.5-flash-lite', 'gemini-flash-lite-latest', 'gemini-flash-latest'];
-const FAST = ['gemini-3.5-flash-lite', 'gemini-flash-lite-latest', 'gemini-3-flash-preview'];
+const MAIN = ['gemini-3-flash-preview', 'gemini-3.5-flash-lite', 'gemini-flash-lite-latest', 'gemini-flash-latest', 'gemini-3.1-flash-lite-preview'];
+const FAST = ['gemini-3.5-flash-lite', 'gemini-flash-lite-latest', 'gemini-3.1-flash-lite-preview', 'gemini-3-flash-preview'];
 const rest = {};
 
 export const ready = () => !!S.set.key;
@@ -14,7 +14,7 @@ const MSG = {
   offline: 'İnternet yoxdur. AI müəllim yalnız online işləyir.',
   key: 'Gemini açarı düzgün deyil. Ayarlar bölməsində yoxla.',
   quota: 'Gemini-nin pulsuz limiti bu gün üçün dolub. Sabah yenidən işləyəcək, ya da Ayarlardan başqa model seç.',
-  fail: 'AI cavab vermədi. Bir az sonra yenidən yoxla.'
+  fail: 'Gemini serveri indi yüklüdür. Bir dəqiqə sonra yenidən yoxla.'
 };
 
 const str = { type: 'STRING' }, int = { type: 'INTEGER' };
@@ -36,9 +36,9 @@ export async function gemini(parts, { system, json, shape, fast, history = [], t
     generationConfig: { temperature: temp, ...(json ? { responseMimeType: 'application/json' } : {}), ...(shape ? { responseSchema: SHAPE[shape] } : {}) }
   };
   if (system) body.systemInstruction = { parts: [{ text: system }] };
-  let quota = false;
-  for (const m of list) {
-    if (rest[m] > Date.now()) { quota = true; continue; }
+  let quota = false, full = [];
+  const once = async m => {
+    if (rest[m] > Date.now()) { quota = true; return; }
     try {
       const r = await fetch(`${URL_}${m}:generateContent`, {
         method: 'POST',
@@ -46,20 +46,26 @@ export async function gemini(parts, { system, json, shape, fast, history = [], t
         body: JSON.stringify(body),
         signal: AbortSignal.timeout(fast ? 25000 : 90000)
       });
-      if (r.status === 429) { rest[m] = Date.now() + 60000; quota = true; continue; }
+      if (r.status === 429) { rest[m] = Date.now() + (/PerDay/.test(await r.text()) ? 36e5 : 6e4); quota = true; return; }
       if (r.status === 400 || r.status === 401 || r.status === 403) {
         const t = await r.text();
         if (/API key|API_KEY|PERMISSION/i.test(t)) throw new AiError(MSG.key);
-        continue;
+        return;
       }
-      if (!r.ok) continue;
+      if (!r.ok) { full.push(m); return; }
       const j = await r.json();
       const text = (j.candidates?.[0]?.content?.parts || []).filter(p => !p.thought).map(p => p.text || '').join('');
-      if (!text) continue;
+      if (!text) return;
       return json ? parse(text) : text;
     } catch (e) {
       if (e instanceof AiError) throw e;
     }
+  };
+  for (const m of list) { const x = await once(m); if (x) return x; }
+  if (full.length) {
+    await new Promise(f => setTimeout(f, 3000));
+    for (const m of full.slice()) { const x = await once(m); if (x) return x; }
+    quota = false;
   }
   throw new AiError(quota ? MSG.quota : MSG.fail);
 }

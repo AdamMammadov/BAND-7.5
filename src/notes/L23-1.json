@@ -1,0 +1,82 @@
+{
+"1": {
+"ex": "\"Three shifts of 6 hours each\" ifadəsi işin müddətini dəqiq müəyyən edir.",
+"pp": [
+[
+"three shifts of ____ hours",
+"three shifts of 6 hours each"
+]
+]
+},
+"2": {
+"ex": "\"Get a free ticket\" könüllülərin əldə etdiyi mükafatı birbaşa göstərir.",
+"pp": [
+[
+"receive a free ____",
+"get a free ticket"
+]
+]
+},
+"3": {
+"ex": "\"Helping the nurses\" ifadəsi kömək ediləcək heyəti dəqiq bildirir.",
+"pp": [
+[
+"help the ____",
+"helping the nurses"
+]
+]
+},
+"4": {
+"ex": "\"Runs out in November\" ifadəsi sertifikatın etibarlılıq müddətinin bitdiyini bildirir, bu da \"valid until\" ilə eyni mənadadır.",
+"pp": [
+[
+"valid until ____",
+"runs out in November"
+]
+]
+},
+"5": {
+"ex": "Mətndəki \"17\" rəqəmi bir tələdir, çünki bu yaş tələb olunan minimum yaş deyil. \"18 and over\" isə tələb olunan minimum yaşı təsdiqləyir.",
+"pp": [
+[
+"Minimum age",
+"18 and over"
+]
+]
+},
+"6": {
+"ex": "Mətndə ad və soyad açıq şəkildə hecalanaraq qeyd olunur.",
+"pp": []
+},
+"7": {
+"ex": "\"Behind the main stage\" ifadəsi düşərgənin yerini dəqiq göstərir.",
+"pp": [
+[
+"area behind the main ____",
+"behind the main stage"
+]
+]
+},
+"8": {
+"ex": "\"Meeting at 4 in the afternoon\" gəlişin səbəbini və vaxtını dəqiq göstərir.",
+"pp": [
+[
+"for a ____ at 4 pm",
+"meeting at 4 in the afternoon"
+]
+]
+},
+"9": {
+"ex": "\"Bring\" əmri ilə sıralanan əşyalar arasında \"torch\" da qeyd olunur.",
+"pp": []
+},
+"10": {
+"ex": "Mətndəki \"£90\" rəqəmi bir tələdir, çünki bu məbləğ depozit üçün deyil, itirilmiş radio üçün nəzərdə tutulub. Depozit isə \"£50\" olaraq qeyd olunur.",
+"pp": [
+[
+"Deposit | £____",
+"ask for £50"
+]
+]
+}
+}

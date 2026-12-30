@@ -1,0 +1,92 @@
+{
+"21": {
+"ex": "\"fitted my timetable\" ifadəsi \"at a convenient time\" ilə eynidir. Max dərsi maraqlı olduğu üçün deyil, sadəcə vaxtına uyğun olduğu üçün seçib.",
+"pp": [
+[
+"at a convenient time",
+"fitted my timetable"
+]
+]
+},
+"22": {
+"ex": "\"study was tiny\" ifadəsi \"too small to be reliable\" mənasını verir. 22 nəfər kiçik rəqəmdir, buna görə də etibarsızdır.",
+"pp": [
+[
+"too small to be reliable",
+"study was tiny"
+]
+]
+},
+"23": {
+"ex": "\"became a duty\" ifadəsi yazmağın ilk həftədən sonra faydasız olduğunu göstərir. \"I did it for a week, and it worked\" hissəsi bir tələdir, çünki bu yalnız başlanğıca aiddir.",
+"pp": [
+[
+"stopped being useful after a while",
+"became a duty"
+]
+]
+},
+"24": {
+"ex": "\"did it on Sundays only\" ifadəsi həftədə bir dəfə, yəni \"less often\" etməyin daha yaxşı olduğunu göstərir.",
+"pp": [
+[
+"less often",
+"did it on Sundays only"
+]
+]
+},
+"25": {
+"ex": "\"friendship\" mövzusu \"relationships\" kateqoriyasına aiddir.",
+"pp": [
+[
+"relationships",
+"friendship"
+]
+]
+},
+"26": {
+"ex": "\"you never get used to it\" ifadəsi işə gediş-gəlişin insanda müsbət hiss yaratmadığını və zamanla dəyişmədiyini bildirir.",
+"pp": [
+[
+"do not improve with time",
+"never get used to it"
+]
+]
+},
+"27": {
+"ex": "\"actually go there\" ifadəsi parkların yalnız istifadə edildikdə faydalı olduğunu göstərir.",
+"pp": [
+[
+"only help if people use them",
+"actually go there"
+]
+]
+},
+"28": {
+"ex": "\"stopped noticing it, but their bodies haven't\" ifadəsi insanların səs-küyün təsirini hiss etmədiklərini, lakin bədənlərinin buna reaksiya verdiyini göstərir.",
+"pp": [
+[
+"not aware of how it affects them",
+"stopped noticing it, but their bodies haven't"
+]
+]
+},
+"29": {
+"ex": "\"whether you feel that you could ask them for help\" ifadəsi qonşularla münasibətdə sayın deyil, etibarın vacib olduğunu vurğulayır. \"It's not how many you know\" hissəsi qonşuların sayı ilə bağlı tələdir.",
+"pp": [
+[
+"Trust is more important than numbers",
+"whether you feel that you could ask them for help"
+]
+]
+},
+"30": {
+"ex": "\"compared with the people in your street\" ifadəsi gəlirin başqaları ilə müqayisə edilərək qiymətləndirildiyini göstərir. \"How much you earn\" ifadəsi sadəcə məbləğlə bağlı tələdir.",
+"pp": [
+[
+"judge it by looking at others",
+"compared with the people in your street"
+]
+]
+}
+}

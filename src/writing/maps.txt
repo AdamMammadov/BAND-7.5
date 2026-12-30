@@ -41,6 +41,7 @@ b 176 150 104 80 Houses
 b 16 196 116 34 Market
 @ 2020
 path h 130
+text 62 122 Pedestrians only
 road v 150
 b 16 20 60 40 Bank
 b 84 20 52 40 Café
@@ -48,6 +49,13 @@ b 176 20 104 40 Shopping centre
 b 16 150 116 34 Restaurants
 green 16 196 116 40 Town garden
 b 176 150 104 80 Houses
+= The two maps show how the centre of the town of Harwick changed between 1990 and 2020.
+Overall, the town centre was transformed from a place for industry and everyday shopping into an area for leisure. Much of the western side was redesigned, while the housing in the south-east was not affected.
+The most important change concerns the road that runs from west to east. In 1990 it was open to traffic and crossed the main road in the middle of the town, but by 2020 it had been turned into a street for pedestrians. In the north-east, a large factory had been replaced by a shopping centre of the same size. On the other side of the main road, the bank was still in its original place, whereas the post office next to it had become a café.
+The area in the south-west was changed completely. The two small shops that had stood along the road were knocked down to make way for restaurants. Behind them, the market disappeared and a town garden was laid out on the land. The houses in the south-east and the road from north to south remained as they had been.
+* Istiqamətlər: in the north-east, on the other side of the main road. Xəritədə "yuxarı/aşağı" yazma.
+* Past perfect "by 2020" ilə: had been turned into, had become.
+* Dəyişməyənləri də yaz: "was still in its original place", "remained as they had been".
 
 # map | An island before and after a hotel was built
 The two maps below show an island before and after the construction of facilities for tourists.
@@ -228,11 +236,19 @@ b 180 160 100 60 Factory
 road h 130
 road v 150
 circle 150 130 30 Roundabout
-b 20 40 90 60 Houses
+b 20 34 90 56 Houses
 b 192 40 90 60 Supermarket
 b 20 164 90 56 Petrol station
 b 192 164 90 56 Offices
 path h 112 0 110
+text 60 105 Cycle path
+= The maps illustrate the changes that were made to a road junction on the edge of a town and to the land around it.
+Overall, the crossroads was replaced by a roundabout, and the eastern side of the junction changed from fields and industry to shops and offices. The western side stayed largely the same.
+Before the changes, two main roads crossed in the centre of the area without any roundabout. There were houses to the north-west of the crossing and a petrol station to the south-west. The land in the north-east consisted of fields, while a factory stood in the south-east.
+After the work was completed, traffic was able to move around a large roundabout in the middle. A cycle path was also added on the western side, where it runs parallel to the road just south of the houses. The greatest change took place in the east. A supermarket was built on the former fields, and the factory was knocked down and replaced by offices. The houses and the petrol station in the west were kept, although their sites became slightly smaller, probably in order to make room for the new roundabout and the path.
+* Əvvəl köhnə vəziyyət, sonra yeni: iki abzas iki xəritə.
+* "was replaced by", "was knocked down", "was added": xəritə üçün əsas passive fellər.
+* Overview tərəflərə görə ümumiləşdirir: east changed, west stayed the same.
 
 # map | A university campus, now and planned
 The maps below show a university campus today and the plan for 2030.

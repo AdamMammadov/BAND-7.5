@@ -50,6 +50,14 @@ Country A: 48, 46, 44, 41, 38, 36
 Country B: 42, 41, 40, 40, 40, 39
 Country C: 44, 42, 39, 36, 34, 33
 Country D: 39, 41, 43, 45, 46, 44
+= The graph compares the length of the average working week of full-time employees in four countries over a period of 50 years, from 1970 to 2020.
+Overall, the working week became shorter in three of the four countries, most noticeably in Country A. Country D was the exception, since employees there worked more hours at the end of the period than at the beginning.
+In 1970 people in Country A worked the longest hours, at 48 per week, followed by those in Country C with 44. Both figures then fell in every decade. Employees in Country A worked only 36 hours in 2020, which was a quarter less than 50 years before, while Country C recorded a decline of 11 hours and had the shortest week of all, at 33 hours.
+The changes in the other two countries were smaller. In Country B the figure dropped slightly from 42 to 40 hours by 1990 and remained almost stable afterwards, ending at 39. Country D, by contrast, had started with the shortest week, at 39 hours, but its figure climbed steadily and overtook that of Country A in the 1990s. It peaked at 46 hours in 2010 before falling to 44, which was still by far the highest number among the four countries.
+* Overview-da istisna (Country D) ayrıca deyilir: imtahançı bunu axtarır.
+* Ölkələr dəyişmənin böyüklüyünə görə qruplaşdırılıb: böyük düşənlər, sonra qalan ikisi.
+* "a quarter less than 50 years before": 48-dən 36-ya, özün hesabla.
+* Hours sayılandır: "fewer hours", amma "a shorter week".
 
 # line | % | Adults who smoke
 The line graph below shows the proportion of men and women who smoked in one country between 1960 and 2020.
@@ -163,6 +171,13 @@ The chart below shows the average time that people in five cities needed to trav
 x: Baku, Bogotá, Copenhagen, Manila, Toronto
 By car: 38, 52, 24, 61, 34
 Public transport: 46, 67, 29, 74, 55
+= The bar chart shows how long people in five cities needed on average to travel to work by car and by public transport in 2022.
+Overall, driving was faster than public transport in all five cities. Commuters in Manila had by far the longest journeys, whereas those in Copenhagen had the shortest, whichever kind of transport they used.
+In Manila the average journey took 61 minutes by car and 74 minutes by bus or train. Bogotá came second, with 52 and 67 minutes respectively. In Copenhagen, on the other hand, drivers arrived after only 24 minutes and passengers on public transport after 29, so that a trip there took less than half as long as in Manila.
+Baku and Toronto lay between these extremes. Drivers in the two cities needed a similar amount of time, 38 and 34 minutes. By public transport, however, the journey took 46 minutes in Baku but 55 in Toronto. The Canadian city thus had the widest gap between the two kinds of transport, at 21 minutes, compared with a difference of only 5 minutes in Copenhagen. In the remaining three cities public transport users travelled for between 8 and 15 minutes longer than drivers.
+* Ən böyük və ən kiçik şəhər overview-da var, amma rəqəm yoxdur.
+* "respectively" iki rəqəmi iki kateqoriya ilə sıra ilə bağlayır.
+* Fərqlərin müqayisəsi (21 minutes, 5 minutes) sadə rəqəm sadalamaqdan daha dəyərlidir.
 
 # bar | % | Free time of teenagers in 1995 and 2025
 The bar chart below compares how teenagers in one country spent their free time in 1995 and 2025.
@@ -289,6 +304,13 @@ The pie charts below show how energy was used in an average home in a cold and i
 x: Heating, Cooling, Hot water, Appliances, Lighting
 Cold country: 57, 1, 19, 17, 6
 Warm country: 8, 34, 22, 27, 9
+= The two pie charts compare the ways in which energy was used in an average home in a cold country and in a warm country in 2020.
+Overall, heating was responsible for the majority of the energy that was consumed in the cold country, while cooling took the largest share in the warm one. The other three purposes accounted for a higher proportion in the warm country.
+In the cold country 57% of all energy was used to heat the home, whereas the corresponding figure in the warm country was only 8%. The opposite was true of cooling. It made up just over a third of consumption, 34%, in the warm country, but a mere 1% in the cold one. In both countries, therefore, controlling the temperature required more energy than any other purpose.
+Hot water represented a similar share in the two homes, with 19% in the cold country and 22% in the warm one. The difference was greater for appliances, which consumed 17% of the energy in the former but 27% in the latter. Lighting was the least important item in the cold country apart from cooling, at 6%, and it was only slightly more significant in the warm country, where it accounted for 9%.
+* Overview iki ölkənin əsas fərqini bir cümlədə verir.
+* "the former... the latter": təkrardan qaçmaq üçün. Yalnız iki şey olanda işlənir.
+* Faizlər pay göstərir, miqdar yox: "a higher proportion" yaz, "more energy" yazma.
 
 # pie | % | Where people meet their partner
 The pie charts below show how couples in one country had first met in 1990 and in 2020.
@@ -357,6 +379,13 @@ Evening class | 4 | 90 | 61 | 64
 Private teacher | 2 | 240 | 82 | 71
 App | 3 | 10 | 18 | 42
 Living abroad | 30 | 1,100 | 95 | 88
+= The table compares four methods of learning a language in a study that lasted six months, and gives information about the time, the cost, the number of people who continued and their results.
+Overall, living abroad led to the best results but was by far the most expensive method. Using an app was the cheapest way to learn, yet most of its users gave up and their scores were the lowest.
+Adults who lived abroad spent 30 hours a week on the language and paid €1,100 a month. Almost all of them, 95%, were still learning after six months, and they achieved an average score of 88 out of 100. At the other extreme, the app cost only €10 a month. Although its users studied for 3 hours a week, a mere 18% of them were left at the end, with an average score of 42.
+The other two methods lay between these extremes. Learners with a private teacher had just 2 hours a week, half as many as those in evening classes, but they reached a higher score, 71 compared with 64, and were more likely to continue, at 82% as against 61%. Their lessons, however, cost €240 a month, which was more than two and a half times the price of an evening class.
+* Cədvəldə bütün rəqəmləri yazma: hər metod üçün ən mənalı olanları seç.
+* Sətirlər iki qrupa bölünüb: iki ifrat, sonra ortadakı ikisi.
+* "as against", "half as many as", "two and a half times the price of": müxtəlif müqayisə formaları.
 
 # table | Population of six cities
 The table below shows the population (in millions) of six cities in 1970, 2000 and 2030 (forecast).
@@ -479,6 +508,13 @@ Homes: 20, 30, 50, 100, 200, 340
 Country | Population (million) | Irrigated land (km²) | Water used per person (m³)
 Brazil | 176 | 26,500 | 359
 Congo | 5.2 | 100 | 8
+= The line graph shows how much water was used worldwide for farming, industry and homes between 1900 and 2000, while the table gives details about water use in Brazil and Congo at the end of this period.
+Overall, water use rose for all three purposes, and farming remained by far the largest consumer throughout the century. The table makes clear that an average person in Brazil used vastly more water than one in Congo.
+In 1900, about 500 km³ of water was used in farming, whereas industry and homes each needed no more than 30 km³. The figure for farming doubled to 1,000 km³ by 1940 and then grew even faster, reaching 3,000 km³ in 2000. Industrial use rose slowly at first, but it increased sharply after 1940 and finished at just over 1,000 km³. Water use in homes remained the lowest of the three, at approximately 340 km³ in 2000.
+The difference between the two countries was striking. In Brazil, which had 176 million inhabitants, each person used 359 m³ of water, compared with only 8 m³ in Congo, where 5.2 million people lived. Farming probably explains much of this gap, since 26,500 km² of land was irrigated in Brazil but a mere 100 km² in Congo.
+* İki mənbə var: overview hər ikisindən bir əsas fikir götürür.
+* Son abzas iki mənbəni bağlayır: farming ən çox su aparır, Brazil-də irrigated land çoxdur.
+* "probably explains": səbəbi ehtimal kimi yaz, qrafikdə olmayanı fakt kimi yazma.
 
 # mixed | A company and its employees
 The charts below show the number of employees of a company between 1995 and 2020 and where they worked in 2020.
@@ -569,6 +605,14 @@ Chlorine added to kill bacteria
 Quality tested in a laboratory
 Water pumped to a tower on a hill
 Flows through pipes to homes
+= The diagram illustrates how water from a river is treated until it is safe to be used in people's homes.
+Overall, the process consists of eight stages. The water is first cleaned in several steps, then disinfected and tested, and finally distributed to households.
+At the beginning, water is taken from the river through a metal screen, which presumably keeps out large objects. It then flows into a mixing tank, where chemicals are added. These cause the dirt to stick together, so that it sinks to the bottom of a second tank. In the fourth stage the water passes through layers of sand and gravel, which remove the particles that are left.
+Once the water has been filtered, chlorine is added in order to kill bacteria. Before it leaves the plant, its quality is tested in a laboratory. The clean water is then pumped up to a tower which stands on a hill, and from there it flows down through pipes to people's homes. The process is a linear one, which means that the used water does not return to the first stage.
+* Prosesdə passive əsasdır: is taken, are added, is tested, is pumped.
+* Mərhələlər iki qrupa bölünüb: təmizləmə, sonra dezinfeksiya və paylama.
+* Ardıcıllıq sözləri müxtəlifdir: at the beginning, then, once... has been, before it leaves.
+* Rəqəm yoxdursa, onu uydurma. "presumably" ehtimalı göstərir.
 
 # process | The life of a salmon
 The diagram below shows the life cycle of the salmon.

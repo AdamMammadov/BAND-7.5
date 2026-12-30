@@ -1,0 +1,62 @@
+{
+"11": {
+"ex": "\"It belonged to the medical school\" və \"Doctors had to be able to recognise them\" ifadələri bağın ilkin məqsədinin həkimlərin təlimi olduğunu təsdiqləyir.",
+"pp": [
+[
+"training of doctors",
+"Doctors had to be able to recognise them"
+]
+]
+},
+"12": {
+"ex": "\"They can tell us how the climate has changed\" cümləsi qurudulmuş bitkilərin iqlim dəyişikliyini izləmək üçün istifadə olunduğunu birbaşa göstərir.",
+"pp": [
+[
+"give information about changes in the climate",
+"tell us how the climate has changed"
+]
+]
+},
+"13": {
+"ex": "\"Plants from the Mediterranean\" və \"manage on very little\" ifadələri bağın az suya ehtiyacı olan bitkilərə üstünlük verdiyini sübut edir.",
+"pp": [
+[
+"introduced plants that need less water",
+"replace some of our old favourites with plants from the Mediterranean"
+]
+]
+},
+"14": {
+"ex": "\"Leave them until March\" və \"dead stems\" ifadələri payızda bitkiləri kəsməməyi tövsiyə edir. İnsanların \"tidy\" görünməsi üçün kəsmək istəyi isə yanlış bir yanaşmadır.",
+"pp": [
+[
+"should not cut down plants in autumn",
+"Leave them until March"
+]
+]
+},
+"15": {
+"ex": "\"At the very end of it, at the top of the map\" təsviri istixananın xəritənin ən yuxarısında yerləşdiyini dəqiq göstərir.",
+"pp": []
+},
+"16": {
+"ex": "\"Along the path to the left, until you can't go any further\" marşrutu qızılgül bağının yerini müəyyən edir.",
+"pp": []
+},
+"17": {
+"ex": "\"Bottom left-hand corner of the map\" ifadəsi Yapon bağının dəqiq yerini göstərir. \"Pond\" sözü isə çaşdırıcı bir məqamdır, çünki o, Yapon bağının qarşısında deyil.",
+"pp": []
+},
+"18": {
+"ex": "\"Immediately on your right, above the path\" təsviri uşaq bağçasının girişə yaxın olduğunu bildirir.",
+"pp": []
+},
+"19": {
+"ex": "\"Bottom right-hand corner, below the entrance\" ifadəsi bitki mağazasının yerini dəqiq təsvir edir.",
+"pp": []
+},
+"20": {
+"ex": "\"Top left-hand corner\" ifadəsi ən qədim ağacın yerini göstərir.",
+"pp": []
+}
+}

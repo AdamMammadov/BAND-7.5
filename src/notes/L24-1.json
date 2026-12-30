@@ -1,0 +1,67 @@
+{
+"1": {
+"ex": "Qonaq bron nömrəsini birbaşa \"5093\" olaraq təsdiqləyir.",
+"pp": []
+},
+"2": {
+"ex": "\"5 nights\" istəyi əvvəlki \"three nights\" müddətini dəyişir, buna görə də 3 rəqəmi burada çaşdırıcı məqamdır.",
+"pp": [
+[
+"Number of nights",
+"5 nights"
+]
+]
+},
+"3": {
+"ex": "Qonaq \"wedding anniversary\" qeyd edərək səbəbi açıqlayır. \"Wedding\" sözü sualda verilib, cavab isə \"anniversary\"dir.",
+"pp": []
+},
+"4": {
+"ex": "Qonaq \"balcony\" olan otağı seçir. \"Suite\" variantı da təklif olunur, lakin qonaq onu seçmir, bu isə bir çaşdırıcı məqamdır.",
+"pp": []
+},
+"5": {
+"ex": "\"Flowers\" təklif olunur, lakin qonaq allergiyası olduğu üçün imtina edir, buna görə də \"fruit\" doğru cavabdır.",
+"pp": []
+},
+"6": {
+"ex": "Qonaq \"Marino's\" restoranını seçir. \"Our own restaurant\" da qeyd olunur, lakin bu, qonağın getmək istədiyi yer deyil.",
+"pp": [
+[
+"book a table at",
+"book"
+]
+]
+},
+"7": {
+"ex": "Sürücü \"ticket office\" qarşısında gözləyəcək.",
+"pp": []
+},
+"8": {
+"ex": "Qonaq \"lift\" soruşur və qəbul işçisi otağı ona yaxın edəcəyini bildirir. \"Close to\" və \"near\" sinonimdir.",
+"pp": [
+[
+"near the",
+"close to it"
+]
+]
+},
+"9": {
+"ex": "Konsertin \"choir\" tərəfindən verildiyi qeyd olunur.",
+"pp": [
+[
+"concert by a",
+"concert"
+]
+]
+},
+"10": {
+"ex": "\"Total\" məbləğ \"695\" funt sterlinqdir.",
+"pp": [
+[
+"Total cost of the room",
+"total for the room"
+]
+]
+}
+}

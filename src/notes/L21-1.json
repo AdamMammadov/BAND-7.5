@@ -1,0 +1,82 @@
+{
+"1": {
+"ex": "\"12-week course\" ifadəsi kursun müddətini dəqiq göstərir. Mətndə qeyd olunan \"14 places\" kursun populyarlığı haqqındadır, müddətə aid deyil.",
+"pp": [
+[
+"12 weeks",
+"12-week course"
+]
+]
+},
+"2": {
+"ex": "\"buy safety glasses\" ifadəsi tələb olunan avadanlığı birbaşa göstərir.",
+"pp": [
+[
+"buy safety",
+"buy safety glasses"
+]
+]
+},
+"3": {
+"ex": "\"on Thursdays\" ifadəsi dərslərin keçiriləcəyi günü qeyd edir.",
+"pp": [
+[
+"Thursday",
+"Thursdays"
+]
+]
+},
+"4": {
+"ex": "\"The fee's £90\" cümləsi ödəniş məbləğini dəqiq ifadə edir.",
+"pp": [
+[
+"£",
+"fee's £90"
+]
+]
+},
+"5": {
+"ex": "\"Patrick Sheldon\" adı mətndə hərflənərək təsdiqlənir.",
+"pp": []
+},
+"6": {
+"ex": "\"I'm an accountant\" ifadəsi \"occupation\" sualına birbaşa cavabdır.",
+"pp": [
+[
+"Job",
+"occupation"
+]
+]
+},
+"7": {
+"ex": "\"behind the library\" ifadəsi məkanın yerini dəqiq təsvir edir. Mətndəki \"14 places\" kursun populyarlığı haqqındadır, məkana aid deyil.",
+"pp": []
+},
+"8": {
+"ex": "\"I'd come by tram\" ifadəsi ən yaxşı yolu göstərir. \"Car park\" is full by 6:30, bu, avtomobillə gəlməyin əlverişsiz olduğunu göstərən bir yayındırıcıdır.",
+"pp": [
+[
+"by",
+"by tram"
+]
+]
+},
+"9": {
+"ex": "\"He used to build boats\" cümləsi müəllimin keçmiş peşəsini bildirir.",
+"pp": [
+[
+"build",
+"build boats"
+]
+]
+},
+"10": {
+"ex": "\"We need a photo\" cümləsi tələb olunan sənədi və hərəkəti göstərir. \"10 per cent off\" qeyd olunur, lakin bu, endirim haqqındadır, tələb olunan sənədə aid deyil.",
+"pp": [
+[
+"send a",
+"send us one"
+]
+]
+}
+}
