@@ -73,12 +73,12 @@ function groups(blocks, first, src, id, listening) {
       order(hits, kind);
       out.push({ t: 'short', tag: 'short', lim: lim || 'NO MORE THAN TWO WORDS AND/OR A NUMBER', items });
     } else if (kind === 'mcq' || kind === 'multi') {
-      const qs = []; for (const l of L) { if (/^Q /.test(l)) { const [q, s, x] = cut(l.slice(2)); qs.push({ q, h: cite(s, q), ex: x, o: [] }); } else qs.at(-1).o.push([l[0] === '+', l.slice(1).trim()]); }
+      const qs = []; for (const l of L) { if (/^Q /.test(l)) { const [q, s, x] = cut(l.slice(2)); qs.push({ q, h: cite(s, q), ex: x, o: [] }); } else { const [o, s] = l.slice(1).split('>>').map(x => x.trim()); qs.at(-1).o.push([l[0] === '+', o, s && cite(s, o).loc]); } }
       if (kind === 'mcq') {
         order(qs.map(q => q.h), kind);
         let last = '';
         out.push({ t: 'mcq', tag: 'mcq', items: qs.map(q => { let a; for (let k = 0; k < 6; k++) { shuffle(q.o); a = LET[q.o.findIndex(o => o[0])]; if (a !== last) break; } last = a; if (q.o.filter(o => o[0]).length !== 1 || q.o.length !== (listening ? 3 : 4)) bad(`${id} mcq options: ${q.q}`); return { n: n++, q: q.q, o: q.o.map(o => o[1]), a, loc: q.h.loc, ex: q.ex }; }) });
-      } else for (const q of qs) { shuffle(q.o); const a = q.o.flatMap((o, i) => o[0] ? [LET[i]] : []); if (q.o.length !== 5 || a.length !== 2) bad(`${id} multi options ${q.q}`); out.push({ t: 'multi', tag: 'multi', n: [n++, n++], q: q.q, o: q.o.map(o => o[1]), a, loc: q.h.loc, ex: q.ex }); }
+      } else for (const q of qs) { shuffle(q.o); const a = q.o.flatMap((o, i) => o[0] ? [LET[i]] : []); if (q.o.length !== 5 || a.length !== 2) bad(`${id} multi options ${q.q}`); out.push({ t: 'multi', tag: 'multi', n: [n++, n++], q: q.q, o: q.o.map(o => o[1]), a, loc: q.o.filter(o => o[0]).map(o => o[2] || (bad(`${id} multi without evidence: ${o[1]}`), '')), ex: q.ex }); }
     } else if (kind === 'headings') {
       const it = [], opts = []; for (const l of L) { if (l.startsWith('x:')) { opts.push(l.slice(2).trim()); continue; } const [, p, r] = l.match(/^([A-H]):\s*(.*)$/), [h, s, x] = cut(r), c = cite(s, h); if (LET[c.u] !== p) bad(`${id} heading ${p} evidence in ${LET[c.u]}`); opts.push(h); it.push({ p, h, loc: c.loc, ex: x }); }
       shuffle(opts);
@@ -126,7 +126,9 @@ export function reading(txt) {
     const [gs, next] = groups(blocks, n, src, `${id}-${i + 1}`);
     if (next - 1 !== NEED_R[i]) bad(`${id}-${i + 1} ends at question ${next - 1}`);
     n = next;
-    return { title: name, sub, words: w, paras: src, groups: notes(`${id}-${i + 1}`, gs) };
+    const lettered = src.every((x, k) => x.startsWith(`${LET[k]} `)), cutL = l => (lettered && src.some(x => x.startsWith(l)) && /^[A-J] /.test(l) ? l.slice(2) : l);
+    for (const g of gs) { if (g.t === 'gap') Object.keys(g.loc).forEach(k => (g.loc[k] = cutL(g.loc[k]))); else if (g.t === 'multi') g.loc = g.loc.map(cutL); else g.items.forEach(q => (q.loc = cutL(q.loc))); }
+    return { title: name, sub, words: w, paras: lettered ? src.map(x => x.slice(2)) : src, groups: notes(`${id}-${i + 1}`, gs) };
   });
   const w = ps.reduce((s, p) => s + p.words, 0);
   if (ps.length !== 3 || w < 2100 || w > 2800) bad(`${id} total ${w} words, ${ps.length} passages`);

@@ -1,46 +1,61 @@
 {
 "1": {
-"ex": "\"Tuesday\" yağış səbəbi ilə ləğv olunur və əvəzinə \"Wednesday\" seçilir.",
+"ex": "\"Wednesday\" günü seçilir, çünki \"Tuesday\" hava proqnozuna görə yağışlı olacaq. (Trap: Tuesday).",
 "pp": []
 },
 "2": {
-"ex": "Müştəri adını \"Alan Pearce\" olaraq dəqiqləşdirir.",
+"ex": "Müştəri adını birbaşa \"Alan Pearce\" olaraq təqdim edir.",
 "pp": []
 },
 "3": {
-"ex": "Qalacaqları yerin Ashby yaxınlığındakı \"Hillview\" düşərgəsi olduğu qeyd olunur.",
+"ex": "Müştəri \"Hillview\" düşərgəsində qalacağını bildirir.",
 "pp": []
 },
 "4": {
-"ex": "Çatdırılmadan imtina edilərək velosipedlərin \"car\" ilə götürüləcəyi bildirilir.",
-"pp": []
+"ex": "Çatdırılma xidmətinə ehtiyac yoxdur, çünki ailənin öz \"car\"ı var və onlar velosipedləri özləri götürəcəklər.",
+"pp": [
+[
+"travelling by car",
+"we've got a car"
+]
+]
 },
 "5": {
-"ex": "Mağaza axtaranların çaşmasına baxmayaraq, onların stansiyanın arxasındakı \"blue barn\" daxilində olduğu deyilir.",
+"ex": "Velosiped icarəsi stansiyası dəmir yolu stansiyasının arxasındakı \"blue barn\" binasında yerləşir.",
 "pp": []
 },
 "6": {
-"ex": "Böyüklər üçün qiymət qeyd edilsə də, uşaq velosipedləri üçün gündəlik \"12.50\" pound tələb olunur.",
-"pp": []
+"ex": "Mətndə böyüklər üçün qiymət \"£22\" qeyd edilsə də, uşaq velosipedinin qiyməti \"£12.50\" olaraq göstərilir. (Trap: £22).",
+"pp": [
+[
+"child's bike",
+"children's"
+]
+]
 },
 "7": {
-"ex": "Kilidlə birlikdə istəyə uyğun olaraq pulsuz \"repair kit\" də götürmək mümkündür.",
+"ex": "\"Repair kit\" pulsuzdur, lakin onu almaq üçün xüsusi olaraq \"ask for it\" etmək lazımdır.",
 "pp": []
 },
 "8": {
-"ex": "Pul tələb olunmasa da, şəxsiyyəti təsdiq etmək üçün pasport və ya \"driving licence\" göstərilməlidir.",
+"ex": "Şəxsiyyəti təsdiq etmək üçün \"passport\" və ya \"driving licence\" tələb olunur, müştəri ikincini seçir.",
 "pp": []
 },
 "9": {
-"ex": "26 kilometrlik göl ətrafı yol uşaq üçün çətin olduğundan, cəmi \"11\" kilometr olan köhnə dəmir yolu xətti məsləhət görülür.",
-"pp": []
-},
-"10": {
-"ex": "Pub işləmədiyi üçün piknik məkanı olaraq \"river\" kənarındakı masalar tövsiyə olunur.",
+"ex": "\"26 kilometres\" uzunluğundakı göl marşrutu çətin olduğu üçün, \"11 kilometres\" uzunluğundakı köhnə dəmir yolu xətti tövsiyə edilir. (Trap: 26 kilometres).",
 "pp": [
 [
-"by the",
-"next to"
+"11 kilometres in total",
+"11 kilometres there and back"
+]
+]
+},
+"10": {
+"ex": "Piknik üçün \"tables\" çayın kənarında, tuneldən dərhal sonra yerləşir.",
+"pp": [
+[
+"by the river",
+"next to the river"
 ]
 ]
 }

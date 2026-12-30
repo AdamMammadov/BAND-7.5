@@ -38,8 +38,8 @@ reasons why a statistic was not reliable >> Many illnesses, such as colds and he
 the kinds of problem that placebos cannot solve >> A placebo does not shrink a tumour or kill a bacterium
 == multi
 Q Which TWO statements about placebo treatments are made in the passage? >> an injection works better than a pill
-+ They can work even when patients know that they are not real.
-+ Their effect depends partly on the form in which they are given.
++ They can work even when patients know that they are not real. >> explained that the pills contained only sugar
++ Their effect depends partly on the form in which they are given. >> an injection works better than a pill
 - They work better in men than in women.
 - They have the greatest effect on infections.
 - They are now widely used by doctors in Britain.

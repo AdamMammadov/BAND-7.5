@@ -30,15 +30,26 @@ export function speak(text, { rate = S.set.rate, sex, lang = S.set.voice } = {})
 export const hush = () => sy?.cancel();
 
 let ctx;
-export async function record() {
-  const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+/* onLevel gets the loudness ten times a second */
+export async function record({ onLevel } = {}) {
+  const stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
+  let meter = 0, node;
+  if (onLevel) try {
+    ctx ||= new AudioContext();
+    ctx.resume?.();
+    const an = ctx.createAnalyser(), buf = new Float32Array(1024);
+    an.fftSize = 1024;
+    node = ctx.createMediaStreamSource(stream);
+    node.connect(an);
+    meter = setInterval(() => { an.getFloatTimeDomainData(buf); onLevel(Math.sqrt(buf.reduce((s, x) => s + x * x, 0) / buf.length)); }, 100);
+  } catch { /* the recording works without a meter */ }
   const rec = new MediaRecorder(stream);
   const chunks = [];
   rec.ondataavailable = e => chunks.push(e.data);
   rec.start(500);
   return {
     stop: () => new Promise(ok => {
-      rec.onstop = () => { stream.getTracks().forEach(t => t.stop()); ok(new Blob(chunks, { type: rec.mimeType })); };
+      rec.onstop = () => { clearInterval(meter); node?.disconnect(); stream.getTracks().forEach(t => t.stop()); ok(new Blob(chunks, { type: rec.mimeType })); };
       rec.stop();
     })
   };

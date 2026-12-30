@@ -4,15 +4,20 @@ import { TAGS } from '../quiz.js';
 import { tests } from '../tests.js';
 import grammar1 from '../../data/grammar1.js';
 import grammar2 from '../../data/grammar2.js';
+import grammar3 from '../../data/grammar3.js';
+
+const G = [...grammar1, ...grammar2, ...grammar3];
 
 const SK = [['listening', 'Listening'], ['reading', 'Reading'], ['writing', 'Writing'], ['speaking', 'Speaking']];
 const DAYS = ['Bazar', 'Bazar ertəsi', 'Çərşənbə axşamı', 'Çərşənbə', 'Cümə axşamı', 'Cümə', 'Şənbə'];
 export const tagName = k => {
   const [a, b] = k.split(':');
-  if (a === 'grammar') return `Qrammatika: ${[...grammar1, ...grammar2].find(g => g.id === b)?.t || b}`;
+  if (a === 'grammar') return `Qrammatika: ${G.find(g => g.id === b)?.t || b}`;
   if (a === 'error') return `Yazı/danışıq: ${ERR[b] || b}`;
   if (a === 'vocabulary') return 'Söz kartları';
   if (a === 'dictation') return 'Diktə';
+  if (a === 'phrases') return { idioms: 'İdiomlar', phrasal: 'Phrasal verbs', colloc: 'Söz birləşmələri' }[b];
+  if (a === 'speaking' || b === 'podcast') return { sounds: 'Tələffüz: səs cütləri', endings: 'Tələffüz: -ed və -s', stress: 'Tələffüz: vurğu', shadow: 'Tələffüz: təkrarlama', podcast: 'Podcast sualları' }[b] || b;
   return `${a[0].toUpperCase() + a.slice(1)}: ${TAGS[b] || b}`;
 };
 export const ERR = { article: 'artikl (a/an/the)', agreement: 'mübtəda-xəbər uzlaşması', tense: 'zamanlar', preposition: 'ön sözlər', plural: 'cəm forması', 'word-choice': 'söz seçimi', collocation: 'söz birləşmələri', spelling: 'yazılış', punctuation: 'durğu işarələri', 'word-order': 'söz sırası', sentence: 'cümlə quruluşu', register: 'üslub', pronunciation: 'tələffüz' };
@@ -20,6 +25,10 @@ export const weakList = () => Object.entries(S.stats).filter(([k, s]) => s.n >= 
 export const linkFor = k => {
   const [a, b] = k.split(':');
   if (a === 'grammar') return `#/grammar/${b}`;
+  if (a === 'phrases') return `#/phrases/${b}/all/play`;
+  if (a === 'dictation') return '#/dictation';
+  if (a === 'speaking') return { sounds: '#/pron/pairs', endings: '#/pron/ends', stress: '#/pron/stress', shadow: '#/pron/shadow' }[b] || '#/speaking';
+  if (b === 'podcast') return '#/media';
   if (a === 'error') return { article: '#/grammar/g19', agreement: '#/grammar/g23', tense: '#/grammar/g11', preposition: '#/grammar/g10', plural: '#/grammar/g07', punctuation: '#/grammar/g32', sentence: '#/grammar/g18' }[b] || '#/check';
   return { tfng: '#/strategy/s-r2', ynng: '#/strategy/s-r2', headings: '#/strategy/s-r3', paragraph: '#/strategy/s-r3', features: a === 'listening' ? '#/strategy/s-l2' : '#/strategy/s-r3' }[b] || (a === 'listening' ? '#/strategy/s-l1' : '#/strategy/s-r4');
 };
@@ -28,7 +37,7 @@ async function plan() {
   const d = day();
   if (S.plan.d === d) return S.plan.list;
   const n = Math.floor(Date.now() / 864e5), all = await tests();
-  const g = [...grammar1, ...grammar2], order = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+  const g = G, order = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
   const from = Math.max(0, order.indexOf(S.level || 'B1') - 1);
   const weakG = weakList().find(w => w.k.startsWith('grammar:') && w.p < 0.75)?.k.split(':')[1];
   const topic = g.find(x => x.id === weakG) || g.find(x => order.indexOf(x.lvl) >= from && !S.stats[`grammar:${x.id}`]) || g[n % g.length];
@@ -40,6 +49,7 @@ async function plan() {
     { k: 'grammar', h: `#/grammar/${topic.id}`, t: topic.t, s: `Qrammatika, ${topic.lvl}`, need: 1 },
     pick ? { k: skill, h: `#/test/${pick.t.id}/${pick.i + 1}`, t: `${pick.t.title}, hissə ${pick.i + 1}`, s: `${skill === 'reading' ? 'Reading' : 'Listening'}, təxminən 20 dəqiqə`, need: 1 } : { k: skill, h: `#/${skill}`, t: 'AI ilə yeni test yarat', s: 'Hazır testlərin hamısını bitirmisən', need: 1 },
     n % 2 ? { k: 'writing', h: '#/writing', t: 'Bir esse yaz', s: 'Task 1 və ya Task 2, vaxtla', need: 1 } : { k: 'speaking', h: '#/speaking', t: 'Bir cue card danış', s: '1 dəqiqə hazırlıq, 2 dəqiqə danışıq', need: 1 },
+    [{ k: 'phrases', h: '#/phrases/idioms/all/play', t: 'İdiom məşqi', s: '10 ifadə, üç mərhələ', need: 1 }, { k: 'pron', h: '#/pron/shadow', t: 'Cümlə təkrarı', s: 'Səsi dinlə, eyni ritmlə təkrarla', need: 1 }, { k: 'phrases', h: '#/phrases/colloc/all/play', t: 'Söz birləşmələri', s: 'Esse və Speaking üçün', need: 1 }, { k: 'podcast', h: '#/media', t: 'Bir podcast dinlə', s: 'Əvvəl mətnsiz, sonra mətnlə', need: 1 }][n % 4],
     { k: 'errors', h: '#/weak/errors', t: 'Səhv dəftəri', s: 'Köhnə səhvləri yenidən həll et', need: 3 }
   ];
   S.plan = { d, list };

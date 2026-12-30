@@ -155,8 +155,8 @@ Q Why do people not use the speaking exercises? >> they said they felt silly tal
 - Most apps do not offer them.
 == multi
 Q Which TWO problems with their method do the students decide to mention? >> We've only talked to those who stayed
-+ the way in which people were chosen
-+ the lack of a test at the start
++ the way in which people were chosen >> We've only talked to those who stayed
++ the lack of a test at the start >> we didn't test them at the beginning
 - the small number of people
 - the length of the interviews
 - the age of the people

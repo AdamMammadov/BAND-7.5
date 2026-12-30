@@ -1,14 +1,24 @@
 import { S } from './store.js';
 
-let cache;
-export async function tests() {
-  cache ||= Promise.all(['reading1', 'reading2', 'listening1', 'listening2', 'reading-levels', 'listening-levels'].map(f => import(`../data/${f}.js`).then(m => m.default)))
-    .then(([r1, r2, l1, l2, rl, ll]) => [r1, r2, ...rl].map(t => ({ ...t, skill: 'reading' })).concat([l1, l2, ...ll].map(t => ({ ...t, skill: 'listening' }))));
-  return [...await cache, ...S.gen];
+const get = u => fetch(u).then(r => { if (!r.ok) throw new Error('Test yüklənmədi. İnterneti yoxla və ya Ayarlardan offline üçün yüklə.'); return r.json(); });
+const once = f => { let p; return () => (p ||= f().catch(e => { p = null; throw e; })); };
+const count = g => (g.t === 'gap' ? Object.keys(g.a).length : g.t === 'multi' ? g.n.length : g.items.length);
+const old = once(async () => {
+  const [r1, r2, l1, l2, rl, ll] = await Promise.all(['reading1', 'reading2', 'listening1', 'listening2', 'reading-levels', 'listening-levels'].map(f => import(`../data/${f}.js`).then(m => m.default)));
+  return [r1, r2, ...rl].map(t => ({ ...t, skill: 'reading' })).concat([l1, l2, ...ll].map(t => ({ ...t, skill: 'listening' })));
+});
+const bank = once(() => get('data/bank.json'));
+const light = t => ({ ...t, parts: t.parts.map(p => ({ title: p.title, tags: [...new Set(p.groups.map(g => g.tag || g.t))], n: p.groups.reduce((s, g) => s + count(g), 0) })) });
+
+/* list of every test without the texts; byId loads one test in full */
+export const tests = async () => [...(await old()).map(light), ...await bank(), ...S.gen.filter(g => g.parts).map(light)];
+export async function byId(id) {
+  const t = [...await old(), ...S.gen].find(x => x.id === id);
+  if (t || !/^[LR]\d\d$/.test(id)) return t;
+  return get(`data/${id[0].toLowerCase()}/${id}.json`);
 }
-export const byId = async id => (await tests()).find(t => t.id === id);
-let times;
-export const lineTimes = async key => (times ||= fetch('audio/times.json').then(r => r.json()), (await times)[key]);
+const times = once(() => get('audio/times.json'));
+export const lineTimes = async key => (await times())[key] || get(`audio/t/${key}.json`).then(j => j.t);
 
 export function lines(part) {
   return part.script.trim().split('\n').map(l => l.trim()).filter(l => l && !/^\[p\d+\]$/.test(l)).map(l => { const i = l.indexOf(': '); return { who: l.slice(0, i), t: l.slice(i + 2) }; });

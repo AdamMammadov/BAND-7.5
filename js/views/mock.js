@@ -1,20 +1,22 @@
 import { $, $$, esc, day, shuffle } from '../util.js';
 import { S, save, overall, track } from '../store.js';
 import { tests } from '../tests.js';
-import { task1, task2 } from '../../data/writing.js';
+import { tasks } from '../writing-bank.js';
 
 export default async function (el) {
   const m = S.mock;
   if (!m) {
     const full = (await tests()).filter(t => t.kind === 'full'), past = S.hist.filter(h => h.skill === 'mock');
+    const opts = k => { const l = full.filter(t => t.skill === k), un = l.find(t => t.parts.every((_, i) => !S.seen[`${t.id}:${i}`])); return l.map(t => `<option value="${t.id}" ${t === un ? 'selected' : ''}>${+t.id.slice(1)}. ${esc(t.title)}${t.parts.every((_, i) => S.seen[`${t.id}:${i}`]) ? ' (həll olunub)' : t.parts.some((_, i) => S.seen[`${t.id}:${i}`]) ? ' (başlanıb)' : ''}</option>`).join(''); };
     el.innerHTML = `<header class="top"><h1>Tam imtahan</h1><p>Əsl ardıcıllıq: Listening, Reading, Writing, sonra Speaking. İlk üçü fasiləsiz 2 saat 45 dəqiqə çəkir. Tərcümə bağlıdır, səs bir dəfə gedir. Telefonu kənara qoy və qulaqcıq tax.</p></header>
-    <form id="f" style="max-width:480px"><label class="f"><span>Listening</span><select id="l">${full.filter(t => t.skill === 'listening').map(t => `<option value="${t.id}">${esc(t.title)}${S.seen[`${t.id}:0`] ? ' (həll olunub)' : ''}</option>`).join('')}</select></label><label class="f"><span>Reading</span><select id="r">${full.filter(t => t.skill === 'reading').map(t => `<option value="${t.id}">${esc(t.title)}${S.seen[`${t.id}:0`] ? ' (həll olunub)' : ''}</option>`).join('')}</select></label><button>İmtahana başla</button></form>
+    <form id="f" style="max-width:480px"><label class="f"><span>Listening</span><select id="l">${opts('listening')}</select></label><label class="f"><span>Reading</span><select id="r">${opts('reading')}</select></label><button>İmtahana başla</button></form>
     ${past.length ? `<section class="blk" style="margin-top:36px;max-width:640px"><h2>Əvvəlki imtahanlar</h2><table><tr><th>Tarix</th><th>L</th><th>R</th><th>W</th><th>S</th><th>Ümumi</th></tr>${past.slice(-10).reverse().map(h => `<tr><td>${h.date}</td>${h.parts.map(p => `<td>${p ? p.toFixed(1) : ''}</td>`).join('')}<td><b>${h.band ? h.band.toFixed(1) : ''}</b></td></tr>`).join('')}</table></section>` : ''}`;
+    const W = await tasks();
     $('#f').onsubmit = e => {
       e.preventDefault();
       const un = a => a.filter(t => !S.essays.some(x => x.task === t.id)), p = a => shuffle(un(a).length ? un(a) : a)[0].id;
-      S.mock = { l: $('#l').value, r: $('#r').value, t1: p(task1), t2: p(task2), res: {}, at: day() };
-      ['l', 'r'].forEach(k => delete S.draft[`${S.mock[k]}:exam`]);
+      S.mock = { l: $('#l').value, r: $('#r').value, t1: p(W.filter(t => t.n === 1)), t2: p(W.filter(t => t.n === 2)), res: {}, at: day() };
+      ['l', 'r'].forEach(k => { delete S.draft[`${S.mock[k]}:exam`]; delete S.done[`${S.mock[k]}:exam`]; });
       ['t1', 't2'].forEach(k => delete S.draft[`w:${S.mock[k]}`]);
       save();
       location.hash = `#/test/${S.mock.l}/exam/mock`;

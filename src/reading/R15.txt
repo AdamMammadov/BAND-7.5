@@ -40,8 +40,8 @@ an example of the commercial use of smells >> pump the smell of fresh bread
 a reference to a work of fiction >> the first volume of Marcel Proust's great novel
 == multi
 Q Which TWO findings about smell and memory are mentioned in the passage? >> no more precise and no more detailed than the others
-+ Memories that are caused by smells often come from an early period of life.
-+ Memories that are caused by smells are not more exact than other memories.
++ Memories that are caused by smells often come from an early period of life. >> The smells led further back
++ Memories that are caused by smells are not more exact than other memories. >> no more precise and no more detailed than the others
 - Young people remember smells better than old people.
 - Pleasant smells are remembered better than unpleasant ones.
 - Smells help us to remember words.

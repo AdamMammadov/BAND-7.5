@@ -7,13 +7,13 @@ import { hush } from './speech.js';
 const NAV = [
   ['', 'home', 'Bu gün'], ['mock', 'clock', 'Tam imtahan'], null,
   ['listening', 'headphones', 'Listening'], ['reading', 'book', 'Reading'], ['writing', 'pen', 'Writing'], ['speaking', 'mic', 'Speaking'],
-  ['grammar', 'rules', 'Qrammatika'], ['vocab', 'cards', 'Lüğət'], null,
+  ['grammar', 'rules', 'Qrammatika'], ['vocab', 'cards', 'Lüğət'], ['phrases', 'quote', 'İfadələr'], ['pron', 'sound', 'Tələffüz'], ['media', 'radio', 'Podcast və audio'], null,
   ['weak', 'target', 'Zəif nöqtələr'], ['strategy', 'key', 'Strategiya'], ['videos', 'play', 'Videolar'], ['library', 'shelf', 'Kitablar'], null,
   ['check', 'plan', 'Mətn yoxlama'], ['translate', 'swap', 'Tərcümə'], ['notes', 'note', 'Qeyd dəftəri'], ['settings', 'gear', 'Ayarlar']
 ];
 const ROUTES = {
   '': 'home', mock: 'mock', listening: 'tests', reading: 'tests', test: 'test', writing: 'writing', speaking: 'speaking', grammar: 'grammar', vocab: 'vocab',
-  weak: 'weak', strategy: 'strategy', videos: 'videos', library: 'library', check: 'check', translate: 'translator', notes: 'notes', settings: 'settings', level: 'level', dictation: 'dictation'
+  weak: 'weak', strategy: 'strategy', videos: 'videos', library: 'library', check: 'check', translate: 'translator', notes: 'notes', settings: 'settings', level: 'level', dictation: 'dictation', phrases: 'phrases', pron: 'pron', media: 'media'
 };
 
 const main = $('#main');
@@ -22,7 +22,7 @@ let leave;
 function shell(cur) {
   const link = ([h, i, t]) => `<a class="nav" href="#/${h}" ${h === cur ? 'aria-current="page"' : ''}>${icon(i)}${t}</a>`;
   $('#side').innerHTML = `<a class="brand" href="#/">Band 7.5</a>${NAV.map(n => n ? link(n) : '<hr>').join('')}<div class="net">${navigator.onLine ? 'Online' : 'Offline: AI, video və cümlə tərcüməsi bağlıdır'}</div>`;
-  $('#tabs').innerHTML = [NAV[0], NAV[3], NAV[4], NAV[8]].map(([h, i, t]) => `<a href="#/${h}" ${h === cur ? 'aria-current="page"' : ''}>${icon(i)}${t}</a>`).join('') + `<button type="button" id="more-nav" aria-expanded="false">${icon('menu')}Bölmələr</button>`;
+  $('#tabs').innerHTML = ['', 'listening', 'reading', 'writing'].map(k => NAV.find(n => n?.[0] === k)).map(([h, i, t]) => `<a href="#/${h}" ${h === cur ? 'aria-current="page"' : ''}>${icon(i)}${t}</a>`).join('') + `<button type="button" id="more-nav" aria-expanded="false">${icon('menu')}Bölmələr</button>`;
   $('#more-nav').onclick = () => { const o = $('#side').classList.toggle('open'); $('#more-nav').setAttribute('aria-expanded', o); };
   $('#fab').innerHTML = `${icon('chat')}<span>Müəllim</span>`;
 }
@@ -68,4 +68,4 @@ addEventListener('offline', () => shell(location.hash.slice(2).split('/')[0]));
 $('#fab').onclick = () => openDock();
 setInterval(() => { if (!document.hidden) track('min'); }, 60000);
 await go();
-if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(console.warn);
+if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').then(() => navigator.serviceWorker.ready).then(r => r.active.postMessage('texts')).catch(console.warn);

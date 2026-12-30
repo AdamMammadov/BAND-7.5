@@ -1,36 +1,41 @@
 import { esc } from './util.js';
+import { maps as drawn, plan } from './maps.js';
 
 const C = i => `var(--s${i + 1})`;
-const legend = n => `<div class="legend">${n.map((x, i) => `<span><i style="background:${C(i)}"></i>${esc(x)}</span>`).join('')}</div>`;
+const legend = n => n.length < 2 ? '' : `<div class="legend">${n.map((x, i) => `<span><i style="background:${C(i)}"></i>${esc(x)}</span>`).join('')}</div>`;
+const num = v => (Math.abs(v) >= 1000 ? (+v.toFixed(2)).toLocaleString('en-GB') : String(+v.toFixed(2)));
+const edge = (max, unit) => Math.max(34, num(max).length * 8.2 + (unit === '%' ? 26 : 14));
+const unitOf = d => (d.unit && d.unit !== '%' ? `<p class="unit en">${esc(d.unit[0].toUpperCase() + d.unit.slice(1))}</p>` : '');
 const nice = m => { const s = 10 ** Math.floor(Math.log10(m)); return [1, 2, 2.5, 5, 10].map(k => k * s).find(k => k * 5 >= m) || s * 10; };
 
 function tableOf(d) {
   const k = Object.keys(d.series);
-  return `<details><summary>Cədvəl kimi bax</summary><div class="scroll"><table class="data en"><tr><th></th>${k.map(x => `<th>${esc(x)}</th>`).join('')}</tr>${d.x.map((x, i) => `<tr><th>${esc(x)}</th>${k.map(s => `<td>${d.series[s][i]}</td>`).join('')}</tr>`).join('')}</table></div></details>`;
+  return `<details><summary>Cədvəl kimi bax</summary><div class="scroll"><table class="data en"><tr><th></th>${k.map(x => `<th>${esc(x)}</th>`).join('')}</tr>${d.x.map((x, i) => `<tr><th>${esc(x)}</th>${k.map(s => `<td>${num(d.series[s][i])}</td>`).join('')}</tr>`).join('')}</table></div></details>`;
 }
 function axes(max, step, W, H, L, B, unit) {
   let s = '';
   for (let v = 0; v <= max + 1e-9; v += step) {
     const y = H - B - v / max * (H - B - 14);
-    s += `<line x1="${L}" x2="${W}" y1="${y}" y2="${y}" class="grid"/><text x="${L - 8}" y="${y + 4}" text-anchor="end">${+v.toFixed(2)}${unit === '%' ? '%' : ''}</text>`;
+    s += `<line x1="${L}" x2="${W}" y1="${y}" y2="${y}" class="grid"/><text x="${L - 8}" y="${y + 4}" text-anchor="end">${num(v)}${unit === '%' ? '%' : ''}</text>`;
   }
   return s;
 }
 function line(d) {
-  const W = 460, H = 290, L = 46, B = 30, R = 24, names = Object.keys(d.series);
-  const top = Math.max(...Object.values(d.series).flat()), step = nice(top), max = Math.ceil(top / step) * step;
+  const W = 460, H = 290, B = 30, R = 24, names = Object.keys(d.series);
+  const top = Math.max(...Object.values(d.series).flat()), step = nice(top), max = Math.ceil(top / step) * step, L = edge(max, d.unit);
   const X = i => L + 10 + i * (W - L - R - 10) / (d.x.length - 1), Y = v => H - B - v / max * (H - B - 14);
-  return `${legend(names)}<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Line graph">${axes(max, step, W, H, L, B, d.unit)}
+  return `${legend(names)}${unitOf(d)}<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Line graph">${axes(max, step, W, H, L, B, d.unit)}
     ${d.x.map((x, i) => `<text x="${X(i)}" y="${H - 8}" text-anchor="middle">${x}</text>`).join('')}
     ${names.map((n, k) => `<polyline points="${d.series[n].map((v, i) => `${X(i)},${Y(v)}`).join(' ')}" fill="none" stroke="${C(k)}" stroke-width="2.5" stroke-linejoin="round"/>${d.series[n].map((v, i) => `<circle cx="${X(i)}" cy="${Y(v)}" r="4.5" fill="${C(k)}" class="dot"/>`).join('')}`).join('')}
     ${d.x.map((x, i) => { const w = (W - L - R) / (d.x.length - 1); return `<rect class="hit" x="${X(i) - w / 2}" y="0" width="${w}" height="${H - B}" data-tip="${esc(`${x}: ${names.map(n => `${n} ${d.series[n][i]}${d.unit === '%' ? '%' : ''}`).join(', ')}`)}"/>`; }).join('')}</svg>${tableOf(d)}`;
 }
+const split = (t, max) => String(t).split(' ').reduce((a, w) => (a.length && (a.at(-1) + ' ' + w).length <= Math.max(max, 4) ? (a[a.length - 1] += ' ' + w) : a.push(w), a), []);
 function bar(d) {
-  const W = 460, H = 290, L = 30, B = 30, names = Object.keys(d.series);
-  const top = Math.max(...Object.values(d.series).flat()), step = nice(top), max = Math.ceil(top / step) * step;
-  const g = (W - L) / d.x.length, bw = Math.min(34, (g - 18) / names.length), Y = v => H - B - v / max * (H - B - 14);
-  return `${legend(names)}<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Bar chart">${axes(max, step, W, H, L, B, d.unit)}
-    ${d.x.map((x, i) => { const x0 = L + g * i + (g - bw * names.length) / 2; return names.map((n, k) => { const v = d.series[n][i], y = Y(v), h = H - B - y; return `<path d="M${x0 + k * bw + 1} ${H - B}v${-(h - 4)}q0-4 4-4h${bw - 10}q4 0 4 4v${h - 4}z" fill="${C(k)}" data-tip="${esc(`${x}, ${n}: ${v} ${d.unit}`)}"/><text x="${x0 + k * bw + bw / 2}" y="${y - 5}" text-anchor="middle">${v}</text>`; }).join('') + `<text x="${L + g * i + g / 2}" y="${H - 8}" text-anchor="middle">${esc(x)}</text>`; }).join('')}</svg>${tableOf(d)}`;
+  const W = 460, names = Object.keys(d.series);
+  const top = Math.max(...Object.values(d.series).flat()), step = nice(top), max = Math.ceil(top / step) * step, L = edge(max, d.unit);
+  const g = (W - L) / d.x.length, bw = Math.min(34, (g - 10) / names.length), lab = d.x.map(x => split(x, Math.floor(g / 7.2))), rows = Math.max(...lab.map(x => x.length)), B = 16 + rows * 15, H = 275 + rows * 15, small = bw < 22, Y = v => H - B - v / max * (H - B - 14);
+  return `${legend(names)}${unitOf(d)}<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Bar chart">${axes(max, step, W, H, L, B, d.unit)}
+    ${d.x.map((x, i) => { const x0 = L + g * i + (g - bw * names.length) / 2; return names.map((n, k) => { const v = d.series[n][i], y = Y(v), h = H - B - y; return `<path d="M${x0 + k * bw + 1} ${H - B}v${-(h - 4)}q0-4 4-4h${bw - 10}q4 0 4 4v${h - 4}z" fill="${C(k)}" data-tip="${esc(`${x}, ${n}: ${v} ${d.unit}`)}"/><text x="${x0 + k * bw + bw / 2}" y="${y - 5}" text-anchor="middle"${small ? ' class="tiny"' : ''}>${num(v)}</text>`; }).join('') + lab[i].map((t, j) => `<text x="${L + g * i + g / 2}" y="${H - B + 17 + j * 15}" text-anchor="middle"${lab.flat().some(q => q.length * 7.4 > g) ? ' class="tiny"' : ''}>${esc(t)}</text>`).join(''); }).join('')}</svg>${tableOf(d)}`;
 }
 function pie(d) {
   const names = Object.keys(d.series);
@@ -39,7 +44,7 @@ function pie(d) {
     const s = d.series[n], sum = s.reduce((x, y) => x + y, 0);
     return `<figure><svg viewBox="0 0 220 220" role="img" aria-label="Pie chart ${esc(n)}">${s.map((v, i) => {
       const b = a + v / sum * 2 * Math.PI, m = (a + b) / 2, p = (r, t) => `${110 + r * Math.cos(t)} ${110 + r * Math.sin(t)}`;
-      const out = `<path d="M110 110L${p(100, a)}A100 100 0 ${b - a > Math.PI ? 1 : 0} 1 ${p(100, b)}Z" fill="${C(i)}" class="slice" data-tip="${esc(`${d.x[i]}: ${v}%`)}"/><text x="${110 + 72 * Math.cos(m)}" y="${115 + 72 * Math.sin(m)}" text-anchor="middle" class="on">${v}%</text>`;
+      const out = `<path d="M110 110L${p(100, a)}A100 100 0 ${b - a > Math.PI ? 1 : 0} 1 ${p(100, b)}Z" fill="${C(i)}" class="slice" data-tip="${esc(`${d.x[i]}: ${v}%`)}"/><text x="${110 + 72 * Math.cos(m)}" y="${115 + 72 * Math.sin(m)}" text-anchor="middle" class="on">${v / sum < 0.045 ? '' : `${v}%`}</text>`;
       a = b;
       return out;
     }).join('')}</svg><figcaption class="en">${esc(n)}</figcaption></figure>`;
@@ -47,11 +52,12 @@ function pie(d) {
   return `${legend(d.x)}<div class="pies">${names.map(one).join('')}</div>${tableOf(d)}`;
 }
 const table = d => `<div class="scroll"><table class="data en"><tr>${d.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr>${d.rows.map(r => `<tr>${r.map((c, i) => i ? `<td>${esc(c)}</td>` : `<th>${esc(c)}</th>`).join('')}</tr>`).join('')}</table></div>`;
-const process = d => `<ol class="process en">${d.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>`;
+const process = d => `<ol class="process en">${d.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>${d.loop ? '<p class="en loop">The last stage leads back to the first one.</p>' : ''}`;
 
 const tree = (x, y, r = 11) => `<circle cx="${x}" cy="${y}" r="${r}" fill="var(--map-green)"/>`;
 const block = (x, y, w, h, t) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="2" class="block"/><text x="${x + w / 2}" y="${y + h / 2 + 4}" text-anchor="middle">${t}</text>`;
 export const maps = {
+  ...drawn,
   seaton: () => {
     const base = `<rect width="300" height="260" class="land"/><path d="M0 0h300v44q-80 16-150 4T0 50z" class="water"/><text x="150" y="26" text-anchor="middle">Sea</text><path d="M0 172h300" class="road"/><path d="M150 172v88" class="road"/>`;
     const a = `${base}${block(118, 58, 64, 30, 'Harbour')}${block(14, 108, 92, 34, 'Fish market')}${block(20, 196, 60, 34, 'School')}${block(200, 108, 80, 40, 'Farmland')}${[205, 225, 245, 265, 215, 235, 255].map((x, i) => tree(x, i < 4 ? 206 : 228)).join('')}<text x="236" y="252" text-anchor="middle">Woods</text>`;
@@ -71,7 +77,9 @@ export const maps = {
       ${L('A', 206, 344)}${L('B', 150, 200)}${L('C', 40, 220)}${L('D', 168, 62)}${L('E', 478, 46)}${L('F', 372, 200)}${L('G', 480, 210)}${L('H', 480, 358)}</svg>`;
   }
 };
-export const chart = t => `<div class="viz">${{ line, bar, pie, table, process, map: d => maps[d.map]() }[t.kind](t.data)}</div>`;
+const twoMaps = d => (d.maps ? `<div class="pies two-maps">${d.maps.map(m => `<figure><svg viewBox="0 0 300 260" class="map small-t" role="img" aria-label="Map, ${esc(m.t)}"><rect width="300" height="260" class="land"/>${plan(m.items)}</svg><figcaption class="en">${esc(m.t)}</figcaption></figure>`).join('')}</div>` : maps[d.map]());
+const KIND = { line, bar, pie, table, process, map: twoMaps };
+export const chart = t => (t.kind === 'mixed' ? t.data.map(x => `<figure class="mix"><figcaption class="en">${esc(x.title)}</figcaption>${chart(x)}</figure>`).join('') : `<div class="viz">${KIND[t.kind](t.data)}</div>`);
 
 export function trend(points, target) {
   if (points.length < 2) return '';

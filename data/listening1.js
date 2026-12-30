@@ -2,7 +2,7 @@ export default {
 id: 'L1', title: 'Listening Test 1', kind: 'full', level: 'B2-C1',
 parts: [
 {
-title: 'Part 1: Daşınma şirkətinə zəng',
+title: 'A call to a removals company',
 voices: { N: 'bm_lewis', W: 'bf_emma', M: 'bm_george' },
 names: { N: 'Narrator', W: 'Agent', M: 'Customer' },
 script: `
@@ -60,7 +60,7 @@ ex: { 1: 'Ad hərflənir: T-H-O-R-N-E. Hərfləmədə E, I, A və G, J hərflər
 ]
 },
 {
-title: 'Part 2: Təbiət parkında könüllülər',
+title: 'Volunteering at a nature reserve',
 voices: { N: 'bm_lewis', S: 'bf_isabella' },
 names: { N: 'Narrator', S: 'Park manager' },
 script: `
@@ -101,7 +101,7 @@ groups: [
 ]
 },
 {
-title: 'Part 3: Tələbələr və müəllim layihəni müzakirə edir',
+title: 'Students and a tutor discuss a project',
 voices: { N: 'bm_lewis', T: 'bm_daniel', A: 'bf_alice', B: 'bm_fable' },
 names: { N: 'Narrator', T: 'Dr Reid', A: 'Priya', B: 'Tom' },
 script: `
@@ -163,7 +163,7 @@ groups: [
 ]
 },
 {
-title: 'Part 4: Mühazirə, buz ticarəti',
+title: 'Lecture: the ice trade',
 voices: { N: 'bm_lewis', L: 'bm_george' },
 names: { N: 'Narrator', L: 'Lecturer' },
 script: `

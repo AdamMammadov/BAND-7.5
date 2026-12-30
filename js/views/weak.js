@@ -5,19 +5,22 @@ import { tagName, linkFor, weakList, ERR } from './home.js';
 import { trend } from '../charts.js';
 import { drill, newDrill } from './grammar.js';
 import { openDock } from '../dock.js';
+import { WHY, FIX } from '../coach.js';
 
-const label = e => (e.kind === 'grammar' ? tagName(e.tag) : e.fix ? `${e.kind === 'speaking' ? 'Danışıq' : 'Yazı'}: ${ERR[e.tag] || e.tag}` : `${e.kind === 'reading' ? 'Reading' : 'Listening'}: ${TAGS[e.tag] || e.tag}`);
-const link = e => (e.kind === 'grammar' ? `#/grammar/${e.tag.split(':')[1]}` : e.fix ? '' : e.go);
+const label = e => (e.kind === 'phrase' ? tagName(`phrases:${e.tag}`) : e.kind === 'grammar' ? tagName(e.tag) : e.fix ? `${e.kind === 'speaking' ? 'Danışıq' : 'Yazı'}: ${ERR[e.tag] || e.tag}` : `${e.kind === 'reading' ? 'Reading' : 'Listening'}: ${TAGS[e.tag] || e.tag}`);
+const link = e => (e.kind === 'phrase' ? `#/phrases/${e.tag}/0` : e.kind === 'grammar' ? `#/grammar/${e.tag.split(':')[1]}` : e.fix ? '' : e.go);
 
 export default function (el, [a]) {
   if (a === 'errors') return retry(el);
   const list = weakList(), due = S.errors.filter(e => e.box < 4 && e.due <= day()).length, open = S.errors.filter(e => e.box < 4);
   const by = {};
   open.forEach(e => { by[label(e)] = (by[label(e)] || 0) + 1; });
+  const why = Object.entries(S.why).filter(([k, n]) => WHY[k] && n).sort((a, b) => b[1] - a[1]), all = why.reduce((s, [, n]) => s + n, 0);
   const sk = [['listening', 'Listening'], ['reading', 'Reading'], ['writing', 'Writing'], ['speaking', 'Speaking']];
   el.innerHTML = `<header class="top"><h1>Zəif nöqtələr</h1><p>Hər cavabın burada sayılır. Faiz son 30 cavaba görədir, yəni irəliləyişi tez göstərir.</p><p class="row"><a class="btn" href="#/weak/errors">Səhvləri həll et (${due})</a><button class="ghost" id="t">Müəllimlə plan qur</button></p></header>
   ${list.length ? `<div class="grid2"><section class="blk"><h2>Dəqiqlik, zəifdən güclüyə</h2><ul class="bars">${list.slice(0, 24).map(w => `<li class="${w.p < 0.6 ? 'low' : ''}"><a href="${linkFor(w.k)}">${esc(tagName(w.k))}</a><div class="bar"><i style="width:${Math.max(3, w.p * 100)}%"></i></div><span class="n">${Math.round(w.p * 100)}%</span></li>`).join('')}</ul><p class="mute">Ada toxunsan, həmin mövzunun izahı və ya strategiyası açılır.</p></section>
   <div>${sk.map(([k, t]) => { const p = S.hist.filter(h => h.skill === k && h.band); return p.length > 1 ? `<section class="blk"><h2>${t}: bal dinamikası</h2>${trend(p.slice(-15), S.set.target)}</section>` : ''; }).join('')}
+  ${why.length ? `<section class="blk"><h2>Səhvlərin səbəbi</h2><p class="mute">Köməkçi ilə təhlildə qeyd etdiklərin.</p><ul class="bars">${why.map(([k, n]) => `<li><span>${WHY[k]}</span><div class="bar"><i style="width:${n / all * 100}%"></i></div><span class="n">${n}</span></li>`).join('')}</ul><p>${esc(FIX[why[0][0]])}</p></section>` : ''}
   <section class="blk"><h2>Zəif mövzuda AI məşqi</h2><div class="tags">${list.filter(w => /^(grammar|error):/.test(w.k) && !/pronunciation/.test(w.k)).slice(0, 6).map(w => `<button data-k="${esc(w.k)}">${esc(tagName(w.k))}</button>`).join('') || '<p class="mute">Qrammatika məşqi və ya yoxlanmış esse olandan sonra mövzular burada görünəcək.</p>'}</div><div id="msg"></div><div id="ex"></div></section>
   ${Object.keys(by).length ? `<section class="blk"><h2>Səhv dəftəri</h2><table>${Object.entries(by).sort((x, y) => y[1] - x[1]).slice(0, 12).map(([k, n]) => `<tr><td>${esc(k)}</td><td>${n}</td></tr>`).join('')}</table></section>` : ''}</div></div>`
     : '<p>Hələ məlumat azdır. Bir reading və ya listening hissəsi, bir qrammatika mövzusu və bir esse etsən, zəif yerlərin burada sıralanacaq.</p><p class="row"><a class="btn" href="#/reading">Reading</a><a class="btn ghost" href="#/grammar">Qrammatika</a></p>'}`;

@@ -2,7 +2,7 @@ export default {
 id: 'L2', title: 'Listening Test 2', kind: 'full', level: 'B2-C1',
 parts: [
 {
-title: 'Part 1: Dil kursuna yazılma',
+title: 'Joining a language course',
 voices: { N: 'bm_daniel', W: 'bf_lily', M: 'bm_fable' },
 names: { N: 'Narrator', W: 'Student', M: 'Course adviser' },
 script: `
@@ -62,7 +62,7 @@ ex: { 1: '"My sister\'s getting married" eşidilir, sonra "at the wedding". Boş
 ]
 },
 {
-title: 'Part 2: Yeni idman mərkəzinin açılışı',
+title: 'The opening of a sports centre',
 voices: { N: 'bm_daniel', S: 'bm_george' },
 names: { N: 'Narrator', S: 'Presenter' },
 script: `
@@ -103,7 +103,7 @@ groups: [
 ]
 },
 {
-title: 'Part 3: Qida israfı haqqında təqdimat',
+title: 'A presentation on food waste',
 voices: { N: 'bm_daniel', A: 'bf_emma', B: 'bm_lewis' },
 names: { N: 'Narrator', A: 'Maya', B: 'Oliver' },
 script: `
@@ -161,7 +161,7 @@ groups: [
 ]
 },
 {
-title: 'Part 4: Mühazirə, şəhər ağacları',
+title: 'Lecture: trees in cities',
 voices: { N: 'bm_daniel', L: 'bf_isabella' },
 names: { N: 'Narrator', L: 'Lecturer' },
 script: `

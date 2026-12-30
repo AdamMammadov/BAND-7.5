@@ -2,16 +2,18 @@ import { $, $$, esc, md, toast, uid } from '../util.js';
 import { S, save, mark, addError, track } from '../store.js';
 import g1 from '../../data/grammar1.js';
 import g2 from '../../data/grammar2.js';
+import g3 from '../../data/grammar3.js';
 import { clean } from '../quiz.js';
 import * as ai from '../ai.js';
 
-const G = [...g1, ...g2], L = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+const L = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+const G = [...g1, ...g2, ...g3].sort((a, b) => L.indexOf(a.lvl) - L.indexOf(b.lvl));
 const norm = s => clean(s).replace(/[.,!?]/g, '');
 
 export default function (el, [id]) {
   const g = G.find(x => x.id === id);
   if (g) return topic(el, g);
-  el.innerHTML = `<header class="top"><h1>Qrammatika</h1><p>A1-dən C2-yə 35 mövzu. İzah azərbaycancadır, hər mövzuda bizim dildən gələn tipik səhv göstərilir.</p></header><div class="grid2">${L.map(l => `<section class="blk"><h2>${l}</h2><ul class="list">${G.filter(x => x.lvl === l).map(x => { const s = S.stats[`grammar:${x.id}`], p = s && s.last.reduce((a, b) => a + b, 0) / s.last.length; return `<li class="${p >= 0.8 ? 'done' : ''}"><a class="item" href="#/grammar/${x.id}"><span class="check"></span><span class="t"><b>${esc(x.t)}</b></span>${s ? `<span class="score">${Math.round(p * 100)}%</span>` : ''}</a></li>`; }).join('')}</ul></section>`).join('')}</div>`;
+  el.innerHTML = `<header class="top"><h1>Qrammatika</h1><p>A1-dən C2-yə ${G.length} mövzu. İzah azərbaycancadır, hər mövzuda bizim dildən gələn tipik səhv göstərilir.</p></header><div class="grid2">${L.map(l => `<section class="blk"><h2>${l}</h2><ul class="list">${G.filter(x => x.lvl === l).map(x => { const s = S.stats[`grammar:${x.id}`], p = s && s.last.reduce((a, b) => a + b, 0) / s.last.length; return `<li class="${p >= 0.8 ? 'done' : ''}"><a class="item" href="#/grammar/${x.id}"><span class="check"></span><span class="t"><b>${esc(x.t)}</b></span>${s ? `<span class="score">${Math.round(p * 100)}%</span>` : ''}</a></li>`; }).join('')}</ul></section>`).join('')}</div>`;
 }
 
 export function drill(host, items, { tag, src, done }) {

@@ -67,6 +67,7 @@ const PATH = {
   chat: 'M4 5h16v11H10l-4 4v-4H4z', shelf: 'M5 4h3v16H5zM10 4h3v16h-3zM15.5 5l3-.8L22 19l-3 .8z', play: 'M4 5h16v14H4zM10 9l5 3-5 3z',
   key: 'M12 3l2.600 5.600 6 .7-4.5 4.200 1.200 6L12 16.500 6.700 19.500l1.200-6L3.400 9.300l6-.7z', swap: 'M4 8h14l-3-3M20 16H6l3 3', note: 'M6 3h9l4 4v14H6zM14 3v5h5M9 13h6M9 17h4',
   gear: 'M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 3v3M12 18v3M4.200 7.500l2.600 1.5M17.200 15l2.600 1.5M4.200 16.500 6.800 15M17.200 9l2.600-1.5', clock: 'M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16zM12 8v4l3 2',
+  quote: 'M5 17c3-1 4-3 4-6H5V6h6v5c0 4-2 7-6 8zM14 17c3-1 4-3 4-6h-4V6h6v5c0 4-2 7-6 8z', radio: 'M12 12v8M9 20h6M12 9a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM7.500 15a5.500 5.500 0 1 1 9 0M5 17.500a9 9 0 1 1 14 0',
   menu: 'M4 7h16M4 12h16M4 17h16', close: 'M6 6l12 12M18 6 6 18', sound: 'M4 10v4h3l5 4V6L7 10zM16 9a4 4 0 0 1 0 6M18.500 6.500a8 8 0 0 1 0 11'
 };
 export const icon = n => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="${PATH[n]}"/></svg>`;

@@ -40,8 +40,8 @@ a comparison of what children can see in two positions >> When a child crawls it
 evidence that children lose an ability for a time >> they marched over the edge without hesitation
 == multi
 Q Which TWO statements about infants who are learning to walk are made in the passage? >> Most of their journeys had no recognisable aim
-+ They often walk without wanting to reach anything.
-+ They walk at different ages in different cultures.
++ They often walk without wanting to reach anything. >> Most of their journeys had no recognisable aim
++ They walk at different ages in different cultures. >> they walked several months later than American children
 - They walk more when there are toys in the room.
 - They fall more often for each metre than children who crawl.
 - They walk better in the end if they begin early.

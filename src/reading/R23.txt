@@ -39,8 +39,8 @@ an illustration of the fact that a place can influence taste >> The wine that we
 an explanation of the limits of one part of the body >> But the tongue knows only five things
 == multi
 Q Which TWO of the following are mentioned as reasons why food tastes different on a plane? >> The dry air and the low pressure are partly to blame
-+ the condition of the air
-+ the level of noise
++ the condition of the air >> The dry air and the low pressure are partly to blame
++ the level of noise >> But the noise plays a part as well
 - the colour of the plates
 - the weight of the spoons
 - the way in which the food is described
