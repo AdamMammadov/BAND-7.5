@@ -1,0 +1,80 @@
+import { $, $$, esc, day, addDays } from '../util.js';
+import { S, save, band, overall, streak, dueCards } from '../store.js';
+import { TAGS } from '../quiz.js';
+import { tests } from '../tests.js';
+import grammar1 from '../../data/grammar1.js';
+import grammar2 from '../../data/grammar2.js';
+
+const SK = [['listening', 'Listening'], ['reading', 'Reading'], ['writing', 'Writing'], ['speaking', 'Speaking']];
+export const tagName = k => {
+  const [a, b] = k.split(':');
+  if (a === 'grammar') return `Qrammatika: ${[...grammar1, ...grammar2].find(g => g.id === b)?.t || b}`;
+  if (a === 'error') return `Yazı/danışıq: ${ERR[b] || b}`;
+  if (a === 'vocabulary') return 'Söz kartları';
+  if (a === 'dictation') return 'Diktə';
+  return `${a[0].toUpperCase() + a.slice(1)}: ${TAGS[b] || b}`;
+};
+export const ERR = { article: 'artikl (a/an/the)', agreement: 'mübtəda-xəbər uzlaşması', tense: 'zamanlar', preposition: 'ön sözlər', plural: 'cəm forması', 'word-choice': 'söz seçimi', collocation: 'söz birləşmələri', spelling: 'yazılış', punctuation: 'durğu işarələri', 'word-order': 'söz sırası', sentence: 'cümlə quruluşu', register: 'üslub', pronunciation: 'tələffüz' };
+export const weakList = () => Object.entries(S.stats).filter(([k, s]) => s.n >= 3 && k !== 'vocabulary').map(([k, s]) => ({ k, n: s.n, p: s.last.reduce((a, b) => a + b, 0) / s.last.length })).sort((a, b) => a.p - b.p);
+export const linkFor = k => {
+  const [a, b] = k.split(':');
+  if (a === 'grammar') return `#/grammar/${b}`;
+  if (a === 'error') return { article: '#/grammar/g19', agreement: '#/grammar/g23', tense: '#/grammar/g11', preposition: '#/grammar/g10', plural: '#/grammar/g07', punctuation: '#/grammar/g32', sentence: '#/grammar/g18' }[b] || '#/check';
+  return { tfng: '#/strategy/s-r2', ynng: '#/strategy/s-r2', headings: '#/strategy/s-r3', paragraph: '#/strategy/s-r3', features: a === 'listening' ? '#/strategy/s-l2' : '#/strategy/s-r3' }[b] || (a === 'listening' ? '#/strategy/s-l1' : '#/strategy/s-r4');
+};
+
+async function plan() {
+  const d = day();
+  if (S.plan.d === d) return S.plan.list;
+  const n = Math.floor(Date.now() / 864e5), all = await tests();
+  const g = [...grammar1, ...grammar2], order = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+  const from = Math.max(0, order.indexOf(S.level || 'B1') - 1);
+  const weakG = weakList().find(w => w.k.startsWith('grammar:') && w.p < 0.75)?.k.split(':')[1];
+  const topic = g.find(x => x.id === weakG) || g.find(x => order.indexOf(x.lvl) >= from && !S.stats[`grammar:${x.id}`]) || g[n % g.length];
+  const skill = n % 2 ? 'reading' : 'listening';
+  const open = all.filter(t => t.skill === skill).flatMap(t => t.parts.map((p, i) => ({ t, i }))).filter(x => !S.seen[`${x.t.id}:${x.i}`]);
+  const pick = open.find(x => x.t.kind === 'full') || open[0];
+  const list = [
+    { k: 'words', h: '#/vocab/review', t: 'Söz kartları', s: `${S.set.newWords} yeni söz və vaxtı çatmış təkrarlar`, need: 10 },
+    { k: 'grammar', h: `#/grammar/${topic.id}`, t: topic.t, s: `Qrammatika, ${topic.lvl}`, need: 1 },
+    pick ? { k: skill, h: `#/test/${pick.t.id}/${pick.i + 1}`, t: `${pick.t.title}, hissə ${pick.i + 1}`, s: `${skill === 'reading' ? 'Reading' : 'Listening'}, təxminən 20 dəqiqə`, need: 1 } : { k: skill, h: `#/${skill}`, t: 'AI ilə yeni test yarat', s: 'Hazır testlərin hamısını bitirmisən', need: 1 },
+    n % 2 ? { k: 'writing', h: '#/writing', t: 'Bir esse yaz', s: 'Task 1 və ya Task 2, vaxtla', need: 1 } : { k: 'speaking', h: '#/speaking', t: 'Bir cue card danış', s: '1 dəqiqə hazırlıq, 2 dəqiqə danışıq', need: 1 },
+    { k: 'errors', h: '#/weak/errors', t: 'Səhv dəftəri', s: 'Köhnə səhvləri yenidən həll et', need: 3 }
+  ];
+  S.plan = { d, list };
+  save();
+  return list;
+}
+
+export function ruler() {
+  const pos = b => (Math.max(4, Math.min(9, b)) - 4) / 5 * 94 + 3;
+  const pins = SK.map(([k, t]) => ({ t, b: band(k) })).filter(p => p.b).sort((a, b) => a.b - b.b);
+  pins.forEach((p, i) => { p.x = pos(p.b); p.up = i && p.x - pins[i - 1].x < 17 ? pins[i - 1].up + 1 : 0; });
+  const top = 62 + 38 * Math.max(0, ...pins.map(p => p.up));
+  const ticks = Array.from({ length: 51 }, (_, i) => {
+    const v = 4 + i / 10, whole = i % 10 === 0;
+    return `<i class="tick ${whole ? 'big' : ''}" style="left:${pos(v)}%${whole || i % 5 === 0 ? '' : ';height:9px'}">${whole ? `<b>${v}</b>` : ''}</i>`;
+  });
+  return `<div class="rule" role="img" aria-label="Bal şkalası. ${pins.map(p => `${p.t} ${p.b}`).join(', ')}. Hədəf ${S.set.target}" style="margin-top:${top}px">
+    ${pins.map(p => `<div class="pin" style="left:${p.x}%;--h:${10 + p.up * 38}px"><b>${p.b.toFixed(1)}</b>${p.t}</div>`).join('')}${ticks.join('')}
+    <div class="goal" style="left:${pos(S.set.target)}%"><span>Hədəf ${S.set.target}</span></div></div>`;
+}
+
+export default async function (el) {
+  const p = await plan(), log = S.log[day()] || {};
+  const bs = SK.map(([k]) => band(k)), full = bs.every(Boolean);
+  const left = S.set.exam ? Math.ceil((new Date(S.set.exam + 'T09:00') - Date.now()) / 864e5) : null;
+  const weak = weakList().filter(w => w.p < 0.8).slice(0, 4);
+  const known = bs.some(Boolean);
+  el.innerHTML = `
+  <header class="top"><h1>${full ? `Təxmini ümumi balın: ${overall(bs).toFixed(1)}` : known ? 'Davam edək' : 'Haradan başlayaq?'}</h1>
+    <p>${full ? 'Son nəticələrinə əsasən. Rəsmi bal deyil, istiqamət üçündür.' : known ? 'Şkalada hələ görünməyən bölmələrdən bir test həll et, ümumi bal hesablansın.' : 'Əvvəl 30 suallıq səviyyə testini keç, sonra bir reading və bir listening hissəsi həll et. Balların bu şkalada görünəcək.'}</p>
+    ${known || S.level ? '' : '<p class="row"><a class="btn" href="#/level">Səviyyə testi</a><a class="btn ghost" href="#/strategy/s-plan">12 həftəlik plan</a></p>'}</header>
+  ${ruler()}
+  <div class="figs"><div><b>${streak()}</b>gün ardıcıl</div><div><b>${log.min || 0}</b>dəqiqə bu gün</div><div><b>${dueCards().length}</b>söz təkrar gözləyir</div>${left !== null && left >= 0 ? `<div><b>${left}</b>gün imtahana qalıb</div>` : `<div><a href="#/settings">İmtahan tarixini yaz</a></div>`}</div>
+  <div class="grid2">
+    <section class="blk"><h2>Bugünkü plan</h2><ul class="list">${p.map(x => `<li class="${(log[x.k] || 0) >= x.need ? 'done' : ''}"><a class="item" href="${x.h}"><span class="check"></span><span class="t"><b>${esc(x.t)}</b><small>${esc(x.s)}</small></span></a></li>`).join('')}</ul></section>
+    <section class="blk"><h2>Ən çox itirdiyin yerlər</h2>${weak.length ? `<ul class="bars">${weak.map(w => `<li class="${w.p < 0.6 ? 'low' : ''}"><a href="${linkFor(w.k)}">${esc(tagName(w.k))}</a><div class="bar"><i style="width:${Math.max(3, w.p * 100)}%"></i></div><span class="n">${Math.round(w.p * 100)}%</span></li>`).join('')}</ul><p><a href="#/weak">Hamısına bax</a></p>` : '<p class="mute">Hələ kifayət qədər cavab yoxdur. Bir test həll edəndən sonra hansı sual növündə bal itirdiyin burada görünəcək.</p>'}
+    <h2 style="margin-top:32px">Son 7 gün</h2><ul class="bars">${[6, 5, 4, 3, 2, 1, 0].map(i => { const d = addDays(-i), m = S.log[d]?.min || 0; return `<li><span>${i ? new Date(d + 'T12:00').toLocaleDateString('az', { weekday: 'long' }) : 'Bu gün'}</span><div class="bar"><i style="width:${Math.min(100, m / 1.2)}%"></i></div><span class="n">${m}</span></li>`; }).join('')}</ul></section>
+  </div>`;
+}

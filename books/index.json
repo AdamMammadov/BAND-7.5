@@ -1,0 +1,128 @@
+[
+ {
+  "slug": "aesop",
+  "title": "Aesop's Fables for Children",
+  "author": "Aesop",
+  "lvl": "A2",
+  "words": 25463,
+  "ch": 138,
+  "kb": 136
+ },
+ {
+  "slug": "peter-rabbit",
+  "title": "The Tale of Peter Rabbit",
+  "author": "Beatrix Potter",
+  "lvl": "A2",
+  "words": 950,
+  "ch": 1,
+  "kb": 5
+ },
+ {
+  "slug": "happy-prince",
+  "title": "The Happy Prince and Other Tales",
+  "author": "Oscar Wilde",
+  "lvl": "B1",
+  "words": 16161,
+  "ch": 8,
+  "kb": 86
+ },
+ {
+  "slug": "wizard-of-oz",
+  "title": "The Wonderful Wizard of Oz",
+  "author": "L. Frank Baum",
+  "lvl": "B1",
+  "words": 39109,
+  "ch": 26,
+  "kb": 206
+ },
+ {
+  "slug": "alice",
+  "title": "Alice's Adventures in Wonderland",
+  "author": "Lewis Carroll",
+  "lvl": "B1",
+  "words": 26371,
+  "ch": 12,
+  "kb": 146
+ },
+ {
+  "slug": "railway-children",
+  "title": "The Railway Children",
+  "author": "E. Nesbit",
+  "lvl": "B1",
+  "words": 59193,
+  "ch": 28,
+  "kb": 328
+ },
+ {
+  "slug": "sherlock",
+  "title": "The Adventures of Sherlock Holmes",
+  "author": "Arthur Conan Doyle",
+  "lvl": "B2",
+  "words": 104340,
+  "ch": 43,
+  "kb": 565
+ },
+ {
+  "slug": "time-machine",
+  "title": "The Time Machine",
+  "author": "H. G. Wells",
+  "lvl": "B2",
+  "words": 32310,
+  "ch": 18,
+  "kb": 177
+ },
+ {
+  "slug": "helen-keller",
+  "title": "The Story of My Life",
+  "author": "Helen Keller",
+  "lvl": "B2",
+  "words": 134331,
+  "ch": 62,
+  "kb": 719
+ },
+ {
+  "slug": "jungle-book",
+  "title": "The Jungle Book",
+  "author": "Rudyard Kipling",
+  "lvl": "B2",
+  "words": 50770,
+  "ch": 22,
+  "kb": 271
+ },
+ {
+  "slug": "three-men",
+  "title": "Three Men in a Boat",
+  "author": "Jerome K. Jerome",
+  "lvl": "C1",
+  "words": 63677,
+  "ch": 33,
+  "kb": 341
+ },
+ {
+  "slug": "dorian-gray",
+  "title": "The Picture of Dorian Gray",
+  "author": "Oscar Wilde",
+  "lvl": "C1",
+  "words": 78504,
+  "ch": 36,
+  "kb": 426
+ },
+ {
+  "slug": "pride",
+  "title": "Pride and Prejudice",
+  "author": "Jane Austen",
+  "lvl": "C1",
+  "words": 121931,
+  "ch": 70,
+  "kb": 682
+ },
+ {
+  "slug": "walden",
+  "title": "Walden",
+  "author": "Henry David Thoreau",
+  "lvl": "C2",
+  "words": 115677,
+  "ch": 49,
+  "kb": 621
+ }
+]

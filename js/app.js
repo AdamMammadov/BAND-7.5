@@ -1,0 +1,70 @@
+import { $, $$, icon, esc } from './util.js';
+import { S, load, track } from './store.js';
+import { hide } from './pop.js';
+import { openDock } from './dock.js';
+import { hush } from './speech.js';
+
+const NAV = [
+  ['', 'home', 'Bu gün'], ['mock', 'clock', 'Tam imtahan'], null,
+  ['listening', 'headphones', 'Listening'], ['reading', 'book', 'Reading'], ['writing', 'pen', 'Writing'], ['speaking', 'mic', 'Speaking'],
+  ['grammar', 'rules', 'Qrammatika'], ['vocab', 'cards', 'Lüğət'], null,
+  ['weak', 'target', 'Zəif nöqtələr'], ['strategy', 'key', 'Strategiya'], ['videos', 'play', 'Videolar'], ['library', 'shelf', 'Kitablar'], null,
+  ['check', 'plan', 'Mətn yoxlama'], ['translate', 'swap', 'Tərcümə'], ['notes', 'note', 'Qeyd dəftəri'], ['settings', 'gear', 'Ayarlar']
+];
+const ROUTES = {
+  '': 'home', mock: 'mock', listening: 'tests', reading: 'tests', test: 'test', writing: 'writing', speaking: 'speaking', grammar: 'grammar', vocab: 'vocab',
+  weak: 'weak', strategy: 'strategy', videos: 'videos', library: 'library', check: 'check', translate: 'translator', notes: 'notes', settings: 'settings', level: 'level', dictation: 'dictation'
+};
+
+const main = $('#main');
+let leave;
+
+function shell(cur) {
+  const link = ([h, i, t]) => `<a class="nav" href="#/${h}" ${h === cur ? 'aria-current="page"' : ''}>${icon(i)}${t}</a>`;
+  $('#side').innerHTML = `<a class="brand" href="#/">Band 7.5</a>${NAV.map(n => n ? link(n) : '<hr>').join('')}<div class="net">${navigator.onLine ? 'Online' : 'Offline: AI, video və cümlə tərcüməsi bağlıdır'}</div>`;
+  $('#tabs').innerHTML = [NAV[0], NAV[3], NAV[4], NAV[8]].map(([h, i, t]) => `<a href="#/${h}" ${h === cur ? 'aria-current="page"' : ''}>${icon(i)}${t}</a>`).join('') + `<button type="button" id="more-nav" aria-expanded="false">${icon('menu')}Bölmələr</button>`;
+  $('#more-nav').onclick = () => { const o = $('#side').classList.toggle('open'); $('#more-nav').setAttribute('aria-expanded', o); };
+  $('#fab').innerHTML = `${icon('chat')}<span>Müəllim</span>`;
+}
+
+async function go() {
+  const [name = '', ...args] = decodeURIComponent(location.hash.replace(/^#\/?/, '')).split('/');
+  leave?.();
+  leave = null;
+  hide();
+  hush();
+  const cur = name === 'test' || name === 'dictation' ? (args[0]?.startsWith('R') ? 'reading' : args[0]?.startsWith('L') ? 'listening' : '') : name;
+  shell(cur);
+  $('#side').classList.remove('open');
+  document.title = `${NAV.find(n => n?.[0] === cur)?.[2] || 'Band 7.5'} | Band 7.5`;
+  const v = ROUTES[name] ?? 'home';
+  const fresh = main.cloneNode(false);
+  $('#main').replaceWith(fresh);
+  try {
+    const m = await import(`./views/${v}.js`);
+    leave = await m.default(fresh, args, name) || null;
+  } catch (e) {
+    console.error(e);
+    fresh.innerHTML = `<h1>Səhifə açılmadı</h1><p>${esc(e.message)}</p><p><a class="btn" href="#/">Əsas səhifə</a></p>`;
+  }
+  scrollTo(0, 0);
+}
+export const refresh = go;
+
+export function theme() {
+  const t = S.set.theme;
+  try { localStorage.theme = t; } catch { /* private mode */ }
+  if (t === 'auto') delete document.documentElement.dataset.theme;
+  else document.documentElement.dataset.theme = t;
+  document.documentElement.style.setProperty('--read', `${S.set.size}px`);
+}
+
+await load();
+theme();
+addEventListener('hashchange', go);
+addEventListener('online', () => shell(location.hash.slice(2).split('/')[0]));
+addEventListener('offline', () => shell(location.hash.slice(2).split('/')[0]));
+$('#fab').onclick = () => openDock();
+setInterval(() => { if (!document.hidden) track('min'); }, 60000);
+await go();
+if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(console.warn);
