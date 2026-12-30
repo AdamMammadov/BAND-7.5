@@ -1,0 +1,195 @@
+# L07 | A conference room, a nature reserve, language apps and the potato in Ireland
+@@ Booking a room for an event
+M=er:Manager, W=al:Customer
+You will hear a telephone conversation between a woman and the manager of a hotel about booking a room for an event.
+M: Orchard Hotel, events department. This is Greg.
+W: Hello, Greg. My name's Louise Farrow. I'm organising a day of training for my company, and I'm looking for a suitable room.
+M: OK, let me take some details. How many people will there be?
+W: At the moment there are 24, but we've got some new staff starting soon, so let's say 30 to be on the safe side.
+M: 30. And what date have you got in mind?
+W: Ideally the 17th of May.
+M: Let me check. I'm sorry, we've got a wedding on the 17th. I could do the day before, or the 19th.
+W: The day before is no good, half the team will be travelling. The 19th would work, though.
+M: Great. I'll put you down for the 19th. And the name of the company?
+W: It's Brightwell. B-R-I-G-H-T-W-E-L-L. We make office furniture.
+M: Thank you. Now, we've got three rooms that might suit you. There's the Garden Room, which is our biggest, but there's no projector in there. The Terrace Room is lovely, but it's on the second floor, and the lift's being repaired. So I think the best one for you is the Library.
+W: The Library sounds nice. Does it have real books?
+M: It does, yes. It holds 36 people, and there's a screen, a projector and a sound system.
+W: That's perfect. Is it quiet?
+M: Very. It looks out on the orchard, so there's no traffic.
+--- 6
+W: Now, how would you arrange the room? We don't want rows of chairs. People will be working in groups.
+M: In that case I'd suggest round tables, with six people at each.
+W: Yes, that would be ideal. And what about equipment? We'll need at least two flip charts.
+M: No problem. They're free, and so are pens and paper. You'll have to bring your own laptop, though.
+W: That's fine. And food?
+M: We usually serve coffee when people arrive, and then lunch in the restaurant at 12:30. You can have a hot meal or a buffet.
+W: I think a buffet's better. People can move around and talk.
+M: The buffet is £18 per person. That includes a dessert, and tea or coffee.
+W: OK. A few of our people don't eat meat.
+M: That's no trouble. Half of the dishes are vegetarian anyway. But if anyone has an allergy, please let us know a week before.
+W: I will. There's one person who can't eat nuts, I know that already.
+M: I'll make a note of that. No nuts.
+W: And is there parking?
+M: There is, but it's limited. We can keep 12 spaces for you. The rest would have to use the public car park in Station Road.
+W: That should be enough. A lot of us will come by train. How far is it from the station?
+M: It's a 20-minute walk, or we've got a minibus. It's free for guests, but you need to book it.
+W: The minibus sounds good. Could you book that for 8:45, please?
+M: 8:45. Done. Now, the total for the room is £340 for the day. We ask for 10 per cent when you book.
+W: That's fine. Could you send me an invoice by email? Our finance department won't pay anything without one.
+M: Of course. What's the address?
+W: It's l farrow at brightwell dot com.
+M: Lovely. You'll have it this afternoon.
+== form ONE WORD AND/OR A NUMBER | Orchard Hotel: event booking
+| Organiser | Louise Farrow |
+| Number of people | [[30/thirty]] |
+| Date | [[19/19th@I'll put you down for the 19th]] May |
+| Company | [[Brightwell]] (office [[furniture]]) |
+| Room | the [[Library@the best one for you is the Library]] |
+== notes ONE WORD AND/OR A NUMBER | Arrangements
+- Seating: six people at each round [[table/tables@round tables]]
+- Lunch: a [[buffet]] at £18 per person
+- One guest has an allergy to [[nuts]]
+- Parking: [[12/twelve]] spaces will be reserved
+- Transport from the station: a free [[minibus]] at 8:45
+- The hotel will send an invoice by email
+
+@@ Visiting a nature reserve
+S=mi:Warden
+You will hear the warden of a nature reserve talking to a group of visitors.
+S: Hello, and welcome to Marsh End. I'm Tom, one of the wardens. I'll talk for about five minutes, and then you can go and enjoy yourselves.
+S: This reserve is quite young. Forty years ago you'd have been standing in a potato field. The farmer who owned it couldn't make a living, because the land flooded every winter. In the end he stopped fighting the water, sold the land to us, and we let the sea come in. Within three years there were birds here that hadn't been seen in the county for a century.
+S: Most visitors come to see the birds of prey, and I hope you'll be lucky. But if you ask me what makes this place important, it's something much less exciting. It's the mud. One square metre of it contains more living things than the same area of rainforest. That's what the birds come for. And the grass that grows on it protects the villages behind us from storms.
+S: Now, you'll have noticed that we don't charge you to come in. We're often asked who pays for all this. We used to get most of our money from the government, but that stopped in 2015. We do sell a few things in the shop, but that hardly covers the electricity. The truth is that we depend on our members. There are 6,000 of them, and they each pay a small amount every month. If you've enjoyed your visit, please think about joining.
+S: One request. Please stay on the paths. That's partly for your own safety, because the tide comes in very fast here, but at this time of year there's a more important reason. Many of our birds make their nests on the ground, and the eggs look exactly like stones. You wouldn't even know that you'd stepped on one.
+S: And the best time to see things? People think it's early morning. That's true in a wood, but not here. What matters is the tide. When the water's high, the birds are pushed up close to the hides, and you'll get a wonderful view. Today that will be at about two o'clock. So have your lunch first.
+--- 16
+S: Let me tell you about our five hides. A hide, if you've never been in one, is a small wooden building where you can watch birds without being seen. They're all a bit different.
+S: The nearest is Heron Hide. It's only 200 metres away, and there are no steps, so it's the one for wheelchairs and for pushchairs.
+S: Then there's Kingfisher Hide, which overlooks the stream. It's very popular with photographers. It's got low windows, and you can sit there for hours with your camera. Please don't talk in there, or they'll give you a look.
+S: Curlew Hide is brand new. It was opened in March. It's the only one with heating, so if the wind's cold, that's where you'll find me.
+S: Owl Hide is in the trees, at the far end. You have to climb 32 steps, but from the top you can see all the way to the lighthouse. It's got the best view on the reserve.
+S: And lastly, Plover Hide. We built that one with the local primary school. There are pictures on the walls, a box of binoculars in small sizes, and nobody minds a bit of noise. If you've got children with you, start there.
+S: Now, the café closes at four, and the gates at half past five. Have a great day.
+== mcq
+Q Why did the farmer sell the land? >> the land flooded every winter
++ There was too much water on it.
+- He wanted to protect the birds.
+- Potatoes had become too cheap.
+Q What does the warden say is the most important thing about the reserve? >> It's the mud
++ the wet ground
+- the birds of prey
+- the rare plants
+Q Most of the reserve's money comes from >> we depend on our members
++ regular payments by supporters.
+- the government.
+- sales in the shop.
+Q Why does the warden ask visitors to stay on the paths? >> Many of our birds make their nests on the ground
++ to avoid damage to nests
+- because the ground is wet
+- because the paths are easier to walk on
+Q The best time to watch birds today will be >> Today that will be at about two o'clock
++ in the early afternoon.
+- early in the morning.
+- just before lunch.
+== match | What does the warden say about each hide? Choose FIVE answers from the box.
+Heron Hide = It is easy to reach. >> it's the one for wheelchairs and for pushchairs
+Kingfisher Hide = People should be quiet in it. >> Please don't talk in there
+Curlew Hide = It is warm. >> It's the only one with heating
+Owl Hide = It has the best view. >> It's got the best view on the reserve
+Plover Hide = It is suitable for families. >> If you've got children with you, start there
+x: It is closed at the moment.
+x: It is the oldest one.
+
+@@ A study of language-learning apps
+A=em:Chloe, B=mi:Marcus
+You will hear two students called Chloe and Marcus discussing a study they are doing on language-learning apps.
+A: Hi, Marcus. Did you get my notes on the first group of interviews?
+B: I did, thanks. They're really useful. So we've now got 18 people who've used a language app for at least six months. What strikes you so far?
+A: The first thing is why they started. I'd expected people to say they needed the language for work.
+B: Me too. Or for travel.
+A: A few did. But most of them said that they had a partner or grandparents who spoke it. So it's about family, basically.
+B: That's interesting, because the companies never mention that in their advertising. It's always somebody ordering coffee in Paris.
+A: Right. And the second thing was what kept them going. The apps count the number of days that you've studied without a break, and people get obsessed with that number.
+B: One man told me he'd done a lesson in the ambulance on the way to hospital, so that he wouldn't lose his 400 days.
+A: That's incredible. But is it learning? He admitted that he sometimes did the easiest exercise he could find, just to keep the number.
+B: Yes, that's what worries me. The thing that motivates people may actually stop them from doing anything difficult.
+A: We should definitely discuss that. Now, what about the test results?
+B: Well, we gave them a short test in the four skills. Reading was the best, and I suppose that's no surprise. Listening wasn't bad. Speaking was by far the weakest.
+A: Even though some of the apps have speaking exercises.
+B: They do, but nearly everyone switches them off. I asked why, and they said they felt silly talking to a phone on the bus.
+A: I can understand that. So the function's there, but people are too embarrassed to use it.
+--- 25
+B: Now, we've got to be careful about our method. Doctor Lund is bound to ask some hard questions.
+A: What do you think she'll pick on?
+B: Well, 18 is a small number, but for interviews that's normal. I'm more worried about who they are. We found them all through a post on social media.
+A: So they're probably people who like the apps. The ones who gave up after a week never answered us.
+B: Exactly. We've only talked to those who stayed. We need to say that clearly.
+A: And the other thing is that we didn't test them at the beginning. So we can't really say how much they've improved. All we know is how good they are now.
+B: You're right. I hadn't thought of that. Both of those have to go in the section on limitations.
+A: OK. Shall we plan what's left? I'll write up the interviews, since I did most of them.
+B: Fine. I'll do the statistics. And who's going to look at the earlier research?
+A: Could we split it? There are about a dozen articles.
+B: Let's do that. Six each. Then there's the poster for the conference. I'm hopeless at design.
+A: Leave that to me. I used to do posters for the theatre group. But could you book the printer? It gets busy at the end of term.
+B: Sure, I'll do it today. And we should thank the people who took part. I thought of a voucher.
+A: That's expensive for 18 people. I think they'd much rather know what we found out. Why don't we send them a summary?
+B: That's a nicer idea. We could write that together once the report's done.
+A: Perfect.
+== mcq
+Q Why did most of the people start using an app? >> most of them said that they had a partner or grandparents who spoke it
++ to communicate with relatives
+- to improve their career
+- to prepare for a holiday
+Q What do the students think about counting days of study? >> The thing that motivates people may actually stop them from doing anything difficult
++ It may lead people to choose tasks that are too easy.
+- It has little effect on how often people study.
+- It is the best way to learn a language.
+Q The skill in which people did worst was >> Speaking was by far the weakest
++ speaking.
+- listening.
+- reading.
+Q Why do people not use the speaking exercises? >> they said they felt silly talking to a phone on the bus
++ They are uncomfortable about being heard.
+- The exercises are too difficult.
+- Most apps do not offer them.
+== multi
+Q Which TWO problems with their method do the students decide to mention? >> We've only talked to those who stayed
++ the way in which people were chosen
++ the lack of a test at the start
+- the small number of people
+- the length of the interviews
+- the age of the people
+== match | Who will do each of the following tasks? Choose the correct letter.
+write up the interviews = Chloe >> I'll write up the interviews
+read the earlier research = both Chloe and Marcus >> Six each
+design the poster = Chloe >> Leave that to me
+book the printer = Marcus >> Sure, I'll do it today
+
+@@ Lecture: the potato and the Irish famine
+L=fa:Lecturer
+You will hear part of a lecture about the Irish potato famine of the 1840s.
+L: Good morning. Last week we looked at how the potato came to Europe from South America. Today we'll look at what happened in the country that depended on it most, and that's Ireland.
+L: By the 1840s, about eight and a half million people lived in Ireland, and roughly a third of them ate almost nothing but potatoes. It sounds like a miserable diet, but nutritionists tell us that it was surprisingly healthy. Potatoes with a little milk contain nearly everything that a person needs. In fact, army records show that Irish soldiers were taller than English soldiers at the time.
+L: Why did they rely on this one plant? The answer lies in the system of land. Most of the land belonged to a small number of families, many of whom lived in England. They let it out in smaller and smaller pieces. And potatoes were the only crop that could feed a family on such a tiny area. Farmers did grow wheat, and kept pigs, but these were sold to pay the rent.
+L: There was a second problem, which nobody understood at the time. Potatoes aren't grown from seeds, but from pieces of old potatoes. So every plant is a copy of its parent. And in Ireland nearly everyone planted the same variety. It was called the Lumper. It didn't taste very good, but it grew well in poor, wet ground. This meant that if one plant could catch a disease, all of them could.
+L: The disease arrived in the summer of 1845, probably on a ship from America. People woke up to a terrible smell. Fields that had been green the day before were black. The disease is caused by an organism rather like a fungus, and it spreads through the air, especially when the weather's damp. In that first year about a third of the crop was lost. In 1846 it was more than three-quarters.
+L: What did the government do? At first it bought maize from America and sold it cheaply. But people had never seen it before. It was very hard, and without proper mills, it couldn't be turned into flour. Eaten badly cooked, it made them ill. Later, the government paid people to build roads, many of which led nowhere, because it was believed that giving food away for nothing would make people lazy. Meanwhile, and this is still a cause of bitterness today, food was leaving Irish ports for England throughout those years.
+L: The results were terrible. About a million people died, more of them from fever than from hunger itself. And at least another million emigrated, mostly to North America. The population has never recovered. There are fewer people living on the island now than there were in 1841.
+L: What can we learn from this? The biologists' lesson is about variety. In the Andes, where the potato comes from, farmers grow dozens of different types in a single field. If one fails, others survive. Yet today, the world's agriculture is moving in the opposite direction. Almost all the bananas sold in Europe belong to one type, the Cavendish, and a disease is spreading through it right now.
+L: But economists tell us that there's a second lesson. A famine isn't simply a shortage of food. The Indian economist Amartya Sen studied several famines of the twentieth century, and he found that there was often enough food in the country. What people didn't have was money to buy it. The potato disease affected Belgium and Germany as well, but only in Ireland did it become a catastrophe. So the plant failed, but it was a political system that turned this failure into a famine.
+== notes ONE WORD ONLY | The Irish potato famine
+## Before 1845
+- A third of the people lived on potatoes, but their diet was fairly [[healthy]]
+- Other crops and animals were sold to pay the [[rent]]
+- Most farmers grew the same [[variety]], so all the plants could get the same disease
+## The disease
+- It probably came from America on a [[ship]]
+- It travels through the [[air]], mainly in wet weather
+## The government's reaction
+- Maize was imported, but people could not make [[flour]] from it
+- Poor people were paid to build [[roads]]
+## Effects and lessons
+- Most of those who died were killed by [[fever]]
+- A similar risk exists today for [[bananas]]
+- Amartya Sen: in a famine, people often lack [[money]], not food

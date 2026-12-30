@@ -1,0 +1,52 @@
+{
+"1": {
+"ex": "\"made in Japan\" ifadəsi alətin harada istehsal olunduğunu birbaşa göstərir.",
+"pp": []
+},
+"2": {
+"ex": "\"6 years ago\" ifadəsi alətin neçə il əvvəl alındığını qeyd edərək yaşını müəyyənləşdirir.",
+"pp": []
+},
+"3": {
+"ex": "\"small scratch on the back\" ifadəsi arxa hissədəki qüsuru dəqiq bildirir.",
+"pp": []
+},
+"4": {
+"ex": "\"put new strings on it\" ifadəsi simlərin ötən ay yeniləndiyini göstərir.",
+"pp": []
+},
+"5": {
+"ex": "\"take it this week, I'd accept £125\" ifadəsi həmin həftə götürüləcəyi halda endirimli qiyməti bildirir; £320 isə mağazadakı ilkin qiymət tuzağıdır.",
+"pp": [
+[
+"bought this week",
+"take it this week"
+]
+]
+},
+"6": {
+"ex": "\"a stand as well\" ifadəsi əlavə olaraq stendin də verildiyini bildirir.",
+"pp": []
+},
+"7": {
+"ex": "\"His name's Mr Lowry\" ifadəsi müəllimin adını birbaşa açıqlayır.",
+"pp": []
+},
+"8": {
+"ex": "\"48 Canal Street\" ünvanı və qarşısındakı \"old fire station\" obyekti yeri dəqiq göstərir.",
+"pp": []
+},
+"9": {
+"ex": "\"car park behind the church\" ifadəsi kilsənin arxasındakı dayanacağı göstərir; küçədə park etmək yalnız sakinlər üçündür tuzağına diqqət yetirin.",
+"pp": [
+[
+"Park",
+"car park"
+]
+]
+},
+"10": {
+"ex": "\"Cash, if possible\" ifadəsi ödənişin nağd edilməli olduğunu bildirir.",
+"pp": []
+}
+}

@@ -1,0 +1,62 @@
+{
+"1": {
+"ex": "\"Ryan Copeland\" adı mətndə hərflənməklə (\"C-O-P-E-L-A-N-D\") təsdiqlənir.",
+"pp": []
+},
+"2": {
+"ex": "\"3rd\" mətndəki \"3\" rəqəmi ilə eynidir, \"August\" ayı isə birbaşa cavabdır.",
+"pp": [
+[
+"3",
+"3rd"
+]
+]
+},
+"3": {
+"ex": "Ünvan mətndə \"62 Weaver Street\" olaraq tam şəkildə verilib.",
+"pp": []
+},
+"4": {
+"ex": "\"Chef\" sözü mətndə peşəni birbaşa ifadə edir.",
+"pp": []
+},
+"5": {
+"ex": "\"Neighbour\" sözü tövsiyə edən şəxsi dəqiq göstərir.",
+"pp": [
+[
+"recommended by a",
+"neighbour recommended you"
+]
+]
+},
+"6": {
+"ex": "\"2 years ago\" ifadəsi mətndə birbaşa cavab kimi qeyd olunub.",
+"pp": []
+},
+"7": {
+"ex": "\"Allergic to\" ifadəsi mətndəki \"allergic to\" ilə eynidir, \"penicillin\" isə allergiya mənbəyidir.",
+"pp": []
+},
+"8": {
+"ex": "\"8:20\" vaxtı mətndə birbaşa təklif olunur.",
+"pp": []
+},
+"9": {
+"ex": "\"£55\" qiyməti \"check-up\" üçün nəzərdə tutulub, \"price\" isə mətndə başqa kontekstdə keçir.",
+"pp": [
+[
+"Cost",
+"price"
+]
+]
+},
+"10": {
+"ex": "\"Above the bookshop\" mətndə klinikanın yerini dəqiq təsvir edir.",
+"pp": [
+[
+"above a",
+"above the"
+]
+]
+}
+}

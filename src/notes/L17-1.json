@@ -1,0 +1,57 @@
+{
+"1": {
+"ex": "Gediləcək hava limanı birbaşa \"Stansted\" olaraq qeyd edilir.",
+"pp": []
+},
+"2": {
+"ex": "Götürülmə vaxtı \"half past seven\" ifadəsi ilə dəqiqləşdirilir.",
+"pp": [
+[
+"7:30",
+"half past seven"
+]
+]
+},
+"3": {
+"ex": "Sərnişin sayı \"five of us\" ifadəsindən müəyyən edilir.",
+"pp": [
+[
+"5",
+"five"
+]
+]
+},
+"4": {
+"ex": "Baqajdakı əlavə əşya birbaşa \"pushchair\" sözü ilə adlandırılır.",
+"pp": []
+},
+"5": {
+"ex": "Küçənin adı \"Lindon\" olaraq verilir və operator tərəfindən hərfbəhərf yoxlanılır.",
+"pp": []
+},
+"6": {
+"ex": "Müştərinin soyadı \"Hadley\" kimi səslənir və hərflərlə təsdiqlənir.",
+"pp": []
+},
+"7": {
+"ex": "Evi tapmaq üçün \"blue gate\" ifadəsindəki \"gate\" sözü tələb olunur.",
+"pp": []
+},
+"8": {
+"ex": "Uçuş nömrəsi birbaşa \"2670\" rəqəmi ilə göstərilir.",
+"pp": []
+},
+"9": {
+"ex": "Sürücünün gözləyəcəyi məntəqə \"information\" sözü ilə tamamlanır.",
+"pp": []
+},
+"10": {
+"ex": "Hər səfərin qiyməti olan \"£85\" yayındırıcı rəqəmdir, ümumi məbləğ isə \"altogether\" sözü ilə \"£155\" qeyd olunur.",
+"pp": [
+[
+"Total",
+"altogether"
+]
+]
+}
+}

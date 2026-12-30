@@ -1,0 +1,90 @@
+{
+"11": {
+"ex": "Ötən il \"longer version\" təklif edildiyi və insanların yorulduğu qeyd olunur, deməli hazırkı gəzinti qısa olub.",
+"pp": []
+},
+"12": {
+"ex": "Yuxarıda güclü küləyin olacağı \"strong wind\" ifadəsi ilə vurğulanır. İstilik və ya yağış deyil, məhz küləyə hazır olmaq lazımdır.",
+"pp": [
+[
+"wind",
+"strong wind"
+]
+]
+},
+"13": {
+"ex": "Yolun balıqçılar deyil, hökumət tərəfindən qaçaqmalçılığın qarşısını almaq üçün \"officers\" üçün tikildiyi qeyd olunur.",
+"pp": [
+[
+"officials",
+"officers"
+],
+[
+"stop crime",
+"smuggling"
+]
+]
+},
+"14": {
+"ex": "Suitiləri qorxutmamaq üçün \"keep quiet\" olmaq tapşırılır. Şəkil çəkdirməyin problem olmadığı (\"Taking photos is no problem\") qeyd edilərək trap qurulub.",
+"pp": [
+[
+"avoid making a noise",
+"keep quiet"
+]
+]
+},
+"15": {
+"ex": "Qrupdan tez ayrılmaq istəyənlər mayaka çatmamış \"before we reach the lighthouse\" bələdçiyə xəbər verməlidirlər.",
+"pp": [
+[
+"inform the guide",
+"tell me"
+],
+[
+"before a certain point",
+"before we reach the lighthouse"
+]
+]
+},
+"16": {
+"ex": "Bütün insanların xilas edildiyi \"saved\" sözü ilə bildirilir ki, bu da xilasetməni ifadə edir.",
+"pp": [
+[
+"a rescue",
+"saved"
+]
+]
+},
+"17": {
+"ex": "Evin yiyəsinin rəssam olduğu \"home of a painter\" ifadəsindən aydın olur.",
+"pp": [
+[
+"an artist",
+"painter"
+]
+]
+},
+"18": {
+"ex": "Kənddə heç kimin bu barədə danışmasına icazə verilmədiyi \"nobody in the village was allowed to talk about it\" sözləri ilə gizli işə işarə edilir.",
+"pp": []
+},
+"19": {
+"ex": "Sahələrin yenidən \"wild flowers\" ilə dolu olduğu qeyd olunur.",
+"pp": [
+[
+"plants",
+"wild flowers"
+]
+]
+},
+"20": {
+"ex": "Dəyirmanın yenidən un istehsal etməyə başladığı \"producing flour\" ifadəsi ilə təsdiqlənir.",
+"pp": [
+[
+"food production",
+"producing flour"
+]
+]
+}
+}

@@ -1,0 +1,85 @@
+{
+"1": {
+"ex": "\"I'm a nurse\" ifadəsi birbaşa peşəni bildirir.",
+"pp": [
+[
+"Customer's job",
+"I'm a nurse"
+]
+]
+},
+"2": {
+"ex": "\"Hospital staff\" və \"15 per cent off\" ifadələri endirim faizini dəqiq göstərir.",
+"pp": [
+[
+"discount of",
+"off"
+],
+[
+"15%",
+"15 per cent"
+]
+]
+},
+"3": {
+"ex": "\"Any time before 4\" cümləsi vaxt məhdudiyyətini dəqiq müəyyən edir.",
+"pp": [
+[
+"use before",
+"before"
+]
+]
+},
+"4": {
+"ex": "\"Includes the swimming pool\" cümləsi Standard paketə daxil olan xidməti göstərir.",
+"pp": [
+[
+"includes use of the",
+"includes the"
+]
+]
+},
+"5": {
+"ex": "\"One massage a month\" ifadəsi Premium paketə daxil olan əlavəni təsdiqləyir.",
+"pp": []
+},
+"6": {
+"ex": "\"Megan Doyle\" adı birbaşa deyilərək hecalanır.",
+"pp": [
+[
+"Megan",
+"Megan Doyle"
+]
+]
+},
+"7": {
+"ex": "\"9 Quarry Lane\" ünvanı birbaşa qeyd olunur.",
+"pp": [
+[
+"9 ... Lane",
+"9 Quarry Lane"
+]
+]
+},
+"8": {
+"ex": "\"I hurt my knee\" və sonra \"The left\" cavabı zədənin yerini dəqiqləşdirir.",
+"pp": [
+[
+"Injury",
+"hurt my knee"
+],
+[
+"left",
+"The left"
+]
+]
+},
+"9": {
+"ex": "\"Better sleep\" məqsədi birbaşa dialoqda ifadə olunur.",
+"pp": []
+},
+"10": {
+"ex": "\"Please bring a towel\" cümləsi tələb olunan əşyanı göstərir.",
+"pp": []
+}
+}

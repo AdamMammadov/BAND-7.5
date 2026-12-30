@@ -1,0 +1,92 @@
+{
+"21": {
+"ex": "\"they always say less than the truth\" ifadəsi insanların verdiyi cavabların dəqiq olmadığını göstərir. \"Refuse to answer\" bir tələdir, çünki insanlar cavab verməkdən qaçmır, sadəcə doğru olmayan məlumat verir.",
+"pp": [
+[
+"People's answers would not be accurate",
+"they always say less than the truth"
+]
+]
+},
+"22": {
+"ex": "\"What I would change is the time of year\" cümləsi layihənin vaxtının uyğun olmadığını bildirir. \"Two weeks\" bir tələdir, çünki bu müddət layihənin müddətidir, səhv olan isə ilin vaxtıdır.",
+"pp": [
+[
+"It was done at an unsuitable time",
+"What I would change is the time of year"
+]
+]
+},
+"23": {
+"ex": "\"buying food as if they were still living in a family\" ifadəsi onların ehtiyaclarından çox miqdarda ərzaq aldıqlarını izah edir. \"Can't cook\" bir tələdir, çünki mətndə bunun səbəb olmadığı qeyd olunur.",
+"pp": [
+[
+"bought larger quantities than they needed",
+"buying food as if they were still living in a family"
+]
+]
+},
+"24": {
+"ex": "\"If people understood those two dates\" ifadəsi insanların qablaşdırmadakı tarixləri anlamasının vacib olduğunu vurğulayır. \"Remove dates\" bir tələdir, çünki bu, tələbənin fikri deyil.",
+"pp": [
+[
+"understand the dates on packaging",
+"understood those two dates"
+]
+]
+},
+"25": {
+"ex": "\"most of it wasn't even mouldy\" cümləsi çörəyin çox hissəsinin hələ də yeyilə biləcək vəziyyətdə olduğunu göstərir. \"Dry\" sözü çörəyin xarab olmadığını təsdiqləyir.",
+"pp": [
+[
+"still possible to eat most of it",
+"most of it wasn't even mouldy"
+]
+]
+},
+"26": {
+"ex": "\"a bag that had never been opened\" ifadəsi salatın açılmadan atıldığını bildirir. \"Worst\" sözü salatın ən çox israf olunan ərzaq olduğunu vurğulayır.",
+"pp": [
+[
+"often thrown away unopened",
+"a bag that had never been opened"
+]
+]
+},
+"27": {
+"ex": "\"in most kitchens people share it\" cümləsi südün paylaşılmasının israfın qarşısını aldığını izah edir. \"Never goes bad\" südün xarab olmadığını təsdiqləyir.",
+"pp": [
+[
+"Sharing it prevented waste",
+"in most kitchens people share it"
+]
+]
+},
+"28": {
+"ex": "\"it's expensive\" ifadəsi qiymətin yüksək olmasının insanları daha diqqətli olmağa vadar etdiyini göstərir. \"Very little\" israfın az olduğunu təsdiqləyir.",
+"pp": [
+[
+"price made people careful",
+"it's expensive"
+]
+]
+},
+"29": {
+"ex": "\"make a huge pan of it\" ifadəsi insanların çox yemək hazırladığını göstərir. \"Leftovers\" problemin mənbəyidir.",
+"pp": [
+[
+"People prepared too much of it",
+"make a huge pan of it"
+]
+]
+},
+"30": {
+"ex": "\"the warmest place in the kitchen\" meyvələrin yanlış yerdə saxlandığını və buna görə də xarab olduğunu izah edir. \"Brown\" meyvənin xarab olduğunu göstərir.",
+"pp": [
+[
+"kept in the wrong place",
+"on top of the fridge"
+]
+]
+}
+}

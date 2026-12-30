@@ -1,0 +1,189 @@
+# L08 | A dental appointment, a museum map, urban gardens and early photography
+@@ Registering with a dentist
+W=is:Receptionist, M=pu:Patient
+You will hear a telephone conversation between a man and a receptionist at a dental clinic.
+W: Good morning, Parkside Dental Clinic. How can I help?
+M: Hi. I've just moved to the area, and I need to find a dentist. Are you taking new patients?
+W: We are, yes. I can register you over the phone, if you've got five minutes.
+M: Great.
+W: What's your full name, please?
+M: Ryan Copeland. C-O-P-E-L-A-N-D.
+W: And your date of birth?
+M: The 3rd of August, 1994.
+W: Thank you. What's your address, Ryan?
+M: It's Flat 5, 62 Weaver Street.
+W: And the postcode?
+M: Oh, I'm still learning that. It's LN4 7QT.
+W: Lovely. And what do you do?
+M: I'm a chef. I've just started at the new hotel by the river.
+W: Oh, I've heard it's very good. How did you hear about us, by the way? Was it the website?
+M: No, a neighbour recommended you, actually. She said you were very gentle.
+W: That's nice to know. Now, when did you last see a dentist?
+M: It must be about 2 years ago. I know I should go more often.
+W: Don't worry, you're not the only one. And are you having any problems at the moment?
+M: I'm not in pain, but one of my back teeth is sensitive when I drink something cold.
+W: OK, I'll note that down. Sensitive to cold. The dentist will take a look at it.
+--- 7
+W: Do you have any medical conditions that we should know about? Asthma, diabetes, anything like that?
+M: No, I'm pretty healthy. I'm allergic to penicillin, though.
+W: That's important. Is that penicillin only, or other medicines as well?
+M: Only penicillin.
+W: Fine. Now let's find you an appointment. The first one is a check-up, and it takes about 40 minutes. How about next Tuesday at 11?
+M: I start work at 10, I'm afraid. Do you have anything earlier in the day?
+W: We open at 8. I've got Thursday at 8:20. Would that suit you?
+M: Yes, 8:20's perfect.
+W: You'll be seeing Doctor Novak. She's been with us for years.
+M: Good. And how much will it cost?
+W: The check-up is £55, and that includes an X-ray. If you need a filling or anything else, she'll tell you the price first.
+M: OK. Do I pay on the day?
+W: Yes, by card, please. We don't accept cash any more. And if you have to cancel, let us know at least 24 hours before. Otherwise we have to charge you £20.
+M: That's fair. Do I need to bring anything?
+W: Could you write down the name of any medicine you're taking? And arrive ten minutes early, because there's a form to sign.
+M: Sure. And where exactly are you? My phone says Mill Lane, but I couldn't see you when I walked past.
+W: Everybody says that. We're on the first floor, above the bookshop. The door's on the left-hand side.
+M: Above the bookshop. Got it. Thanks a lot.
+W: You're welcome. See you on Thursday.
+== form ONE WORD AND/OR A NUMBER | Parkside Dental Clinic: new patient
+| Name | Ryan [[Copeland]] |
+| Date of birth | 3 [[August]] 1994 |
+| Address | Flat 5, 62 [[Weaver]] Street |
+| Job | [[chef]] |
+| How patient heard about us | recommended by a [[neighbour/neighbor]] |
+| Last visit to a dentist | [[2/two]] years ago |
+== notes ONE WORD AND/OR A NUMBER | Appointment
+- Allergic to [[penicillin]]
+- Thursday at [[8:20/8.20]] am with Dr Novak
+- Cost: £[[55]], including an X-ray
+- The clinic is above a [[bookshop]] in Mill Lane
+
+@@ A tour of a science museum
+S=he:Guide
+You will hear a guide welcoming visitors to a science museum.
+S: Hello, everybody, and welcome to the Newbridge Science Museum. I'm Amy, and I'm one of the guides. I'd like to tell you a few things about the museum, and then we'll look at the map together so that nobody gets lost.
+S: The museum's been here since 1932. It was started by a doctor called Henry Vance, who'd spent his life collecting medical instruments. At first it was open only to students of medicine. When he died he left everything to the city, on one condition, that nobody should ever have to pay to see it. And that's why there's still no entrance fee today.
+S: A lot of people think of us as a children's museum. It's true that we get about 300 school groups a year, but what you may not know is that adults without children now make up more than half of our visitors. That's mainly because of our late evenings. On the last Thursday of the month we stay open until ten, with talks, music and a bar.
+S: This year's big exhibition is about sleep. It'll be here until the end of October. You can lie down in a bed from ancient Egypt, well, a copy of one, and there's a machine that shows you what your brain is doing when you relax. There's a small charge for this one, £6, because we have to pay for the objects that we've borrowed.
+S: Now, some advice. If you've only got a couple of hours, don't try to see everything. Pick two galleries and enjoy them. The mistake that most people make is to start on the ground floor and work their way up, and by the time they reach the really good things at the top, they're exhausted. So start at the top.
+--- 15
+S: OK, let's look at the map. This shows the ground floor. We're standing in the entrance hall, at the bottom of the map. There's a wide corridor which runs from here straight up to the back of the building, and another one that crosses it in the middle. So the floor is divided into four parts.
+S: Some of you asked about the lockers. You can't take large bags into the galleries. From the entrance hall, the lockers are immediately on your left, the small room in the bottom left-hand corner.
+S: The space gallery is everyone's favourite. Go up the main corridor to the place where the two corridors cross, and turn right. It's the round room at the end of that corridor, on the right-hand edge of the map.
+S: The sleep exhibition is in the biggest room on this floor. Go past the crossing and carry on. It fills the whole of the top left-hand part of the building.
+S: Then, the workshop, where you can try some experiments yourself. That's in the bottom right-hand part. There are two rooms there. The one nearest to the entrance is the shop, and the workshop is behind it, next to the crossing.
+S: If you want to have a picnic, please don't do it in the galleries. There's a picnic area outside. Go right to the end of the main corridor and through the glass doors, and you'll find tables in the garden at the back.
+S: And lastly, the first-aid room. I hope you won't need it. It's in the top right-hand part of the building. From the crossing, go up the main corridor, and it's the first door on your right, before you get to the lifts.
+S: Any questions? No? Then have a wonderful time.
+== mcq
+Q Why is there no entrance fee? >> on one condition, that nobody should ever have to pay to see it
++ The museum's founder did not want people to pay.
+- The city wants to attract more students.
+- The museum earns enough from its exhibitions.
+Q What does the guide say about the visitors? >> adults without children now make up more than half of our visitors
++ Most of them are adults who come without children.
+- Most of them come with a school group.
+- Most of them come in the evening.
+Q What is true of the exhibition about sleep? >> There's a small charge for this one
++ Visitors have to pay to see it.
+- It contains a real Egyptian bed.
+- It will stay in the museum permanently.
+Q What does the guide advise people to do? >> So start at the top
++ begin on the highest floor
+- visit every gallery quickly
+- buy a guidebook
+== map museum | Label the map below. Choose the correct letter, A-H.
+lockers = G >> the small room in the bottom left-hand corner
+space gallery = E >> It's the round room at the end of that corridor
+sleep exhibition = B >> It fills the whole of the top left-hand part
+workshop = F >> the workshop is behind it, next to the crossing
+picnic area = A >> tables in the garden at the back
+first-aid room = D >> it's the first door on your right, before you get to the lifts
+
+@@ Students discuss urban gardens
+A=sa:Olivia, B=da:Sam
+You will hear two students called Olivia and Sam talking about a field trip to community gardens in a city.
+A: So, Sam, what did you think of the field trip? I thought four gardens in one day was a lot.
+B: It was, but I'm glad we did it. You can read about urban gardening for weeks, and you still don't understand it until you see it.
+A: True. Which one did you like best?
+B: I know everybody loved the one on the roof of the car park, because of the view. But for me it was the one beside the railway. It's not pretty at all, but I've never seen so many different people working together.
+A: Yes, there must have been ten languages being spoken there. For me that was the real surprise of the day. I thought community gardens were about vegetables. But when you ask people why they come, hardly anyone mentions food. They come because they're lonely.
+B: Mmm. That woman who'd lost her husband. She said it had saved her life.
+A: I know. Now, we need to connect this with the reading. Do you remember the article by Lindqvist?
+B: The one that says gardens push up house prices? I thought it was very convincing. As soon as an area gets greener, rents rise, and the people who made the garden can't afford to live there any more.
+A: I wasn't so sure. Her data's all from New York. I don't think you can just assume that it's the same here.
+B: Fair enough. But it's certainly something we should ask about. Did anyone at the gardens mention it?
+A: The man at the school garden did. He said the council had offered them the land for only three years, and after that it could be sold. That's what he worries about, not the soil or the weather.
+B: Right, so they never know if they'll still be there. No wonder nobody plants fruit trees.
+A: Exactly. That's a great detail. Let's put that in.
+--- 26
+B: OK, so for the assignment we have to compare the four gardens. Let's quickly agree on the main point for each.
+A: The roof garden first. It's beautiful, but I looked at their accounts. They sell salad to expensive restaurants, and they've got three paid gardeners.
+B: So it's basically a business.
+A: Yes. I'd describe it like that. A business, and a good one.
+B: Then the railway garden. For me the key thing is how it's run. There's no manager. Everyone meets on the first Sunday of the month, and they vote on everything.
+A: Right. It's the most democratic of the four. And the school garden?
+B: Well, the children learn a lot, but did you notice what happened to the food? In August, when it's all ready, the school's closed. Most of it had rotted.
+A: Yes, what a waste. That's the weak point there. Then the last one, next to the hospital.
+B: That's the only one where they're doing proper research. A doctor from the hospital measures the patients' blood pressure before and after they've worked there.
+A: And it's been going on for five years, so there's real evidence.
+B: I think we've got enough. How shall we begin? With some history?
+A: I'd rather start with the woman we met. A real person, and then the bigger picture.
+B: Good. I like that.
+== mcq
+Q Which garden did Sam like best? >> for me it was the one beside the railway
++ the one near the railway
+- the one on a roof
+- the one at a school
+Q What surprised Olivia about the people in the gardens? >> They come because they're lonely
++ Their main reason for coming was social.
+- They were mostly retired.
+- They knew very little about plants.
+Q What is Olivia's opinion of Lindqvist's article? >> I don't think you can just assume that it's the same here
++ Its conclusions may not apply to other places.
+- Its data is too old.
+- Its argument is completely convincing.
+Q What is the man at the school garden worried about? >> after that it could be sold
++ losing the land
+- the quality of the soil
+- the cost of the plants
+Q Why does nobody plant fruit trees in the school garden? >> they never know if they'll still be there
++ The future of the garden is uncertain.
+- There is not enough space.
+- The council does not allow it.
+== match | What do the students say about each garden? Choose FOUR answers from the box.
+roof garden = It is run in order to make a profit. >> So it's basically a business
+railway garden = Decisions are made by everyone. >> they vote on everything
+school garden = Its produce is not used well. >> Most of it had rotted
+hospital garden = Its effects are being studied. >> That's the only one where they're doing proper research
+x: It is too small.
+x: It is about to close.
+== short NO MORE THAN TWO WORDS
+What will the students describe at the start of their assignment? = a woman/woman/the woman/one woman@I'd rather start with the woman we met
+
+@@ Lecture: the early years of photography
+L=le:Lecturer
+You will hear part of a lecture about the history of photography.
+L: Good morning. I'd like to talk today about the first 50 years of photography, and in particular about how people reacted to it.
+L: The oldest photograph that still exists was taken in France in the 1820s by Joseph Niépce. It shows the view from a window of his house, and you can hardly tell what it is. He had to leave his camera open for many hours, so the sun has lit up both sides of the buildings. Niépce never became famous. He died in 1833, and it was his partner, Louis Daguerre, who made the process practical.
+L: Daguerre's method was announced in Paris in 1839. The picture was made on a sheet of copper which was covered with silver. It was wonderfully sharp, but there was only one of it. You couldn't make a copy. In England, at about the same time, Henry Fox Talbot was working with paper. His pictures were less clear, but from one negative he could print as many as he wanted, and that's the idea on which photography was based until the digital age.
+L: The French government bought Daguerre's invention and gave it to the world, free of charge. Well, nearly free. In England you had to pay, and that slowed things down there.
+L: Within ten years, there were portrait studios in every large city. Before that, only the rich could afford to have their portrait painted. Now a shopkeeper could have one too. Sitting for a photograph wasn't comfortable, however. You had to keep still for up to a minute, and studios used a metal stand to hold your head in place. That's one reason why nobody smiles in old photographs. Another is that a big smile was thought to make you look foolish.
+L: How did artists respond? Some were terrified. One French painter is supposed to have said, "From today, painting is dead". But many of them quietly began to use photographs instead of paying a model. And in the long run, photography may have set painters free. If a machine could copy the world perfectly, there was no longer any point in doing that by hand, and so artists began to look for something else, such as light, or feeling.
+L: Scientists were enthusiastic from the start. By 1840 there was a photograph of the moon. In the 1870s, Eadweard Muybridge used a row of 12 cameras to answer an old question. When a horse runs, do all four of its feet ever leave the ground at once? They do, and for centuries painters had shown it wrongly.
+L: Photography also changed the way people saw war. Roger Fenton went to the Crimea in 1855, with a wagon that he'd turned into a darkroom. His pictures look strangely peaceful. There are no bodies in them, partly because his equipment was too slow for action, and partly because the people who'd sent him didn't want to upset the public. So from the very beginning, a photograph could hide the truth as well as show it.
+L: The last step in our story came in 1888, when George Eastman began to sell a small camera called the Kodak. You took 100 pictures, posted the whole camera back to the factory, and it was returned to you with your prints and a new film. His slogan was "You press the button, we do the rest". For the first time, you didn't need any knowledge of chemistry. And what did people photograph? Not kings or battles, but holidays, babies and pets. In other words, exactly what we do today.
+== notes ONE WORD ONLY | The first 50 years of photography
+## The inventors
+- Niépce: his oldest picture shows the view from a [[window]]
+- Daguerre: pictures were made on copper and [[silver]]; they could not be copied
+- Talbot: used [[paper]], and could make many prints
+## Portraits
+- People had to stay still; a [[stand]] was used to support the head
+- A wide smile was considered [[foolish]]
+## Effects on art and science
+- Some painters used photographs instead of a [[model]]
+- Muybridge's cameras showed how a [[horse]] really runs
+## War
+- Fenton's pictures seem [[peaceful]] and do not show the truth
+## Photography for everyone
+- With the Kodak, no understanding of [[chemistry]] was needed
+- Most people took pictures of [[holidays]], babies and pets

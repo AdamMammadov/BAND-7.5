@@ -1,0 +1,47 @@
+{
+"1": {
+"ex": "Sığorta nömrəsi \"7718 K\" ifadəsi ilə birbaşa müəyyən edilir.",
+"pp": []
+},
+"2": {
+"ex": "Hadisənin yeri \"outside the hospital\" ifadəsinə əsasən xəstəxananın qarşısıdır.",
+"pp": []
+},
+"3": {
+"ex": "Maşına arxadan dəyən nəqliyyat vasitəsi \"van\" olaraq göstərilir.",
+"pp": []
+},
+"4": {
+"ex": "Sürücünün telefon işlətdiyi onun \"looking at his phone\" olması ilə izah edilir.",
+"pp": [
+[
+"using his phone",
+"looking at his phone"
+]
+]
+},
+"5": {
+"ex": "Köməkə gələn şahid \"cyclist\" sözü ilə təsvir olunur.",
+"pp": []
+},
+"6": {
+"ex": "Zədələnən detallardan biri \"one of the lights\" ifadəsində qeyd olunan işıqdır.",
+"pp": []
+},
+"7": {
+"ex": "Təmirin adətən neçə gün çəkəcəyi \"about 5 days\" ifadəsindən aydın olur.",
+"pp": []
+},
+"8": {
+"ex": "Digər sürücünün soyadı \"Marcin Zielak\" adında \"Zielak\" kimi verilib.",
+"pp": []
+},
+"9": {
+"ex": "E-poçtla göndərilməli olan materiallar \"photographs\" sözü ilə tələb olunur.",
+"pp": []
+},
+"10": {
+"ex": "Formada çəkilməli olan təsvir \"draw a plan\" ifadəsindən aydın olur.",
+"pp": []
+}
+}

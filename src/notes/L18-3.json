@@ -1,0 +1,104 @@
+{
+"21": {
+"ex": "\"Loudest single moment\" parkda qeydə alınıb, bu gözlənilməzdir. \"Ring road\" isə sadəcə orta göstəriciyə görə səs-küylüdür, bu bir tələdir.",
+"pp": [
+[
+"A very loud noise",
+"the loudest single moment"
+]
+]
+},
+"22": {
+"ex": "\"Professional meter\" daha yaxşı avadanlıqdır. \"Measured ten of the places again\" isə ölçmələri təkrarlamaqdır.",
+"pp": [
+[
+"better equipment",
+"professional meter"
+],
+[
+"repeat some measurements",
+"measured ten of the places again"
+]
+]
+},
+"23": {
+"ex": "\"Nothing for the night\" ifadəsi günün bütün vaxtlarının əhatə olunmadığını göstərir.",
+"pp": [
+[
+"did not include all times of day",
+"we've got nothing for the night"
+]
+]
+},
+"24": {
+"ex": "\"Even if they don't wake up\" səs-küyün yuxu zamanı təsir etdiyini bildirir. \"Wakes most people up\" isə yanlışdır, çünki mətndə oyanmasalar belə təsir etdiyi deyilir.",
+"pp": [
+[
+"affects people while they are asleep",
+"raises people's blood pressure even if they don't wake up"
+]
+]
+},
+"25": {
+"ex": "\"Map of incomes\" gəlir səviyyəsi ilə bağlıdır, \"centre of it\" isə bunun ən vacib hissə olduğunu bildirir.",
+"pp": [
+[
+"connection between noise and income",
+"map on top of a map of incomes"
+]
+]
+},
+"26": {
+"ex": "\"Too early to say\" hələ uğurlu olub-olmadığını bilmədiklərini göstərir.",
+"pp": [
+[
+"not known yet",
+"too early to say"
+]
+]
+},
+"27": {
+"ex": "\"Cost almost nothing\" ucuz, \"went down at once\" isə tez təsir etdiyini bildirir.",
+"pp": [
+[
+"cheap",
+"cost almost nothing"
+],
+[
+"quick effect",
+"went down at once"
+]
+]
+},
+"28": {
+"ex": "\"Against it at first\" və \"now they're the ones who defend it\" fikirlərinin dəyişdiyini göstərir.",
+"pp": [
+[
+"changed their minds",
+"now they're the ones who defend it"
+]
+]
+},
+"29": {
+"ex": "\"Asked the citizens to choose\" sakinlərin prosesdə iştirak etdiyini bildirir.",
+"pp": [
+[
+"Residents",
+"citizens"
+],
+[
+"took part in them",
+"asked the citizens to choose"
+]
+]
+},
+"30": {
+"ex": "\"Actually saved money\" gözlənilməz maliyyə üstünlüyüdür, çünki əvvəlcə bahalı olacağı düşünülürdü.",
+"pp": [
+[
+"financial advantage",
+"saved money"
+]
+]
+}
+}

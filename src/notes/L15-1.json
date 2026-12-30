@@ -1,0 +1,87 @@
+{
+"1": {
+"ex": "\"Flat 12\" ünvanın tərkib hissəsi kimi birbaşa qeyd olunub.",
+"pp": [
+[
+"Flat ____",
+"Flat 12"
+]
+]
+},
+"2": {
+"ex": "\"Ian Mercer\" adı mətndə birbaşa təsdiqlənir.",
+"pp": [
+[
+"Ian ____",
+"Ian Mercer"
+]
+]
+},
+"3": {
+"ex": "\"nothing at all in the bathroom\" ifadəsi \"no heating\" probleminin məhz orada olduğunu göstərir.",
+"pp": [
+[
+"no heating in the ____",
+"nothing at all in the bathroom"
+]
+]
+},
+"4": {
+"ex": "\"leak in the kitchen\" ifadəsi sızmanın yerini dəqiq göstərir.",
+"pp": [
+[
+"a leak under the sink in the ____",
+"a leak in the kitchen"
+]
+]
+},
+"5": {
+"ex": "\"lock on the balcony door\" mətndə qırılan kilidin yeri kimi verilib.",
+"pp": [
+[
+"the lock on the ____ door is broken",
+"The lock on the balcony door is broken"
+]
+]
+},
+"6": {
+"ex": "\"lend you an electric heater\" təklifi \"borrow a heater\" ilə eynidir.",
+"pp": [
+[
+"borrow a ____",
+"lend you an electric heater"
+]
+]
+},
+"7": {
+"ex": "\"above the bank\" ofisin yerləşdiyi binanın təsviridir.",
+"pp": [
+[
+"above the ____",
+"above the bank"
+]
+]
+},
+"8": {
+"ex": "\"8:15 in the morning\" çilingərin gələcəyi dəqiq vaxtdır.",
+"pp": []
+},
+"9": {
+"ex": "\"Mrs Kaya\" qonşunun adıdır və o, açarı təqdim edəcək.",
+"pp": [
+[
+"Mrs ____",
+"Mrs Kaya"
+]
+]
+},
+"10": {
+"ex": "\"rust\" borunun vəziyyətini izah edən əsas səbəbdir.",
+"pp": [
+[
+"there is ____ on the pipe",
+"It's got rust on it"
+]
+]
+}
+}

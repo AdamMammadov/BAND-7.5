@@ -1,0 +1,189 @@
+# L18 | A language exchange, a railway museum, a noise survey and how animals navigate
+@@ Joining a language exchange
+W=he:Organiser, M=ge:Caller
+You will hear a telephone conversation between a man and the organiser of a language exchange.
+W: Hello, City Language Exchange. This is Monica.
+M: Oh, hello. A colleague told me about you. I'm learning Italian, and I'd like to practise with a native speaker. How does it work?
+W: It's very simple. We find you a partner. You help them with English for half an hour, and they help you with Italian for half an hour.
+M: That sounds perfect. What do I have to do?
+W: I'll ask you some questions, so that we can find the right person. What's your name?
+M: It's Duncan Reeve. R-E-E-V-E.
+W: And how long have you been learning Italian?
+M: On and off for about 3 years. I did an evening course, and since then I've been using an app.
+W: So what would you say your level is?
+M: I can read quite well. Speaking's my big problem. I'm fine in a shop, but I can't really have a conversation.
+W: OK, I'll put "intermediate". And why are you learning it? Is it for work?
+M: No. My wife's family live near Naples, and I'd like to be able to talk to her grandmother.
+W: Oh, that's a lovely reason. What are you interested in? It helps if you've got something in common.
+M: I like cooking, and I do a lot of cycling. I'm not very interested in football, I'm afraid.
+W: That's all right. We've got several people who like cycling.
+--- 6
+W: Now, when are you free?
+M: I work in the daytime. Evenings would be best, but not Monday, because I sing in a choir.
+W: So, any evening except Monday. And would you prefer to meet in person, or online?
+M: In person, if possible.
+W: Good. We ask people to meet in a public place for the first few times. A lot of our members use the café in the library. It's quiet, and it's open until 9.
+M: That's near my office, so it's ideal.
+W: Great. Now, there's a small fee. It's £15 a year. That's for the website, mainly.
+M: That's very reasonable. And how soon could I start?
+W: It usually takes about 2 weeks to find somebody. I've actually got someone in mind for you. Her name's Paola. She's a doctor, and she's just moved here from Bologna. She needs English for an exam.
+M: I could help her with that. I used to be a teacher.
+W: Even better! I'll ask her. If she says yes, I'll send you her email address, and you can arrange it between you.
+M: Wonderful. And is there anything I should prepare?
+W: We'll send you a list of topics for conversation. Some people run out of things to say after ten minutes. And my own tip is to agree on some rules. For example, decide how you want to be corrected. Some people like it straight away, and others hate it.
+M: That's good advice. I think I'd like it straight away.
+W: Fine. Oh, and once a month we have a party for all the members. The next one's on the 26th of October. Everyone brings a dish from their country.
+M: I'll make an apple pie. My wife says it's the only thing I can cook.
+W: We'd love that. It's at the Quaker Hall, at 7 o'clock.
+M: The 26th, Quaker Hall. I'll be there. Thank you, Monica.
+== form ONE WORD AND/OR A NUMBER | City Language Exchange: new member
+| Name | Duncan [[Reeve]] |
+| Language | Italian (has studied for [[3/three]] years) |
+| Main difficulty | [[speaking@Speaking's my big problem]] |
+| Reason for learning | to talk to his wife's [[grandmother]] |
+| Interests | cooking and [[cycling]] |
+| Not free on | [[Monday/Mondays]] evenings |
+== notes ONE WORD AND/OR A NUMBER | Information for the member
+- First meetings: the café in the [[library]]
+- Fee: £[[15]] a year
+- Possible partner: Paola, who works as a [[doctor]]
+- Decide how you would like to be [[corrected]]
+- Party on 26 October; bring a dish from your country
+
+@@ A railway museum
+S=er:Museum guide
+You will hear a guide talking to visitors at a railway museum.
+S: Welcome to the Dalton Railway Museum, everyone. I'm Craig, and I'm a volunteer here, like nearly everyone you'll meet today. We've got 140 volunteers and only three people on a salary.
+S: The building you're standing in used to be a real station. The last train left in 1965, when hundreds of small lines were closed because they were losing money. For ten years there was nothing here but pigeons. Then a group of railway fans asked if they could run a steam train on a mile or so of the old track. They thought they'd do it for one summer. That was in 1975.
+S: Our most famous engine is the Duchess, which you'll see in a moment. Visitors usually ask how fast she could go, and the answer's about 180 kilometres an hour. But for me the amazing thing is how she was found. She'd been sold for scrap, and she'd spent 14 years rusting by the sea. A farmer bought her because his son liked trains. It took us 11 years to get her running again.
+S: Now, not everything here is about engines. If I had to choose one thing for you to see, it wouldn't be the Duchess. It would be the waiting room. We've made it look exactly as it did in 1940. And there's a recording of letters that soldiers wrote on this platform. People go in there laughing, and they come out very quiet.
+S: You can ride on a train today. They leave every hour, on the hour, and the trip takes 25 minutes. Your ticket for the museum includes one ride. If you'd like to go in first class, that's another £5, and you get a cup of tea.
+S: One warning. We use real coal, and small pieces of it come out of the chimney. So if you're standing on the bridge when the train goes under it, close your eyes. And I wouldn't wear anything white.
+--- 16
+S: Let me just tell you about the different buildings on the site, so that you can plan your day.
+S: The Engine Shed is the big one straight ahead. It's where we keep the ones that are waiting to be repaired. It's a working area, so you'll have to stay behind the yellow line, but you can talk to the engineers. They love it.
+S: The Signal Box is the little wooden tower. You can go up in groups of six, and pull the levers yourselves. We've disconnected them, so don't worry, you can't cause an accident.
+S: The Mail Room is new this year. People don't realise that letters used to be sorted on the train, during the night. We've got one of the original coaches, and there's a game, where you've got to sort 30 letters in a minute. I've never managed it.
+S: The Model Room has a railway that's 40 metres long. It was built by one man, Arthur Bell, in his garage, and it took him most of his life. When he died his family gave it to us.
+S: And the Old Bakery, which is where the staff used to buy their breakfast. It's still a bakery. Everything's made here, and I'd recommend the cheese scones. They're usually gone by eleven.
+S: Right. The next train's in 20 minutes. Enjoy yourselves.
+== mcq
+Q Why was the station closed? >> small lines were closed because they were losing money
++ The line was not making a profit.
+- The building was in bad condition.
+- It was damaged during the war.
+Q What does Craig find most interesting about the Duchess? >> for me the amazing thing is how she was found
++ the story of how it was saved
+- the speed that it could reach
+- the length of time it was in use
+Q What does Craig say that visitors should not miss? >> It would be the waiting room
++ the waiting room
+- the Duchess
+- the first-class carriage
+Q What is included in the price of the museum ticket? >> Your ticket for the museum includes one ride
++ a journey by train
+- a hot drink
+- a seat in first class
+Q Why should people close their eyes on the bridge? >> small pieces of it come out of the chimney
++ Something might get into them.
+- The light is very bright.
+- The bridge is very high.
+== match | What does Craig say about each place? Choose FIVE answers from the box.
+Engine Shed = You can speak to people while they are working. >> you can talk to the engineers
+Signal Box = Only a few people can go in at one time. >> You can go up in groups of six
+Mail Room = You can test your speed. >> sort 30 letters in a minute
+Model Room = It shows the work of one person. >> It was built by one man
+Old Bakery = You should go there early. >> They're usually gone by eleven
+x: You need to buy a separate ticket.
+x: It is not suitable for young children.
+
+@@ A survey of noise in a city
+A=li:Imogen, B=fe:Felix
+You will hear two students called Imogen and Felix discussing a survey of noise in their city.
+A: Felix, have you had a chance to look at the noise data?
+B: Yes, all 48 places. It took me the whole of Sunday. It's really interesting, though.
+A: What stood out for you?
+B: Well, we expected the loudest place to be the ring road, and it was, on average. But the loudest single moment was in the park.
+A: In the park? What was it, a concert?
+B: No. A machine for blowing leaves. It was louder than a lorry.
+A: That's ridiculous. We must put that in the report. And how reliable are the figures? We used our phones, after all.
+B: I was worried about that too. So I borrowed a professional meter from the physics department, and I measured ten of the places again. The difference was tiny.
+A: Oh, well done. So our phones were good enough.
+B: Yes. Where I think we made a mistake was the time. We did everything between 10 and 4.
+A: Because of our lectures. So we've got nothing for the night.
+B: Right, and if you read the medical studies, that's exactly when noise does the most harm. It raises people's blood pressure even if they don't wake up.
+A: So we have to admit that in the report. We can't just hope that nobody notices.
+B: No. I'd also like to say something about who lives in the noisy places. I put our map on top of a map of incomes, and it's quite shocking. The poorest areas are nearly twice as loud.
+A: That's the most important thing we've found, isn't it? It turns a report about sound into a report about people.
+B: I agree. That should be the centre of it.
+--- 26
+A: Let's think about recommendations. Doctor Sands wants us to look at what other cities have done.
+B: OK. I looked at Paris. They've got a kind of radar for noise. If a motorbike's too loud, it takes a photograph of the number plate, and the owner has to pay.
+A: Does it work?
+B: It's too early to say. They've only had it for a short time.
+A: I read about Zurich. Church bells are part of the problem there! What helped most was a lower speed limit at night. It cost almost nothing, and the noise went down at once.
+B: That's a good one. I'd put that first. And then there's Barcelona, with its "superblocks". They've closed some streets to cars completely.
+A: And it's much quieter there. But the shopkeepers were against it at first, weren't they?
+B: Yes, and now they're the ones who defend it. More people walk past.
+A: Interesting. What about Berlin?
+B: They asked the citizens to choose the quiet places that they'd like to protect. A small square, or a bench by the river. Then they put them all on a public map.
+A: What I like about that is that ordinary people did the work.
+B: And New York changed the rules for building sites. They have to use quieter machines, and the companies complained that it would be terribly expensive. But the machines turned out to last longer. So they actually saved money.
+A: Great. That's five cities. That's plenty.
+== mcq
+Q What surprised the students about the results? >> the loudest single moment was in the park
++ A very loud noise was recorded in a quiet place.
+- The ring road was not very loud.
+- There was a concert in the park.
+Q What did Felix do to check the results? >> I borrowed a professional meter from the physics department
++ He used better equipment to repeat some measurements.
+- He asked a physics student to look at them.
+- He measured all of the places a second time.
+Q What was the main weakness of the survey? >> So we've got nothing for the night
++ It did not include all times of day.
+- It did not include enough places.
+- It was done during the holidays.
+Q What does Felix say about noise at night? >> It raises people's blood pressure even if they don't wake up
++ It affects people while they are asleep.
+- It is louder than people think.
+- It wakes most people up.
+Q What will be the most important part of the report? >> The poorest areas are nearly twice as loud
++ the connection between noise and income
+- the use of phones for research
+- the noise of machines in parks
+== match | What do the students say about the measures in each city? Choose FIVE answers from the box.
+Paris = It is not known yet if they are successful. >> It's too early to say
+Zurich = They were cheap and had a quick effect. >> It cost almost nothing, and the noise went down at once
+Barcelona = Some people have changed their minds about them. >> now they're the ones who defend it
+Berlin = Residents took part in them. >> They asked the citizens to choose the quiet places
+New York = They had a financial advantage that nobody expected. >> So they actually saved money
+x: They were stopped after a short time.
+x: They only helped tourists.
+
+@@ Lecture: how animals find their way
+L=is:Lecturer
+You will hear part of a lecture about how animals navigate.
+L: Hello, everyone. Every year, a small bird called the bar-tailed godwit flies from Alaska to New Zealand. It's 11,000 kilometres over open sea, and it doesn't stop once. It doesn't eat, it doesn't drink, and it can't land on the water, because it isn't a seabird. It loses half of its weight on the way. Today I'd like to ask a simple question. How does it know where to go?
+L: The first possibility is that it learns the way from others. That's true of some birds. Young cranes follow their parents. In the 1990s, a group of young cranes who'd lost their parents were taught the route by a man in a very small aircraft. But a young cuckoo has never even met its parents. It's brought up in another bird's nest, and it flies to Africa alone, at night. So in that case, the route must somehow be written in its genes.
+L: The next question is what they use as a compass. Many animals use the sun. The trouble is that the sun moves, so they need to know what time it is. Scientists put some pigeons in a room where the lights went on and off six hours early. When they were let out, they flew off confidently in the wrong direction. Their inner clock was wrong.
+L: At night, birds use the stars. In a famous experiment in the 1960s, Stephen Emlen put young birds in a planetarium, where he could move the stars around. He showed that they don't inherit a map of the sky. What they learn is simply which point in the sky doesn't move. In the northern half of the world, that's the north.
+L: But what if it's cloudy? Then there's the magnetic field of the earth. We've known since the 1960s that birds can feel it. We're still not completely sure how. The leading theory is that there's a special molecule in the eye, which means that birds may actually be able to see the field, perhaps as a sort of shadow. It would explain why they can't navigate in red light.
+L: A compass tells you where north is. But it's no use if you don't know where you are. For that you need a map, and here the most impressive animals are turtles. A sea turtle comes back to the same beach where it was born, after 20 or 30 years at sea. It seems that every beach has its own magnetic address, and the turtle remembers it.
+L: Salmon do something similar, but in their case the last part of the journey depends on smell. They remember the smell of the stream where they hatched. In one experiment their noses were blocked with cotton wool, and they swam up any river they came to.
+L: What about us? There are people who can find their way across the open ocean without instruments. The traditional sailors of Micronesia lie down in the bottom of the boat, so that they can feel the waves. They can recognise four or five different ones, and they can tell how the waves are bent by an island that they can't see yet. It isn't magic. It's a skill, and it takes many years to learn.
+L: Most of us are losing what little ability we had. In 2020 a study followed a group of drivers for three years. Those who relied most on satellite navigation had become much worse at making a map in their heads. So next time you're in a new city, try switching it off. Getting a little lost may be good for you.
+== notes ONE WORD ONLY | How animals find their way
+## Learning or inheriting the route
+- Young cranes learn from their [[parents]]
+- The cuckoo's route must be in its [[genes]]
+## Finding direction
+- Pigeons use the sun, but they also need to know the [[time]]
+- Birds learn which point in the sky does not [[move@which point in the sky doesn't move]]
+- Birds may be able to see the magnetic field, because of a molecule in the [[eye]]
+## Finding a position
+- Sea turtles return to the [[beach@the same beach where it was born]] where they were born
+- Salmon recognise their home stream by its [[smell]]
+## People
+- Sailors in Micronesia lie down to feel the [[waves]]
+- It is a [[skill]] that takes years to learn
+- Using satellite navigation makes people worse at creating a mental [[map@making a map in their heads]]

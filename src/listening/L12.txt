@@ -1,0 +1,177 @@
+# L12 | A cookery school, a town plan, a dissertation on walking and the secrets of glass
+@@ Enquiry about a cookery course
+W=em:Organiser, M=er:Caller
+You will hear a telephone conversation between a man and the organiser of a cookery school.
+W: Copper Pan Cookery School, good afternoon.
+M: Hi. I'd like to give my wife a cookery course for her birthday, and I was hoping you could help me choose one.
+W: Of course. Does she cook a lot already?
+M: She does, and she's good at it. So nothing too basic.
+W: Well, we've got three weekend courses this spring that might suit her. The first is Italian. It's on the 8th and 9th of March. You learn to make fresh pasta by hand, and there's a visit to a market on the first morning.
+M: That sounds fun. How much is it?
+W: £195, and that includes lunch on both days.
+M: OK. And the others?
+W: There's one on bread. That's on the 22nd of March, and it's only one day, so it's cheaper. It's £110.
+M: Bread. She'd like that. She's been trying to make good bread for years.
+W: It's very popular. The teacher's a real baker, and he's French. You make four different kinds, and you take everything home with you.
+M: And what's the third one?
+W: That's Thai cooking, on the 5th and 6th of April. It's £210. The teacher grew up in Bangkok, and the thing that everyone talks about is the garden, because she grows all her own herbs, and you pick what you need.
+M: Is it very spicy?
+W: You decide that yourself. It's your dinner!
+--- 6
+M: I think I'll take the bread one. How do I book it?
+W: I can do that for you now. What's your wife's name?
+M: It's Julia Moss. M-O-S-S.
+W: And does she have any allergies?
+M: No, she can eat everything. Well, she doesn't like olives, but that's not an allergy.
+W: One of the breads has olives in it, so I'll tell the teacher. She can use tomatoes instead.
+M: Thank you. What time does it start?
+W: At 9:30, and it finishes at about 4. We ask people to come 15 minutes before, for a coffee.
+M: And where are you exactly? Is it easy to reach by train?
+W: Yes, the nearest station is Millbrook, and it's a 5-minute walk from there. We're in an old school building with a green door.
+M: Does she need to bring anything?
+W: Just a large bag, to carry the bread home. Oh, and she should tie her hair back if it's long.
+M: I'll tell her. Actually no, I won't, it's a surprise! Could you send me something that I can put in a birthday card?
+W: We can post you a voucher. It's got a nice picture on it, and all the information's on the back.
+M: Perfect. What if she can't come on that day? She sometimes has to work at weekends.
+W: The voucher is valid for 12 months, so she can change to another date. She just has to let us know a week before.
+M: Great. Can I pay by card?
+W: Yes, go ahead whenever you're ready.
+== table ONE WORD AND/OR A NUMBER | Copper Pan Cookery School: spring courses
+| Course | Date | Price | Details |
+| Italian | 8-9 March | £195 | includes a visit to a [[market@a visit to a market]] |
+| Bread | 22 March | £110 | the teacher is a French [[baker]] |
+| Thai | 5-6 [[April]] | £210 | use fresh [[herbs]] from the teacher's garden |
+== notes ONE WORD AND/OR A NUMBER | Booking for the bread course
+- Name: Julia [[Moss@Julia Moss]]
+- Does not eat [[olives]]
+- Starts at [[9:30/9.30]] am
+- The school has a green [[door]]
+- She should bring a large [[bag]]
+- The booking is confirmed with a [[voucher]], which can be used for 12 months
+
+@@ Changes to a town centre
+S=fa:Town planner
+You will hear a town planner speaking at a public meeting about changes to a town centre.
+S: Good evening, everybody. I'm Graham Ellis from the planning department. I'm here to show you the plans for the town centre, and to hear what you think of them.
+S: As you know, the main change is that the High Street will be closed to cars. We've been talking about it for ten years. What finally persuaded the council wasn't the pollution, although that's bad enough. It was a survey we did last autumn. We asked shopkeepers how many of their customers arrived by car, and they guessed more than half. Then we asked the customers. It was only one in five.
+S: So the street will be for people on foot. Bicycles will be allowed, but only slowly, and there'll be a separate path for them along the river for anyone who's in a hurry. Delivery vans can come in, but only before ten in the morning.
+S: The work will start in February. We'd planned to begin in October, but the shops asked us not to, because of the Christmas trade, and I think they were right. It should be finished by the end of August. I say should. Whenever you dig up a street that's 800 years old, you find things.
+S: How are we paying for it? About two-thirds comes from the government, from a fund for historic towns. The rest is from the sale of the old council offices. I've read in the newspaper that parking charges will be doubled to pay for it. That's simply not true.
+--- 15
+S: Now, let me show you the map. This is how the centre will look. The river runs along the bottom of the map, and the High Street goes straight up the middle, from the bridge at the bottom to the church at the top. Station Road crosses it, about halfway up.
+S: First, a new bus station. The present one's in the wrong place. The new one will be in Station Road, on the left-hand side of the map, just at the edge, so that buses don't have to come into the centre at all.
+S: Next, there'll be a playground. We looked at the field behind the church, but it's too far away from everything. So it's going to be next to the river, on the right of the bridge as you come into the town.
+S: The market will move. At the moment it blocks Station Road every Friday. From now on, it'll be in the square, which is where the High Street and Station Road cross, right in the middle of everything.
+S: Then there's the new library. It's going to be in the High Street, between the square and the church. As you walk up from the square, it's on your left.
+S: And we're planning a new car park, for people who really have to drive. That'll be at the top of the map, on the right, behind the church. It's about four minutes from there to the square.
+S: And finally, public toilets. I know that's what you've all been waiting for. They'll be at the bottom of the High Street, on the left just after you cross the bridge.
+S: Right. Let's have your questions.
+== mcq
+Q What persuaded the council to close the street to cars? >> It was a survey we did last autumn
++ Few customers used a car to go shopping.
+- The air in the street was very dirty.
+- The shopkeepers asked for it.
+Q What will be allowed in the High Street in the morning? >> Delivery vans can come in, but only before ten
++ deliveries to shops
+- fast bicycles
+- cars with a permit
+Q Why will the work begin in February? >> the shops asked us not to, because of the Christmas trade
++ to avoid a busy time for shops
+- because of the weather
+- because old objects have been found
+Q Where will some of the money come from? >> The rest is from the sale of the old council offices
++ selling a building
+- higher parking charges
+- a local newspaper
+== map town | Label the map below. Choose the correct letter, A-H.
+bus station = D >> on the left-hand side of the map, just at the edge
+playground = H >> on the right of the bridge as you come into the town
+market = E >> where the High Street and Station Road cross
+library = C >> As you walk up from the square, it's on your left
+car park = B >> at the top of the map, on the right, behind the church
+public toilets = G >> on the left just after you cross the bridge
+
+@@ Planning a dissertation on walking
+A=be:Grace, T=ge:Professor Lowe
+You will hear a geography student called Grace talking to her supervisor about her dissertation.
+T: Come in, Grace. Now, you sent me an outline for your dissertation. It's about walking to school, is that right?
+A: Yes. I want to find out why so few children walk to school these days. In 1970 about 80 per cent of them did, and now it's less than half.
+T: And what's your own feeling about the reason?
+A: Well, most people say that it's traffic. Parents are afraid that their children will be knocked down. But when I read the older studies, I noticed something else. Schools are much bigger now, and there are fewer of them. So the distance has grown.
+T: Good. So it could simply be that it's too far. Have you found a way to separate the two?
+A: I think so. There are two primary schools in my home town. They're both in quiet areas, but one of them is new, and most of the children live more than 2 kilometres away.
+T: That's a neat comparison. And how will you collect your information?
+A: I was going to send a questionnaire to all the parents.
+T: You could, but you'll be lucky if 20 per cent of them reply. And they'll be the ones who feel guilty about driving. Why not stand at the gate and count?
+A: Just count how many arrive on foot? That would be a lot more reliable, I suppose.
+T: And it costs nothing. Then you can choose a few families and interview them properly.
+A: I'd like to talk to the children as well, not only to the parents.
+T: That's an excellent idea. Hardly anybody does it, and that would make your work original. You'll need the parents' permission in writing, of course.
+--- 25
+T: Now, about your reading list. You've got some good things here. What did you make of Hillman?
+A: That's the one from 1990, One False Move. I thought it was brilliant. He says that the roads look safer because fewer children are killed, but that's only because they're not allowed out any more.
+T: It's a classic. It's 30 years old, but nobody's written anything better. And the report by the Ministry of Transport?
+A: It's got a lot of useful figures. But I found it really hard to work out where they came from. They never explain their method.
+T: No, they don't. So use it with care. What about Carver's article?
+A: That one compares England and Japan. I'd never thought about that. In Japan, six-year-olds walk to school in groups, without any adults.
+T: Yes. It's short, but it'll give your work an international side. And did you get hold of the book by Moran?
+A: I did. It's beautifully written, but it's really about walking in literature. I don't think there's anything in there I can use.
+T: I'd agree with you. Leave it out. And the last one, the website of the charity Living Streets?
+A: That's got ideas for what schools can do, like the walking bus, where a group of children walk together with two parents. I thought I could use that for my last chapter, about solutions.
+T: Good. Now, let's look at your timetable. When do you want to do the counting?
+A: In March.
+T: Do it twice, in November and in May. The weather makes a huge difference.
+A: Of course. I hadn't thought of that. I'd better start planning.
+== mcq
+Q What does Grace think is an important reason why fewer children walk to school? >> So the distance has grown
++ Schools are further away from home.
+- Roads have become more dangerous.
+- Parents have less time.
+Q Why does she want to compare the two schools? >> one of them is new, and most of the children live more than 2 kilometres away
++ They differ in only one important way.
+- They are close to her university.
+- They are both on busy roads.
+Q What does Professor Lowe say about a questionnaire? >> you'll be lucky if 20 per cent of them reply
++ Few people would complete it.
+- It would be expensive.
+- Children could not understand it.
+Q What does Professor Lowe think will make the dissertation original? >> Hardly anybody does it, and that would make your work original
++ interviewing children
+- counting children at the gate
+- studying the history of schools
+== match | What do the speakers say about each source? Choose FIVE answers from the box.
+Hillman's book = It is old, but still the best. >> nobody's written anything better
+Ministry of Transport report = Its method is not clear. >> They never explain their method
+Carver's article = It looks at more than one country. >> That one compares England and Japan
+Moran's book = It is not relevant. >> I don't think there's anything in there I can use
+Living Streets website = It contains practical ideas. >> ideas for what schools can do
+x: It is too difficult to read.
+x: Its figures are out of date.
+== short NO MORE THAN TWO WORDS
+What could affect the results of the counting, according to Professor Lowe? = weather/the weather@The weather makes a huge difference
+
+@@ Lecture: glass, the invisible material
+L=al:Lecturer
+You will hear part of a lecture about the history of glass.
+L: Good morning. The subject of today's lecture is a material that does its job best when you don't notice it. You looked through it this morning, you probably drank from it, and you're carrying some of it in your pocket. It's glass.
+L: Nature made it first. When lightning hits sand, or when a volcano erupts, you get natural glass. Stone Age people used the volcanic kind to make knives, and it was so sharp that some surgeons still use it today. The oldest glass that was made by human beings comes from Mesopotamia, about 4,500 years ago, in the form of beads. For a long time it was a luxury, and it was coloured, never clear.
+L: The great breakthrough came in the first century BC, somewhere near Jerusalem. Somebody discovered that you could pick up hot glass on the end of a tube and blow into it, like a balloon. Suddenly, a cup could be made in a few minutes. The Romans loved it, and a glass cup cost no more than a clay one. They also put the first glass in windows, although you could hardly see through it.
+L: In the Middle Ages, the centre of the industry was Venice. In 1291 all the glassmakers were ordered to move to the island of Murano. The official reason was fire, because their ovens were a danger to the wooden city. But it was also a way of protecting their secrets. The glassmakers were rich and respected, and their daughters could marry noblemen. But they weren't allowed to leave. Those who tried to were followed, and there are stories that some of them were poisoned.
+L: What Murano gave the world was glass that was really clear, and with that came lenses. I'd like you to think about what that meant. A craftsman's eyes begin to fail at about 45. With a pair of spectacles he could go on working for another 20 years, just when he was at his most skilful. Then came the telescope and the microscope, and people discovered that there were moons around Jupiter, and tiny creatures in a drop of water. One historian has asked why modern science developed in Europe and not in China. And part of his answer is that the Chinese, who had wonderful porcelain, weren't interested in glass.
+L: Windows stayed small and expensive for centuries. In England there was even a tax on them, and people filled in their windows with bricks to avoid it. You can still see that on old houses. The problem was how to make a large, flat sheet. It had to be polished by hand on both sides. The answer was found in 1952 by Alastair Pilkington. The story is that he was washing the dishes, and he noticed the fat floating on top of the water. He tried pouring liquid glass on to melted tin. It spread out perfectly flat. It took seven years, and it nearly ruined the company, but today almost all the windows in the world are made like that.
+L: And the glass in your phone? It's put into a bath of hot salt. Small atoms leave the surface, and larger ones push into their place, and that makes it very hard to scratch. As we all know, though, it isn't impossible to break.
+L: And the future? Glass can be recycled for ever without losing its quality, but making it needs temperatures of about 1,500 degrees, and most of that heat still comes from gas. So the next revolution in this industry won't be about the glass itself. It'll be about the energy that's used to make it.
+== notes ONE WORD ONLY | A history of glass
+## Early history
+- Volcanic glass was used to make [[knives]]
+- The first glass made by people was in the form of [[beads]]
+- The invention of blowing made glass as cheap as [[clay]]
+## Venice
+- Glassmakers were moved to Murano because of the risk of [[fire]], and to protect their [[secrets]]
+- Clear glass made it possible to produce [[lenses]]
+## Windows
+- Because of a tax, people closed their windows with [[bricks]]
+- Pilkington poured liquid glass on to melted [[tin]]
+## Today
+- The glass in phones is made stronger with hot [[salt]]
+- The main challenge is the [[energy]] that is needed for production

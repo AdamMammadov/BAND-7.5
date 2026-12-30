@@ -1,0 +1,62 @@
+{
+"31": {
+"ex": "\"it's made of clay\" cümləsi xəritənin hazırlandığı materialı birbaşa göstərir. Mətndəki digər rəqəmlər və məlumatlar bu sualla bağlı deyil.",
+"pp": []
+},
+"32": {
+"ex": "\"around it there's a circle, which is the sea\" ifadəsi dənizin xəritədə hansı formada təsvir olunduğunu bildirir.",
+"pp": [
+[
+"sea is shown as",
+"circle"
+]
+]
+},
+"33": {
+"ex": "\"east is at the top\" cümləsi xəritənin yuxarı hissəsində nəyin olduğunu dəqiq qeyd edir.",
+"pp": []
+},
+"34": {
+"ex": "\"Travellers used lists of towns instead\" cümləsi səyyahların yol tapmaq üçün xəritə yerinə nəyə müraciət etdiyini göstərir.",
+"pp": []
+},
+"35": {
+"ex": "\"The price of that was size\" ifadəsi xəritənin ölçü ilə bağlı çatışmazlığını izah edir. \"Greenland\" və \"Africa\" müqayisəsi sadəcə bu problemin nümunəsidir.",
+"pp": []
+},
+"36": {
+"ex": "\"He was an engineer\" ifadəsi Harry Beck-in peşəsini birbaşa qeyd edir. \"mapmaker\" sözü onun peşəsi olmadığını vurğulamaq üçün istifadə olunub.",
+"pp": [
+[
+"trained as",
+"was an"
+]
+]
+},
+"37": {
+"ex": "\"so that a spy who bought one would get lost\" ifadəsi saxta xəritələrin məqsədini izah edir.",
+"pp": [
+[
+"confuse",
+"get lost"
+]
+]
+},
+"38": {
+"ex": "\"they knew that it had been copied\" ifadəsi uydurma yerin nə üçün istifadə olunduğunu göstərir.",
+"pp": []
+},
+"39": {
+"ex": "\"opened a shop there\" ifadəsi Agloe-də nəyin yarandığını təsdiqləyir. \"1930s\" xəritənin yaradıldığı vaxtdır, \"Twenty years later\" isə mağazanın açıldığı 1950-ci illərə işarə edir.",
+"pp": []
+},
+"40": {
+"ex": "\"decides which restaurants you'll see\" ifadəsi telefon xəritələrinin istifadəçiyə hansı seçimləri təqdim etdiyini göstərir.",
+"pp": [
+[
+"chooses",
+"decides"
+]
+]
+}
+}

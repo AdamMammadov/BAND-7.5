@@ -1,0 +1,92 @@
+{
+"21": {
+"ex": "Tələbələr evlərə baş çəkdikdən sonra gördülər ki, \"There were carpets, and steps between the rooms\". Bu səbəbdən təkərlər işləməyəcəkdi və ayaqlara üstünlük verdilər.",
+"pp": [
+[
+"what people's homes were really like",
+"There were carpets, and steps between the rooms"
+]
+]
+},
+"22": {
+"ex": "Yaşlı insanlar üçün ən vacib olan \"it should be easy to switch off\" ifadəsidir; onlar robotu asanlıqla söndürmək istəyirdilər.",
+"pp": [
+[
+"being able to stop the robot easily",
+"it should be easy to switch off"
+]
+]
+},
+"23": {
+"ex": "Batareya problemini həll etmək üçün robot \"go back to a charging point by itself after every job\" edəcək.",
+"pp": [
+[
+"recharge itself often",
+"it'll go back to a charging point by itself after every job"
+]
+]
+},
+"24": {
+"ex": "Xərcləri azaltmaq üçün \"saved a lot by printing the body\" üsulundan istifadə ediblər, yəni hissəni özləri çap ediblər.",
+"pp": [
+[
+"making one part themselves",
+"printing the body on the 3D printer"
+]
+]
+},
+"25": {
+"ex": "Priyanı əvvəlcə \"hot drinks\" və onların tökülməsi ehtimalı, yəni təhlükəsizlik narahat edirdi.",
+"pp": [
+[
+"safety",
+"If it spills tea on somebody, that's serious"
+]
+]
+},
+"26": {
+"ex": "Əsas sual insanların robeta inanıb-inanmamasıdır ki, bu da \"If they don't trust it, they won't use it\" cümləsi ilə izah olunur.",
+"pp": [
+[
+"whether people will have confidence in the robot",
+"If they don't trust it, they won't use it"
+]
+]
+},
+"27": {
+"ex": "Xalça üzərində gəzmək problemini həll etmək üçün \"ask them how they did it\" vasitəsilə başqalarından məsləhət alacaqlar.",
+"pp": [
+[
+"get advice from other people",
+"ask them how they did it"
+]
+]
+},
+"28": {
+"ex": "Kamera problemi ilə bağlı ən asan yol \"buy a better one\", yəni onu yenisi ilə əvəz etməkdir.",
+"pp": [
+[
+"replace it",
+"buy a better one"
+]
+]
+},
+"29": {
+"ex": "İstifadəçi testləri gecikdirilməməli, əksinə \"as early as you can\" prinsipi ilə daha tez həyata keçirilməlidir.",
+"pp": [
+[
+"do them sooner",
+"Do it as early as you can"
+]
+]
+},
+"30": {
+"ex": "Hesabat işini bölüşdürmək üçün sadəcə işi \"Share it out\" etmək lazımdır.",
+"pp": [
+[
+"divide the work",
+"Share it out"
+]
+]
+}
+}

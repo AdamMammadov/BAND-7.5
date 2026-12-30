@@ -1,0 +1,52 @@
+{
+"1": {
+"ex": "Həftəlik iş saatı \"16 hours a week\" ifadəsindən aydın olur.",
+"pp": []
+},
+"2": {
+"ex": "Şənbə günü işləmək tələbi \"one of them has to be a Saturday\" ifadəsi ilə müəyyən edilir.",
+"pp": []
+},
+"3": {
+"ex": "Saatlıq qazanc \"£11.80 an hour\" ifadəsində dəqiq qeyd olunur.",
+"pp": []
+},
+"4": {
+"ex": "Filmlərə pulsuz baxmaq üçün gətirilə bilən şəxs \"bring one friend\" ifadəsində göstərilir.",
+"pp": [
+[
+"see films",
+"watch as many films as you like"
+]
+]
+},
+"5": {
+"ex": "Gecə yarısından sonra evə qayığıtmaq üçün ödənilən nəqliyyat növü \"pay for a taxi\" ifadəsində qeyd olunur.",
+"pp": []
+},
+"6": {
+"ex": "Namizədin soyadı \"Adam Whitlock\" və hərfləmə hissəsindən götürülüb.",
+"pp": []
+},
+"7": {
+"ex": "Tələbənin oxuduğu sahə \"studying engineering\" ifadəsi ilə təsdiqlənir.",
+"pp": []
+},
+"8": {
+"ex": "Yaxşı bildiyi xarici dil \"I speak Spanish quite well\" cümləsindəki \"quite well\" ifadəsi vasitəsilə tapılır.",
+"pp": [
+[
+"good",
+"quite well"
+]
+]
+},
+"9": {
+"ex": "İşə başlama tarixi kimi iyunun on ikisi \"The 12th\" ifadəsi ilə dəqiqləşdirilir.",
+"pp": []
+},
+"10": {
+"ex": "Müsahibəyə gətirilməli olan pasport \"bring your passport\" xahişində qeyd olunur.",
+"pp": []
+}
+}

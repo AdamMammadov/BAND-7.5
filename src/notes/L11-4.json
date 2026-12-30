@@ -1,0 +1,80 @@
+{
+"31": {
+"ex": "Nansen gəmisini elə düzəldib ki, buz onu qaldırsın və əzməsin. O, okean boyu bir \"current\" (cərəyan) olduğunu sübut edib.",
+"pp": []
+},
+"32": {
+"ex": "Dəniz suyu soyuyanda səthində kiçik kristallar yaranır və dəniz \"grease\" (piy) kimi görünməyə başlayır.",
+"pp": [
+[
+"surface of the sea",
+"the sea"
+]
+]
+},
+"33": {
+"ex": "Dalğalı havada (\"waves\") kristallar birləşərək \"round plates\" (yumru lövhələr) yaradır və bunlara \"pancakes\" deyilir.",
+"pp": [
+[
+"rough water",
+"waves"
+],
+[
+"round shapes",
+"round plates"
+]
+]
+},
+"34": {
+"ex": "Buz böyüdükcə duzun çox hissəsi kənara atılır, ona görə də köhnə buzda çox az \"salt\" (duz) qalır.",
+"pp": [
+[
+"Old ice",
+"ice that's more than a year old"
+],
+[
+"very little",
+"most of the salt is pushed out"
+]
+]
+},
+"35": {
+"ex": "Duzlu və ağır su dibə çökür və istiliyi dünyada hərəkət etdirən bir \"engine\" (mühərrik) kimi fəaliyyət göstərir.",
+"pp": []
+},
+"36": {
+"ex": "Yazda buzun altında böyüyən \"tiny plants\" (kiçik bitkilər) buzu \"brown\" (qəhvəyi) rəngə çevirir.",
+"pp": [
+[
+"change its colour",
+"turn it"
+]
+]
+},
+"37": {
+"ex": "Buz günəş işığını əks etdirir, lakin \"open water\" (açıq su) \"dark\" (tünd) olduğu üçün istiliyi özünə çəkir.",
+"pp": [
+[
+"absorbs more heat",
+"takes in the heat"
+]
+]
+},
+"38": {
+"ex": "Marşrut qısa olsa da, hava şəraiti və xəritələrlə bağlı risklər olduğu üçün \"insurance\" (sığorta) çox bahadır.",
+"pp": [
+[
+"costs a lot",
+"is very expensive"
+]
+]
+},
+"39": {
+"ex": "İnuitlər üçün buz maneə deyil, əksinə, ov etmək və kəndlər arasında gediş-gəliş üçün bir \"road\" (yol) rolunu oynayır.",
+"pp": []
+},
+"40": {
+"ex": "İnsanlar ənənəvi bilikləri xizəyin arxasında çəkilən və buzun qalınlığını ölçən \"sensors\" (sensorlar) ilə birləşdirirlər.",
+"pp": []
+}
+}

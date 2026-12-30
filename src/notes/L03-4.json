@@ -1,0 +1,80 @@
+{
+"31": {
+"ex": "\"the length of the working day depended on the season\" cümləsi iş gününün uzunluğunun mövsümdən asılı olduğunu göstərir.",
+"pp": []
+},
+"32": {
+"ex": "\"If people needed a signal, it usually came from the church\" cümləsi vaxtın necə bilindiyini izah edir.",
+"pp": []
+},
+"33": {
+"ex": "\"they could only run if everybody was in place at the same moment\" maşınların işləməsi üçün hər kəsin orada olmasının vacibliyini, \"owners needed... punctuality\" isə tələbi göstərir.",
+"pp": [
+[
+"everybody to be present",
+"everybody was in place"
+],
+[
+"demanded",
+"needed"
+]
+]
+},
+"34": {
+"ex": "\"managers who secretly changed the factory clock\" və \"that caused a good deal of anger\" hissələri səbəb-nəticə əlaqəsini qurur.",
+"pp": [
+[
+"changed the clock",
+"changed the factory clock"
+]
+]
+},
+"35": {
+"ex": "\"woke people by tapping on their bedroom window with a long stick\" cümləsi hərəkəti və hədəfi dəqiq təsvir edir.",
+"pp": [
+[
+"woke workers",
+"woke people"
+],
+[
+"hitting",
+"tapping"
+]
+]
+},
+"36": {
+"ex": "\"it was impossible to print a railway timetable\" ifadəsi yerli vaxtların cədvəl hazırlamağa mane olduğunu göstərir.",
+"pp": [
+[
+"produce",
+"print"
+]
+]
+},
+"37": {
+"ex": "\"it was sent along the line every morning by telegraph\" cümləsi vaxtın necə çatdırıldığını bildirir.",
+"pp": [
+[
+"sent to stations",
+"sent along the line"
+]
+]
+},
+"38": {
+"ex": "\"the clock created a new idea, that time is a kind of money\" cümləsi Thompson-un fikrini birbaşa ifadə edir.",
+"pp": [
+[
+"think of time as",
+"time is a kind of"
+]
+]
+},
+"39": {
+"ex": "\"that in turn made organised sport possible\" hissəsi şənbə günlərinin idmana təsirini göstərir.",
+"pp": []
+},
+"40": {
+"ex": "\"The critics say that Thompson was right about discipline\" cümləsi tənqidçilərin razılaşdığı məqamı qeyd edir.",
+"pp": []
+}
+}

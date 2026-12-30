@@ -1,0 +1,199 @@
+# L06 | A lost bag, a new leisure centre, a marketing case study and seaweed
+@@ Reporting lost property
+W=be:Officer, M=le:Passenger
+You will hear a conversation between a passenger and an employee at the lost property office of a railway company.
+W: Good morning. Lost property. How can I help you?
+M: Hello. I left a bag on a train yesterday, and I'm hoping that somebody's handed it in.
+W: Let's see what we can do. I'll need to fill in a report. What's your name, please?
+M: Stephen Hallam. Stephen with a P H, and Hallam is H-A-L-L-A-M.
+W: Thank you. And your address?
+M: 16 Fenton Court, Brookfield.
+W: Is that F-E-N-T-O-N?
+M: That's right.
+W: And a phone number where we can reach you during the day?
+M: It's best to use my work number. That's 0161 496 0357.
+W: 0357. Lovely. Now, tell me about the journey.
+M: I was coming home from a conference in York. I got on the train at 5:20.
+W: And where did you get off?
+M: At Leeds. Well, no, I had a ticket for Leeds, but there was a problem with the line, and they made us all get off at Selby and wait for a bus. So it was at Selby that I left it, I think. I was in a hurry.
+W: OK, so the train stopped at Selby. That's useful, because it means it went back to York. Do you remember which part of the train you were in?
+M: Yes, I was in the last carriage, near the door. I put the bag on the rack above my seat.
+--- 6
+W: Can you describe the bag for me?
+M: It's a backpack. It's dark green, and it's made of canvas. It's quite old, actually. I've had it since I was a student.
+W: Any label on it, or anything special that would help us recognise it?
+M: There's no name on it, I'm afraid. But one of the straps is broken, and I've fixed it with some red tape.
+W: Red tape. That's a good detail. And what was inside?
+M: Well, luckily my laptop was in my other bag. There was a water bottle, and a grey sweater, and a book. And the thing I'm really worried about is a pair of glasses. They're new, and they cost me £230.
+W: Oh dear. Were they in a case?
+M: Yes, a black one. And there was an umbrella too, but that's not important.
+W: Were there any keys or bank cards?
+M: No, thank goodness. I keep those in my jacket.
+W: Good. What would you say the whole thing was worth?
+M: With the glasses, I'd say around £300.
+W: Right. Let me look on the system. Hmm. There's a green bag that was found at Selby, but that's a suitcase. So nothing yet, I'm afraid. But don't give up. It often takes a couple of days for things to reach us.
+M: What happens if it turns up?
+W: We'll send you a text message with a reference number. Then you come here to collect it. There's a small fee of £5, and you'll need to bring some photo ID. We keep things for 28 days.
+M: And after that?
+W: Clothes and books go to a charity, and anything valuable is sold at auction.
+M: I see. Is the office open at the weekend?
+W: We're open on Saturday mornings, but we're closed on Sundays. And by the way, our office is moving next week. From Monday we'll be on platform 9, next to the waiting room.
+M: Platform 9. Thanks for telling me. And thank you for your help.
+W: You're welcome. Fingers crossed.
+== form ONE WORD AND/OR A NUMBER | Lost property report
+| Name | Stephen [[Hallam]] |
+| Address | 16 [[Fenton]] Court, Brookfield |
+| Daytime phone | 0161 496 [[0357]] |
+| Passenger left the train at | [[Selby@it was at Selby that I left it]] |
+| Position on train | on the rack in the [[last]] carriage |
+| Type of bag | dark green [[canvas]] backpack |
+| Special features | strap repaired with red [[tape]] |
+| Most valuable item | a pair of [[glasses]] |
+| Total value | about £[[300@around £300]] |
+== notes ONE WORD AND/OR A NUMBER | If the bag is found
+- Take photo ID and £5 to the office, which will soon be on platform [[9/nine]]
+
+@@ A new leisure centre
+S=em:Centre manager
+You will hear the manager of a leisure centre giving a tour to new members.
+S: Good morning, everyone, and welcome to the Riverside Leisure Centre. I'm Kate, the manager. We've been open for exactly one month today, and it's been a busy four weeks. Before I show you round, let me tell you a few things that you might not find on the website.
+S: The first thing people notice is how light it is. The old centre in Park Street, as some of you will remember, had hardly any windows. When we planned this one we asked its members what they disliked most. We expected them to complain about the changing rooms, which were dreadful. But the most common answer was that they never saw daylight. So here you've got glass on three sides.
+S: The second thing is the heating. A pool this size uses a huge amount of energy. We looked at solar panels, but the roof isn't strong enough. What we do instead is take the warm water that comes out of the bakery next door. It used to go straight into the river. Now it heats our pool, and the river's happier as well.
+S: Now, about your membership. You've all got the standard card, which lets you use the gym and the pool at any time. Classes are extra. But this is important: if you book a class and then don't come, you'll be charged £4. I'm sorry to sound strict, but in the first two weeks almost a third of the places were booked by people who didn't turn up, and others were left on the waiting list.
+S: If you've never used a gym before, please don't just jump on a machine. Book a session with one of our trainers. The first one's free, and they'll make a plan for you. The plan goes onto an app on your phone, so there's no paper. After 6 weeks they'll look at your progress and change the plan if necessary.
+S: What else? Children. Under-eights have to be with an adult in the pool. There's a play area for them on the ground floor, and next month we'll start a holiday club. I had hoped that it would be ready for this week, but we're still looking for staff.
+--- 16
+S: Right, let's talk about some of our classes, because the names don't always tell you much.
+S: Aqua Start. Despite the name, this isn't for people who are learning to swim. It's exercise in warm water, and it's really meant for people who are recovering from an injury. Your doctor can even send you to us for this one.
+S: Then we've got Early Bird. It's 30 minutes of quite hard exercise, and it begins at 6:15 in the morning. It's designed for people with office jobs. You can be showered and on the train by seven.
+S: Silver Steps is a dance class. We thought it would be mainly for retired people, and it is, but the teacher tells me that some of them are fitter than she is. There's coffee afterwards, and I think that's half the attraction.
+S: Next, Rock Bottom. That's our climbing class. The wall's 12 metres high, but nobody goes to the top on their first day. You don't need any experience, only a head for heights. It's for teenagers, from 12 to 17, and it's on Friday nights.
+S: And finally Family Splash, on Sunday afternoons. This is when we put all the big toys in the pool, and it gets very loud. So if you want to swim quietly up and down, please choose another time.
+S: OK. If you'd like to follow me, we'll start with the gym.
+== mcq
+Q What did members of the old centre dislike most? >> the most common answer was that they never saw daylight
++ the lack of natural light
+- the changing rooms
+- the opening hours
+Q The water in the pool is heated by >> take the warm water that comes out of the bakery next door
++ waste heat from another business.
+- solar energy.
+- water from the river.
+Q Members have to pay an extra charge if they >> if you book a class and then don't come, you'll be charged
++ fail to attend a class that they have booked.
+- use the gym in the evening.
+- are on a waiting list for a class.
+Q What does the manager say about training plans? >> After 6 weeks they'll look at your progress
++ They are checked after a period of time.
+- They are given to members on paper.
+- They cost extra after the first month.
+Q What is the problem with the holiday club? >> we're still looking for staff
++ There are not enough people to run it.
+- There is no space for it in the building.
+- Not enough children have joined it.
+== match | Who is each class intended for? Choose FIVE answers from the box.
+Aqua Start = people who have been injured >> recovering from an injury
+Early Bird = people who work in offices >> designed for people with office jobs
+Silver Steps = older people >> mainly for retired people
+Rock Bottom = young people >> It's for teenagers
+Family Splash = parents and children >> put all the big toys in the pool
+x: people who cannot swim
+x: professional athletes
+
+@@ A marketing case study
+A=ko:Sofia, B=le:Ben, T=al:Tutor
+You will hear two students called Sofia and Ben talking to their tutor about a case study for a marketing course.
+T: Come in, Sofia. Hi, Ben. Now, you're doing your case study on a company that makes outdoor clothing, is that right?
+A: Yes, it's called Northfell. It started as a small family business in the 1970s, making jackets for climbers.
+T: And what made you choose it? I imagine there are easier companies to write about.
+B: Well, we thought about a big sports brand first. There'd be tons of information. But then everyone in the class will be using the same few articles. With Northfell, Sofia's aunt works there, so we were able to talk to the people who made the decisions.
+T: That's a real advantage. So, what's the story?
+A: By 2010 they were nearly bankrupt. Everybody knew the name, and people liked the clothes. The trouble was that the jackets lasted for ever. Customers bought one, and they never needed another.
+T: So the quality was the problem!
+B: Exactly. Their managers suggested making the jackets cheaper and not so strong, so people would come back more often. But the owner refused.
+T: So what did he do?
+A: He started a repair service. You send in your old jacket, and they mend it, for a small charge. Everyone in the company thought he'd gone mad.
+B: And at first it did lose money. But then a journalist wrote about it, and it became famous. Young people especially loved the idea. Sales of new jackets went up by 40 per cent in two years.
+T: Why do you think that was? Repairs would seem to reduce sales.
+B: I think it's trust. If a company offers to mend what it sells, you believe that the product is good.
+A: I agree with that. And there's a second effect, too. When you go to the shop with your old jacket, you walk past all the new ones.
+T: Good. Now, a word of warning. Your draft reads a bit like an advertisement for Northfell. Where's the criticism?
+A: We did wonder about that. The people there were so nice to us.
+T: I'm sure they were. But you need to stand back a little. Did you look at what their competitors were doing at the time? Perhaps the whole market was growing.
+B: That's a fair point. We haven't checked that at all.
+T: I'd make that your first job.
+--- 27
+T: Let's go through the sections one by one, and I'll give you some comments. The introduction is excellent. I wouldn't touch it.
+A: Oh, good. That took us a whole weekend.
+T: The history of the company, on the other hand. You give me 4 pages on the 1970s and the 1980s.
+B: Too much?
+T: Far too much. Half a page would do. We need to get to the crisis quickly.
+A: OK. And the interviews?
+T: They're fascinating, but I had to guess who was speaking. Is it the owner, or your aunt, or the person who runs the shop? Give each person's job, every time.
+B: Right, we'll add that. What about the tables of sales figures?
+T: The numbers are fine, but tables are hard to read. I'd turn them into graphs. Then the reader will see at once when things changed.
+A: Good idea. And the conclusion? We weren't very happy with it ourselves.
+T: Well, you repeat what you've said already. What I'd like to know is whether other companies could do the same thing. Would it work for shoes? Or for phones?
+B: So we should look beyond this one company.
+T: Precisely. If you do that, I think this could be a very good piece of work.
+== mcq
+Q Why did the students choose to study Northfell? >> we were able to talk to the people who made the decisions
++ They could get first-hand information.
+- There were many articles about it.
+- They had bought its products themselves.
+Q What was Northfell's problem in 2010? >> Customers bought one, and they never needed another
++ Its products did not need to be replaced.
+- People had forgotten its name.
+- Its products were too expensive.
+Q What happened when the repair service began? >> at first it did lose money
++ It was not profitable to begin with.
+- The managers supported it.
+- Customers were not interested in it.
+Q According to Ben, sales of new jackets rose because >> If a company offers to mend what it sells, you believe that the product is good
++ customers had more confidence in the quality.
+- the jackets became cheaper.
+- customers saw advertisements in the shops.
+Q What does the tutor criticise about the draft? >> Your draft reads a bit like an advertisement for Northfell
++ It is too positive about the company.
+- It is based on too few interviews.
+- It contains mistakes about competitors.
+Q What does the tutor tell the students to do first? >> Did you look at what their competitors were doing at the time
++ find out about similar companies
+- speak to the owner again
+- check the sales figures
+== match | What does the tutor suggest for each section? Choose FOUR answers from the box.
+history of the company = make it shorter >> Half a page would do
+interviews = explain who the people are >> Give each person's job
+sales figures = present them in a different form >> I'd turn them into graphs
+conclusion = consider other products >> whether other companies could do the same thing
+x: leave it out
+x: check the facts
+
+@@ Lecture: seaweed as a crop
+L=is:Lecturer
+You will hear part of a lecture about seaweed farming.
+L: Welcome back. We've been looking at crops that could feed a growing population, and today I want to talk about one that needs no land, no fresh water and no fertiliser. I'm talking about seaweed.
+L: People have eaten seaweed for a very long time. At a site called Monte Verde, in Chile, archaeologists found pieces of it that were about 14,000 years old, and some of it had been chewed. In Japan it was once so valuable that it could be used to pay taxes. And in Ireland and Scotland, poor families on the coast collected it to feed themselves, and spread it on their fields to improve the soil.
+L: For most of that time people simply gathered what grew wild. Farming on a large scale is surprisingly recent, and it depended on the work of a British scientist who never visited Asia. Her name was Kathleen Drew-Baker. The seaweed that's used for sushi had a mysterious life. It vanished every summer, and nobody knew where it went, so the harvest depended on luck. In 1949, Drew-Baker discovered that in the warm months it lives inside empty shells, in a form that looks like a pink stain. Once Japanese farmers knew this, they could grow it on purpose. There's a monument to her in the south of Japan, and every April a festival is held in her honour.
+L: So how is it farmed today? The method is simple. Young plants are attached to long ropes, which hang just below the surface. In about six weeks, some types are ready to be cut. More than 95 per cent of the world's seaweed is produced in Asia, with China and Indonesia at the top.
+L: Most people in Europe eat it nearly every day without knowing it. Substances taken from seaweed are used to make ice cream smooth, and you'll find them in cheese, in medicines and in paint.
+L: But what interests scientists at the moment is what else it might do. Let me give you three examples. First, cows. A cow produces a great deal of methane, a gas that warms the planet. Trials in Australia showed that when a small amount of a red seaweed was added to their feed, methane fell by more than 80 per cent. The difficulty is that this particular type is hard to grow, and it's not yet clear whether the effect lasts.
+L: Second, packaging. A company in London makes a container out of seaweed that you can eat, or throw away, and it'll disappear in a few weeks. At the London Marathon, runners were given these little balls filled with a sports drink, instead of plastic bottles.
+L: And third, clean water. Seaweed takes up nitrogen that's washed into the sea from farms. If you plant it close to a fish farm, it removes a lot of the waste, and it grows faster at the same time.
+L: Now, before we get carried away, there are some risks. Large farms block the light, and that can harm the plants on the sea bed. If the same variety is grown everywhere, disease spreads quickly, and that's already happened in the Philippines, where many families lost their income. There's a social question, too. Seaweed farming is one of the few jobs in coastal villages that's done mainly by women, and when large companies move in, it isn't always these women who benefit.
+L: And finally, there's a very ordinary obstacle. It's hard to persuade people to eat it. In surveys in Europe, the main reason that people give isn't the taste. It's the smell. So the food industry has some work to do.
+== notes ONE WORD ONLY | Seaweed: a crop from the sea
+## History
+- In Japan, people could pay their [[taxes]] with seaweed
+- In Ireland and Scotland it was used to make the [[soil]] better
+- 1949: Kathleen Drew-Baker found that it spends the summer in [[shells]]
+- A [[festival]] takes place in Japan every year in her honour
+## Farming and use
+- Young plants grow on [[ropes]] near the surface
+- It is used in ice cream, cheese, medicine and [[paint]]
+## New possibilities
+- Added to the food of [[cows]], it reduces methane
+- A drinks container made of seaweed was given to [[runners]] in London
+## Problems
+- Large farms reduce the amount of [[light]] that reaches the sea bed
+- Europeans are put off mainly by the [[smell]]

@@ -1,0 +1,91 @@
+{
+"11": {
+"ex": "\"A group of mothers\" anaların təşəbbüsünü, \"cleared it themselves\" isə fermanı özlərinin yaratdığını göstərir. Şəhər şurası (\"council\") isə sadəcə avtomobil dayanacağına çevirmək istəyirdi, bu isə tələdir.",
+"pp": [
+[
+"parents",
+"mothers"
+],
+[
+"created",
+"cleared"
+]
+]
+},
+"12": {
+"ex": "\"go straight to the pigs\" ifadəsi uşaqların birbaşa donuzlara tərəf getdiyini göstərir. Quzular (\"lambs\") isə yazda populyar ola bilər, lakin bu, uşaqların ən çox xoşladığı deyil, tələdir.",
+"pp": []
+},
+"13": {
+"ex": "\"animals who need a day of rest\" ifadəsi heyvanların istirahətə ehtiyacı olduğunu bildirir. İşçilərin tətildə olması isə yanlış variantdır.",
+"pp": [
+[
+"give the animals a break",
+"animals who need a day of rest"
+]
+]
+},
+"14": {
+"ex": "\"doesn't kill the germs\" ifadəsi gellərin mikrobları öldürmədiyini və lazımi səviyyədə işləmədiyini göstərir.",
+"pp": [
+[
+"do not work well enough",
+"doesn't kill the germs"
+]
+]
+},
+"15": {
+"ex": "\"sheep became very ill from eating bread\" qonağın gətirdiyi çörəyin heyvanı xəstələndirdiyini təsdiqləyir.",
+"pp": [
+[
+"made an animal ill",
+"became very ill"
+]
+]
+},
+"16": {
+"ex": "\"7 in the morning\" vaxtın günün əvvəlində olduğunu göstərir.",
+"pp": [
+[
+"early in the day",
+"7 in the morning"
+]
+]
+},
+"17": {
+"ex": "\"keep what they've made\" uşaqların hazırladıqlarını özləri ilə saxlaya biləcəyini bildirir.",
+"pp": [
+[
+"take something home",
+"keep what they've made"
+]
+]
+},
+"18": {
+"ex": "\"stay with your child\" valideynin uşağın yanında qalmalı və tədbirdə iştirak etməli olduğunu göstərir.",
+"pp": [
+[
+"take part",
+"stay with your child"
+]
+]
+},
+"19": {
+"ex": "\"just ten places\" yerlərin az olduğunu sübut edir.",
+"pp": [
+[
+"few places",
+"just ten places"
+]
+]
+},
+"20": {
+"ex": "\"free places\" ödəniş etməyən ailələrin yerləri olduğunu bildirir.",
+"pp": [
+[
+"do not have to pay",
+"free places"
+]
+]
+}
+}

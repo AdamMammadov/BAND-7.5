@@ -1,0 +1,199 @@
+# L22 | A wedding cake, a night shelter, a course on happiness and the science of rice
+@@ Ordering a cake
+W=li:Baker, M=er:Customer
+You will hear a conversation between a customer and a woman who works in a cake shop.
+W: Good morning. Can I help you?
+M: Yes, please. My brother's getting married, and I've promised to organise the cake.
+W: How lovely. When's the wedding?
+M: It's on the 6th of September. That's a Saturday.
+W: OK. That gives us plenty of time. How many guests are there going to be?
+M: Around 90. It was going to be 120, but the restaurant can't take that many.
+W: For 90 I'd suggest a cake with three layers. Have you got any ideas about the flavour?
+M: They both love lemon. My brother isn't keen on chocolate.
+W: We do a very good lemon cake. We put raspberries between the layers. How does that sound?
+M: Delicious. But is it very sweet?
+W: Not at all. And what about the outside? White's traditional, of course.
+M: They'd like something a bit different. The bride's dress is cream, and the flowers are blue.
+W: Then what about cream, with some blue flowers made of sugar? We make them by hand.
+M: Oh, that's perfect. They'd love that.
+W: Any writing on it? Names, or a date?
+M: No, no names. But he's a pilot, and she's a teacher. Could you do something with that?
+W: We could put a small aeroplane on the top, with a book under its wing.
+M: Ha! That's brilliant. Yes, please. An aeroplane.
+--- 6
+W: Let me write down the details. Is the cake for you to collect, or shall we deliver it?
+M: Could you deliver it? I'd be terrified of dropping it.
+W: Of course. Where's the party?
+M: It's at a restaurant called the Boathouse. It's in Fisher Lane.
+W: I know it. We'll need somebody to be there. What time do you want it?
+M: The guests come at 2, so let's say 12:30.
+W: 12:30. And whom should we ask for?
+M: The manager. Her name's Mrs Costello. C-O-S-T-E-L-L-O.
+W: And is there a fridge there? In September it can still be quite warm.
+M: I'll check, but I think so.
+W: Please do. The cream won't last for more than two hours without one.
+M: OK. And what's it going to cost?
+W: For three layers, with the decoration, it's £340. Delivery's another £15.
+M: Right. That's a bit more than I expected.
+W: Well, if you want to save some money, we could make two layers, and a plain cake as well, which stays in the kitchen. They cut it up there, and nobody ever notices. That would be £275.
+M: That's a clever idea. Let's do that. £275, then.
+W: Plus the delivery. We ask for half now, and the rest a week before.
+M: That's fine. Is it possible to taste it first?
+W: Yes, we do that on Wednesdays. Bring the bride and groom. Just give me a ring the day before.
+M: They'll enjoy that. One more thing. A couple of the guests can't eat eggs.
+W: I can make a small cake without eggs for them. How many people?
+M: Three. 
+W: That's no trouble. I'll put it in a separate box.
+M: You've thought of everything. Thank you.
+== form ONE WORD AND/OR A NUMBER | Order for a wedding cake
+| Date of wedding | 6 [[September]] |
+| Number of guests | [[90/ninety]] |
+| Flavour | [[lemon]] with raspberries |
+| Colour | cream, with blue flowers made of [[sugar]] |
+| On the top | a small [[aeroplane/airplane/plane]] and a book |
+== notes ONE WORD AND/OR A NUMBER | Delivery and payment
+- Deliver to the [[Boathouse]] restaurant in Fisher Lane
+- Time: [[12:30/12.30@so let's say 12:30]]; ask for Mrs Costello
+- The cake must be kept in a [[fridge/refrigerator@is there a fridge there]]
+- Price: £[[275]], plus delivery
+- An extra cake without [[eggs]] for three guests
+
+@@ A talk to volunteers at a homeless shelter
+S=ge:Shelter manager
+You will hear the manager of a night shelter for homeless people speaking to new volunteers.
+S: Hello, everybody. Thank you for coming. I'm Andrew Blake, and I manage the Bridge Street shelter. We're open every night from November to March, and we couldn't do it without people like you.
+S: Let me tell you first who our guests are. We call them guests, by the way, not clients. Most people imagine an older man who drinks. We do have some of those. But last winter about a third of the people who stayed with us had a job. They were cleaners, or they worked in kitchens. They simply couldn't afford a room.
+S: We've got 32 beds. When we're full, we don't just close the door. We've got an agreement with the church in Park Road, which can take another ten, and one of us walks over there with them. I'm proud to say that nobody was sent away last year.
+S: When you meet people, what should you talk about? New volunteers often worry about that. My advice is, talk about anything except their situation. Football, the weather, the soup. They've been asked about their problems all day long by people with forms. If they want to tell you, they will.
+S: People also ask me whether it's dangerous. In eleven years I've had to call the police twice. What you're much more likely to meet is sadness, and that can be harder to deal with. So at the end of every shift we sit down together for ten minutes and talk about how it was. Please don't skip that and run for your bus.
+S: One rule. Don't give anybody money, and don't lend it. It isn't that we don't trust our guests. It's that it changes the way people look at each other. If somebody needs something, a bus ticket or a pair of socks, come to me. We've got a small fund for that.
+--- 16
+S: Now, let me go through the evening with you, so that you know what happens and when.
+S: The first volunteers get here at 6. They make up the beds, and they put a clean towel on each one. We ask people to do it properly. It should feel like a hotel, and not like a hospital.
+S: Then we prepare the food. We've got a cook, but she needs hands. There's always a soup, and it's always without meat, so that everybody can eat it.
+S: The doors open at 8. Everyone has to sign in, but we don't ask for any papers. They just write a name, and it doesn't have to be their real one.
+S: At 8:30 we all have dinner together, and I do mean all of us. You don't stand behind a table and serve. You sit down and eat with the guests. For many of them it's the only conversation that they'll have all day.
+S: After dinner, a nurse comes, on Mondays and Thursdays. She looks at people's feet, mostly. If you walk all day in wet shoes, that's what goes wrong first.
+S: The lights go out at 11. Two volunteers stay awake during the night. The others can sleep in the office.
+S: And at 7 in the morning there's breakfast, and everyone gets a packed lunch to take with them. By 8:30 the building has to be empty, because it's used by a nursery school. So if you ever wondered why there are teddy bears on the walls, now you know.
+== mcq
+Q What surprised people about the guests last winter? >> about a third of the people who stayed with us had a job
++ Many of them were working.
+- Most of them were older men.
+- Many of them had problems with alcohol.
+Q What happens when the shelter is full? >> We've got an agreement with the church in Park Road
++ People are taken to another place.
+- People have to come back the next day.
+- People sleep in the office.
+Q What does Andrew advise volunteers to do? >> talk about anything except their situation
++ have ordinary conversations with the guests
+- ask the guests about their problems
+- help the guests to fill in forms
+Q What does Andrew say is difficult for volunteers? >> What you're much more likely to meet is sadness
++ dealing with emotions
+- dangerous situations
+- working late at night
+Q Volunteers should not give money to guests because >> it changes the way people look at each other
++ it affects the relationship between them.
+- guests cannot be trusted with it.
+- it is against the law.
+== flow ONE WORD ONLY | An evening at the shelter
+- 6 pm: Volunteers prepare the beds and put a [[towel]] on each one
+- They help to cook; the soup never contains [[meat]]
+- 8 pm: The guests come in and write down a [[name@They just write a name]]
+- 8:30 pm: Guests and volunteers have dinner together
+- On two days a week, a [[nurse]] looks at people's feet
+- 7 am: Breakfast; the building is later used by a nursery [[school]]
+
+@@ Discussing a course on happiness
+A=be:Holly, B=da:Max
+You will hear two psychology students called Holly and Max talking about a course on the science of happiness.
+A: Max, how are you finding the happiness course?
+B: I'm enjoying it, which I suppose is the point. I only took it because it fitted my timetable, to be honest.
+A: Really? I'd been waiting for it since my first year. A friend told me it had changed her life.
+B: Has it changed yours?
+A: Not yet. But I've stopped believing some things that I'd always taken for granted. The lottery study, for example.
+B: That's the one that says that people who win the lottery aren't any happier than others, isn't it?
+A: Yes, after a year or so. You get used to everything. But what our lecturer said is that the study was tiny. There were only 22 winners. More recent research, with thousands of people, shows that they are a bit happier, even years later.
+B: So everyone's been repeating a story that isn't really true.
+A: Because it's a nice story. We like to think that money doesn't matter.
+B: I noticed that too. That's what I've learned from this course, actually. You've got to look at how big a study is before you believe it.
+A: What about the exercises? We had to write down three good things every evening.
+B: I did it for a week, and it worked. Then in the second week it became a duty, and I was writing "coffee" every day.
+A: That's funny. I think it's better to do it once a week. In fact there's research on that. People who did it on Sundays only got more out of it.
+B: That makes sense. Now, the essay. Have you chosen a question?
+A: I'm going to write about friendship. There's that Harvard study that's followed the same people for more than 80 years, and the clearest result is that good relationships keep you healthy.
+B: That's a great topic. I was thinking of that too, but I'll leave it to you. I'll do the one about cities. Are people in the country really happier?
+--- 26
+A: That's a good question. What have you found?
+B: Well, it depends on where you are. In rich countries, yes, they're slightly happier. In poor countries it's the other way round, because there's no work and no hospital.
+A: So how are you going to organise it?
+B: I'd like to take five things that affect people's happiness in a city, and say what the research shows about each. Can I try them out on you?
+A: Go ahead.
+B: First, the journey to work. That's the clearest of all. It's the worst part of most people's day, and you never get used to it.
+A: I can believe that. So it always has a bad effect.
+B: Then parks. Living near a park makes people happier. But the effect's quite small, and it only lasts if they actually go there.
+A: OK. What about noise?
+B: Noise is interesting. People say that they've stopped noticing it, but their bodies haven't. You can measure the stress.
+A: So they don't realise what it's doing to them. And neighbours?
+B: You'd expect that knowing your neighbours is a good thing. But it's not how many you know. It's whether you feel that you could ask them for help.
+A: So it's a question of trust, and not of numbers. And the last one?
+B: Income. And here's the strange part. What matters is not how much you earn, but how much you earn compared with the people in your street.
+A: So you should live in a street where everybody's poorer than you!
+B: That's what the research says. I'm not sure that I'll recommend it.
+== mcq
+Q Why did Max choose the course? >> I only took it because it fitted my timetable
++ It was at a convenient time.
+- A friend had recommended it.
+- He was very interested in the topic.
+Q What does Holly say about the lottery study? >> There were only 22 winners
++ It was too small to be reliable.
+- It showed that money makes people unhappy.
+- It has been confirmed by recent research.
+Q What did Max think of writing down good things? >> Then in the second week it became a duty
++ It stopped being useful after a while.
+- It was useless from the beginning.
+- It was better than drinking coffee.
+Q According to Holly, writing down good things works best if people do it >> People who did it on Sundays only got more out of it
++ less often.
+- every evening.
+- together with friends.
+Q What is Holly going to write about? >> I'm going to write about friendship
++ relationships
+- health
+- life in the country
+== match | What does Max say about each of the following? Choose FIVE answers from the box.
+journey to work = People's feelings about it do not improve with time. >> you never get used to it
+parks = They only help if people use them. >> it only lasts if they actually go there
+noise = People are not aware of how it affects them. >> People say that they've stopped noticing it, but their bodies haven't
+neighbours = Trust is more important than numbers. >> It's whether you feel that you could ask them for help
+income = People judge it by looking at others. >> how much you earn compared with the people in your street
+x: It has no effect on young people.
+x: It matters more in the country.
+
+@@ Lecture: rice and society
+L=le:Lecturer
+You will hear part of a lecture about rice and its influence on society.
+L: Good morning, everyone. More than half of the people on this planet eat rice every day. In several Asian languages the word for rice and the word for food are the same. Today I'd like to talk about how this plant has shaped not only what people eat, but also how they live together, and possibly even how they think.
+L: Rice was first grown in China, in the valley of the Yangtze, about 9,000 years ago. It's a grass, and it doesn't actually need to stand in water. It can simply survive there, and most other plants can't. So flooding the field is a very clever way of getting rid of weeds.
+L: But it creates an enormous amount of work. The field must be perfectly flat, and there has to be a wall around it. The young plants are grown in a small bed, and then each one is planted out by hand. And above all, the water has to be shared. If your neighbour higher up the hill takes too much, you've got none. If you let yours out at the wrong time, you flood the man below you. So no family can grow rice alone. The village has to agree on when to plant, and people have to help each other with the harvest.
+L: In Bali there's a beautiful example of this. For a thousand years, the water there has been managed by a system of temples. The priests decide when each area gets its water. In the 1970s, foreign experts told the farmers to forget all that, and to plant as often as they could. For a year or two the harvests were bigger. Then came the insects, and the rats. It turned out that the temples had been making sure that whole valleys were dry at the same moment, and that left the pests with nothing to eat. The old system was brought back.
+L: Now to the more controversial part. In 2014 an American psychologist, Thomas Talhelm, published a study in which he compared different regions of China. North of the Yangtze people have traditionally grown wheat, which needs about half as much work, and which you can manage without your neighbours. South of the river they've grown rice. He tested more than a thousand students, none of whom had ever worked on a farm. The ones from the rice regions thought more about relationships, and the ones from the wheat regions more about the individual. In one test they had to draw a diagram of themselves and their friends. The students from the north drew themselves as a larger circle than their friends. The ones from the south didn't.
+L: He's also watched people in coffee shops. In the north more of them were sitting alone. And when he blocked the way with two chairs, people in the north were more likely to move the chairs. In the south, they squeezed through.
+L: It's a fascinating idea, but there's been a lot of criticism. The north and the south differ in many other ways too, for example in climate, and in wealth. And it's a big step from a field to a mind.
+L: Let me finish with the future, because rice has a problem. Those flooded fields produce methane, about ten per cent of all the methane that human beings are responsible for. There's a simple solution, which is to let the fields dry out for a few days, several times in a season. It cuts the gas by about half, and it saves water, without reducing the harvest. But it only works if you can control the water exactly. And that brings us back to where we began. It only works if you can agree with your neighbours.
+== notes ONE WORD ONLY | Rice and society
+## Growing rice
+- Fields are flooded in order to control [[weeds]]
+- Rice needs a lot of work, and the [[water@the water has to be shared]] must be shared
+- Villagers work together at the time of the [[harvest]]
+## The example of Bali
+- Water was controlled by [[temples@a system of temples]]
+- When this system was given up, [[insects]] and rats damaged the crops
+## Talhelm's study (2014)
+- Compared areas of China where rice and [[wheat]] are grown
+- Students from the north drew a bigger [[circle]] for themselves
+- In coffee shops in the north, more people moved the [[chairs@more likely to move the chairs]]
+- Critics: the regions also differ in climate and [[wealth]]
+## The future
+- Rice fields produce [[methane]]; drying them several times reduces this

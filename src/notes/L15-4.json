@@ -1,0 +1,67 @@
+{
+"31": {
+"ex": "\"burned to the ground\" ifadəsi şəhər mərkəzinin yanğın nəticəsində məhv olduğunu və yenidən tikildiyini göstərir.",
+"pp": []
+},
+"32": {
+"ex": "\"The walls carried the weight\" cümləsi divarların yükü daşıdığını və buna görə qalın olması lazım gəldiyini izah edir.",
+"pp": [
+[
+"had to be very thick",
+"thicker they had to be"
+]
+]
+},
+"33": {
+"ex": "\"The solution was a frame\" cümləsi metal konstruksiyanın binanın yükünü daşıdığını və əsas həll yolu olduğunu göstərir.",
+"pp": [
+[
+"first building with a metal",
+"build a skeleton of metal"
+]
+]
+},
+"34": {
+"ex": "\"He'd invented a brake\" hissəsi liftin təhlükəsizliyini təmin edən qurğunun adını bildirir. \"Rope broke\" və \"fell\" liftin əvvəlki təhlükəli vəziyyətini izah edir.",
+"pp": []
+},
+"35": {
+"ex": "\"Chicago's built on soft clay\" cümləsi binaların yerə batmasına səbəb olan torpaq növünü dəqiq göstərir.",
+"pp": [
+[
+"tall buildings sank",
+"first tall buildings began to sink"
+]
+]
+},
+"36": {
+"ex": "\"It was the telephone that made it possible\" cümləsi ofislərin fabrikdən uzaqda yerləşməsinə imkan verən texnologiyanı açıqlayır.",
+"pp": [
+[
+"far away from",
+"a long way from"
+]
+]
+},
+"37": {
+"ex": "\"A tall building was an advertisement\" cümləsi hündür binaların şirkətlər üçün reklam funksiyası daşıdığını birbaşa təsdiqləyir.",
+"pp": []
+},
+"38": {
+"ex": "\"paid for in cash\" ifadəsi binanın maliyyələşmə üsulunu göstərir. \"Five and ten cents\" sadəcə sahibinin necə varlandığını izah edən əlavə məlumatdır.",
+"pp": []
+},
+"39": {
+"ex": "\"it threw a shadow over an area\" cümləsi Equitable binasının ətrafdakı əraziyə təsirini izah edir.",
+"pp": [
+[
+"large area in",
+"area six times its own size"
+]
+]
+},
+"40": {
+"ex": "\"the city passed a law\" cümləsi binaların formasını tənzimləyən qaydanın necə yarandığını göstərir.",
+"pp": []
+}
+}

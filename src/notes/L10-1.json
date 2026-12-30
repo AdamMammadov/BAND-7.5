@@ -1,0 +1,72 @@
+{
+"1": {
+"ex": "\"22nd of July\" birbaşa cavabı verir. \"Wednesday\" sadəcə doğum gününün günüdür, partinin günü deyil.",
+"pp": [
+[
+"Date",
+"When is it"
+]
+]
+},
+"2": {
+"ex": "\"Invited 50\" çaşdırıcı məlumatdır, çünki bəziləri gələ bilmir. \"About 45\" real rəqəmi göstərir.",
+"pp": [
+[
+"Number of guests",
+"How many guests will you have"
+]
+]
+},
+"3": {
+"ex": "\"Swan\" gəmisi 35 nəfərlik olduğu üçün kiçikdir, \"Duchess\" isə 60 nəfərlikdir və uyğun olan odur.",
+"pp": []
+},
+"4": {
+"ex": "\"Minimum is 3 hours\" icarə müddətinin ən az 3 saat olduğunu bildirir.",
+"pp": [
+[
+"Length of hire",
+"how long can we have it for"
+]
+]
+},
+"5": {
+"ex": "\"Tower Pier\" adətən istifadə olunur, lakin izdihamlı olduğu üçün \"Richmond\" təklif olunur.",
+"pp": []
+},
+"6": {
+"ex": "\"£24 a head\" adam başına düşən qiyməti bildirir.",
+"pp": [
+[
+"per person",
+"a head"
+]
+]
+},
+"7": {
+"ex": "\"Bring our own birthday cake\" müştərinin öz tortunu gətirəcəyini təsdiqləyir.",
+"pp": []
+},
+"8": {
+"ex": "\"Musician\" ümumi anlayışdır, \"pianist\" isə konkret ifaçıdır.",
+"pp": [
+[
+"a ____ will play",
+"musician"
+]
+]
+},
+"9": {
+"ex": "\"Not balloons\" mənfi məna daşıyır, \"yellow\" isə rəngi dəqiqləşdirir.",
+"pp": []
+},
+"10": {
+"ex": "\"Ramp\" əlil arabası istifadə edən qonaq üçün giriş vasitəsidir.",
+"pp": [
+[
+"guest in a wheelchair",
+"uncle uses a wheelchair"
+]
+]
+}
+}

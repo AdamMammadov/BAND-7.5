@@ -1,0 +1,177 @@
+# L15 | A lost cat, a campsite, a coffee study and early skyscrapers
+@@ Reporting a problem in a flat
+W=no:Agent, M=da:Tenant
+You will hear a telephone conversation between a tenant and an employee of a letting agency.
+W: Holt Lettings, maintenance department. Susan speaking.
+M: Hello. I'm renting one of your flats, and I need to report a couple of problems.
+W: OK. Can I take the address first?
+M: It's Flat 12, Beacon House.
+W: And that's in Victoria Road, isn't it? Your name, please?
+M: Ian Mercer. M-E-R-C-E-R.
+W: How long have you been living there, Mr Mercer?
+M: Only since April. So about 3 months.
+W: Right. What seems to be the matter?
+M: Well, the most urgent thing is the heating. It works in the bedroom, but there's nothing at all in the bathroom. It's freezing in the mornings.
+W: Oh, that's not nice. Is there any water on the floor?
+M: Not there, no. But that's my second problem. There's a leak in the kitchen, under the sink. It's not much, only a few drops. I've put a bucket there.
+W: Good. When did that start?
+M: On Sunday.
+W: OK. And is there anything else, while we're at it?
+M: Yes, one small thing. The lock on the balcony door is broken. I can close it, but I can't lock it. I'm on the ground floor, so that worries me a bit.
+W: I understand. I'd call that urgent too.
+--- 6
+W: Let me see when I can send someone. For the heating and the leak, you need a plumber. The first one I've got is on Wednesday, between 10 and 12.
+M: That's the day after tomorrow. Couldn't it be sooner?
+W: I'm sorry, two of our men are ill this week. But I can lend you an electric heater. You could pick it up from our office this afternoon.
+M: That would help. Where's your office?
+W: It's in Castle Street, above the bank. We close at 5:30.
+M: OK. I'll come after work. And the lock?
+W: The locksmith can come tomorrow. His name's Mr Bright, and he'll be there at about 8:15 in the morning. Will you be in?
+M: Yes, I don't leave for work until 9.
+W: Perfect. He'll have a card with his photo on it, so please ask to see it. And on Wednesday, will you be at home?
+M: No, I'll be at work. I teach at the primary school. But my neighbour can let him in. Mrs Kaya, in Flat 14. She's got a key.
+W: Kaya. Is that with a C or a K?
+M: With a K. K-A-Y-A.
+W: Lovely. Now, I have to tell you that if the plumber finds that the leak was caused by something you did, you'll have to pay for it. A blocked pipe, for example.
+M: I don't think it's that. The pipe looks very old. It's got rust on it.
+W: Rust. I'll write that down for him. In that case it's our responsibility, so don't worry. Is it OK if we send you a text message to confirm all this?
+M: Yes, please. You've got my number.
+W: I have. And here's your reference number, in case you need to call again. It's HB 2207.
+M: HB 2207. Thanks very much.
+== form ONE WORD AND/OR A NUMBER | Repair report
+| Address | Flat [[12/twelve]], Beacon House |
+| Tenant | Ian [[Mercer]] |
+| Problem 1 | no heating in the [[bathroom]] |
+| Problem 2 | a leak under the sink in the [[kitchen]] |
+| Problem 3 | the lock on the [[balcony]] door is broken |
+== notes ONE WORD AND/OR A NUMBER | Arrangements
+- Tenant can borrow a [[heater]] from the office, which is above the [[bank]] in Castle Street
+- The locksmith will come tomorrow at [[8:15/8.15]] am
+- On Wednesday the plumber can get a key from Mrs [[Kaya]] in Flat 14
+- Tell the plumber that there is [[rust]] on the pipe
+
+@@ Arriving at a campsite
+S=ge:Campsite owner
+You will hear the owner of a campsite welcoming a group of visitors.
+S: Evening, everyone, and welcome to Birch Hill. I'm Dave. I won't keep you long, because I can see that some of you still have a tent to put up.
+S: My wife and I took over this place in 2009. It was an orchard before that, and there are still about 40 apple trees. Help yourselves in September. Before we opened we went to stay at a dozen different campsites, and what we noticed was how bright they were. There were lamps everywhere, all night. So here we've got almost none. You'll need a torch to find your way about, but on a clear night you'll see more stars than you've ever seen in your life.
+S: Now, some rules. There aren't many. We ask you to be quiet after 10:30. Cars must stay in the car park, and there are carts by the gate for your luggage. Fires are allowed, but not on the grass. You can borrow a metal dish from us to put your fire in. And please buy your wood here and don't collect it in the forest, because there are beetles living in the dead wood, and they're quite rare.
+S: Dogs are welcome. I used to say that they had to be on a lead. But we've now fenced off a field for them, so they can run around in there as much as they like.
+S: The weather. It looks fine for the next two days, but it's supposed to rain heavily on Sunday. If you've put your tent at the bottom of the hill, near the stream, I'd strongly recommend moving it tomorrow. We've never lost anybody, but in 2016 we lost four tents.
+--- 15
+S: Let me show you where everything is. If you look at the map, the gate's at the bottom, in the middle, and there's a track that goes from there straight up the hill. The stream runs down the left-hand side.
+S: The shop's where we're standing now. As you come in through the gate, it's the first building on your right. It opens at 8, and my wife makes bread every morning.
+S: The showers. Go up the track, and after about 100 metres there's another path, which goes off to the left. The shower block is at the end of that path, close to the stream.
+S: The kitchen, where you can cook if it's wet, is further up the hill. It's on the right-hand side of the track, just before the pond.
+S: The dog field that I mentioned is at the very top of the map, on the left, above the trees.
+S: If you've got children, they'll soon find the playground. It's in the bottom left-hand corner, between the gate and the stream. 
+S: And if you'd like to see the sunset, there's a bench at the top of the hill, on the right, beyond the pond. It's the best seat in the county.
+S: That's it. Any questions, you'll find me in the shop. Have a good night.
+== mcq
+Q How is Birch Hill different from many other campsites? >> There were lamps everywhere, all night. So here we've got almost none
++ It is dark at night.
+- It is surrounded by an orchard.
+- It has fewer rules.
+Q Why should visitors not collect wood in the forest? >> there are beetles living in the dead wood
++ It is home to unusual insects.
+- It is too wet to burn.
+- It belongs to someone else.
+Q What does Dave say about dogs? >> we've now fenced off a field for them
++ There is a special area for them.
+- They must always be on a lead.
+- They are not allowed near the tents.
+Q What does he advise some people to do? >> I'd strongly recommend moving it tomorrow
++ change the position of their tent
+- leave before Sunday
+- borrow a stronger tent
+== map camp | Label the map below. Choose the correct letter, A-H.
+shop = H >> it's the first building on your right
+showers = E >> The shower block is at the end of that path, close to the stream
+kitchen = D >> on the right-hand side of the track, just before the pond
+dog field = A >> at the very top of the map, on the left, above the trees
+playground = G >> in the bottom left-hand corner, between the gate and the stream
+bench = B >> at the top of the hill, on the right, beyond the pond
+
+@@ A study of coffee and concentration
+A=sa:Ella, B=mi:Hugo
+You will hear two students called Ella and Hugo discussing a study of coffee and concentration.
+A: So, Hugo, did you find any good articles on coffee and concentration?
+B: Too many! There are thousands. The first thing I'd say is that nearly everyone agrees that coffee helps you to stay awake. That's not in question. What people argue about is whether it makes you any better at thinking.
+A: Right. And for our study, how do we tell those two apart?
+B: By choosing people who aren't tired. If they've slept well and coffee still helps them, then it's doing more than waking them up.
+A: Good. So we ask them to keep a sleep diary for three days before. What sort of task do we give them?
+B: I looked at what other people have used. Some use chess problems, but then you need people who can play. Others use maths. I'd go for reading a text and finding the mistakes in it. Anyone can do that.
+A: And it's the sort of thing students really do. I like it. And then half of them get coffee, and half get coffee without caffeine.
+B: And nobody knows which one they've had. Not even us.
+A: How do we manage that?
+B: We ask someone else to prepare the cups. My flatmate used to work in a café. She'll number them, and she keeps the list until the end.
+A: Perfect. Now, one thing's been bothering me. Some people drink five cups a day, and others none at all. One cup won't have the same effect on both.
+B: No, you're right. I read that people who drink a lot of it feel awful in the morning without it. So the first cup only brings them back to normal.
+A: So perhaps we should only take people who drink one or two cups a day.
+B: I think that's the best solution. It'll be harder to find them, but the results will be much clearer.
+--- 26
+A: Let's write down exactly what will happen on the day. First, they arrive and sign the form.
+B: Then before they drink anything we give them a short test, so that we know how good they are to start with.
+A: Yes, that's essential. Then they drink the coffee. How long do we wait?
+B: The caffeine's at its strongest after about 45 minutes. So we need to keep them busy until then.
+A: They could watch a film. Something calm.
+B: A nature film. Fine. Then they do the main task, with the mistakes. 20 minutes?
+A: Yes. And they work with headphones on, with no sound, so that nobody disturbs them.
+B: Good idea. And after that I'd like to ask them one question. Which cup do you think you had?
+A: Oh, that's clever. Because if they think they've had real coffee, they may work better just because they believe it.
+B: Exactly. In some studies that belief was almost as strong as the caffeine.
+A: I'm looking forward to this. When can we start?
+B: As soon as we've got the money for the coffee. I'll write to the department tonight.
+== mcq
+Q What do most researchers agree about, according to Hugo? >> nearly everyone agrees that coffee helps you to stay awake
++ Coffee stops people from feeling sleepy.
+- Coffee improves people's thinking.
+- Coffee is bad for people's sleep.
+Q Why will the students ask people to keep a sleep diary? >> By choosing people who aren't tired
++ to make sure that they are well rested
+- to find out how coffee affects their sleep
+- to see if they can follow instructions
+Q Why did they choose the task of finding mistakes in a text? >> Anyone can do that
++ It needs no special skill.
+- It has been used in many other studies.
+- It is more enjoyable than other tasks.
+Q Hugo's flatmate will >> She'll number them, and she keeps the list until the end
++ prepare the drinks and keep a record.
+- take part in the study.
+- serve the coffee without telling anyone her name.
+Q Which people will take part in the study? >> we should only take people who drink one or two cups a day
++ people who drink a small amount of coffee
+- people who never drink coffee
+- people who drink a lot of coffee
+== flow ONE WORD ONLY | What will happen during the experiment
+- People sign a [[form@they arrive and sign the form]]
+- They do a short [[test@give them a short test]] before they drink anything
+- They drink the coffee, and then watch a film about [[nature]] for 45 minutes
+- They do the main task while wearing [[headphones]]
+- They say which [[cup@Which cup do you think you had]] they believe they were given
+
+@@ Lecture: how the skyscraper became possible
+L=em:Lecturer
+You will hear part of a lecture about the first tall buildings.
+L: Hello, everybody. When you look at the skyline of a modern city, you're looking at the result of a fire. In October 1871 a large part of the centre of Chicago burned to the ground. The city was growing faster than any other in the world, land was very expensive, and suddenly there was an empty space. Today I'm going to talk about how that led to the skyscraper.
+L: Until then, there was a natural limit to the height of a building, and it was set by the walls. The walls carried the weight, so the taller the building, the thicker they had to be at the bottom. There's a building in Chicago, the Monadnock, from 1891, which is 16 floors high, and its walls are nearly two metres thick at street level. That's space you can't rent to anyone.
+L: The solution was a frame. If you build a skeleton of metal, then that carries the weight, and the walls are just a skin to keep the rain out. The first building to use this idea, at least in part, was the Home Insurance Building of 1885. It had only 10 floors. When city officials saw how light it was, they stopped the work for a time, because they were afraid that it would fall down. At first the frames were made of iron, and then of steel, which had become much cheaper in the 1870s.
+L: But a frame alone isn't enough. Nobody wants to rent an office on the tenth floor if they have to climb the stairs. In those days the best rooms in a hotel were on the first floor, and the servants slept at the top. The lift turned that upside down. Lifts had existed for a long time, but people didn't trust them, because if the rope broke, you fell. In 1854, at an exhibition in New York, Elisha Otis stood on a platform high above the crowd, and he ordered a man to cut the rope. The platform dropped a few centimetres, and stopped. He'd invented a brake. The first passenger lift was put into a department store three years later.
+L: There were other problems as well, which are less often mentioned. One of them was the ground. Chicago's built on soft clay, and the first tall buildings began to sink. Architects expected that, and they'd make the entrance a little too high, so that it would end up at the right level. Later, they dug down to the solid rock. Another was communication. It was the telephone that made it possible to put an office a long way from the factory. Without it, one engineer said, the lifts would've been so full of messengers that there'd have been no space for anyone else.
+L: By the 1890s, the race had moved to New York. And here the reason for building high wasn't only money. A tall building was an advertisement. The Woolworth Building, which was finished in 1913, was paid for in cash by a man who'd become rich by selling things for five and ten cents. It was the tallest in the world for 17 years.
+L: Not everyone was happy. The streets became dark. When a building called the Equitable was put up in 1915, it threw a shadow over an area six times its own size. So in the following year the city passed a law. The higher a building went, the narrower it had to become. And that's why the towers of the 1920s have that famous shape, like a wedding cake. It wasn't a question of fashion. It was a regulation about light.
+L: Next time, we'll look at what happened when these buildings arrived in Asia.
+== notes ONE WORD ONLY | The first skyscrapers
+## Chicago
+- The city centre was rebuilt after a [[fire]]
+- In early tall buildings the [[walls@it was set by the walls]] carried the weight, so they had to be very thick
+- 1885: the first building with a metal [[frame@The solution was a frame]]
+## Other inventions
+- Otis showed that a lift with a [[brake]] was safe
+- Because of the soft [[clay]] in Chicago, tall buildings sank
+- The [[telephone]] allowed offices to be far away from factories
+## New York
+- A tall building was a form of [[advertisement]] for a company
+- The Woolworth Building was paid for in [[cash]]
+- The Equitable Building put a large area in [[shadow]]
+- A new [[law@the city passed a law]] made buildings narrower at the top

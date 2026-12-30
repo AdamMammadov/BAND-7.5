@@ -1,0 +1,82 @@
+{
+"31": {
+"ex": "\"It's even found in\" ifadəsindən sonra gələn \"toothpaste\" sözü onun diş məcununda da mövcud olduğunu göstərir.",
+"pp": [
+[
+"Also used in",
+"found in"
+]
+]
+},
+"32": {
+"ex": "\"Blown about by the wind\" ifadəsi küləyin qum dənəciklərini hamarlaşdırdığını bildirir.",
+"pp": [
+[
+"action",
+"blown about"
+]
+]
+},
+"33": {
+"ex": "\"Imported sand from Australia\" ifadəsi Dubayın məhz Avstraliyadan qum gətirdiyini açıq şəkildə göstərir.",
+"pp": []
+},
+"34": {
+"ex": "\"Whole rows of houses have disappeared\" ifadəsi çay sahilinin uçması ilə evlərin itdiyini təsdiqləyir.",
+"pp": [
+[
+"lost",
+"disappeared"
+]
+]
+},
+"35": {
+"ex": "\"Wells dry up\" ifadəsi yeraltı su səviyyəsinin enməsi nəticəsində quyuların quruduğunu göstərir.",
+"pp": [
+[
+"become dry",
+"dry up"
+]
+]
+},
+"36": {
+"ex": "\"Turned to farming shrimps\" ifadəsindən insanların düyü əvəzinə krevetka yetişdirməyə başladığı görünür.",
+"pp": [
+[
+"instead of rice",
+"given up rice"
+]
+]
+},
+"37": {
+"ex": "\"Bridge in Taiwan collapsed\" ifadəsindəki \"bridge\" sözü Tayvanda uçan tikilini bildirir.",
+"pp": [
+[
+"fell down",
+"collapsed"
+]
+]
+},
+"38": {
+"ex": "\"Material can be used again, at least for roads\" ifadəsi köhnə materialların yollar üçün tətbiq olunduğunu bildirir.",
+"pp": [
+[
+"Use old buildings again",
+"used again"
+]
+]
+},
+"39": {
+"ex": "\"Ash from power stations\" ifadəsi qum əvəzinə istifadə olunan alternativ materialın kül olduğunu göstərir.",
+"pp": []
+},
+"40": {
+"ex": "\"Crushing rock\" ifadəsi qayanı əzməklə qum istehsal etməyin çox enerji tələb etdiyini açıqlayır.",
+"pp": [
+[
+"a great deal of energy",
+"a lot of energy"
+]
+]
+}
+}

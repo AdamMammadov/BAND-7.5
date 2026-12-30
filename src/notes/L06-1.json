@@ -1,0 +1,92 @@
+{
+"1": {
+"ex": "\"Stephen Hallam\" adı mətndə birbaşa \"Stephen Hallam\" olaraq təqdim olunur.",
+"pp": [
+[
+"Stephen ____",
+"Stephen Hallam"
+]
+]
+},
+"2": {
+"ex": "Ünvanın \"16\" rəqəmindən sonra \"Fenton\" sözü gəlir.",
+"pp": [
+[
+"16 ____ Court",
+"16 Fenton Court"
+]
+]
+},
+"3": {
+"ex": "\"0161 496\" nömrəsindən sonra \"0357\" rəqəmləri qeyd olunur.",
+"pp": [
+[
+"0161 496 ____",
+"0161 496 0357"
+]
+]
+},
+"4": {
+"ex": "Sərnişin \"Leeds\" biletinə sahib olsa da, qatar problemi səbəbindən \"Selby\" stansiyasında düşdüyünü bildirir. \"Leeds\" burada çaşdırıcı məqamdır.",
+"pp": [
+[
+"left the train at",
+"get off at"
+]
+]
+},
+"5": {
+"ex": "Sərnişin çantasını \"last\" vaqonda qoyduğunu dəqiq ifadə edir.",
+"pp": [
+[
+"on the rack in the ____ carriage",
+"in the last carriage"
+]
+]
+},
+"6": {
+"ex": "Çantanın materialı \"canvas\" kimi göstərilir.",
+"pp": [
+[
+"made of",
+"made of canvas"
+]
+]
+},
+"7": {
+"ex": "Qırılan qayışın \"red tape\" ilə təmir edildiyi qeyd olunur.",
+"pp": [
+[
+"repaired with",
+"fixed it with"
+]
+]
+},
+"8": {
+"ex": "Sərnişin ən çox narahat olduğu əşyanın \"pair of glasses\" olduğunu vurğulayır.",
+"pp": [
+[
+"most valuable item",
+"the thing I'm really worried about"
+]
+]
+},
+"9": {
+"ex": "\"around\" sözü \"about\" ilə eyni mənaya gəlir və ümumi dəyərin \"300\" funt olduğunu bildirir.",
+"pp": [
+[
+"about £",
+"around £300"
+]
+]
+},
+"10": {
+"ex": "Ofisin gələn həftə \"platform 9\"a köçəcəyi bildirilir.",
+"pp": [
+[
+"will soon be on platform",
+"we'll be on platform 9"
+]
+]
+}
+}

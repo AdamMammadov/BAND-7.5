@@ -1,0 +1,92 @@
+{
+"21": {
+"ex": "\"nearly all of it's added later, in a studio\" ifadəsi səslərin çəkiliş zamanı yox, sonradan studiyada əlavə edildiyini göstərir.",
+"pp": [
+[
+"not recorded during filming",
+"added later, in a studio"
+]
+]
+},
+"22": {
+"ex": "\"everybody knows how they work\" ifadəsi qorxu filmlərindəki səslərin çox tanış və gözlənilən olduğunu bildirir.",
+"pp": [
+[
+"too familiar",
+"everybody knows how they work"
+]
+]
+},
+"23": {
+"ex": "\"silence is a kind of sound, too\" ifadəsi səssizliyin də bir səs növü kimi güclü təsir bağışlaya biləcəyini vurğulayır.",
+"pp": [
+[
+"absence of sound",
+"silence"
+]
+]
+},
+"24": {
+"ex": "\"There was a pianist in the cinema\" ifadəsi səssiz filmlərin canlı musiqi ilə müşayiət olunduğunu sübut edir.",
+"pp": [
+[
+"accompanied by live music",
+"There was a pianist in the cinema"
+]
+]
+},
+"25": {
+"ex": "\"thousands of musicians lost their jobs\" ifadəsi səs texnologiyasının gəlişi ilə musiqiçilərin işsiz qaldığını bildirir.",
+"pp": [
+[
+"became unemployed",
+"lost their jobs"
+]
+]
+},
+"26": {
+"ex": "\"car chase\" bir tələdir, çünki çətin olduğu üçün rədd edilir. \"somebody having breakfast alone\" isə sadə olduğu üçün seçilir.",
+"pp": [
+[
+"someone has ____ alone",
+"somebody having breakfast alone"
+]
+]
+},
+"27": {
+"ex": "\"make a list of every sound\" ifadəsi lazım olan səslərin siyahısını hazırlamaq ehtiyacını bildirir.",
+"pp": [
+[
+"Make a ____ of the sounds",
+"make a list of every sound"
+]
+]
+},
+"28": {
+"ex": "\"media room\" bir tələdir, çünki kondisioner səsi var. \"cupboard in the drama department? It's full of costumes\" isə səsi udduğu üçün seçilir.",
+"pp": [
+[
+"cupboard full of ____",
+"full of costumes"
+]
+]
+},
+"29": {
+"ex": "\"put the sounds and the pictures together on the computer\" ifadəsi səslərin və şəkillərin kompüter vasitəsilə birləşdirildiyini göstərir.",
+"pp": [
+[
+"help of ____",
+"on the computer"
+]
+]
+},
+"30": {
+"ex": "\"they vote\" ifadəsi tələbələrin real versiyanı müəyyən etmək üçün səsvermə keçirəcəyini bildirir.",
+"pp": [
+[
+"ask them to ____",
+"they vote"
+]
+]
+}
+}

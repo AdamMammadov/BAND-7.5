@@ -1,0 +1,196 @@
+# L04 | Flat sharing, a castle tour, sleep research and sand
+@@ Enquiry about a room to rent
+W=sa:Student, M=fa:Landlord
+You will hear a telephone conversation between a student and a landlord about a room in a shared house.
+M: Hello, Peter Lang speaking.
+W: Oh, hi. My name's Grace. I'm calling about the room you advertised on the university website. Is it still available?
+M: It is, yes. A couple of people have been to see it, but nobody's taken it yet. Would you like me to tell you about it?
+W: Yes, please. The advert just said "large room in a shared house". Where is it exactly?
+M: It's in Marlow Road. Number 27. It's the last house, just before the bridge.
+W: I think I know it. How far is that from the campus?
+M: It's about 15 minutes on foot. If you've got a bike, you can do it in five.
+W: Great. And how many other people live there?
+M: There are three at the moment, so you'd be the fourth. They're all students. One's doing law, and the other two are studying medicine, so it's usually pretty quiet.
+W: That suits me. Is the room furnished?
+M: Yes, there's a bed, a wardrobe and a desk. There was an armchair too, but it was in a terrible state, so I've thrown it out. There isn't a bookcase, but I can get one if you need it.
+W: Oh, that would be useful, yes. And what's the view like?
+M: Well, it's at the back of the house, so you look out over the garden. The rooms at the front get some traffic noise, but you won't have that problem.
+--- 6
+W: That sounds good. So, about the rent. The advert said £430 a month.
+M: That's right. That was for last year, actually, and I forgot to change it. It's £445 now. But that includes water and heating.
+W: OK. And electricity?
+M: You pay that separately. It's shared between the four of you, and it usually comes to about £12 each. The internet is free, by the way.
+W: Fine. And do you ask for a deposit?
+M: Yes, one month's rent. You get it back when you leave, as long as nothing's broken.
+W: Of course. When could I move in?
+M: The room's empty now, but I'm having it painted. So let's say from the 9th of September.
+W: That's perfect. Term starts on the 16th. How long is the contract for?
+M: It's 10 months, so you wouldn't be paying for the summer.
+W: Oh, that's a relief. My last landlord made us pay for twelve. Are there any rules I should know about?
+M: Not many. No smoking anywhere in the house. And I'm afraid I can't allow pets. Someone had a cat last year, and one of the others turned out to be allergic to it.
+W: That's no problem. Can friends stay over?
+M: Yes, for a night or two. Just let the others know.
+W: And what about washing clothes? Is there a machine?
+M: There is. It's in the garage, together with a dryer. Just don't use it after ten at night, because it's rather loud.
+W: Right. Could I come and see the room?
+M: Sure. How about Wednesday evening?
+W: I've got a class on Wednesday. Could we make it Friday?
+M: Friday's fine. Shall we say half past five?
+W: Lovely. Do you need anything from me?
+M: If you decide to take it, I'll need a reference. Your last landlord could write one, or a teacher.
+W: I'll ask my tutor. Could I take your mobile number, in case I'm late?
+M: It's 07700 952 318.
+W: 952 318. Thanks very much. See you on Friday.
+== form ONE WORD AND/OR A NUMBER | Room to rent
+| Address | 27 [[Marlow]] Road |
+| Distance from campus | [[15/fifteen]] minutes on foot |
+| Other tenants | three students: one of law, two of [[medicine]] |
+| Furniture | bed, wardrobe and [[desk]] |
+| View from the room | the [[garden]] |
+== notes ONE WORD AND/OR A NUMBER | Costs and conditions
+- Monthly rent: £[[445]], including water and heating
+- Not included: [[electricity@And electricity]]
+- Room is available from 9 [[September]]
+- Washing machine is in the [[garage]]
+- Tenant must provide a [[reference]] from a teacher or previous landlord
+
+@@ Introduction to a visit to a castle
+S=le:Guide
+You will hear a guide talking to a group of visitors at the entrance to a castle.
+S: Welcome to Dunmore Castle, everybody. I'm Colin, and I'll be with you for the first ten minutes or so, and then you're free to explore by yourselves.
+S: Let me give you a bit of history first. People often assume that a castle like this was built to defend the border, and there was indeed a wooden fort here in the 12th century that did just that. But the stone castle you see today was put up in the 1380s by a man called Robert Lisle, who'd made a fortune from selling wool. He didn't really expect to be attacked. He wanted to impress his neighbours, and I think you'll agree that he managed it.
+S: The Lisle family stayed for almost 300 years. Then, in 1650, the castle was badly damaged. You'll read in some old guidebooks that this was done by cannons in the war. In fact, a store of gunpowder exploded by accident. There was a fire in the kitchens as well, but that was much later, and it didn't do a great deal of harm.
+S: After that, it stood empty. Local farmers took stones from it to build their houses, and if you walk through the village you can still spot some of them. It was saved in the 1890s by an American, Mrs Eleanor Pratt. She'd come to the area on a painting holiday, fell in love with the place, and bought it. She never actually lived here. She spent all her money on repairing the roof and the walls, and then gave it to the nation.
+S: Now, what's new this year? Regular visitors always ask about the gardens, and yes, they're lovely in June, but the thing we're really proud of is the great kitchen, which has just opened for the first time. You'll see cooks in there preparing food as it was done in 1400. And you can taste it. The museum in the tower is closed at the moment, I'm afraid, because we're putting in a lift.
+S: A few practical points. You can take photographs anywhere you like, but no flash in the chapel, please, as it damages the wall paintings. Dogs are fine as long as they're on a lead. And please don't climb on the walls. They look solid, but the stones do move, and we had a nasty accident last summer.
+--- 16
+S: Right, let me help you find your way around. If you look at the plan I've given you, you'll see that we're standing at the main gate, at the bottom of the plan. In front of you is the courtyard, with the well in the middle.
+S: Let's start with the great kitchen, as I've made you hungry. From the gate, go straight ahead, past the well, to the far side of the courtyard. It's the long building right opposite us, at the top of the plan.
+S: The chapel is a bit harder to find. Come in through the gate and turn right immediately. There are two buildings on the right-hand side of the courtyard. The first one, the one nearer to us, is the ticket office. The chapel is the second, just beyond it.
+S: If you want something for the children, there's a craft room, where they can make a shield or a crown. For that, turn left when you come through the gate. It's the first building on the left, in the bottom corner.
+S: The gift shop used to be next to the gate, but we've moved it. It's now in the round tower in the top right-hand corner of the castle. You have to walk between the chapel and the great kitchen to get there.
+S: And finally, the café. You'll be pleased to hear that it's outside the walls, with a view over the river. Go through the small door on the left side of the courtyard, and you'll see it in front of you, between the wall and the river.
+S: The toilets, by the way, are next to the car park, where you came in. OK, have a wonderful visit, and do come and ask me if there's anything you'd like to know.
+== mcq
+Q Why was the present castle built? >> He wanted to impress his neighbours
++ to show how wealthy its owner was
+- to protect the border
+- to store wool
+Q The castle was damaged in 1650 by >> a store of gunpowder exploded by accident
++ an explosion.
+- an attack.
+- a kitchen fire.
+Q What did Eleanor Pratt do? >> She spent all her money on repairing the roof and the walls
++ She paid for the castle to be repaired.
+- She lived in the castle for many years.
+- She painted pictures of the castle.
+Q What can visitors do for the first time this year? >> the great kitchen, which has just opened for the first time
++ see how food was prepared in the past
+- visit the museum in the tower
+- walk around the gardens
+Q What does the guide ask visitors not to do? >> please don't climb on the walls
++ climb on the walls
+- bring dogs into the castle
+- take photographs in the chapel
+== map castle | Label the plan below. Choose the correct letter, A-H.
+great kitchen = B >> It's the long building right opposite us
+chapel = D >> The chapel is the second, just beyond it
+craft room = F >> It's the first building on the left, in the bottom corner
+gift shop = C >> in the round tower in the top right-hand corner
+café = H >> between the wall and the river
+
+@@ Students plan a presentation on sleep
+A=he:Emma, B=pu:Josh
+You will hear two students called Emma and Josh planning a presentation about research on sleep.
+A: Hi, Josh. Have you had a look at the reading for our presentation on sleep?
+B: Yes, I've got through most of it. There's so much that I wasn't sure where to start. I think we need to choose an angle.
+A: I agree. I know Professor Webb suggested sleep and memory, but three other groups are doing something on that. And I'd rather not do dreams. It's fun, but there's hardly any solid evidence.
+B: What about teenagers? There's all that research on school starting times.
+A: Yes, that's the one that caught my eye. It's practical, and everyone in the room will remember being tired at school.
+B: Great. Let's do that. So, the first thing to explain is why teenagers go to bed late. I always thought it was because of phones.
+A: That's what most people think. But the studies show that the body clock really does shift during the teenage years. The hormone that makes you sleepy is released about two hours later than in children. Phones make it worse, but they're not the cause.
+B: OK, so that's our main point for the introduction. Now, which study should we present in detail? There's that big one from Seattle.
+A: I liked that one. When they moved the start of school from 7:50 to 8:45, students slept for 34 minutes longer on average.
+B: And what I found convincing was how they measured it. In most of the other studies, students just wrote down how long they'd slept. In Seattle they wore a device on their wrist, so the figures are far more reliable.
+A: True. It wasn't a very big sample, though, was it? About 90 students each time.
+B: No, but it's still the best we've got.
+A: Did marks improve?
+B: Slightly, in one subject, biology. The authors themselves say we shouldn't make too much of that, because the teachers knew about the experiment.
+A: That's a good thing to mention. It shows we've read it critically.
+B: And what did you make of the article from the bus company?
+A: The one saying that later starts would cost millions? I wasn't impressed. They'd only looked at one town, and they had an obvious interest in the result.
+B: Exactly what I thought. We could use it as an example of poor evidence.
+--- 27
+A: Right. Now, how are we going to organise the slides? We've got 12 minutes, so let's say six slides.
+B: I'd open with a question. Ask the audience what time they went to bed when they were 15.
+A: Nice. So we begin with a question to the audience, and after that we need a slide that explains the body clock.
+B: With a diagram. I'll draw it, because the ones online are awful.
+A: Thank you. Then the Seattle study, and for that I think we want a graph showing sleep before and after the change.
+B: Yes. Then we need to be honest about the problems. So the next slide should be about the costs. Buses, sports clubs, parents who have to get to work.
+A: Good. And after the costs, what do we finish with?
+B: I was going to do a summary, but that's a bit dull. How about our own recommendation? We could say what we think schools here should do.
+A: I like that. A recommendation is much stronger. We'll end with that.
+B: Shall we meet on Monday to practise?
+A: Monday's fine. I'll book a room.
+== mcq
+Q Why do the students choose the topic of teenagers' sleep? >> It's practical, and everyone in the room will remember being tired at school
++ The audience will be able to relate to it.
+- Their professor recommended it.
+- There is more evidence on it than on other topics.
+Q According to Emma, the main reason why teenagers go to bed late is >> The hormone that makes you sleepy is released about two hours later
++ a natural change in the body.
+- the use of phones.
+- the amount of homework.
+Q What does Josh like about the Seattle study? >> they wore a device on their wrist, so the figures are far more reliable
++ the way in which sleep was measured
+- the number of students who took part
+- the length of time it lasted
+Q What do the students say about the improvement in marks? >> The authors themselves say we shouldn't make too much of that
++ It should be treated with caution.
+- It was found in several subjects.
+- It surprised the teachers.
+Q The students think the bus company's article is >> they had an obvious interest in the result
++ biased.
+- out of date.
+- difficult to follow.
+Q How will they use the bus company's article? >> We could use it as an example of poor evidence
++ to show what weak research looks like
+- to support their own argument
+- to begin a discussion with the audience
+== flow ONE WORD ONLY | Plan for the presentation
+- Start with a [[question]] for the audience
+- Explain the body clock with a [[diagram]]
+- Present the Seattle study and show the results in a graph
+- Discuss the [[costs@next slide should be about the costs]] of changing school hours
+- Finish with the students' own [[recommendation]]
+
+@@ Lecture: the world is running out of sand
+L=al:Lecturer
+You will hear part of a lecture about sand as a natural resource.
+L: Today's lecture is about something that you've walked on, and probably never thought about: sand. After water, it's the natural resource that human beings use most. Around 50 billion tonnes of sand and gravel are taken from the earth every year, and in many places we're using it faster than nature can replace it.
+L: So what do we need it for? The answer is mostly concrete. Concrete is roughly three-quarters sand and gravel, held together with cement. A single house takes about 200 tonnes, and a kilometre of motorway as much as 30,000. But sand is in many other things too. It's melted to make glass, and in its purest form it's the raw material for the computer chips in your phone. It's even found in toothpaste.
+L: Now, you might think that a world with so many deserts could never run short. But here's the strange thing. Desert sand is almost useless for building. It's been blown about by the wind for thousands of years, and that makes the grains smooth and round, like tiny marbles. They won't lock together. For concrete you need grains with sharp corners, and those come from rivers, lakes and the sea bed, where they've been moved by water. That's why Dubai, which is surrounded by desert, imported sand from Australia to build its tallest tower.
+L: What happens when sand is taken from a river? First of all, the river gets deeper, and the banks begin to fall in. In Vietnam, along the Mekong, whole rows of houses have disappeared into the water. Secondly, the level of water underground drops, so that wells dry up, and farmers can't water their fields. And thirdly, the river carries less sand to the coast. That means that beaches and deltas are no longer renewed, and salt water moves inland. In parts of the Mekong Delta it's now so salty that people have given up rice and turned to farming shrimps.
+L: Bridges are affected as well. In the year 2000 a bridge in Taiwan collapsed because sand had been dug out from around its supports, and a year later the same thing happened in Portugal, where many people lost their lives.
+L: Because demand is so high, there's also a good deal of crime connected with sand. In some countries it's stolen at night, by boat. In India, gangs known as the sand mafia control part of the trade, and journalists who've reported on them have been attacked.
+L: So what can be done? One answer is to use less new concrete. Old buildings can be crushed, and the material can be used again, at least for roads. In the Netherlands, more than nine-tenths of building waste is recycled in this way. Another idea is to replace part of the sand with something else. Researchers have had good results with ash from power stations, and with plastic that's been cut into small pieces, although in that case only about ten per cent of the sand can be replaced before the concrete becomes too weak.
+L: A third possibility is to make sand by crushing rock. It's already common in China. It works well, but it takes a lot of energy, and the shape of the grains has to be carefully controlled.
+L: In my view, though, the biggest problem isn't technical. It's that nobody is counting. We know how much oil and gold is produced in every country, but for sand there are very few reliable figures, and no international agreement. The United Nations has called for proper monitoring, and until we have that, any plan to protect our rivers will be based on guesswork.
+L: In the second half of the lecture, I'll look in more detail at the case of the Mekong.
+== notes ONE WORD ONLY | Sand: a resource under pressure
+## Uses
+- Mainly used to make concrete
+- Also used in glass, computer chips and [[toothpaste]]
+## Desert sand
+- The action of the [[wind]] makes the grains too smooth
+- Dubai had to import sand from [[Australia]]
+## Effects of taking sand from rivers
+- River banks collapse and [[houses@whole rows of houses]] are lost
+- Underground water falls and [[wells]] become dry
+- In the Mekong Delta some people now farm [[shrimps]] instead of rice
+- A [[bridge@a bridge in Taiwan]] in Taiwan fell down
+## Possible solutions
+- Use old buildings again, for example in making [[roads]]
+- Replace some sand with [[ash]] or plastic
+- Crush [[rock]], although this needs a great deal of energy
+- Main problem: no proper monitoring of the amounts used

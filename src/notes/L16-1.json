@@ -1,0 +1,87 @@
+{
+"1": {
+"ex": "\"one adult for every eight children\" nisbəti ilə 28 şagird üçün 4 böyük tələb olunur.",
+"pp": [
+[
+"Number of adults needed",
+"you'd need 4"
+]
+]
+},
+"2": {
+"ex": "Mətndə 11-ci tarix məşğul olduğu üçün \"The 13th\" tarixi təklif olunur.",
+"pp": [
+[
+"Date",
+"The 13th"
+]
+]
+},
+"3": {
+"ex": "Mətndə \"by coach\" ifadəsi birbaşa nəqliyyat vasitəsini göstərir.",
+"pp": [
+[
+"by",
+"by coach"
+]
+]
+},
+"4": {
+"ex": "\"10:30\" vaxtı tələsməmək üçün məsləhət görülür.",
+"pp": [
+[
+"Arrival time",
+"10:30"
+]
+]
+},
+"5": {
+"ex": "\"look at them under a microscope\" hissəsi cavabı birbaşa təsdiqləyir.",
+"pp": [
+[
+"use nets and a",
+"look at them under a microscope"
+]
+]
+},
+"6": {
+"ex": "\"make a model\" üçün istifadə olunan material \"Plaster\" kimi qeyd olunur.",
+"pp": []
+},
+"7": {
+"ex": "\"if it rains\" şərti \"bad weather\" ilə eynidir, ona görə də \"barn\" istifadə olunur.",
+"pp": [
+[
+"if the weather is bad",
+"if it rains"
+]
+]
+},
+"8": {
+"ex": "\"£7.50 for each child\" birbaşa qiyməti göstərir.",
+"pp": [
+[
+"Cost: £",
+"£7.50"
+]
+]
+},
+"9": {
+"ex": "\"a change of socks\" əlavə corab deməkdir.",
+"pp": [
+[
+"extra",
+"a change of socks"
+]
+]
+},
+"10": {
+"ex": "\"no phones\" qadağanı bildirir.",
+"pp": [
+[
+"no",
+"no phones"
+]
+]
+}
+}

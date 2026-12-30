@@ -1,0 +1,52 @@
+{
+"1": {
+"ex": "Ünvan üçün \"Marlow\" sözü birbaşa \"It's in Marlow Road\" cümləsindən götürülür.",
+"pp": []
+},
+"2": {
+"ex": "Piyada məsafə \"It's about 15 minutes on foot\" ifadəsindəki \"15\" rəqəmidir, velosipedlə olan \"five\" isə yayındırıcısındır.",
+"pp": []
+},
+"3": {
+"ex": "Digər tələbələrin ixtisası üçün \"medicine\" sözü \"the other two are studying medicine\" hissəsindən tapılır.",
+"pp": []
+},
+"4": {
+"ex": "Otaqdakı əşyalar içində \"desk\" sözü \"there's a bed, a wardrobe and a desk\" cümləsində verilib, atılmış \"armchair\" isə tələsdiricidir.",
+"pp": []
+},
+"5": {
+"ex": "Otaqdan görünən mənzərə \"you look out over the garden\" ifadəsindəki \"garden\" sözü ilə müəyyən edilir.",
+"pp": [
+[
+"View from the room",
+"look out over"
+]
+]
+},
+"6": {
+"ex": "Cari kirayə haqqı \"It's £445 now\" cümləsindəki \"445\" rəqəmidir, ötənilki \"430\" isə köhnə məlumatdır.",
+"pp": []
+},
+"7": {
+"ex": "Daxil edilməyən xərc \"You pay that separately\" ifadəsi ilə elektrik xərcinə aid edilir.",
+"pp": [
+[
+"Not included",
+"separately"
+]
+]
+},
+"8": {
+"ex": "Otağın hazır olma tarixi \"from the 9th of September\" ifadəsindəki \"September\" sözü ilə dəqiqləşir.",
+"pp": []
+},
+"9": {
+"ex": "Paltaryuyanın yeri \"It's in the garage\" cümləsindəki \"garage\" sözü ilə göstərilir.",
+"pp": []
+},
+"10": {
+"ex": "Tələb olunan sənəd \"I'll need a reference\" ifadəsindən birbaşa \"reference\" olaraq tapılır.",
+"pp": []
+}
+}

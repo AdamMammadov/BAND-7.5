@@ -1,0 +1,100 @@
+{
+"21": {
+"ex": "\"so much rain that it wasn't safe to go in\" ifadəsi çaydakı təhlükəli şəraitin gecikməyə səbəb olduğunu göstərir. \"landowners\" barədə məlumat isə bir tələdir, çünki icazə artıq alınmışdı.",
+"pp": [
+[
+"conditions in the river were dangerous",
+"so much rain that it wasn't safe to go in"
+]
+]
+},
+"22": {
+"ex": "\"by weight the worst place was the village of Combe\" ən ağır çəkili plastik tullantının kənd yerində olduğunu təsdiqləyir. \"industrial estate\" isə sadəcə parça sayı baxımından yüksək idi, çəki baxımından yox.",
+"pp": [
+[
+"greatest weight",
+"by weight the worst place"
+],
+[
+"a village in a farming area",
+"the village of Combe"
+]
+]
+},
+"23": {
+"ex": "\"Neither of us had thought of the countryside as a source\" və \"shocked\" ifadələri tələbələrin kənd təsərrüfatı sahələrinin plastik mənbəyi olmasına təəccübləndiklərini bildirir.",
+"pp": [
+[
+"surprised",
+"shocked"
+],
+[
+"farms were a source of plastic",
+"countryside as a source"
+]
+]
+},
+"24": {
+"ex": "\"use the scanner in the chemistry department\" tələbələrin universitet avadanlığından istifadə etdiklərini göstərir. Laboratoriyaya göndərmək fikri isə sadəcə bir niyyət idi, icra olunmadı.",
+"pp": [
+[
+"used equipment at the university",
+"use the scanner in the chemistry department"
+]
+]
+},
+"25": {
+"ex": "\"nobody will understand your results without decent maps\" xəritələrin ən zəif hissə olduğunu vurğulayır. \"introduction\" barədə fikir isə sadəcə tələbələrdən birinin şəxsi rəyidir, müəllim bunu rədd edir.",
+"pp": [
+[
+"weakest part",
+"nobody will understand your results without decent maps"
+]
+]
+},
+"26": {
+"ex": "\"we just have to wait for an answer\" müsahibələr üçün cavab gözlədiklərini göstərir.",
+"pp": [
+[
+"wait for a reply",
+"wait for an answer"
+]
+]
+},
+"27": {
+"ex": "\"Take your figures to her\" statistik məlumatlar üçün mütəxəssisə müraciət etməyi məsləhət görür.",
+"pp": [
+[
+"ask a specialist for help",
+"Take your figures to her"
+]
+]
+},
+"28": {
+"ex": "\"Pick five or six that really show something\" fotoşəkillərin sayını azaltmağı nəzərdə tutur.",
+"pp": [
+[
+"reduce the number",
+"Pick five or six that really show something"
+]
+]
+},
+"29": {
+"ex": "\"Why not move it to the end\" qanun bölməsinin yerinin dəyişdirilməli olduğunu bildirir.",
+"pp": [
+[
+"put it in a different place",
+"move it to the end"
+]
+]
+},
+"30": {
+"ex": "\"start the slides now\" təqdimat üzərində dərhal işə başlamağı tövsiyə edir.",
+"pp": [
+[
+"begin work on it immediately",
+"start the slides now"
+]
+]
+}
+}

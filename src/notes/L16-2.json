@@ -1,0 +1,100 @@
+{
+"11": {
+"ex": "\"Furious\" sözü \"angry\" ilə eynidir, \"shop told me to buy another one\" isə \"could not get something repaired\" problemini izah edir.",
+"pp": [
+[
+"angry",
+"furious"
+],
+[
+"could not get something repaired",
+"shop told me to buy another one"
+]
+]
+},
+"12": {
+"ex": "\"Do some of the work yourself\" ifadəsi \"take part in the repair\" mənasını verir. \"Leave it and collect it later\" variantı mətndə \"don't leave it\" ilə inkar olunur.",
+"pp": [
+[
+"take part in the repair",
+"do some of the work yourself"
+]
+]
+},
+"13": {
+"ex": "\"People put in what they like\" könüllü ödənişi, yəni \"gifts from visitors\" bildirir. \"Church\" binanı verir, pulu yox.",
+"pp": [
+[
+"gifts from visitors",
+"people put in what they like"
+]
+]
+},
+"14": {
+"ex": "\"The ones that beat us\" ifadəsi \"most difficult\" deməkdir, \"newest ones\" isə \"modern ones\" ilə eynidir.",
+"pp": [
+[
+"most difficult to repair",
+"beat us"
+],
+[
+"modern ones",
+"newest ones"
+]
+]
+},
+"15": {
+"ex": "\"Can't bear to throw it away\" və \"belonged to their mother\" əşyanın \"personal value\" daşıdığını göstərir. \"Short of money\" variantı bəzi insanlar üçün doğrudur, lakin əsas səbəb deyil.",
+"pp": [
+[
+"personal value",
+"belonged to their mother"
+]
+]
+},
+"16": {
+"ex": "\"Used to be\" keçmiş peşəni, yəni təqaüdçü olduğunu bildirir.",
+"pp": [
+[
+"retired",
+"used to be"
+]
+]
+},
+"17": {
+"ex": "\"Doesn't try to hide a repair\" və \"makes it into a decoration\" təmiri görünən etdiyini təsdiqləyir.",
+"pp": [
+[
+"makes repairs that people can see",
+"makes it into a decoration"
+]
+]
+},
+"18": {
+"ex": "\"Taught himself\" müəllimsiz öyrənməyi, yəni \"without a teacher\" ifadəsini əvəz edir.",
+"pp": [
+[
+"learned without a teacher",
+"taught himself"
+]
+]
+},
+"19": {
+"ex": "\"Most patient\" və \"three Saturdays\" onun vaxt ayırmağa hazır olduğunu, yəni \"willing to spend a lot of time\" olduğunu göstərir.",
+"pp": [
+[
+"willing to spend a lot of time",
+"most patient"
+]
+]
+},
+"20": {
+"ex": "\"Only comes once a month\" onun hər həftə orada olmadığını, yəni \"not there every week\" olduğunu sübut edir.",
+"pp": [
+[
+"not there every week",
+"only comes once a month"
+]
+]
+}
+}

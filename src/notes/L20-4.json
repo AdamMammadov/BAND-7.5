@@ -1,0 +1,111 @@
+{
+"31": {
+"ex": "\"Richest farmland\" ifadəsi \"very good for farming\" mənasını verir. \"Soil\" isminin mətndəki qarşılığı \"volcanic ash\" və \"farmland\" anlayışları ilə bağlıdır.",
+"pp": [
+[
+"very good for farming",
+"richest farmland"
+]
+]
+},
+"32": {
+"ex": "\"Nine out of ten homes\" ifadəsi \"most homes\" mənasını verir. \"Heat below the ground\" isə \"heat... from under the ground\" ilə eynidir.",
+"pp": [
+[
+"most homes",
+"nine out of ten homes"
+],
+[
+"from under the ground",
+"below the ground"
+]
+]
+},
+"33": {
+"ex": "\"The real killer\" ifadəsi \"kill more people\" mənasını daşıyır. \"Lava\" isə \"slow\" kimi təsvir olunaraq, tələ kimi istifadə edilib.",
+"pp": [
+[
+"kill more people",
+"The real killer"
+],
+[
+"clouds of gas and ash",
+"cloud of hot gas and ash"
+]
+]
+},
+"34": {
+"ex": "\"Survivors\" sözü \"survived\" feli ilə bağlıdır. \"Underground cell with very thick walls\" isə \"walls around him\" hissəsini izah edir.",
+"pp": [
+[
+"survived",
+"survivors"
+],
+[
+"walls around him",
+"underground cell with very thick walls"
+]
+]
+},
+"35": {
+"ex": "\"Buried\" feli \"covered\" mənasına gəlir. \"River of mud\" isə cavabın \"mud\" olduğunu göstərir.",
+"pp": [
+[
+"covered",
+"buried"
+],
+[
+"mud",
+"river of mud"
+]
+]
+},
+"36": {
+"ex": "\"Gas that comes out changes\" ifadəsi \"changes in the... gas\" hissəsinə uyğun gəlir. \"Small earthquakes\" və \"ground\" digər əlamətlərdir.",
+"pp": [
+[
+"changes in the ground",
+"ground swells"
+],
+[
+"changes in the gas",
+"gas that comes out changes"
+]
+]
+},
+"37": {
+"ex": "\"Showed them a film\" hərəkəti insanların ərazini tərk etməsinə (\"persuaded people to leave\") səbəb olub.",
+"pp": [
+[
+"persuaded people to leave",
+"showed them a film"
+],
+[
+"leave their homes",
+"left"
+]
+]
+},
+"38": {
+"ex": "\"Lost their... trust\" ifadəsi birbaşa cavabı verir. \"False alarm\" isə \"no large eruption\" vəziyyətini təsvir edir.",
+"pp": []
+},
+"39": {
+"ex": "\"Report to the scientists\" ifadəsi \"send information\" mənasına gəlir. \"Radio\" isə vasitəni göstərir.",
+"pp": [
+[
+"send information",
+"report to the scientists"
+]
+]
+},
+"40": {
+"ex": "\"Had no summer\" ifadəsi birbaşa cavabı təsdiqləyir. \"Dust from Tambora\" isə səbəb kimi qeyd olunub.",
+"pp": [
+[
+"no summer",
+"had no summer"
+]
+]
+}
+}

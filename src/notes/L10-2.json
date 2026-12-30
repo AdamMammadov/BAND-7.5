@@ -1,0 +1,92 @@
+{
+"11": {
+"ex": "Mətn sakinlər haqqında \"people here don't care\" fikrini irəli sürür, lakin bu, yanlış təəssüratdır və əksini sübut edir. Sakinlər təkrar emal etməyə çalışsalar da, \"instructions were so confusing\" olduğu üçün səhv ediblər.",
+"pp": [
+[
+"residents did not understand the system",
+"our instructions were so confusing"
+]
+]
+},
+"12": {
+"ex": "Sakinlərin \"nobody wants more things\" narahatlığına baxmayaraq, qutuların üst-üstə yığılması bu problemi həll edir. Yeni qutuların \"together they take up less space than the old bin\" olduğunu qeyd edir.",
+"pp": [
+[
+"They need less room than the present bin",
+"together they take up less space than the old bin"
+]
+]
+},
+"13": {
+"ex": "Mətndəki \"in some cities it's turned into compost for parks\" ifadəsi, başqa şəhərlərin təcrübəsini bizimki ilə qarışdıranlar üçün tələdir. Bizim qida tullantılarımız \"turn it into gas\" olunur.",
+"pp": [
+[
+"to produce energy",
+"turn it into gas"
+]
+]
+},
+"14": {
+"ex": "Mətndəki \"your council tax won't go up\" ifadəsi, xərclərin artacağını düşünənlər üçün tələdir. Qənaət olunan pulun \"spent on the city's playgrounds\" olacağı bildirilir.",
+"pp": [
+[
+"places where children play",
+"the city's playgrounds"
+]
+]
+},
+"15": {
+"ex": "Mətndəki \"you don't have to remove the labels\" ifadəsi, etiketləri çıxarmağın lazım olduğunu düşünənlər üçün tələdir. Yalnız \"take the lids off\" lazımdır.",
+"pp": [
+[
+"remove part of it",
+"take the lids off"
+]
+]
+},
+"16": {
+"ex": "Mətndəki \"if it's been raining, don't worry, they can be wet\" ifadəsi, kağızın yaş olmasının problem yaratdığını düşünənlər üçün tələdir. Kağız və karton üçün \"mustn't have any food on them\" deyilir.",
+"pp": [
+[
+"keep it free of food",
+"mustn't have any food on them"
+]
+]
+},
+"17": {
+"ex": "Nazik plastikin \"ordinary rubbish\" qutusuna atılmalı olduğunu qeyd edir, bu isə bütün plastiklərin eyni yerə getdiyini düşünənlər üçün tələdir. Bunun əvəzinə \"several supermarkets have a collection point for it\" deyilir.",
+"pp": [
+[
+"return it to a shop",
+"several supermarkets have a collection point for it"
+]
+]
+},
+"18": {
+"ex": "Mətndəki \"last year they caused six fires in our lorries\" ifadəsi, batareyaların təhlükəli olduğunu vurğulayır. Batareyalar üçün \"Put them in a small clear bag\" deyilir.",
+"pp": [
+[
+"put it in a separate bag",
+"Put them in a small clear bag"
+]
+]
+},
+"19": {
+"ex": "Köhnə paltarların \"holes in them\" olması problem deyil, bu isə onların yararsız olduğunu düşünənlər üçün tələdir. Köhnə paltarlar üçün \"containers in the car parks of all the big schools\" deyilir.",
+"pp": [
+[
+"take it to a school",
+"containers in the car parks of all the big schools"
+]
+]
+},
+"20": {
+"ex": "Mətndəki \"take them to the recycling centre\" ifadəsi, birbaşa ora getməyi düşünənlər üçün tələdir. Əvvəlcə \"have a look at the repair café\" deyilir.",
+"pp": [
+[
+"try to get it repaired first",
+"have a look at the repair café"
+]
+]
+}
+}

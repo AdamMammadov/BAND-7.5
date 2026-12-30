@@ -1,0 +1,192 @@
+# L14 | A furniture delivery, a photography club, a study of shopping and the honeybee
+@@ Arranging a delivery
+M=er:Assistant, W=li:Customer
+You will hear a telephone conversation between a customer and an assistant at a furniture shop.
+M: Northway Furniture, customer services. My name's Jake.
+W: Good morning. I ordered a sofa three weeks ago, and I was told that it would be delivered last Friday, but it didn't come.
+M: I'm very sorry about that. Do you have your order number?
+W: Yes, it's KT 4096.
+M: KT 4096. Let me find it. And your name's Harriet Lowe?
+W: No, Lowell. It's L-O-W-E-L-L.
+M: Lowell, sorry. I see what's happened. The sofa that you ordered was blue, and the one that arrived in our warehouse was grey. So they sent it back.
+W: I see. Somebody could have phoned me.
+M: You're absolutely right. The good news is that the blue one came in this morning, so we can deliver it this week. Would Thursday suit you?
+W: I'm working in the office on Thursday. I could be at home on Friday.
+M: Friday it is. We can come between 8 and 12, or between 1 and 5.
+W: The morning would be better. I've got a meeting in the afternoon.
+M: Morning. And the address is 73 Elder Road?
+W: No, that's my old address. I told them when I ordered. It's 15 Mason Street, in Westbury.
+M: 15 Mason Street. Is that a house?
+W: It's a flat. On the second floor.
+--- 6
+M: Is there a lift?
+W: There is, but it's tiny. Your men will have to use the stairs.
+M: That's OK. How wide are they, do you know? The sofa's 2.1 metres long.
+W: The stairs are fine, we got a piano up there. The front door of the flat might be a problem. It's only 76 centimetres.
+M: That's all right. The legs come off, so it'll go through. I'll tell the driver.
+W: Good. And could they take away my old sofa?
+M: Yes, we can do that. It's normally £35, but because of all the trouble you've had, we'll do it for nothing.
+W: Oh, thank you. That's kind.
+M: Is there somewhere for the van to stop?
+W: Not directly in front of the building. There's a small square behind it, next to the pharmacy. They can stop there for half an hour.
+M: Next to the pharmacy. Got it. The driver will ring you 30 minutes before he arrives. Which number should he use?
+W: My mobile. It's 07700 938 554.
+M: 938 554. Great. And I'd just like to check the rest of your order. You've also got two cushions and a lamp.
+W: The lamp came last week. It's lovely. But it's the wrong cushions. They're made of wool, and I ordered cotton ones. I'm allergic to wool.
+M: Oh dear. I'll put the right ones in the van. Just give the wool ones back to the driver.
+W: I'll do that.
+M: Is there anything else I can help you with?
+W: Well, I did wonder about cleaning the sofa. My children are 3 and 5.
+M: You can wash the covers in the machine, at 30 degrees. But don't put them in a dryer, because they'll shrink.
+W: That's good to know. Thanks, Jake.
+M: You're welcome. And once again, I'm sorry about the delay.
+== form ONE WORD AND/OR A NUMBER | Northway Furniture: delivery form
+| Order number | KT [[4096]] |
+| Customer | Harriet [[Lowell]] |
+| Item | [[blue]] sofa |
+| Delivery day | [[Friday@I could be at home on Friday]] morning |
+| Address | 15 [[Mason@It's 15 Mason Street]] Street, Westbury (second floor) |
+== notes ONE WORD AND/OR A NUMBER | Notes for the driver
+- Use the [[stairs@have to use the stairs]], because the lift is too small
+- Take off the [[legs]] of the sofa to get it through the door
+- Take away the old sofa, free of charge
+- Stop in the square, next to the [[pharmacy]]
+- Bring two cushions made of [[cotton]]
+- Tell the customer: wash the covers at [[30/thirty]] degrees
+
+@@ Welcome to a photography club
+S=da:Club president
+You will hear the president of a photography club talking to new members.
+S: Good evening, and welcome to the Westbury Photography Club. I'm Richard. I'd like to tell you how the club works, and then give you some advice about the competition.
+S: We've got 85 members, and we meet on the second and fourth Tuesday of every month. If you've had a look at the photos on our website, you may be thinking that you're not good enough. Please don't. Half of the people in this room had never used a proper camera when they joined.
+S: I'm often asked what sort of camera to buy. My answer is always the same: none. Come to a few meetings first. We've got a cupboard full of cameras that members have given us, and you can borrow one for a month. By then you'll know what you like taking pictures of, and that's what decides which camera you need.
+S: What do we do at the meetings? On the first one of the month there's a speaker. Next month it's a woman who photographs insects, and in May we've got someone from a newspaper. The other meeting is the one that people learn the most from. Each of you brings one picture, just one, and the rest of us talk about it. We're honest, but we're never unkind.
+S: There's also a trip every season. The last one was to a steel factory. I know, it doesn't sound beautiful, but the light in there was fantastic. In April we're off to the coast, to photograph the fishing boats early in the morning. You have to be there at 5, so it's not for everyone.
+S: The fee's £40 a year, and £20 for students. That pays for the room and the speakers. It doesn't include the trips, but we share cars to keep the cost down.
+--- 16
+S: Now, the competition. It's in June, and this year's subject is "A day in the city". Last year I was one of the judges, so let me tell you what we look for, and what goes wrong.
+S: The first thing is the title. Every year there are pictures called "Untitled" or "Street, number 3". A good title makes people look again. Spend some time on it.
+S: The second thing is size. You can hand in prints from 20 up to 40 centimetres. People think that bigger is better, but a large print shows every mistake. Most of last year's winners were small.
+S: Then there's colour. I'd never tell you that black and white is better. But if the colour isn't doing anything in your picture, take it out. A lot of people are afraid to do that.
+S: What about computers? You're allowed to change the light, and to cut the edges. You're not allowed to add anything that wasn't there. Two years ago somebody put in a moon. It was a beautiful moon, but there were two shadows, and they pointed in different directions. We had to disqualify him.
+S: Frames. Don't buy one. We've got 60 identical black frames, so that everyone's work is shown in the same way. If you bring your own, we'll simply take it off.
+S: And finally the date. Everything has to be in by the 30th of May. Every year, somebody arrives on the 31st with a sad story. I've heard them all, and the answer's no.
+S: OK, let's have a cup of coffee, and then you can show me what you've brought.
+== mcq
+Q What does Richard say about the members of the club? >> Half of the people in this room had never used a proper camera
++ Many of them had no experience when they joined.
+- Most of them are professional photographers.
+- All of them have their own cameras.
+Q What should new members do about a camera? >> you can borrow one for a month
++ borrow one from the club at first
+- buy one before the first meeting
+- ask the other members which one is best
+Q At which meeting do people learn the most? >> Each of you brings one picture
++ when they discuss each other's photographs
+- when they listen to an expert
+- when they meet a journalist
+Q What did members photograph on the last trip? >> The last one was to a steel factory
++ a factory
+- fishing boats
+- insects
+== match | What advice does Richard give about each of the following? Choose SIX answers from the box.
+title = Think about it carefully. >> Spend some time on it
+size = Choose a small one. >> Most of last year's winners were small
+colour = Remove it if it is not useful. >> if the colour isn't doing anything in your picture, take it out
+computers = Do not add anything. >> You're not allowed to add anything that wasn't there
+frames = Use the one that the club provides. >> We've got 60 identical black frames
+date = Do not be late. >> the answer's no
+x: Ask a judge for help.
+x: Pay for it in advance.
+
+@@ A study of how people shop
+A=he:Lucy, B=le:Omar
+You will hear two students called Lucy and Omar discussing a study of the way people behave in supermarkets.
+A: Omar, I've just finished reading that book on supermarkets. I'll never be able to shop normally again.
+B: Ha! I know what you mean. What did you find most interesting?
+A: I'd always heard that they put the milk at the back so that you have to walk past everything else. But the author says that isn't really the reason. It's at the back because that's where the fridges and the delivery doors are. It's just practical.
+B: I know. I'd repeated that story to so many people. It's a good lesson, actually. Don't believe something just because it sounds clever.
+A: Right. Shall we use that in the presentation?
+B: Yes, at the beginning. It'll wake everybody up. Now, for our own study, we watched 60 shoppers. What was the main thing you noticed?
+A: The lists. I'd expected that people with a shopping list would spend less. And they did buy fewer things. But they didn't spend less money, because they bought more expensive brands.
+B: That's strange, isn't it? Perhaps people who make lists just have more money.
+A: It's possible. We can't tell from what we've got. We didn't ask about income.
+B: No, and I think we were right not to. People would have walked away.
+A: What about the music? You were in charge of that part.
+B: Yes. The manager let me change it every hour. The famous study says that slow music makes people walk more slowly, and spend more. In our case there was no difference at all.
+A: Were you disappointed?
+B: Not really. I think it's because the shop was so noisy that nobody could hear it. But you know, a result like that is still a result.
+A: Absolutely. And Doctor Freeman will be pleased. She's always complaining that students hide the experiments that don't work.
+--- 26
+B: Let's go through the shop, area by area, and decide what to say about each one.
+A: OK. The entrance. Flowers and fruit.
+B: That's to give you a good feeling. It looks fresh, it smells nice, and then you relax. After that you'll buy anything.
+A: So it's about mood. Then the bread. The smell of baking.
+B: I asked about that. They don't really bake it there. It arrives frozen, and they just heat it up. So it isn't what it seems.
+A: Good, I'll write that down. The middle shelves, with the tins and packets?
+B: That's all about height. The expensive things are at the level of your eyes. If you want to save money, look down.
+A: And the cereal for children's on the lowest shelf, because that's where their eyes are. What about the ends of the rows?
+B: People think that everything there is a special offer. But we checked the prices, and about a third of the products were at the normal price.
+A: So people don't check. They just assume. And finally, the checkout.
+B: Chocolate and chewing gum. By then you've made so many decisions that you're tired, and you can't say no.
+A: That's exactly how I feel at the end of this project! Shall we have a break?
+B: Good idea. I'll buy you a coffee. And I'm not looking at the cakes.
+== mcq
+Q What does the author of the book say about the position of the milk? >> It's just practical
++ It is convenient for the shop.
+- It makes customers buy more.
+- It helps customers to save time.
+Q What did the students find out about people with shopping lists? >> they bought more expensive brands
++ They chose products that cost more.
+- They spent less money than other people.
+- They bought more things than other people.
+Q Why did the students not ask people about their income? >> People would have walked away
++ They thought that people would refuse to talk to them.
+- They were not allowed to.
+- They forgot to do it.
+Q Why did the music have no effect, according to Omar? >> the shop was so noisy that nobody could hear it
++ People could not hear it.
+- It was changed too often.
+- It was too slow.
+Q What does Doctor Freeman think that students should do? >> students hide the experiments that don't work
++ report results even if they are not successful
+- repeat experiments that do not work
+- choose experiments that are simple
+== match | What do the students say about each area of the shop? Choose FIVE answers from the box.
+entrance = It is meant to make people feel good. >> That's to give you a good feeling
+bread area = It gives a false impression. >> So it isn't what it seems
+middle shelves = Cheaper things are harder to notice. >> If you want to save money, look down
+ends of the rows = People wrongly believe that things are cheap there. >> about a third of the products were at the normal price
+checkout = People are less able to control themselves there. >> you can't say no
+x: It is usually the most crowded area.
+x: The staff there give advice.
+
+@@ Lecture: the honeybee as a decision maker
+L=is:Lecturer
+You will hear part of a lecture about the behaviour of honeybees.
+L: Good morning. In this series we've been talking about how groups make decisions. We've looked at committees, juries and governments. Today I'd like to look at a group which is much older, and which seems to do it rather better: a swarm of honeybees.
+L: Here's the situation. In late spring, when a hive becomes too crowded, about two-thirds of the bees leave, together with the old queen. They fly a short distance, and they hang from a branch in a ball about the size of a football. They've got no home and no food store, and they've got only a few days to find a new place to live. If they choose badly, they'll die in the winter.
+L: So what makes a good home? The biologist Thomas Seeley, who's spent 40 years on this question, tested it with wooden boxes. Bees like a hole in a tree that's high above the ground, so that bears can't reach it. The entrance should be small, and it should face south, for warmth. And above all there has to be enough space, about 40 litres, to store the honey that they'll need. Remarkably, a bee measures this by walking around inside, in the dark.
+L: The queen, by the way, has nothing to do with the decision. It's made by a few hundred of the oldest bees, the ones who know the area. We call them scouts. They fly out in all directions, and when one of them finds a possible home, she comes back and dances. The dance was first explained by Karl von Frisch, who won a Nobel Prize for it. The angle of the dance shows the direction, and its length shows the distance. And there's something else. The better the place is, the more times the bee repeats her dance.
+L: Other scouts follow the dance, and here's the important point. They don't simply believe it. Each one flies out and inspects the place for herself, before she begins to dance too. So a mistake by one bee isn't copied by everyone. Compare that with people in a meeting, who often agree with whoever spoke first.
+L: At the beginning, there may be 20 or more different places being advertised. Over a day or two, most of them are dropped. That's because each bee dances a little less every time she returns, even if her place is excellent. So a bee doesn't defend her opinion for ever. She says what she's found, and then she stops. In that way, old information fades, and the best place slowly wins.
+L: But how do they know when to stop talking and act? You might think that they'd wait until everyone agreed. That would be too slow. What the scouts do is count. When there are about 30 of them at the same place at the same time, they go back and they make a special sound, a kind of high whistle, that tells all the others to warm up their wings. An hour later, they're gone.
+L: How good are these decisions? Seeley took some swarms to an island where there were no trees, and he gave them five boxes. Only one was the right size. In four out of five cases, the bees chose the best one.
+L: He was so impressed that he began to use the same rules with his own department at Cornell University. He became the leader who keeps his opinion to himself until the end. Everyone's encouraged to look at the facts independently. And the vote is secret. His colleagues, he says, were a little surprised at first. But the meetings are shorter now.
+== notes ONE WORD ONLY | How honeybees choose a new home
+## What makes a good home
+- High up, so that [[bears]] cannot get in
+- A small entrance which faces [[south]]
+- Enough [[space]] to keep honey
+## The scouts
+- The decision is made by the [[oldest]] bees, not by the queen
+- The [[angle]] of the dance shows the direction
+- Each scout [[inspects]] the place herself before she dances
+- Bees slowly stop dancing, so old information disappears
+## The final decision
+- About 30 scouts must be in the same place
+- They make a sound to tell the others to warm up their [[wings]]
+- In a test on an [[island]], most swarms chose the best box
+## What people can learn
+- A [[leader]] should not give an opinion at the beginning
+- Votes should be [[secret]]

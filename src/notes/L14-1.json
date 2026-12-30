@@ -1,0 +1,52 @@
+{
+"1": {
+"ex": "Sifariş nömrəsi soruşularkən müştəri birbaşa \"KT 4096\" olduğunu təsdiqləyir.",
+"pp": []
+},
+"2": {
+"ex": "Səhv deyilən \"Lowe\" soyadı dərhal düzəldilir və hərfbəhərf \"Lowell\" olaraq dəqiqləşdirilir.",
+"pp": []
+},
+"3": {
+"ex": "Səhvən anbara gələn \"grey\" divanın əvəzinə əsl sifariş olunan \"blue\" rəng göstərilir.",
+"pp": []
+},
+"4": {
+"ex": "Cümə axşamı işdə olacağını deyən müştəri evdə olacağı günü \"Friday\" olaraq seçir.",
+"pp": []
+},
+"5": {
+"ex": "Köhnə ünvan rədd edilir və yeni ünvan olaraq \"15 Mason Street\" qeyd olunur.",
+"pp": []
+},
+"6": {
+"ex": "Liftin həddən artıq kiçik olması, yəni \"tiny\" olması səbəbindən \"stairs\" vasitəsindən istifadə edilir.",
+"pp": [
+[
+"too small",
+"tiny"
+]
+]
+},
+"7": {
+"ex": "Qapıdan rahat keçməsi üçün divanın ayaqlarının \"come off\" olduğu, yəni çıxarıla bildiyi bildirilir.",
+"pp": [
+[
+"Take off",
+"come off"
+]
+]
+},
+"8": {
+"ex": "Yük maşınının dayanacağı yer olaraq binanın arxasındakı meydança və \"next to the pharmacy\" ifadəsi göstərilir.",
+"pp": []
+},
+"9": {
+"ex": "Səhv göndərilən \"wool\" yastıqlar inkar olunaraq müştərinin istədiyi \"cotton\" materialı qeyd edilir.",
+"pp": []
+},
+"10": {
+"ex": "Örtüklərin yuyulma qaydası soruşularkən temperatur birbaşa \"at 30 degrees\" kimi verilir.",
+"pp": []
+}
+}

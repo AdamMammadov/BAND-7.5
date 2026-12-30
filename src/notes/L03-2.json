@@ -1,0 +1,92 @@
+{
+"11": {
+"ex": "\"Bus garage\" ifadəsi binanın \"in more recent years it was used as a bus garage\" məqsədilə işləndiyini göstərir. \"Leather factory\" uzaq keçmişə aid tələdir, \"cinema\" isə qonşu binadır.",
+"pp": [
+[
+"bought",
+"sold"
+]
+]
+},
+"12": {
+"ex": "\"Fresh food\" tələbatı \"people were tired of driving to the edge of town for fresh food\" cümləsi ilə izah olunur. \"Flats\" və \"swimming pool\" isə həyata keçməyən digər planlardır.",
+"pp": [
+[
+"local people",
+"people"
+]
+]
+},
+"13": {
+"ex": "\"Where their products come from\" şərti \"everything on sale has to be produced within 50 kilometres of here\" ifadəsindən bəllidir. \"Cheapest traders\" və \"highest rent\" isə açıq şəkildə rədd edilən tələlərdir.",
+"pp": [
+[
+"products",
+"everything on sale"
+]
+]
+},
+"14": {
+"ex": "\"9 pm\" vaxtı \"the music will finish at 9\" cümləsində dəqiq göstərilir. \"6 pm\" adi günlərin bağlanış saatıdır, \"10 pm\" isə bazarın ümumi bağlanış vaxtıdır.",
+"pp": [
+[
+"stops",
+"finish"
+]
+]
+},
+"15": {
+"ex": "\"Bus ticket\" kompensasiyası \"we'll give you back the price of your bus ticket\" ifadəsinə əsaslanır. \"Disabled person\" yalnız parkinq yerlərinə aiddir.",
+"pp": [
+[
+"travel to the market by bus",
+"bus ticket"
+]
+]
+},
+"16": {
+"ex": "\"Offers lessons\" xidməti \"they'll teach you how to do it\" cümləsi ilə təsdiqlənir.",
+"pp": [
+[
+"offers lessons",
+"teach you"
+]
+]
+},
+"17": {
+"ex": "\"Has received awards\" faktı \"she's won more prizes than I can count\" ifadəsindən görünür.",
+"pp": [
+[
+"has received awards",
+"won more prizes"
+]
+]
+},
+"18": {
+"ex": "\"Brings orders to customers\" xidməti \"deliver to your home on the same day\" cümləsində qeyd olunur.",
+"pp": [
+[
+"brings orders to customers",
+"deliver to your home"
+]
+]
+},
+"19": {
+"ex": "\"Gives away unsold food\" hərəkəti \"Anything they haven't sold goes to the homeless shelter\" ifadəsilə izah edilir.",
+"pp": [
+[
+"gives away unsold food",
+"Anything they haven't sold goes"
+]
+]
+},
+"20": {
+"ex": "\"Helps people to find work\" fəaliyyəti \"trains young people who've been out of work\" cümləsindən aydın olur.",
+"pp": [
+[
+"helps people to find work",
+"trains young people who've been out of work"
+]
+]
+}
+}

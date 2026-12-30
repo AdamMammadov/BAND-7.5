@@ -1,0 +1,87 @@
+{
+"11": {
+"ex": "\"Traffic accidents\" ifadəsi \"the largest group\" olması ilə göstərir ki, ən çox zənglər məhz yol qəzalarına olub. Yanğınlar (\"fires\") isə ümumi yanlış düşüncəni göstərən tələdir.",
+"pp": [
+[
+"road accidents",
+"traffic accidents"
+]
+]
+},
+"12": {
+"ex": "Könüllülər üçün qəti şərt stansiyaya yaxın olmaqdır, bunu \"reach the station within five minutes\" ifadəsi təsdiqləyir. 61 yaş isə yalnız mövcud üzvlə bağlıdır.",
+"pp": [
+[
+"close to the station",
+"reach the station within five minutes"
+]
+]
+},
+"13": {
+"ex": "Ən vacib keyfiyyət dinləmə bacarığıdır, məruzəçi bunu \"ability to listen\" sözləri ilə vurğulayır. Güc və cəsarət isə ikinci dərəcəlidir.",
+"pp": [
+[
+"paying attention to instructions",
+"the ability to listen"
+]
+]
+},
+"14": {
+"ex": "Könüllülər əməkhaqqı almır, lakin hər il sabit məbləğ və çağırış pulu alırlar, bu da \"fixed sum every year\" ifadəsi ilə verilir.",
+"pp": [
+[
+"receive some money",
+"get a fixed sum every year"
+]
+]
+},
+"15": {
+"ex": "Üzvlərin qalma səbəbi həmkarları ilə qurduqları münasibətdir, bunu \"friendships they've made\" ifadəsi izah edir. Həyəcan faktorunu isə natiq rədd edir.",
+"pp": [
+[
+"the people they work with",
+"the friendships they've made"
+]
+]
+},
+"16": {
+"ex": "Stansiyadakı tədbirdə iştirak edərək nərdivana dırmaşmaq lazımdır, mətndə bu \"climb a ladder\" kimi göstərilir.",
+"pp": []
+},
+"17": {
+"ex": "Tibbi müayinə zamanı xüsusilə ağciyərlər yoxlanılır, mətn bunu \"in particular your lungs\" sözləri ilə qeyd edir.",
+"pp": [
+[
+"lungs",
+"your lungs"
+]
+]
+},
+"18": {
+"ex": "Müsahibədə ailənin bu işə necə yanaşdığı soruşulur, mətndə \"how your family feels\" ifadəsi işlənir.",
+"pp": [
+[
+"how your family feels",
+"how your family feels about it"
+]
+]
+},
+"19": {
+"ex": "İşəgötürənə izahat məqsədilə məktub göndərilir, mətn bunu \"send them a letter\" ilə bildirir.",
+"pp": [
+[
+"sends a letter",
+"send them a letter"
+]
+]
+},
+"20": {
+"ex": "Kurs bitdikdən sonra forma verilir, mətndə bu \"get your uniform\" kimi qeyd olunub.",
+"pp": [
+[
+"receive your uniform",
+"get your uniform"
+]
+]
+}
+}

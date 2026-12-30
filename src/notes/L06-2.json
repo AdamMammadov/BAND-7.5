@@ -1,0 +1,87 @@
+{
+"11": {
+"ex": "\"never saw daylight\" ifadəsi \"the lack of natural light\" cavabını dəqiq göstərir. \"changing rooms\" ismini çəksə də, bu sadəcə gözləntidir, əsas şikayət deyil.",
+"pp": [
+[
+"the lack of natural light",
+"they never saw daylight"
+]
+]
+},
+"12": {
+"ex": "\"bakery next door\" ifadəsi \"another business\" mənasını verir, istilik isə \"waste heat\"dir. \"solar panels\" variantı damın gücsüzlüyü səbəbindən rədd edilir.",
+"pp": [
+[
+"waste heat from another business",
+"warm water that comes out of the bakery next door"
+]
+]
+},
+"13": {
+"ex": "\"don't come\" ifadəsi \"fail to attend\" ilə eynidir. \"booked\" sözü hər iki tərəfdə var, bu da cavabı təsdiqləyir.",
+"pp": [
+[
+"fail to attend a class that they have booked",
+"book a class and then don't come"
+]
+]
+},
+"14": {
+"ex": "\"After 6 weeks\" müddəti \"a period of time\" ifadəsinə uyğundur. \"no paper\" isə sadəcə planın tətbiq vasitəsidir, yoxlanılma ilə əlaqəsi yoxdur.",
+"pp": [
+[
+"They are checked after a period of time",
+"After 6 weeks they'll look at your progress"
+]
+]
+},
+"15": {
+"ex": "\"looking for staff\" kadr çatışmazlığını, yəni \"not enough people\" problemini bildirir. \"holiday club\" üçün yerin olmaması isə yanlış variantdır.",
+"pp": [
+[
+"There are not enough people to run it",
+"we're still looking for staff"
+]
+]
+},
+"16": {
+"ex": "\"recovering from an injury\" birbaşa \"people who have been injured\" mənasını verir.",
+"pp": [
+[
+"people who have been injured",
+"recovering from an injury"
+]
+]
+},
+"17": {
+"ex": "\"office jobs\" ifadəsi \"work in offices\" ilə eynidir.",
+"pp": [
+[
+"people who work in offices",
+"people with office jobs"
+]
+]
+},
+"18": {
+"ex": "\"retired people\" anlayışı \"older people\" kateqoriyasına aiddir.",
+"pp": [
+[
+"older people",
+"retired people"
+]
+]
+},
+"19": {
+"ex": "\"teenagers\" sözü \"young people\" mənasını verir.",
+"pp": [
+[
+"young people",
+"teenagers"
+]
+]
+},
+"20": {
+"ex": "\"Family\" adı ailəvi tədbir olduğunu göstərir, lakin mətndə \"parents and children\" ifadəsi birbaşa keçmir.",
+"pp": []
+}
+}

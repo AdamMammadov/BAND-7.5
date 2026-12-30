@@ -1,0 +1,92 @@
+{
+"21": {
+"ex": "\"tons of information\" böyük brendlər üçün nəzərdə tutulub, Northfell üçün deyil. \"talk to the people who made the decisions\" isə birbaşa məlumat əldə etməyi bildirir.",
+"pp": [
+[
+"get first-hand information",
+"talk to the people who made the decisions"
+]
+]
+},
+"22": {
+"ex": "\"Everybody knew the name\" insanların brendi unutmadığını göstərir, yəni bu variant yanlışdır. \"never needed another\" isə məhsulun yenilənməyə ehtiyacı olmadığını bildirir.",
+"pp": [
+[
+"products did not need to be replaced",
+"Customers bought one, and they never needed another"
+]
+]
+},
+"23": {
+"ex": "\"at first it did lose money\" ifadəsi xidmətin əvvəlcə gəlirli olmadığını, yəni zərər etdiyini göstərir.",
+"pp": [
+[
+"not profitable",
+"lose money"
+]
+]
+},
+"24": {
+"ex": "\"believe that the product is good\" müştərilərin keyfiyyətə olan inamını əks etdirir. \"mend what it sells\" isə təmir xidmətidir.",
+"pp": [
+[
+"confidence in the quality",
+"believe that the product is good"
+]
+]
+},
+"25": {
+"ex": "\"advertisement for Northfell\" mətndə tənqidin çatışmadığını və şirkətə qarşı çox müsbət yanaşıldığını göstərir.",
+"pp": [
+[
+"too positive about the company",
+"reads a bit like an advertisement for Northfell"
+]
+]
+},
+"26": {
+"ex": "\"competitors\" rəqib şirkətlər deməkdir. Müəllim \"first job\" olaraq rəqiblərin araşdırılmasını məsləhət görür.",
+"pp": [
+[
+"find out about similar companies",
+"look at what their competitors were doing"
+]
+]
+},
+"27": {
+"ex": "\"Far too much\" və \"Half a page would do\" hissələri 4 səhifəlik tarixin çox uzun olduğunu və qısaldılmalı olduğunu göstərir.",
+"pp": [
+[
+"make it shorter",
+"Half a page would do"
+]
+]
+},
+"28": {
+"ex": "Müəllim müsahibə verənlərin kimliyini bilmədiyi üçün \"Give each person's job\" deyərək onların vəzifələrinin qeyd olunmasını istəyir.",
+"pp": [
+[
+"explain who the people are",
+"Give each person's job"
+]
+]
+},
+"29": {
+"ex": "\"tables are hard to read\" olduğu üçün müəllim rəqəmlərin \"graphs\" (qrafiklər) formasında təqdim olunmasını təklif edir.",
+"pp": [
+[
+"present them in a different form",
+"turn them into graphs"
+]
+]
+},
+"30": {
+"ex": "Müəllim nəticə hissəsində \"other companies\" və \"shoes\" və ya \"phones\" kimi digər məhsulların da nəzərə alınmasını istəyir.",
+"pp": [
+[
+"consider other products",
+"whether other companies could do the same thing"
+]
+]
+}
+}

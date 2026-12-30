@@ -1,0 +1,52 @@
+{
+"1": {
+"ex": "\"24\" hazırkı saydır, lakin yeni işçilərə görə ehtiyat tədbiri olaraq \"30\" nəfər seçilir.",
+"pp": []
+},
+"2": {
+"ex": "\"17th\" tarixində toy olduğu üçün həmin gün uyğun gəlmir, buna görə də \"19th\" tarixi seçilir.",
+"pp": []
+},
+"3": {
+"ex": "Şirkətin adı birbaşa olaraq \"Brightwell\" kimi təqdim olunur və hərflərlə deşifrə edilir.",
+"pp": []
+},
+"4": {
+"ex": "Şirkətin fəaliyyət sahəsi \"office furniture\" ifadəsindən aydın olur.",
+"pp": []
+},
+"5": {
+"ex": "\"Garden Room\" otağında proyektor yoxdur, \"Terrace Room\" isə lifti işləmədiyindən kənarlaşdırılır, ona görə də ən yaxşı seçim \"Library\" otağıdır.",
+"pp": []
+},
+"6": {
+"ex": "İştirakçıların əyləşəcəyi mebel növü \"round tables\" ifadəsində göstərilir.",
+"pp": []
+},
+"7": {
+"ex": "İsti yemək və \"buffet\" seçimlərindən qonağın üstünlük verdiyi növ \"buffet\"dir.",
+"pp": []
+},
+"8": {
+"ex": "Qonaqlardan birinin qida məhdudiyyəti \"can't eat nuts\" ifadəsi ilə bildirilir.",
+"pp": [
+[
+"allergy",
+"can't eat"
+]
+]
+},
+"9": {
+"ex": "İctimai dayanacaqdan əlavə olaraq otelin saxlayacağı yerlərin sayı \"12 spaces\" olaraq müəyyənləşdirilir.",
+"pp": [
+[
+"reserved",
+"keep"
+]
+]
+},
+"10": {
+"ex": "Stansiyadan gəlmək üçün piyada gəzmək əvəzinə pulsuz təklif olunan nəqliyyat vasitəsi \"minibus\"dur.",
+"pp": []
+}
+}

@@ -1,0 +1,189 @@
+# L16 | A school trip, a repair café, a history of the pencil case and the deep sea
+@@ Planning a school visit
+W=be:Museum officer, M=fa:Teacher
+You will hear a telephone conversation between a teacher and an education officer at a wildlife centre.
+W: Lowford Wildlife Centre, education team. Can I help?
+M: Good morning. My name's Paul Fenwick. I teach at Elm Park School, and I'd like to bring my class to the centre.
+W: Lovely. What age are they?
+M: They're 9 and 10. There are 28 of them.
+W: And how many adults will come with them?
+M: Three. Myself, and two parents.
+W: OK. We ask for one adult for every eight children. So for 28 you'd need 4.
+M: Ah, right. I'll find another parent, then. That shouldn't be a problem.
+W: And when would you like to come?
+M: Some time in June, before the exams. Is the 11th free?
+W: Let me look. We've got two schools here already on the 11th. The 13th is free.
+M: The 13th would be fine. That's a Friday, isn't it?
+W: It is. We usually begin at 10, but where are you travelling from?
+M: From Hatfield. It takes about an hour by coach.
+W: Then let's say 10:30, so you don't have to rush.
+M: Thank you.
+--- 6
+W: Now, we offer several workshops, and you can choose two. There's one on birds, there's one on pond life, and there's a new one on animal tracks.
+M: What do they do in the one on pond life?
+W: They use nets to catch small creatures, and then they look at them under a microscope. They love it. They do get wet, though.
+M: That sounds ideal. And animal tracks?
+W: They learn to recognise the feet of different animals, and they make a model of one, which they can take home.
+M: I'll take those two, then. We've already done birds at school. What are the models made of?
+W: Plaster. It takes about an hour to dry, so we make them before lunch.
+M: Good. And is there somewhere to eat?
+W: There's a picnic area, and if it rains you can use the barn. There's no café, so everyone has to bring their own food.
+M: OK. And what's the cost?
+W: It's £7.50 for each child. Teachers and parents are free.
+M: And can we pay on the day?
+W: We'll send the school an invoice afterwards.
+M: Great. Is there anything I should tell the children to bring?
+W: Boots, if they've got them, and a change of socks! And please, no phones. We've had two of them in the pond this year. If you want photographs, our staff will take some and send them to you.
+M: That's a good idea. One of the girls has a problem with her leg, and she uses crutches. Will she be able to join in?
+W: Certainly. We've got a small electric vehicle that she can use. I'll reserve it for you.
+M: That's wonderful. Oh, and is there a shop? They always ask.
+W: There is. It sells pencils, postcards, that sort of thing. I'd tell them not to bring more than £5.
+M: That's very sensible. Thanks for all your help.
+== form ONE WORD AND/OR A NUMBER | Lowford Wildlife Centre: school visit
+| Teacher | Paul Fenwick, Elm Park School |
+| Number of children | 28 |
+| Number of adults needed | [[4/four]] |
+| Date | [[13th/13@The 13th would be fine]] June |
+| Transport | by [[coach]] |
+| Arrival time | [[10:30/10.30]] |
+| Workshop 1 | pond life: use nets and a [[microscope]] |
+| Workshop 2 | animal tracks: make a model from [[plaster]] |
+== notes ONE WORD AND/OR A NUMBER | Other information
+- If the weather is bad, the children can eat in the [[barn]]
+- Cost: £[[7.50/7.5]] per child
+- The children should bring boots and extra [[socks]], but no [[phones]]
+- A vehicle will be reserved for a girl with a leg problem
+
+@@ A repair café
+S=al:Volunteer
+You will hear a volunteer giving a talk about a repair café.
+S: Good evening. I'm Helen Marsh, and I'm here to tell you about the repair café, which some of you may have seen in the community hall on Saturday mornings.
+S: The idea comes from the Netherlands. A journalist called Martine Postma started the first one in Amsterdam in 2009. There are now more than 3,000 of them around the world. Ours began four years ago. I'd like to say that it was because we wanted to save the planet, but it was because of my toaster. It broke, I couldn't open it, and the shop told me to buy another one. I was furious.
+S: So how does it work? You bring something that's broken, and you sit down with one of our volunteers. You don't leave it with us and pick it up later, as you would in a shop. You stay and watch, and if possible you do some of the work yourself. That's the whole point. We want people to go home knowing how to do it.
+S: Do we charge? No. There's a box on the table, and people put in what they like. Some weeks it's £10 and some weeks it's £100. It pays for the tea and for the tools. The hall is given to us free of charge by the church.
+S: We can't mend everything. I'd say we manage about two things out of three. The ones that beat us are usually the newest ones. Things that were made in the 1970s have screws. Now they're stuck together with glue, and if you try to open them, they break.
+S: Who comes? You might imagine that it's mainly people who are short of money. Some are. But a lot of them have something that belonged to their mother, or to a friend. An old radio that isn't worth £5, but they can't bear to throw it away. I've seen grown men cry when a clock starts ticking.
+--- 16
+S: Let me introduce you to our team, because without them there'd be no café.
+S: George used to be an aircraft engineer. He looks after anything with a motor in it: vacuum cleaners, mixers, drills. He's 82. He says that he only comes for the biscuits.
+S: Then there's Amira. She does clothes. She's a fashion student, and she doesn't try to hide a repair. She makes it into a decoration. I had a hole in my favourite coat, and now there's a bird on it.
+S: Tom's our youngest. He's 16, and he does phones and laptops. He taught himself, from videos. His school wasn't too happy about how much time he spent on it, but he's just been offered a job for the summer by a computer company.
+S: Wendy repairs books and toys. She used to work in a library. She's the most patient person I've ever met. She once spent three Saturdays on a teddy bear.
+S: And lastly there's Viktor, who does furniture. He's a carpenter, with a business of his own, and he's very busy. So he only comes once a month. If you've got a broken chair, look at our website first to see when he'll be there.
+S: We're always looking for more people. You don't have to be an expert. We need somebody to make the tea. Thank you.
+== mcq
+Q Why did Helen start the repair café? >> It broke, I couldn't open it, and the shop told me to buy another one
++ She was angry that she could not get something repaired.
+- She had read an article by a Dutch journalist.
+- She was worried about the environment.
+Q What happens when people bring something to the café? >> You stay and watch, and if possible you do some of the work yourself
++ They take part in the repair.
+- They leave it and collect it later.
+- They exchange it for something else.
+Q The café gets the money for its tools from >> There's a box on the table, and people put in what they like
++ gifts from visitors.
+- the church.
+- the sale of repaired things.
+Q Which things are the most difficult to repair? >> The ones that beat us are usually the newest ones
++ modern ones
+- things from the 1970s
+- cheap ones
+Q What does Helen say about the people who come? >> they can't bear to throw it away
++ Many of them bring things with personal value.
+- Most of them have very little money.
+- Many of them come only for the company.
+== match | What does Helen say about each volunteer? Choose FIVE answers from the box.
+George = He is retired from his job. >> George used to be an aircraft engineer
+Amira = She makes repairs that people can see. >> she doesn't try to hide a repair
+Tom = He learned without a teacher. >> He taught himself, from videos
+Wendy = She is willing to spend a lot of time. >> She's the most patient person I've ever met
+Viktor = He is not there every week. >> he only comes once a month
+x: He started the café with Helen.
+x: She trains the other volunteers.
+
+@@ Preparing a seminar on objects
+A=ko:Jasmine, B=pu:Elliot
+You will hear two students called Jasmine and Elliot preparing a seminar about everyday objects from the past.
+A: Elliot, about our seminar on everyday objects. Have you chosen one?
+B: Well, I made a list. A pencil case, a train ticket, a lunch box and an umbrella.
+A: I like the lunch box. There's so much you could say about work, and food, and class.
+B: That's what I thought. In the nineteenth century, workers carried their lunch in a metal box, and it was a sign that you couldn't afford to go home or to eat out. And then in the 1950s, American children all wanted one with a cartoon hero on it.
+A: So the same object went from something you were ashamed of to something you showed off.
+B: Exactly. That could be our main idea.
+A: Perfect. Now, how much should we say about India? I saw a documentary about the lunch carriers of Mumbai.
+B: The dabbawalas. They're amazing. 5,000 men deliver 200,000 lunches a day, from people's homes to their offices, and there are hardly any mistakes. The thing is, Doctor Price told us to stick to two countries.
+A: So it's Britain and the United States. OK. But I'd like to mention Mumbai at the end, as a question for discussion.
+B: Sure, as long as it's short. What about sources? I found some wonderful photographs in the city archive.
+A: Good. And I found an interview with a miner's wife, from 1910. She describes what she put in the box every morning. What I love about it is that she says that he always left the last piece of bread, for the rats, so they'd leave him alone.
+B: Oh, we've got to use that. It's so vivid.
+A: But we have to be careful. It's one person, and she was remembering it 50 years later.
+B: True. We'll say that. It's a good story, but it isn't proof of anything.
+--- 26
+A: Let's plan the hour. We're supposed to lead a discussion, and not just talk.
+B: Right. How about starting with a real one? My grandfather's lunch box. We pass it round, and people say what they notice.
+A: Without telling them what it is. I love that. It'll take about 10 minutes.
+B: Then you give a short introduction to the history. Can you do it in 10 minutes?
+A: Yes, if I keep to Britain. And after that you could show the American ones.
+B: I'll do that with the adverts. There are some great television adverts from the 1950s.
+A: Good. Then we split everyone into groups. Each group gets a different source, and they've got to work out who owned the box.
+B: And they report back to the class. What do we need for that?
+A: One large sheet of paper for each group. I'll bring some pens as well.
+B: And then we finish with Mumbai.
+A: And with a question. Something like, what does your own lunch say about you?
+B: Ha! Mine says that I got up too late. 
+A: That's settled then. Shall we meet on Tuesday and practise?
+B: Yes. In the library, at two.
+== mcq
+Q What will be the main idea of the seminar? >> from something you were ashamed of to something you showed off
++ how the meaning of an object can change
+- how workers' food has improved
+- how objects are produced
+Q Why will they say little about the dabbawalas? >> Doctor Price told us to stick to two countries
++ They have to limit the number of countries.
+- They cannot find enough information.
+- Another group is talking about them.
+Q Where did Elliot find photographs? >> I found some wonderful photographs in the city archive
++ in an archive
+- in a museum
+- on television
+Q What does Jasmine like about the interview? >> she says that he always left the last piece of bread, for the rats
++ an unusual detail in it
+- the fact that it is very old
+- the person who asked the questions
+Q What do they agree about the interview? >> It's a good story, but it isn't proof of anything
++ It cannot be used as strong evidence.
+- It is too long to use.
+- It contains several mistakes.
+== flow ONE WORD ONLY | Plan for the seminar
+- Pass round a lunch box that belonged to Elliot's [[grandfather/grandfather's@My grandfather's lunch box]]
+- Jasmine gives an introduction to the [[history@introduction to the history]] of lunch boxes in Britain
+- Elliot shows American [[adverts/advertisements@I'll do that with the adverts]] from the 1950s
+- Each group studies a source and decides who [[owned]] the box
+- End with a [[question@And with a question]] about the students' own lunch
+
+@@ Lecture: exploring the deep sea
+L=le:Lecturer
+You will hear part of a lecture about the exploration of the deep sea.
+L: Good afternoon. People often say that we know more about the surface of Mars than about the bottom of our own oceans. It sounds like an exaggeration, but it isn't. The whole of Mars has been mapped in detail. For the sea bed, the figure's about a quarter.
+L: In the middle of the nineteenth century scientists believed that there was no life at all below about 550 metres. It was a reasonable idea. There's no light down there, it's very cold, and the pressure would crush a human being. Then in 1860 a telegraph cable that lay at a depth of 1,800 metres broke, and when it was pulled up for repair, there were animals growing on it. The theory was finished.
+L: In 1872 the British government sent out a ship, the Challenger, to find out more. It was a warship, but all except two of its guns were taken out, to make room for laboratories. For more than three years the crew did the same thing over and over again. They let down a rope, they measured the depth, and they pulled up whatever was at the bottom. It was so boring that about a quarter of the sailors ran away. But they found 4,700 new species, and the reports filled 50 volumes.
+L: The first people to go down and look for themselves were two Americans, William Beebe and Otis Barton. In 1934 they were let down on a steel cable, inside a hollow ball with thick windows, to a depth of 923 metres. Beebe described what he saw by telephone, and it was broadcast live on the radio. Nobody believed some of the fish that he reported. And in 1960, two men reached the deepest place of all, in the Mariana Trench, almost 11 kilometres down. They stayed for only 20 minutes, and they couldn't see much, because their vessel had stirred up a cloud of mud.
+L: But the greatest discovery was made in 1977, near the Galápagos Islands, by people who weren't looking for animals at all. They were geologists, looking for hot springs on the sea bed. They found them, at 2,500 metres, and around them was a garden of life: white crabs, and worms as tall as a man. They weren't prepared for it. They'd brought no chemicals to preserve the animals, so they used vodka.
+L: Why was this so important? Because until then everybody had believed that all life depends on the sun. These animals live on bacteria, which get their energy from chemicals in the hot water. It's a system that needs no sunlight. And if it can happen there, it might happen elsewhere, for example under the ice of one of Jupiter's moons.
+L: What about the future? There's now a new reason for interest in the deep sea, and that's metal. In parts of the Pacific the sea bed is covered with black lumps, about the size of a potato. They contain nickel and cobalt, which are needed for batteries. Companies would like to collect them with machines, rather like harvesting a field. The difficulty is that these lumps grow by only a few millimetres in a million years, and many animals live on them. In the 1970s a small area was cleared as a test. When scientists went back 26 years later, the tracks of the machine were still there, and the animals weren't.
+L: So we may be about to destroy something before we've even seen it. That's a question for politicians as much as for scientists, and we'll discuss it next week.
+== notes ONE WORD ONLY | Exploring the deep sea
+## Early ideas
+- 1860: animals were found on a broken [[cable]] from the sea bed
+- The Challenger: guns were removed to create [[laboratories]]
+- Many sailors left the ship because the work was [[boring]]
+## Going down
+- 1934: Beebe's description was broadcast on the [[radio]]
+- 1960: at the deepest point, [[mud]] made it difficult to see
+## The discovery of 1977
+- It was made by [[geologists]]
+- [[Vodka]] was used to preserve the animals
+- The animals depend on [[bacteria]], and not on sunlight
+## The future
+- Black lumps on the sea bed contain metals that are used in [[batteries]]
+- In a test area the [[tracks]] of the machine could still be seen after 26 years

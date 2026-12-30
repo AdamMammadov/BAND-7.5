@@ -1,0 +1,192 @@
+# L09 | A cleaning job, a coastal walk, a psychology experiment and the history of tea
+@@ Asking about a part-time job
+W=ae:Manager, M=da:Applicant
+You will hear a telephone conversation between a student and the manager of a cinema about a part-time job.
+W: Regal Cinema, Diane speaking.
+M: Hello. I'm ringing about the job that's advertised in your window. I walked past this morning.
+W: Oh yes. Which one? We've got two at the moment, one in the café and one for an usher.
+M: The usher, I think. What does that involve, exactly?
+W: Well, you check people's tickets and show them to their seats, and when the film's over you clean the hall. It isn't difficult, but you're on your feet the whole time.
+M: That's OK. And how many hours is it?
+W: It's 16 hours a week. That's usually four evenings, and one of them has to be a Saturday.
+M: That's fine with me. What time would I finish?
+W: The last film ends at about 11, so by the time everything's clean it's 11:30.
+M: Right. And could I ask about the pay?
+W: It's £11.80 an hour. On public holidays you get double.
+M: That sounds good. Are there any other advantages? Free films?
+W: Yes, you can watch as many films as you like, and you can bring one friend each time. There's also a discount on food in the café. And we pay for a taxi home if you finish after midnight.
+M: Oh, that's useful, because the last bus is at midnight.
+--- 6
+W: Shall I take some details from you now?
+M: Yes, please.
+W: What's your name?
+M: Adam Whitlock. That's W-H-I-T-L-O-C-K.
+W: And are you a student?
+M: Yes, I'm in my second year. I'm studying engineering.
+W: Have you had a job like this before?
+M: Not in a cinema, but I worked in a sports shop last summer. And before that I helped in my uncle's restaurant, but that wasn't paid.
+W: That's all useful. We're really looking for someone who's good with people. Do you speak any other languages? We get a lot of tourists.
+M: I speak Spanish quite well. And a bit of German, but it's not very good.
+W: Spanish is great. Now, when could you start?
+M: My exams finish on the 9th of June, so any time after that. The 12th, for example, that's a Monday.
+W: Monday the 12th would be perfect, because that's when we do the training.
+M: How long does the training take?
+W: It's just one afternoon. We'll show you the fire exits, and how the ticket scanner works. You'll get a uniform as well. It's a black shirt with our name on it. You need to bring your own trousers, black ones, and comfortable shoes.
+M: No problem.
+W: Before that, I'd like you to come in for a chat. Could you manage this Thursday at 4?
+M: I've got a lecture until 4. Would half past be all right?
+W: 4:30, yes. Ask for me at the ticket desk. And could you bring your passport? We have to make a copy for our records.
+M: Sure. My passport. I'll bring that.
+W: Great. I look forward to meeting you, Adam.
+== notes ONE WORD AND/OR A NUMBER | Job at the Regal Cinema
+- Position: usher (checking tickets, cleaning the hall)
+- Hours per week: [[16/sixteen]]
+- Must work on [[Saturday/Saturdays@one of them has to be a Saturday]] evenings
+- Pay: £[[11.80/11.8]] an hour
+- Can take one [[friend]] to see films for free
+- After midnight, the cinema pays for a [[taxi]]
+== form ONE WORD AND/OR A NUMBER | Applicant's details
+| Name | Adam [[Whitlock]] |
+| Studying | [[engineering]] |
+| Languages | good [[Spanish]], a little German |
+| Can start on | 12 [[June]] |
+| Bring to the interview | a [[passport@could you bring your passport]] |
+
+@@ A guided walk along the coast
+S=ge:Guide
+You will hear a guide talking to a group of people at the beginning of a walk.
+S: Morning, all. My name's Philip, and I'll be leading today's walk along the cliffs from Porthallow to Seaton Bay. Before we set off, let me tell you what to expect.
+S: It's about 9 kilometres, which should take us four hours, including stops. We offered a longer version last year, and people were too tired to enjoy the last part. It's not flat, but there's only one really steep section, just before lunch. If you managed to get up the hill from the car park this morning, you'll be fine.
+S: I see that most of you have proper walking boots. Good. I checked the forecast an hour ago. It'll be dry until the middle of the afternoon, but there's a strong wind up there, stronger than it looks from here. So keep a jacket at the top of your bag, and hold on to your hats. I lose a couple of hats every season.
+S: This path wasn't made for walkers. A lot of people think that it was fishermen who made it, so they could watch the sea for fish. In fact it was made by the government, around 1820. There was so much smuggling on this coast, tobacco and brandy and so on, that officers had to be able to walk along the whole length of it at night. So the path follows every little bay. That's hard work for us, but it's why the views are so good.
+S: You may see some seals below the cliffs. Please keep quiet if you do. If they're frightened, they rush into the water, and at this time of year the young ones can get hurt on the rocks. Taking photos is no problem.
+S: And if anybody feels unwell or simply has had enough, tell me before we reach the lighthouse. There's a road there, and I can ask a driver to pick you up. After that, the only way out is on foot.
+--- 16
+S: Now, we'll be passing several interesting places on the way, and I'd like you to know what you're looking at.
+S: The first is Gull Rock. It's the big black rock out at sea. In 1891 a ship called the Marianne hit it in thick fog. All 60 people were saved by the men of this village, in three small rowing boats. There's a small service on the beach every year to remember it.
+S: Then we come to Tinner's Cottage. It's a ruin now, but it was the home of a painter, Laura Finch, for 20 years. If you've been to the gallery in town, you'll recognise the view from the window.
+S: Next, there's Harbour House. That's a hotel these days, and a very expensive one. But during the war it was a school for radio operators, and nobody in the village was allowed to talk about it.
+S: After lunch, we walk through Penrose Farm. The people there have stopped using chemicals, and the fields are full of wild flowers again. In June people come from all over the country to see them. We're a bit late for the best of them, but there'll still be plenty.
+S: And finally, the Old Mill, at Seaton Bay. For years it stood empty. Now a group of volunteers have repaired it, and it's producing flour again. You can buy a bag of it, and there's a café, where I think we'll all be ready for a cup of tea.
+S: Right, has everybody got water? Then let's go.
+== mcq
+Q What does the guide say about the length of the walk? >> We offered a longer version last year, and people were too tired
++ It is shorter than it used to be.
+- It takes longer if the weather is bad.
+- It is the same as last year.
+Q What should people be prepared for? >> there's a strong wind up there
++ wind
+- rain
+- heat
+Q The path was originally made for >> officers had to be able to walk along the whole length of it at night
++ officials who were trying to stop crime.
+- fishermen who were looking for fish.
+- people who were walking for pleasure.
+Q When people see seals, they should >> Please keep quiet if you do
++ avoid making a noise.
+- avoid taking pictures.
+- move away from them quickly.
+Q People who want to stop early should >> tell me before we reach the lighthouse
++ inform the guide before a certain point.
+- walk back the same way.
+- telephone for a taxi themselves.
+== match | What is each place known for? Choose FIVE answers from the box.
+Gull Rock = a rescue >> All 60 people were saved
+Tinner's Cottage = an artist >> it was the home of a painter
+Harbour House = secret work >> nobody in the village was allowed to talk about it
+Penrose Farm = plants >> the fields are full of wild flowers again
+Old Mill = food production >> it's producing flour again
+x: a famous film
+x: a robbery
+
+@@ Planning a psychology experiment
+A=li:Zoe, B=fe:Nathan, T=fa:Dr Kemp
+You will hear two students called Zoe and Nathan talking to their tutor about a psychology experiment.
+T: Zoe, Nathan, have a seat. You wanted to talk about your experiment on waiting.
+A: Yes. We want to find out what makes waiting feel longer or shorter.
+T: It's a nice topic. Where did the idea come from?
+B: From an airport, actually. We read about Houston airport, where passengers kept complaining that they had to wait too long for their bags. The airport took on more staff, and the waiting time went down to eight minutes. But people went on complaining.
+A: So they did something clever. They moved the arrival gates further away, so that passengers had to walk for six minutes before they got to their bags. And the complaints stopped.
+T: Even though the total time was the same. Lovely. So it's not the time that counts, it's whether you're doing something. How will you test that?
+B: We'd like to have three groups, and each person waits for exactly ten minutes. The first group has nothing to do. The second has a magazine. And the third is given a simple job, like sorting cards.
+T: And then you ask them how long it was?
+A: Yes, they estimate the time. At first we were going to ask how bored they were as well, but it's difficult to compare people's answers to that.
+T: I agree. Numbers are easier. But I see a problem. What will you tell them when they arrive?
+B: That they're taking part in an experiment about waiting.
+T: But then they'll start counting the minutes.
+A: Oh! Of course. They'd be thinking about time from the beginning, and that would spoil it.
+T: So you need a story. Tell them that the real experiment is about memory, say, and that the room isn't ready.
+B: Isn't that dishonest?
+T: It's allowed, as long as you explain everything afterwards. But you will need permission from the ethics committee. The form's not long, but they only meet once a month, so do it soon.
+A: OK. That's more urgent than I thought.
+--- 26
+T: Now, let's think about the details. How are you going to find your participants?
+A: We were going to ask our friends.
+T: I wouldn't. Friends try to give you the answer that you want. Put up a notice in the library. You'll get strangers, and a better mix of ages.
+B: OK. And there's the question of phones. Everyone looks at their phone as soon as they have to wait.
+T: Ah, yes. You'll have to collect the phones at the door. Tell people that they'd disturb the equipment.
+A: And watches too, I suppose.
+T: Yes, and I'd take the clock off the wall. What about the room itself?
+B: We've booked the seminar room on the third floor.
+T: That's next to the music department. You'll hear a trumpet every five minutes. Try room 12, downstairs. It's got no windows, and it's completely silent.
+A: Good, we'll change that. How many people do we need, do you think?
+T: With three groups, 60 would be good. But first try it out with five or six people. There's always something that goes wrong.
+B: And do we have to pay them?
+T: The department has a small budget, but it's nearly empty. Offer them a coffee and a cake. That usually works.
+A: Great. And then the results. We've got to present them in week 10.
+T: Then don't leave the statistics to the last minute. I'll be away in week 9, so come and see me in week 8.
+== mcq
+Q What happened at Houston airport? >> They moved the arrival gates further away
++ Passengers had to walk further.
+- Passengers got their bags sooner.
+- Passengers were given something to read.
+Q In the experiment, the third group of people will >> the third is given a simple job, like sorting cards
++ carry out a task.
+- read a magazine.
+- do nothing.
+Q Why did the students decide not to ask people how bored they were? >> it's difficult to compare people's answers to that
++ It would be hard to compare the results.
+- People might not answer honestly.
+- It would take too much time.
+Q What problem does the tutor notice? >> they'll start counting the minutes
++ People will be aware of time from the start.
+- Ten minutes is too short.
+- The groups are too different.
+Q What should the students do soon? >> they only meet once a month, so do it soon
++ apply for permission
+- write a story about memory
+- arrange a meeting with the staff of the airport
+== match | What does the tutor advise the students to do about each of the following? Choose FIVE answers from the box.
+participants = look for people they do not know >> You'll get strangers, and a better mix of ages
+phones = take them away from people >> You'll have to collect the phones at the door
+room = choose a quieter one >> it's completely silent
+first test = use a small number of people >> first try it out with five or six people
+payment = give people food and drink >> Offer them a coffee and a cake
+x: ask the department for more
+x: put a clock in it
+
+@@ Lecture: how tea conquered Britain
+L=em:Lecturer
+You will hear part of a lecture about the history of tea in Britain.
+L: Hello, everyone. If you ask people to name something typically British, many of them will say tea. But for most of its history, Britain had never heard of it. So how did a leaf from the other side of the world become a national habit? That's my subject today.
+L: Tea had been drunk in China for well over a thousand years before the first cup was sold in London, in the 1650s. It was sold in coffee houses, and it was advertised as a medicine, which was supposed to cure headaches, among other things. It was extremely expensive. In rich homes it was kept in a wooden box with a lock, and the lady of the house carried the key.
+L: What made it fashionable was a marriage. In 1662 King Charles II married Catherine of Braganza, a princess from Portugal, where tea was already popular at court. She brought a chest of it with her, and soon all the ladies of the court were drinking it.
+L: For the next hundred years, tea was heavily taxed, sometimes at more than 100 per cent. And as you'd expect, that led to smuggling. By the 1770s, more tea was coming into the country secretly than legally. Whole villages were involved, and tea was even hidden in churches. It was also mixed with other things to make it go further, such as dried leaves from hedges, or even sheep's droppings. In 1784, the government at last gave up, and cut the tax from 119 to 12.5 per cent. Smuggling stopped almost overnight.
+L: So by 1800 tea was cheap enough for ordinary people. And here we come to an interesting argument. Some historians believe that tea made the Industrial Revolution possible. Cities were growing fast, and the water in them was dangerous to drink. Tea has to be made with boiling water, which kills germs. And before tea, the usual drink for workers had been beer, even at breakfast. If you're looking after a dangerous machine, tea is obviously a better idea. With milk and sugar in it, it also provided energy for a long day. It's a neat theory, although it's very hard to prove.
+L: All this tea still came from China, and China didn't want to buy anything from Britain in return, except silver. The British found a terrible solution. They sold opium, grown in India, to Chinese smugglers, and that led to two wars. At the same time, they looked for a way to grow tea themselves. In 1848 the East India Company sent a Scottish plant collector, Robert Fortune, to China. He shaved his head, and wore Chinese clothes. He managed to send 20,000 young plants to India, together with some experienced workers. In the end, most of those plants died. But the workers' knowledge was what counted, and with a local variety from Assam, India became the biggest producer in the world.
+L: Let me finish with two inventions, both of which happened by accident, or so the story goes. In 1904, at a fair in the United States, it was so hot that nobody wanted a hot drink, so a tea merchant put ice into it. And a few years later a New York merchant, Thomas Sullivan, sent out samples of tea in small bags made of silk. He meant his customers to open them. But they put the whole thing in the pot. Today, about 96 per cent of the tea drunk in Britain is made with a bag.
+== notes ONE WORD ONLY | Tea in Britain
+## The first hundred years
+- 1650s: tea was sold in coffee houses as a [[medicine]]
+- In rich houses it was kept in a box with a [[lock]]
+- It became popular through a queen who came from [[Portugal]]
+- High taxes led to smuggling; tea was sometimes hidden in [[churches]]
+## Tea and industry
+- Tea was safer than water in cities, because boiling destroys [[germs]]
+- It replaced [[beer]] as the usual drink of workers
+## Tea and trade
+- China would only accept [[silver]] as payment
+- 1848: Robert Fortune sent plants to India, but the [[knowledge]] of the workers was more important
+## Two inventions
+- 1904: tea was served with [[ice]] for the first time at an American fair
+- The first tea bags were made of [[silk]]

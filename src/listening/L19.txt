@@ -1,0 +1,191 @@
+# L19 | An insurance claim, a marathon, a language of whistles and the invention of the shipping container
+@@ Reporting a car accident
+W=ko:Agent, M=da:Customer
+You will hear a telephone conversation between a man and an employee of an insurance company about a car accident.
+W: Safeline Insurance, claims department. My name's Tina. How can I help?
+M: Hello. I had a small accident in my car this morning, and I need to report it.
+W: I'm sorry to hear that. Was anybody hurt?
+M: No, luckily. It's only the car.
+W: That's the main thing. Do you have your policy number there?
+M: Yes, it's 7718 K.
+W: 7718 K. Mr Dennis Garland, is that right? And are you still living in Bristol?
+M: I am, yes.
+W: Good. So, tell me what happened. What time was it?
+M: It was about ten to nine. I was on my way to work.
+W: And where were you exactly?
+M: In Coronation Road, just outside the hospital.
+W: OK. And what happened?
+M: I'd stopped at a pedestrian crossing, because a woman was waiting there with a dog. And a van behind me didn't stop in time.
+W: I see. So it hit the back of your car.
+M: That's right. He said that he'd been looking at his phone.
+W: Did he say that? That's important. Did anybody else hear it?
+M: Yes, there was a cyclist, who'd stopped to help. He gave me his number.
+W: Excellent. We may need to speak to him.
+--- 6
+W: What damage is there to your car?
+M: The bumper's broken, and one of the lights. And I can't open the boot.
+W: Can you drive it?
+M: I drove it home, but it's making a strange noise. I don't really want to use it.
+W: No, I wouldn't. I'll arrange for a garage to collect it. We use Benson's, in Mill Road. They can be with you tomorrow morning, between 8 and 10.
+M: That's fine, I'll be at home. And what do I do without a car?
+W: You're covered for that. They'll bring you another one when they come, and you can keep it until yours is ready.
+M: Oh, that's a relief. How long will the repair take?
+W: It depends on the parts, but it's usually about 5 days. Now, did you get the other driver's details?
+M: Yes. His name's Marcin Zielak. That's Z-I-E-L-A-K. He works for a company that delivers flowers.
+W: And the registration number of the van?
+M: It's WN68 TBX.
+W: Lovely. Did you take any photographs?
+M: I took four. Two of my car, one of the van, and one of the road.
+W: Perfect. Could you email them to me? I'll send you a form as well, and there's a space on it where I'd like you to draw a plan of the accident. It doesn't have to be a work of art.
+M: I'll do my best. Will I have to pay anything?
+W: Normally you'd pay the first £200. But as it wasn't your fault, we'll get the money from the other driver's company. So you don't pay anything.
+M: That's good. And will my insurance be more expensive next year?
+W: It shouldn't be. I just need the form back within 14 days.
+M: You'll have it tomorrow. Thank you.
+== form ONE WORD AND/OR A NUMBER | Safeline Insurance: accident report
+| Policy number | [[7718]] K |
+| Place of accident | Coronation Road, outside the [[hospital]] |
+| Cause | a [[van]] hit the back of the car |
+| The other driver was using | his [[phone]] |
+| Witness | a [[cyclist]] |
+== notes ONE WORD AND/OR A NUMBER | What happens next
+- Damage: bumper, one [[light/lights@one of the lights]] and the boot
+- The garage will take the car tomorrow and bring another one
+- The repair will take about [[5/five]] days
+- Other driver: Marcin [[Zielak]]
+- The customer should email his [[photographs/photos]]
+- He should draw a [[plan]] of the accident on the form, and return it within 14 days
+
+@@ Volunteering at a marathon
+S=mi:Organiser
+You will hear the organiser of a city marathon talking to a group of volunteers.
+S: Good evening, everybody, and a huge thank you for giving up your Sunday. I'm Joe Lindsay, and I'm responsible for the volunteers at this year's marathon.
+S: This is the 20th time that we've held the race. We started with 400 runners, and most of them were from the local running clubs. This year there'll be 11,000. We could have had twice as many, but the bridge in the old town is so narrow that we had to set a limit.
+S: What's different this year? The course is the same, and we start at 9:30, as always. But we've got rid of the plastic bottles. Last year we picked up 60,000 of them. This time all the runners will carry a small folding cup, and we'll fill it from big tanks. So if you're at a water station, please don't hand anybody a bottle, even if they beg you.
+S: Let me say a word about the weather, because it's supposed to be warm. People think that rain is a problem for runners. They love rain. It's heat that worries me. If you see somebody who's confused, or who's stopped sweating, don't ask them if they're all right. They'll always say yes. Call the medical team at once. The number's on the back of your badge.
+S: You'll be on your feet for a long time, so wear comfortable shoes. We'll give you a T-shirt, and it's bright orange this year, so that nobody can miss you. You'll get lunch, but bring a snack as well, because lunch might be late.
+S: And if you enjoy it, there's a reward. All volunteers can have a guaranteed place in next year's race. You'd still have to pay for it, and you'd still have to run it, I'm afraid.
+--- 16
+S: Now, you've all been given a job, and I'd like to explain what each of them involves.
+S: The first group is Registration. You'll be in the sports hall from Friday, giving out the numbers. You need to check people's passports or driving licences, and please be strict about it. Every year somebody tries to run with a friend's number, and if anything happens to them, we've got the wrong medical records.
+S: Then the Baggage team. Runners leave their bags with you before the start. There'll be 11,000 bags, and they all look the same. The only thing that works is to put them in the order of their numbers, straight away. If you do that, it's an easy job. If you don't, you'll be there until midnight.
+S: Course Marshals. You stand at the corners and show people which way to go. You'll also have drivers who want to cross the road. Some of them will shout at you. Stay calm, smile, and don't let them through.
+S: The Finish Line. You've got the best job of all. You give people their medals. But don't let them stand still. They'll want to stop and take photographs, and in two minutes there'll be a thousand people behind them. Keep them walking.
+S: And the Clean-up team. You start when everyone else has gone home. I know that it isn't very glamorous. But the city only lets us do this because by six in the evening you'd never know that we'd been there. So we've decided to pay you. It's not much, £40, but you deserve it.
+S: Any questions so far?
+== mcq
+Q Why is the number of runners limited? >> the bridge in the old town is so narrow
++ One part of the course is not wide enough.
+- There are not enough volunteers.
+- Only local runners can take part.
+Q What is new this year? >> all the runners will carry a small folding cup
++ the way in which runners get water
+- the time when the race starts
+- the route of the race
+Q What does Joe worry about most? >> It's heat that worries me
++ hot weather
+- rain
+- the medical team
+Q Volunteers should bring >> bring a snack as well, because lunch might be late
++ something to eat.
+- an orange T-shirt.
+- a badge.
+Q What do volunteers receive as a reward? >> All volunteers can have a guaranteed place in next year's race
++ the right to take part next year
+- a free place in next year's race
+- a medal
+== match | What does Joe tell each group? Choose FIVE answers from the box.
+Registration = They must check people's identity carefully. >> please be strict about it
+Baggage = They should organise things immediately. >> put them in the order of their numbers, straight away
+Course Marshals = They may have to deal with angry people. >> Some of them will shout at you
+Finish Line = They must keep people moving. >> Keep them walking
+Clean-up = They will receive some money. >> So we've decided to pay you
+x: They must learn how to give first aid.
+x: They will have to work on two days only.
+
+@@ A presentation on whistled languages
+A=sa:Naomi, B=mi:Aaron
+You will hear two linguistics students called Naomi and Aaron preparing a presentation about whistled languages.
+A: Hi, Aaron. So, whistled languages. I must admit that I'd never heard of them before this course.
+B: Nor had I. When I read the title I thought it was about birds. How shall we explain them to the others?
+A: I think the most important thing is that they aren't separate languages. In La Gomera, in the Canary Islands, people whistle Spanish. It's the same words and the same grammar, just whistled.
+B: Right. That's what most people get wrong. They think it's a kind of code, like, one whistle means "danger". But you can say anything you want.
+A: And we should play a recording straight away. If we start with a definition, we've lost them.
+B: Agreed. Now, why did it develop in those places? The article gives a list. Mountains, thick forest.
+A: It's always about distance, isn't it? If you shout, you can be heard for maybe 500 metres. A whistle can travel for several kilometres. For a shepherd in the mountains it saves hours of walking.
+B: Yes. And in the forest it's used for hunting, because it doesn't frighten the animals the way a human voice does.
+A: Oh, I'd missed that. That's fascinating.
+B: Then there's the part about the brain. That was my favourite.
+A: The study in Turkey? Explain it to me, because I got a bit lost.
+B: Well, normally language is processed mainly on the left side of the brain. And melodies, music, mostly on the right. So a psychologist wondered what happens when language is a melody. He tested people in a village in Turkey, and they used both sides equally.
+A: So it tells us that the brain is more flexible than we used to think.
+B: Exactly. The textbooks will have to be changed.
+--- 26
+A: Now, the last part is about whether these languages will survive. I'm not very optimistic. Everyone's got a mobile phone now.
+B: That's true for most of them. But look at La Gomera. In the 1980s there were hardly any young people who could do it. Then the parents asked for it to be taught in schools, and since 1999 every child on the island has had to learn it.
+A: So that's one success story. Let's compare a few places. I'll make a table.
+B: OK. La Gomera: it's a school subject. In Turkey, in the village of Kuşköy?
+A: They've got a festival there every summer, with a competition for the best whistler. It brings a lot of visitors.
+B: And there's an app as well. Then the village in Greece, Antia.
+A: That's the saddest one. There are only six people left who can do it. And they're all over 60. When they lose their teeth they can't whistle any more.
+B: Oh no. And in Mexico, among the Mazatec people?
+A: What's special there is that only the men whistle. The women understand it perfectly, but they never do it in public.
+B: Interesting. And then Morocco, in the Atlas Mountains. That one was only described by researchers a few years ago. So nobody really knows how many people use it.
+A: Great. That gives us five places. I'll do the slides tonight.
+B: And I'll practise my whistling.
+== mcq
+Q What do the students say about whistled languages? >> they aren't separate languages
++ They are forms of ordinary spoken languages.
+- They have a very simple grammar.
+- They consist of a few fixed signals.
+Q How will the students begin their presentation? >> we should play a recording straight away
++ by letting the audience hear an example
+- by giving a definition
+- by asking the audience a question
+Q Whistling is used in the mountains because >> A whistle can travel for several kilometres
++ it can be heard from far away.
+- it does not frighten animals.
+- it is easier than shouting.
+Q What did the study in Turkey show? >> they used both sides equally
++ Whistled language uses the whole brain.
+- Whistled language is processed only on the right.
+- Whistlers are better at music than other people.
+Q What is Naomi's opinion about the future of whistled languages? >> I'm not very optimistic
++ Most of them may disappear.
+- Technology will help them to survive.
+- Most of them will be taught in schools.
+== match | What do the students say about whistling in each place? Choose FIVE answers from the box.
+La Gomera = All children have to learn it. >> every child on the island has had to learn it
+Kuşköy = It attracts tourists. >> It brings a lot of visitors
+Antia = Only a few old people can do it. >> There are only six people left who can do it
+Mexico = Only one group of people uses it openly. >> only the men whistle
+Morocco = Not much is known about it. >> nobody really knows how many people use it
+x: It is used mainly at sea.
+x: It is forbidden in public.
+
+@@ Lecture: the box that changed the world
+L=ge:Lecturer
+You will hear part of a lecture about the history of the shipping container.
+L: Good morning. If I asked you which inventions shaped the modern world, you'd probably mention the computer or the aeroplane. I'd like to suggest something much duller: a metal box. The shipping container has no engine and no moving parts. But without it the shirt that you're wearing would cost a great deal more.
+L: To understand why, you have to imagine a harbour in the early 1950s. A ship might carry 200,000 separate things: sacks of coffee, barrels, boxes of oranges. Each one had to be carried on board by hand, and packed so that it wouldn't move in a storm. It was skilled work, and it was dangerous. In a big port somebody was injured nearly every day. A ship could spend as much time in the harbour as it did at sea. And a good deal of the cargo never arrived. There was a joke among the dock workers in New York that their wages were "20 dollars a day and all the whisky you can carry home".
+L: The man who changed this wasn't a sailor. Malcom McLean owned a trucking company in North Carolina. The story goes that he was sitting in his truck in 1937, waiting for hours while his load of cotton was moved on to a ship, one piece at a time. He thought, why don't they just lift the whole truck? It took him almost 20 years to do something about it. In April 1956 an old oil tanker left Newark for Texas with 58 metal boxes on its deck. Loading loose cargo cost nearly 6 dollars a ton at that time. With the boxes, it cost 16 cents.
+L: So why didn't everybody copy him immediately? The main reason was size. Every company had its own idea of how big a container should be, so one company's box didn't fit on another one's truck. The arguments went on for more than ten years. Today's standard, 20 or 40 feet long, was agreed at the end of the 1960s. The other thing that helped was war. The American army had terrible trouble supplying its soldiers in Vietnam, and in 1967 it asked McLean to help. And because his ships were coming back empty, he had the idea of stopping in Japan on the way, and filling them with televisions and radios for America.
+L: The effects on cities were enormous. The old ports, in London, Liverpool and Manhattan, were in the centre of town, with narrow streets and no space. Containers need huge areas of flat land. So the business moved to places that nobody had heard of, such as Felixstowe. In London, tens of thousands of dockers lost their jobs in about 15 years. The empty warehouses stood there until artists moved in, and after them the banks.
+L: And what about the wider world? Before the container it made sense to build a factory close to its customers. Afterwards, transport was so cheap that it hardly mattered. A bottle of wine can be sent from Australia to Europe for a few cents. So factories moved to wherever wages were lowest. One toy may be made of parts from six different countries.
+L: There are darker sides to this story. Of all the containers that enter Europe, only about two per cent are ever opened and inspected, and smugglers know that. And because we depend on a small number of very large ships, the system's fragile. In March 2021 one ship, the Ever Given, got stuck in the Suez Canal for six days. A tenth of the world's trade had to wait.
+L: McLean himself never became a famous name. But when he died, in 2001, container ships all around the world sounded their horns.
+== notes ONE WORD ONLY | The shipping container
+## Before containers
+- Loading ships by hand was slow and [[dangerous]]
+- Part of the [[cargo@a good deal of the cargo]] was often stolen
+## Malcom McLean
+- He got the idea while he was waiting with a load of [[cotton]]
+- 1956: the first containers were carried on an old [[tanker]]
+## Why it took time
+- For years, companies could not agree on the [[size]] of the boxes
+- The Vietnam [[war@helped was war]] helped to spread the system
+## Effects
+- Ports moved out of cities, because containers need flat [[land]]
+- Companies built factories in countries with low [[wages@wherever wages were lowest]]
+- Few containers are inspected, which helps [[smugglers]]
+- 2021: one ship in the Suez [[Canal]] delayed a large part of world trade
