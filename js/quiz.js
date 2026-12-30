@@ -90,12 +90,12 @@ export function grade(part, ans) {
 }
 const lineOf = (t, n) => (t.split('\n').find(l => l.includes(`[[${n}]]`)) || '').replace(/^[-|#\s]+/, '').replace(/\|/g, ' ').replace(/\[\[(\d+)\]\]/g, (_, x) => +x === n ? '___' : '...').trim().slice(0, 260);
 
-export function record(skill, src, res, title) {
+export function record(skill, src, res, title, go) {
   const by = {};
   for (const n in res) {
     const r = res[n];
     (by[r.tag] ||= []).push(r.ok);
-    if (!r.ok) addError({ src: `${src}:${n}`, kind: skill, tag: r.tag, q: r.q, your: r.your, right: r.right, ex: r.ex, title });
+    if (!r.ok) addError({ src: `${src}:${n}`, kind: skill, tag: r.tag, q: r.q, your: r.your, right: r.right, ex: r.ex, title, go });
   }
   for (const t in by) mark(`${skill}:${t}`, by[t].filter(Boolean).length, by[t].length);
 }

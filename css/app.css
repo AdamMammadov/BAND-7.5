@@ -119,8 +119,8 @@ td,th{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);verti
 .bars .n{grid-row:1/3;grid-column:2;align-self:center;text-align:right;font:600 19px/1 Literata,serif}
 
 .exam{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:0;border-top:1.5px solid var(--ink)}
-.exam>.passage{padding:20px 28px 40px 0;max-height:calc(100vh - 128px);overflow-y:auto;border-right:1.5px solid var(--line)}
-.exam>.qs{padding:20px 4px 60px 28px;max-height:calc(100vh - 128px);overflow-y:auto}
+.exam>.passage{padding:20px 28px 40px 0;max-height:calc(100vh - 176px);overflow-y:auto;border-right:1.5px solid var(--line)}
+.exam>.qs{padding:20px 4px 60px 28px;max-height:calc(100vh - 176px);overflow-y:auto}
 .exam.one{display:block}.exam.one>.qs{max-height:none;padding-left:0;max-width:820px}
 .passage p,.reader p{font:var(--read,18px)/1.68 Literata,Georgia,serif;margin:0 0 1em;max-width:68ch}
 .passage p>b.par{font-family:Onest,sans-serif;font-size:.85em;margin-right:8px;color:var(--blue-ink)}
@@ -180,6 +180,8 @@ td,th{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);verti
 .viz text{fill:var(--ink)}.viz .grid{stroke:var(--line);stroke-width:1}.viz .dot,.viz .slice{stroke:var(--bg);stroke-width:2}
 .viz .hit{fill:transparent}.viz .on{fill:#15171c;font-weight:600;font-size:15px}.viz .big{font-size:18px;font-weight:600}
 .legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;margin-bottom:8px}.legend i{display:inline-block;width:13px;height:13px;border-radius:3px;margin-right:7px;vertical-align:-1px}
+.two-maps{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))!important}
+.locked #fab,.locked #dock{display:none}
 .pies{display:grid;grid-template-columns:1fr 1fr;gap:20px}.pies figure{margin:0;text-align:center}
 .map .land{fill:var(--land)}.map .water{fill:var(--water)}.map .block{fill:var(--panel);stroke:var(--ink);stroke-width:1.5}
 .map .path{fill:none;stroke:var(--road);stroke-width:9}.map .road{fill:none;stroke:var(--road);stroke-width:12}.map .park{fill:var(--road)}.map .gate{stroke:var(--red);stroke-width:7}
@@ -245,7 +247,7 @@ dialog{border:1.5px solid var(--ink);border-radius:10px;background:var(--panel);
 #toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,30px);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:8px;opacity:0;pointer-events:none;transition:.2s;z-index:80;max-width:88vw;font-size:15px}
 #toast.on{opacity:1;transform:translate(-50%,0)}
 
-@media(max-width:1000px){.exam,.work{grid-template-columns:minmax(0,1fr)}.exam>.passage,.exam>.qs{max-height:none;padding:16px 0;border-right:0}.exam>.passage{max-height:46vh;overflow-y:auto;border-bottom:1.5px solid var(--ink)}}
+@media(max-width:1000px){.exam,.work{grid-template-columns:minmax(0,1fr)}.exam>.passage,.exam>.qs{max-height:none;padding:16px 0;border-right:0}.exam>.passage{max-height:42vh;overflow-y:auto;border-bottom:1.5px solid var(--ink);position:sticky;top:62px;z-index:4;background:var(--bg)}}
 @media(max-width:820px){
   body{display:block}
   #side{position:fixed;inset:0;z-index:45;height:auto;transform:translateX(-102%);visibility:hidden;transition:transform .2s,visibility .2s}
@@ -256,7 +258,7 @@ dialog{border:1.5px solid var(--ink);border-radius:10px;background:var(--panel);
   #tabs [aria-current]{color:var(--blue-ink);font-weight:600}
   #fab{bottom:calc(72px + env(safe-area-inset-bottom));right:14px;padding:13px}#fab span{display:none}
   #toast{bottom:88px}
-  .exambar{top:0}.bank{columns:1}
+  .exambar{gap:8px 10px}.exambar h1{font-size:17px;flex:1 1 90px}.exambar>.btn{display:none}.timer{font-size:18px}.bank{columns:1}
   .notes,.tr2{grid-template-columns:minmax(0,1fr)}
   .rule .pin{font-size:13px}
 }

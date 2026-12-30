@@ -17,7 +17,7 @@ function axes(max, step, W, H, L, B, unit) {
   return s;
 }
 function line(d) {
-  const W = 640, H = 320, L = 46, B = 30, R = 14, names = Object.keys(d.series);
+  const W = 460, H = 290, L = 46, B = 30, R = 24, names = Object.keys(d.series);
   const top = Math.max(...Object.values(d.series).flat()), step = nice(top), max = Math.ceil(top / step) * step;
   const X = i => L + 10 + i * (W - L - R - 10) / (d.x.length - 1), Y = v => H - B - v / max * (H - B - 14);
   return `${legend(names)}<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Line graph">${axes(max, step, W, H, L, B, d.unit)}
@@ -26,9 +26,9 @@ function line(d) {
     ${d.x.map((x, i) => { const w = (W - L - R) / (d.x.length - 1); return `<rect class="hit" x="${X(i) - w / 2}" y="0" width="${w}" height="${H - B}" data-tip="${esc(`${x}: ${names.map(n => `${n} ${d.series[n][i]}${d.unit === '%' ? '%' : ''}`).join(', ')}`)}"/>`; }).join('')}</svg>${tableOf(d)}`;
 }
 function bar(d) {
-  const W = 640, H = 320, L = 40, B = 30, names = Object.keys(d.series);
+  const W = 460, H = 290, L = 30, B = 30, names = Object.keys(d.series);
   const top = Math.max(...Object.values(d.series).flat()), step = nice(top), max = Math.ceil(top / step) * step;
-  const g = (W - L) / d.x.length, bw = Math.min(34, (g - 26) / names.length), Y = v => H - B - v / max * (H - B - 14);
+  const g = (W - L) / d.x.length, bw = Math.min(34, (g - 18) / names.length), Y = v => H - B - v / max * (H - B - 14);
   return `${legend(names)}<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Bar chart">${axes(max, step, W, H, L, B, d.unit)}
     ${d.x.map((x, i) => { const x0 = L + g * i + (g - bw * names.length) / 2; return names.map((n, k) => { const v = d.series[n][i], y = Y(v), h = H - B - y; return `<path d="M${x0 + k * bw + 1} ${H - B}v${-(h - 4)}q0-4 4-4h${bw - 10}q4 0 4 4v${h - 4}z" fill="${C(k)}" data-tip="${esc(`${x}, ${n}: ${v} ${d.unit}`)}"/><text x="${x0 + k * bw + bw / 2}" y="${y - 5}" text-anchor="middle">${v}</text>`; }).join('') + `<text x="${L + g * i + g / 2}" y="${H - 8}" text-anchor="middle">${esc(x)}</text>`; }).join('')}</svg>${tableOf(d)}`;
 }
@@ -54,19 +54,19 @@ const block = (x, y, w, h, t) => `<rect x="${x}" y="${y}" width="${w}" height="$
 export const maps = {
   seaton: () => {
     const base = `<rect width="300" height="260" class="land"/><path d="M0 0h300v44q-80 16-150 4T0 50z" class="water"/><text x="150" y="26" text-anchor="middle">Sea</text><path d="M0 172h300" class="road"/><path d="M150 172v88" class="road"/>`;
-    const a = `${base}${block(118, 58, 64, 30, 'Harbour')}${block(20, 110, 74, 34, 'Fish market')}${block(20, 196, 60, 34, 'School')}${block(200, 108, 80, 40, 'Farmland')}${[205, 225, 245, 265, 215, 235, 255].map((x, i) => tree(x, i < 4 ? 206 : 228)).join('')}<text x="236" y="252" text-anchor="middle">Woods</text>`;
-    const b = `${base}<path d="M100 172v-92" class="road"/>${block(112, 58, 76, 30, 'Marina')}${block(14, 110, 74, 34, 'Restaurants')}${block(20, 196, 60, 34, 'School')}${block(200, 62, 84, 34, 'Hotel')}${block(200, 108, 84, 40, 'Car park')}${block(200, 190, 84, 26, 'Housing')}${tree(215, 236)}${tree(240, 238)}${tree(265, 236)}`;
-    return `<div class="pies">${[['1980', a], ['Today', b]].map(([t, s]) => `<figure><svg viewBox="0 0 300 260" class="map" role="img" aria-label="Map of Seaton, ${t}">${s}</svg><figcaption>${t}</figcaption></figure>`).join('')}</div>`;
+    const a = `${base}${block(118, 58, 64, 30, 'Harbour')}${block(14, 108, 92, 34, 'Fish market')}${block(20, 196, 60, 34, 'School')}${block(200, 108, 80, 40, 'Farmland')}${[205, 225, 245, 265, 215, 235, 255].map((x, i) => tree(x, i < 4 ? 206 : 228)).join('')}<text x="236" y="252" text-anchor="middle">Woods</text>`;
+    const b = `${base}<path d="M104 172v-92" class="road"/>${block(112, 58, 76, 30, 'Marina')}${block(6, 108, 88, 34, 'Restaurants')}${block(20, 196, 60, 34, 'School')}${block(200, 62, 84, 34, 'Hotel')}${block(200, 108, 84, 40, 'Car park')}${block(200, 190, 84, 26, 'Housing')}${tree(215, 236)}${tree(240, 238)}${tree(265, 236)}`;
+    return `<div class="pies two-maps">${[['1980', a], ['Today', b]].map(([t, s]) => `<figure><svg viewBox="0 0 300 260" class="map" role="img" aria-label="Map of Seaton, ${t}">${s}</svg><figcaption>${t}</figcaption></figure>`).join('')}</div>`;
   },
   park: () => {
     const L = (l, x, y) => `<rect x="${x - 17}" y="${y - 15}" width="34" height="30" rx="2" class="block"/><text x="${x}" y="${y + 6}" text-anchor="middle" class="big">${l}</text>`;
-    return `<svg viewBox="0 0 520 400" class="map" role="img" aria-label="Map of Fenwick Nature Park">
-      <rect width="520" height="400" class="land"/>
-      <path d="M260 372V318M260 318C150 316 128 250 132 190S180 84 262 80s132 46 130 112-24 124-132 126" class="path"/>
+    return `<svg viewBox="0 0 520 414" class="map" role="img" aria-label="Map of Fenwick Nature Park">
+      <rect width="520" height="414" class="land"/>
+      <path d="M260 376V318M260 318C150 316 128 250 132 190S180 84 262 80s132 46 130 112-24 124-132 126" class="path"/>
       <ellipse cx="261" cy="198" rx="92" ry="84" class="water"/><text x="261" y="203" text-anchor="middle" class="big">Lake</text>
       ${[[40, 40], [66, 32], [92, 44], [52, 66], [80, 72], [30, 90], [108, 70], [58, 98]].map(([x, y]) => tree(x, y, 13)).join('')}<text x="70" y="132" text-anchor="middle">Wood</text>
       <rect x="346" y="336" width="78" height="44" class="park"/><text x="385" y="363" text-anchor="middle">Car park</text>
-      <path d="M232 384h56" class="gate"/><text x="260" y="397" text-anchor="middle">Main entrance</text>
+      <path d="M232 384h56" class="gate"/><text x="260" y="406" text-anchor="middle">Main entrance</text>
       <path d="M470 6h30" class="gate"/><text x="448" y="14" text-anchor="middle">Gate</text>
       ${L('A', 206, 344)}${L('B', 150, 200)}${L('C', 40, 220)}${L('D', 168, 62)}${L('E', 478, 46)}${L('F', 372, 200)}${L('G', 480, 210)}${L('H', 480, 358)}</svg>`;
   }
@@ -75,7 +75,7 @@ export const chart = t => `<div class="viz">${{ line, bar, pie, table, process, 
 
 export function trend(points, target) {
   if (points.length < 2) return '';
-  const W = 640, H = 170, L = 34, B = 22, lo = 4, hi = 9;
+  const W = 460, H = 180, L = 34, B = 22, lo = 4, hi = 9;
   const X = i => L + 8 + i * (W - L - 24) / (points.length - 1), Y = v => 8 + (hi - Math.max(lo, v)) / (hi - lo) * (H - B - 8);
   return `<div class="viz"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Bal dinamikası">${[4, 5, 6, 7, 8, 9].map(v => `<line x1="${L}" x2="${W}" y1="${Y(v)}" y2="${Y(v)}" class="grid"/><text x="${L - 10}" y="${Y(v) + 4}" text-anchor="end">${v}</text>`).join('')}
     <line x1="${L}" x2="${W}" y1="${Y(target)}" y2="${Y(target)}" stroke="var(--red)" stroke-width="1.5"/><text x="${W - 4}" y="${Y(target) - 6}" text-anchor="end">Hədəf ${target}</text>

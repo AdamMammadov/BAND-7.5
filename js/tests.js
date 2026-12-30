@@ -16,18 +16,18 @@ export function lines(part) {
 
 const LET = 'ABCDEFGH';
 export function fromAi(j, skill, lvl) {
-  const id = 'AI' + Date.now().toString(36), groups = [], bad = [];
+  const id = 'AI' + Date.now().toString(36), groups = [];
   let n = 1;
   const paras = j.paras, src = (paras ? paras.join('\n') : j.lines.map(l => l[1]).join('\n')).toLowerCase();
   const loc = s => (paras && s && src.includes(s.toLowerCase()) ? s : undefined);
   if (j.tf?.length) groups.push({ t: 'tfng', tag: 'tfng', lead: 'Do the following statements agree with the information given in the passage?', items: j.tf.filter(q => ['T', 'F', 'NG'].includes(q.a)).map(q => ({ n: n++, q: q.q, a: q.a, loc: loc(q.loc), ex: q.ex || '' })) });
-  if (j.mcq?.length) groups.push({ t: 'mcq', tag: 'mcq', items: j.mcq.filter(q => q.o?.length >= 3 && LET.slice(0, q.o.length).includes(q.a)).map(q => ({ n: n++, q: q.q, o: q.o.slice(0, 4), a: q.a, loc: loc(q.loc), ex: q.ex || '' })) });
+  if (j.mcq?.length) groups.push({ t: 'mcq', tag: 'mcq', items: j.mcq.filter(q => q.o?.length >= 3 && q.a && LET.slice(0, q.o.length).includes(q.a[0])).map(q => ({ n: n++, q: q.q, o: q.o.slice(0, 4).map(o => o.replace(/^[A-D][.)]\s*/, '')), a: q.a[0], loc: loc(q.loc), ex: q.ex || '' })) });
   if (j.gap?.lines?.length) {
     const g = { t: 'gap', tag: 'summary', lim: 'ONE WORD AND/OR A NUMBER', title: j.gap.title || '', a: {}, ex: {}, loc: {} };
     const lines_ = [];
     for (const l of j.gap.lines) {
       const ns = [...l.matchAll(/\[\[(\d+)\]\]/g)].map(m => +m[1]);
-      if (ns.some(k => !j.gap.a[k - 1] || (paras && !src.includes(String(j.gap.a[k - 1]).toLowerCase())))) { bad.push(l); continue; }
+      if (ns.some(k => !j.gap.a[k - 1] || !src.includes(String(j.gap.a[k - 1]).toLowerCase()))) continue;
       lines_.push('- ' + l.replace(/\[\[(\d+)\]\]/g, (_, k) => { const a = String(j.gap.a[k - 1]); g.a[n] = [a]; g.ex[n] = j.gap.ex?.[k - 1] || `Cavab: ${a}.`; g.loc[n] = loc(a); return `[[${n++}]]`; }));
     }
     g.text = lines_.join('\n');

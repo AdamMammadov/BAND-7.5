@@ -15,7 +15,7 @@ export default async function (el, [id, which = '1', mock]) {
   const all = idx.flatMap(i => partNums(T.parts[i]));
   let cur = idx[0], res = null, pl = null, tick, tail = 0;
 
-  el.innerHTML = `<div class="exambar"><h1 class="en">${esc(exam ? T.title : T.parts[cur].title)}</h1>${exam ? `<span>${idx.map(i => `<button class="ghost small" data-part="${i}">Hissə ${i + 1}</button>`).join(' ')}</span>` : ''}<span class="timer" role="timer"></span><button id="done">Bitir və yoxla</button></div><div id="sum"></div><div class="exam ${read ? '' : 'one'}"></div><div class="pal">${all.map(n => `<button data-n="${n}" aria-label="Sual ${n}">${n}</button>`).join('')}</div>`;
+  el.innerHTML = `<div class="exambar"><h1 class="en">${esc(exam || (read && T.parts.length > 1) ? T.title : read ? `Reading, ${T.level}` : T.parts[cur].title)}</h1>${exam ? `<span>${idx.map(i => `<button class="ghost small" data-part="${i}">Hissə ${i + 1}</button>`).join(' ')}</span>` : ''}<span class="timer" role="timer"></span><button id="done">Yoxla</button></div><div id="sum"></div><div class="exam ${read ? '' : 'one'}"></div><div class="pal">${all.map(n => `<button data-n="${n}" aria-label="Sual ${n}">${n}</button>`).join('')}</div>`;
   const body = $('.exam', el), tm = $('.timer', el);
   if (!exam && T.parts.length > 1) $('.exambar h1', el).insertAdjacentHTML('afterend', `<a class="btn ghost small" href="#/${T.skill}">Siyahı</a>`);
   if (exam) el.classList.add('wide');
@@ -92,8 +92,9 @@ export default async function (el, [id, which = '1', mock]) {
     if (!force && empty && !await ask(`${empty} sual boşdur. Səhv cavaba görə bal çıxılmır, ona görə hamısını doldurmaq sərfəlidir. Yenə də bitirək?`, 'Bitir', 'Davam et')) return;
     if (res) return;
     clearInterval(tick);
+    document.body.classList.remove('locked');
     res = {};
-    idx.forEach(i => { const r = grade(T.parts[i], d.ans); record(T.skill, `${id}`, r, T.parts[i].title); Object.assign(res, r); S.seen[`${id}:${i}`] = { r: Object.values(r).filter(x => x.ok).length, n: Object.keys(r).length }; });
+    idx.forEach(i => { const r = grade(T.parts[i], d.ans); record(T.skill, id, r, T.parts[i].title, `#/test/${id}/${i + 1}`); Object.assign(res, r); S.seen[`${id}:${i}`] = { r: Object.values(r).filter(x => x.ok).length, n: Object.keys(r).length }; });
     const right = Object.values(res).filter(r => r.ok).length, b = toBand(T.skill, right, all.length);
     const counts = /A1|A2/.test(T.level) ? null : b;
     if (counts && all.length >= 8) result(T.skill, b, { id, full: all.length === 40, r: right, n: all.length });

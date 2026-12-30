@@ -2,14 +2,15 @@ import { S, save } from './store.js';
 import * as ai from './ai.js';
 import { gloss, search, loadDict } from './dict.js';
 
-let device = {};
+const device = {};
+const soon = (p, ms) => Promise.race([p, new Promise((_, no) => setTimeout(no, ms, new Error('timeout')))]);
 async function onDevice(from, to) {
   if (!('Translator' in self)) return null;
   const k = from + to;
   if (k in device) return device[k];
   try {
-    const a = await Translator.availability({ sourceLanguage: from, targetLanguage: to });
-    device[k] = a === 'available' ? await Translator.create({ sourceLanguage: from, targetLanguage: to }) : null;
+    const a = await soon(Translator.availability({ sourceLanguage: from, targetLanguage: to }), 700);
+    device[k] = a === 'available' ? await soon(Translator.create({ sourceLanguage: from, targetLanguage: to }), 4000) : null;
   } catch { device[k] = null; }
   return device[k];
 }

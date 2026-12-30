@@ -37,6 +37,7 @@ async function go() {
   shell(cur);
   $('#side').classList.remove('open');
   document.title = `${NAV.find(n => n?.[0] === cur)?.[2] || 'Band 7.5'} | Band 7.5`;
+  document.body.classList.toggle('locked', args.includes('exam') || args.includes('mock'));
   const v = ROUTES[name] ?? 'home';
   const fresh = main.cloneNode(false);
   $('#main').replaceWith(fresh);

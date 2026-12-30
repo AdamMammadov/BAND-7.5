@@ -6,6 +6,7 @@ import grammar1 from '../../data/grammar1.js';
 import grammar2 from '../../data/grammar2.js';
 
 const SK = [['listening', 'Listening'], ['reading', 'Reading'], ['writing', 'Writing'], ['speaking', 'Speaking']];
+const DAYS = ['Bazar', 'Bazar ertəsi', 'Çərşənbə axşamı', 'Çərşənbə', 'Cümə axşamı', 'Cümə', 'Şənbə'];
 export const tagName = k => {
   const [a, b] = k.split(':');
   if (a === 'grammar') return `Qrammatika: ${[...grammar1, ...grammar2].find(g => g.id === b)?.t || b}`;
@@ -48,15 +49,17 @@ async function plan() {
 
 export function ruler() {
   const pos = b => (Math.max(4, Math.min(9, b)) - 4) / 5 * 94 + 3;
-  const pins = SK.map(([k, t]) => ({ t, b: band(k) })).filter(p => p.b).sort((a, b) => a.b - b.b);
-  pins.forEach((p, i) => { p.x = pos(p.b); p.up = i && p.x - pins[i - 1].x < 17 ? pins[i - 1].up + 1 : 0; });
-  const top = 62 + 38 * Math.max(0, ...pins.map(p => p.up));
+  const at = {}, near = innerWidth < 820 ? 20 : 8;
+  SK.forEach(([k, t]) => { const b = band(k); if (b) (at[b] ||= []).push(t); });
+  const pins = Object.keys(at).map(Number).sort((x, y) => x - y).map(b => ({ b, t: at[b], x: pos(b), h: 26 + at[b].length * 17 }));
+  pins.forEach((p, i) => { const q = pins[i - 1]; p.up = q && p.x - q.x < near ? q.up + q.h : 10; });
+  const top = 26 + Math.max(20, ...pins.map(p => p.up + p.h));
   const ticks = Array.from({ length: 51 }, (_, i) => {
     const v = 4 + i / 10, whole = i % 10 === 0;
     return `<i class="tick ${whole ? 'big' : ''}" style="left:${pos(v)}%${whole || i % 5 === 0 ? '' : ';height:9px'}">${whole ? `<b>${v}</b>` : ''}</i>`;
   });
-  return `<div class="rule" role="img" aria-label="Bal şkalası. ${pins.map(p => `${p.t} ${p.b}`).join(', ')}. Hədəf ${S.set.target}" style="margin-top:${top}px">
-    ${pins.map(p => `<div class="pin" style="left:${p.x}%;--h:${10 + p.up * 38}px"><b>${p.b.toFixed(1)}</b>${p.t}</div>`).join('')}${ticks.join('')}
+  return `<div class="rule" role="img" aria-label="Bal şkalası. ${pins.map(p => `${p.t.join(', ')} ${p.b}`).join('; ')}. Hədəf ${S.set.target}" style="margin-top:${top}px">
+    ${pins.map(p => `<div class="pin" style="left:${p.x}%;--h:${p.up}px"><b>${p.b.toFixed(1)}</b>${p.t.join('<br>')}</div>`).join('')}${ticks.join('')}
     <div class="goal" style="left:${pos(S.set.target)}%"><span>Hədəf ${S.set.target}</span></div></div>`;
 }
 
@@ -75,6 +78,6 @@ export default async function (el) {
   <div class="grid2">
     <section class="blk"><h2>Bugünkü plan</h2><ul class="list">${p.map(x => `<li class="${(log[x.k] || 0) >= x.need ? 'done' : ''}"><a class="item" href="${x.h}"><span class="check"></span><span class="t"><b>${esc(x.t)}</b><small>${esc(x.s)}</small></span></a></li>`).join('')}</ul></section>
     <section class="blk"><h2>Ən çox itirdiyin yerlər</h2>${weak.length ? `<ul class="bars">${weak.map(w => `<li class="${w.p < 0.6 ? 'low' : ''}"><a href="${linkFor(w.k)}">${esc(tagName(w.k))}</a><div class="bar"><i style="width:${Math.max(3, w.p * 100)}%"></i></div><span class="n">${Math.round(w.p * 100)}%</span></li>`).join('')}</ul><p><a href="#/weak">Hamısına bax</a></p>` : '<p class="mute">Hələ kifayət qədər cavab yoxdur. Bir test həll edəndən sonra hansı sual növündə bal itirdiyin burada görünəcək.</p>'}
-    <h2 style="margin-top:32px">Son 7 gün</h2><ul class="bars">${[6, 5, 4, 3, 2, 1, 0].map(i => { const d = addDays(-i), m = S.log[d]?.min || 0; return `<li><span>${i ? new Date(d + 'T12:00').toLocaleDateString('az', { weekday: 'long' }) : 'Bu gün'}</span><div class="bar"><i style="width:${Math.min(100, m / 1.2)}%"></i></div><span class="n">${m}</span></li>`; }).join('')}</ul></section>
+    <h2 style="margin-top:32px">Son 7 gün</h2><ul class="bars">${[6, 5, 4, 3, 2, 1, 0].map(i => { const d = addDays(-i), m = S.log[d]?.min || 0; return `<li><span>${i ? DAYS[new Date(d + 'T12:00').getDay()] : 'Bu gün'}</span><div class="bar"><i style="width:${Math.min(100, m / 1.2)}%"></i></div><span class="n">${m}</span></li>`; }).join('')}</ul></section>
   </div>`;
 }

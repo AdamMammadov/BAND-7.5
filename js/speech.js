@@ -43,10 +43,10 @@ export async function record() {
     })
   };
 }
-export async function wav16k(blob) {
+export async function wav(blob, rate = 16000) {
   ctx ||= new AudioContext();
   const src = await ctx.decodeAudioData(await blob.arrayBuffer());
-  const off = new OfflineAudioContext(1, Math.max(1, Math.ceil(src.duration * 16000)), 16000);
+  const off = new OfflineAudioContext(1, Math.max(1, Math.ceil(src.duration * rate)), rate);
   const n = off.createBufferSource();
   n.buffer = src;
   n.connect(off.destination);
@@ -56,7 +56,7 @@ export async function wav16k(blob) {
   const str = (o, s) => [...s].forEach((c, i) => buf.setUint8(o + i, c.charCodeAt(0)));
   str(0, 'RIFF'); buf.setUint32(4, 36 + pcm.length * 2, true); str(8, 'WAVEfmt ');
   buf.setUint32(16, 16, true); buf.setUint16(20, 1, true); buf.setUint16(22, 1, true);
-  buf.setUint32(24, 16000, true); buf.setUint32(28, 32000, true); buf.setUint16(32, 2, true); buf.setUint16(34, 16, true);
+  buf.setUint32(24, rate, true); buf.setUint32(28, rate * 2, true); buf.setUint16(32, 2, true); buf.setUint16(34, 16, true);
   str(36, 'data'); buf.setUint32(40, pcm.length * 2, true);
   pcm.forEach((x, i) => buf.setInt16(44 + i * 2, Math.max(-1, Math.min(1, x)) * 32767, true));
   return new Blob([buf], { type: 'audio/wav' });

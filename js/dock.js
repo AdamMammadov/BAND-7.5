@@ -17,7 +17,7 @@ dock.addEventListener('keydown', e => e.key === 'Escape' && close());
 function draw() {
   dock.innerHTML = `<header><h2>${tab === 'ai' ? 'Müəllim' : 'Sürətli qeyd'}</h2><button class="ghost small" id="sw">${tab === 'ai' ? 'Qeyd yaz' : 'Müəllim'}</button><button class="link" id="cl" aria-label="Bağla">${icon('close')}</button></header>
   ${tab === 'ai' ? `<div class="chat" id="chat" aria-live="polite"></div><div class="quick">${QUICK.map(q => `<button class="ghost small">${q}</button>`).join('')}</div>
-    <form class="say"><textarea id="ask-ai" placeholder="Sualını yaz, azərbaycanca və ya ingiliscə" aria-label="Müəllimə sual"></textarea><button>Göndər</button></form>`
+    <form class="say"><textarea id="ask-ai" placeholder="Sualını yaz" aria-label="Müəllimə sual"></textarea><button>Göndər</button></form>`
     : `<div class="chat"><label class="f"><span>Bu səhifə haqqında qeyd</span><textarea id="qn" rows="12"></textarea></label><button id="qs">Dəftərə əlavə et</button></div>`}`;
   $('#cl').onclick = close;
   $('#sw').onclick = () => { tab = tab === 'ai' ? 'note' : 'ai'; draw(); };

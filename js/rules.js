@@ -1,0 +1,100 @@
+const R = [];
+const r = (re, fix, why, tag) => R.push({ re, fix, why, tag });
+const V = 'work|live|study|like|want|need|know|think|go|come|make|take|give|say|get|help|use|play|write|speak|believe|show|bring|cause|lead|depend|provide|allow|spend|prefer|seem|mean|feel|become|include|affect|increase|decrease|require|exist';
+const third = w => /(go|do)$/.test(w) ? w + 'es' : /[^aeiou]y$/.test(w) ? w.slice(0, -1) + 'ies' : /(s|sh|ch|x|z)$/.test(w) ? w + 'es' : w + 's';
+
+r(/\b(he|she|it) (don't|do not)\b/gi, (m, a) => `${a} doesn't`, 'He/she/it ilə doesn\'t işlənir.', 'agreement');
+r(new RegExp(`(?<!(?:does|did|do|can|could|will|would|should|may|might|must|let|make|makes|made|help|helps|to|that|if|and|than|see|hear|suggest|recommend|insist|demand)\\s)\\b(he|she|it) (${V})\\b`, 'gi'), (m, a, b) => `${a} ${third(b)}`, 'Present Simple: he/she/it ilə felə -s/-es əlavə olunur.', 'agreement');
+r(/\b(people|children|men|women|they|we|you) (is|was|has)\b/gi, (m, a, b) => `${a} ${{ is: 'are', was: 'were', has: 'have' }[b.toLowerCase()]}`, 'Cəm mübtəda ilə are/were/have işlənir. People cəmdir.', 'agreement');
+r(/\b(doesn't|does not|didn't|did not|don't|do not) (\w+(?:ies|sses|ches|shes)|works|lives|likes|wants|needs|knows|thinks|goes|comes|makes|takes|has|went|came|made|took|had|was|were)\b/gi, (m, a) => `${a} + felin 1-ci forması`, 'Do/does/did-dən sonra fel həmişə ilkin formadadır.', 'tense');
+r(/\b(can|could|will|would|should|must|may|might) to (\w+)\b/gi, (m, a, b) => `${a} ${b}`, 'Modal feldən sonra to işlənmir.', 'sentence');
+r(/\b(can|could|will|would|should|must|may|might) (goes|comes|makes|takes|has|is|are|was|works|lives|helps|gives|gets|does|leads|causes)\b/gi, (m, a) => `${a} + ilkin forma`, 'Modal feldən sonra fel ilkin formadadır (can go, will be).', 'agreement');
+r(/\b(informations|advices|knowledges|equipments|furnitures|homeworks|researches|evidences|luggages|trafics|traffics|pollutions|softwares|hardwares|feedbacks|musics|sceneries)\b/gi, m => m.replace(/ies$/, 'y').replace(/s$/, ''), 'Bu söz sayılmır, cəm şəkilçisi almır. Sayla: a piece of ...', 'plural');
+r(/\b(childrens|peoples|mens|womens|sheeps)\b(?!['’])/gi, m => m.slice(0, -1), 'Söz onsuz da cəmdir.', 'plural');
+r(/\b(an|a) (information|advice|knowledge|equipment|furniture|homework|research|evidence|luggage|traffic|pollution|progress|accommodation|weather|money|software)\b(?! \w+(?:er|or|s|project|paper|centre|jam|light|report|plan)\b)/gi, (m, a, b) => b, 'Sayılmayan isimlə a/an işlənmir.', 'article');
+r(/\b(many|few|a few|several) (information|advice|knowledge|equipment|furniture|homework|research|evidence|traffic|pollution|money|progress)\b/gi, (m, a, b) => `${/few/i.test(a) ? 'little' : 'much'} ${b}`, 'Sayılmayan isimlə much/little (və ya a lot of) işlənir.', 'plural');
+r(/\bmuch (people|children|students|countries|problems|ways|reasons|years|things|jobs|cars|cities)\b/gi, (m, b) => `many ${b}`, 'Sayılan cəm isimlə many işlənir.', 'plural');
+r(/\bone of the (?!most|best|main|biggest|largest|key|major|worst|least|few|many|great|first|last)([a-z]+[^s\s])\b(?= (is|was|in|of|that|which))/gi, (m, b) => /^(people|children|men|women|media|data)$/i.test(b) || /[A-Z]/.test(b) ? m : `one of the ${b}s`, 'One of the-dən sonra isim cəmdə olur.', 'plural');
+r(/\b(\d+|two|three|four|five|six|seven|eight|nine|ten|hundred) (year|month|day|week|hour|minute|student|country|person|car|city) (ago|later|in|of|were|are|have)\b/gi, (m, a, b, c) => `${a} ${{ country: 'countries', person: 'people', city: 'cities' }[b.toLowerCase()] || b + 's'} ${c}`, 'Birdən çox say ilə isim cəmdə olur.', 'plural');
+r(/\bdiscuss(ed|es|ing)? about\b/gi, (m, a = '') => `discuss${a}`, 'Discuss ön sözsüz işlənir.', 'preposition');
+r(/\b(depend|depends|depended|depending) (from|of)\b/gi, (m, a) => `${a} on`, 'Depend ON.', 'preposition');
+r(/\b(interested|interest) (with|about|on)\b/gi, (m, a) => `${a} in`, 'Interested IN.', 'preposition');
+r(/\bgood in (english|math|maths|sport|sports|music|drawing|cooking|speaking|writing)\b/gi, (m, b) => `good at ${b}`, 'Good AT something.', 'preposition');
+r(/\b(married) with\b/gi, () => 'married to', 'Married TO.', 'preposition');
+r(/\blisten (music|the radio|songs|podcasts|him|her|them|me)\b/gi, (m, b) => `listen to ${b}`, 'Listen TO.', 'preposition');
+r(/\b(enter|entered|reach|reached|approach|approached) (to|into|in) (the|a|my|this|university|school)\b/gi, (m, a, b, c) => `${a} ${c}`, 'Enter/reach/approach ön sözsüz işlənir.', 'preposition');
+r(/\bin (monday|tuesday|wednesday|thursday|friday|saturday|sunday)s?\b/gi, m => m.replace(/^in/i, 'on'), 'Günlərlə ON.', 'preposition');
+r(/\b(on|at) (january|february|march|april|june|july|august|september|october|november|december|19\d\d|20\d\d)\b(?! \d)/gi, (m, a, b) => `in ${b}`, 'Ay və illərlə IN.', 'preposition');
+r(/\bin the other hand\b/gi, () => 'on the other hand', 'Sabit ifadə: ON the other hand.', 'collocation');
+r(/\bon (my|our) opinion\b/gi, (m, a) => `in ${a} opinion`, 'IN my opinion.', 'collocation');
+r(/\baccording to me\b/gi, () => 'in my opinion', 'According to yalnız başqa mənbə üçün işlənir.', 'collocation');
+r(/\b(do|does|did|doing) (a )?(mistakes?|decisions?|progress|effort|efforts|money)\b/gi, (m, a, b = '', c) => `${{ do: 'make', does: 'makes', did: 'made', doing: 'making' }[a.toLowerCase()]} ${b}${c}`, 'MAKE a mistake/decision/progress/effort/money.', 'collocation');
+r(/\b(make|makes|made|making) (homework|research|sports?|exercises)\b/gi, (m, a, b) => `${{ make: 'do', makes: 'does', made: 'did', making: 'doing' }[a.toLowerCase()]} ${b}`, 'DO homework/research/sport.', 'collocation');
+r(/\b(sit|open|close) (the )?(light|phone|computer|tv)\b/gi, (m, a, b, c) => `${/open/i.test(a) ? 'turn on' : 'turn off'} the ${c}`, 'Cihazlar üçün turn on / turn off.', 'collocation');
+r(/\b(strong|big) (rain)\b/gi, () => 'heavy rain', 'Heavy rain.', 'collocation');
+r(/\bmore (better|worse|easier|bigger|smaller|cheaper|faster|higher|lower|larger|older|younger|stronger|happier|healthier)\b/gi, (m, a) => a, 'Müqayisə dərəcəsi artıq -er ilədir, more əlavə olunmur.', 'sentence');
+r(/\bmost (best|biggest|easiest|cheapest|fastest|highest|largest|oldest|worst)\b/gi, (m, a) => a, '-est olanda most işlənmir.', 'sentence');
+r(/\b(better|worse|more|less|bigger|smaller|higher|lower|cheaper|faster|easier) then\b/gi, (m, a) => `${a} than`, 'Müqayisədə THAN, then "sonra" deməkdir.', 'spelling');
+r(/\balthough\b([^.!?]{5,90}), but\b/gi, (m, a) => `${m.slice(0, 8)}${a},`, 'Although və but bir cümlədə birlikdə işlənmir.', 'sentence');
+r(/\bbecause\b([^.!?]{5,90}), so\b/gi, (m, a) => `${m.slice(0, 7)}${a},`, 'Because və so bir cümlədə birlikdə işlənmir.', 'sentence');
+r(/\b(a) (hour|honest|honour|heir|umbrella|apple|elephant|idea|important|interesting|example|egg|issue|increase|effective|old|easy|enormous|environment|opportunity|employee|aspect|individual|essential|average|only|obvious|ancient|international|online|open)\b/gi, (m, a, b) => `an ${b}`, 'Sait səsdən əvvəl an.', 'article');
+r(/\b(an) (university|european|one|useful|uniform|unique|union|unit|user|usual|big|small|good|new|car|book|problem|country|student|person|reason|result|significant|great|number|lot|few)\b/gi, (m, a, b) => `a ${b}`, 'Samit səsdən əvvəl a. University "yu" səsi ilə başlayır.', 'article');
+r(/\bi (am )?agree(d)? with\b/gi, (m, a, d) => a ? `I agree with` : m, 'I agree (am işlənmir).', 'sentence');
+r(/\b(am|is|are) (agree|agrees|depend|depends|belong|belongs|exist|exists)\b/gi, (m, a, b) => a.toLowerCase() === 'is' ? third(b.replace(/s$/, '')) : b.replace(/s$/, ''), 'Bunlar feldir, to be ilə birgə işlənmir.', 'sentence');
+r(/\b(it is|this is) (depends|depend)\b/gi, () => 'it depends', 'Depend feldir.', 'sentence');
+r(/\bmake (people|them|us|him|her|you|me|children|students) to (\w+)\b/gi, (m, a, b) => `make ${a} ${b}`, 'Make somebody DO (to işlənmir).', 'sentence');
+r(/\b(look forward to) (see|hear|meet|receive|work|get)\b/gi, (m, a, b) => `${a} ${{ get: 'getting', see: 'seeing', receive: 'receiving' }[b.toLowerCase()] || b + 'ing'}`, 'Look forward to + -ing.', 'sentence');
+r(/\b(enjoy|avoid|finish|suggest|consider) to (\w+)\b/gi, (m, a, b) => `${a} ${b.replace(/e$/, '')}ing`, 'Bu fellərdən sonra -ing işlənir.', 'sentence');
+r(/\b(since) (\d+|two|three|four|five|six|ten|many|several) (years|months|days|weeks|hours)\b/gi, (m, a, b, c) => `for ${b} ${c}`, 'Müddət üçün FOR, başlanğıc nöqtə üçün SINCE.', 'preposition');
+r(/\bi (live|work|study|learn) (here |english |there )?(for|since) /gi, (m, a, b = '', c) => `I have ${{ live: 'lived', work: 'worked', study: 'studied', learn: 'learnt' }[a.toLowerCase()]} ${b}${c} `, 'Keçmişdə başlayıb davam edən iş: Present Perfect.', 'tense');
+r(/\b(have|has) (\w+ed|been|gone|seen|done|made|taken|visited) [^.!?]{0,40}\b(yesterday|last (week|month|year|night)|\d+ (years|days|months) ago|in (19|20)\d\d)\b/gi, () => 'Past Simple işlət', 'Dəqiq keçmiş vaxt varsa Present Perfect yox, Past Simple.', 'tense');
+r(/\bif (i|you|he|she|it|we|they|people|governments?) will\b/gi, (m, a) => `if ${a} + Present Simple`, 'If hissəsində will işlənmir.', 'tense');
+r(/\bwhen (i|you|he|she|it|we|they) will\b/gi, (m, a) => `when ${a} + Present Simple`, 'When (zaman) hissəsində will işlənmir.', 'tense');
+r(/\bnowadays[,]? (the )?(people|technology|society) (was|were|did)\b/gi, () => 'nowadays + Present', 'Nowadays indiki zamanla işlənir.', 'tense');
+r(/\b(every|each) (days|years|students|countries|people|children|months|weeks|things)\b/gi, (m, a, b) => `${a} ${{ people: 'person', children: 'child', countries: 'country' }[b.toLowerCase()] || b.slice(0, -1)}`, 'Every/each + tək isim.', 'plural');
+r(/\b(this) (days|years|things|people|problems|reasons|countries|children|factors|results|changes)\b/gi, (m, a, b) => `these ${b}`, 'Cəm isimlə these.', 'agreement');
+r(/\b(these|those) (day|year|thing|problem|reason|country|child|factor|result|change|person|issue)\b/gi, (m, a, b) => `${a} ${{ country: 'countries', child: 'children', person: 'people' }[b.toLowerCase()] || b + 's'}`, 'These/those + cəm.', 'plural');
+r(/\bthe (nature|society|humanity|mankind)\b(?! (of|reserve|park|that|we|in which))/gi, (m, a) => a, 'Ümumi mənada nature, society artiklsız işlənir.', 'article');
+r(/\bin (internet|usa|uk|netherlands|united states|united kingdom)\b/gi, (m, a) => /internet/i.test(a) ? 'on the internet' : `in the ${a}`, 'The internet, the USA, the UK artikl ilə işlənir.', 'article');
+r(/\bi (?=[a-z])/g, () => 'I ', '"I" həmişə böyük hərflədir.', 'spelling');
+r(/\b(english|azerbaijan|azerbaijani|baku|monday|tuesday|wednesday|thursday|friday|saturday|sunday|january|february|april|june|july|august|september|october|november|december|europe|european|american|british|russian|turkish|turkey)\b/g, m => m[0].toUpperCase() + m.slice(1), 'Ölkə, dil, gün və ay adları böyük hərflə yazılır.', 'spelling');
+r(/\b(\w+) \1\b/gi, (m, a) => /^(had|that|very|blah|really)$/i.test(a) ? m : a, 'Söz iki dəfə yazılıb.', 'spelling');
+r(/ +([,.;:!?])(?=\s|$)/g, (m, a) => a, 'Durğu işarəsindən əvvəl boşluq olmur.', 'punctuation');
+r(/[a-z]([,;])(?=[A-Za-z])/g, (m, a) => m + ' ', 'Vergüldən sonra boşluq qoyulur.', 'punctuation');
+r(/\b(however|moreover|furthermore|therefore|in addition|for example|as a result|in conclusion|on the other hand|nevertheless) (?=(the|a|an|i|we|they|it|he|she|this|that|these|those|many|some|people|there|if|in|my)\b)/gi, (m, a) => /^[A-Z]/.test(a) ? `${a}, ` : m, 'Cümlə başındakı bağlayıcıdan sonra vergül qoyulur.', 'punctuation');
+r(/\b(gonna|wanna|gotta|kinda|ain't)\b/gi, m => ({ gonna: 'going to', wanna: 'want to', gotta: 'have to', kinda: 'rather', "ain't": 'is not' }[m.toLowerCase()]), 'Danışıq forması, Writing-də işlənmir.', 'register');
+const SP = { goverment: 'government', enviroment: 'environment', enviromental: 'environmental', becouse: 'because', becuase: 'because', wich: 'which', diffrent: 'different', diferent: 'different', beggining: 'beginning', begining: 'beginning', tommorow: 'tomorrow', tomorow: 'tomorrow', recieve: 'receive', beleive: 'believe', seperate: 'separate', definately: 'definitely', occured: 'occurred', alot: 'a lot', untill: 'until', oppurtunity: 'opportunity', oportunity: 'opportunity', neccessary: 'necessary', necesary: 'necessary', succesful: 'successful', successfull: 'successful', technolgy: 'technology', developement: 'development', knowlege: 'knowledge', buisness: 'business', bussiness: 'business', polution: 'pollution', comunication: 'communication', adress: 'address', accomodation: 'accommodation', freind: 'friend', languge: 'language', langauge: 'language', writting: 'writing', studing: 'studying', intresting: 'interesting', importent: 'important', probaly: 'probably', realy: 'really', usualy: 'usually', finaly: 'finally', secondy: 'secondly', firsty: 'firstly', childs: 'children', peaple: 'people', poeple: 'people', helth: 'health', heigh: 'height', noticable: 'noticeable', persentage: 'percentage', droped: 'dropped', stoped: 'stopped', planing: 'planning', prefered: 'preferred', refered: 'referred', thier: 'their', teh: 'the', dont: "don't", doesnt: "doesn't", didnt: "didn't", cant: "can't", wont: "won't", isnt: "isn't", arent: "aren't" };
+r(new RegExp(`\\b(${Object.keys(SP).join('|')})\\b`, 'gi'), m => SP[m.toLowerCase()], 'Yazılış səhvi.', 'spelling');
+
+export function rules(text) {
+  const out = [];
+  for (const { re, fix, why, tag } of R) for (const m of text.matchAll(re)) {
+    const to = fix(...m);
+    if (to === m[0]) continue;
+    const a = m.index, b = a + m[0].length;
+    if (out.some(o => a < o.b && b > o.a)) continue;
+    out.push({ a, b, wrong: m[0], right: /^[A-Z]/.test(m[0]) ? to[0].toUpperCase() + to.slice(1) : to, why, tag });
+  }
+  return out.sort((x, y) => x.a - y.a);
+}
+
+export function style(text, min) {
+  const out = [], w = (text.match(/[A-Za-z'’-]+/g) || []), n = w.length;
+  if (min && n && n < min) out.push(`${n} söz yazmısan, minimum ${min}. Az yazmaq Task bandını aşağı salır.`);
+  const ps = text.trim().split(/\n\s*\n|\n/).filter(x => x.trim());
+  if (n > 120 && ps.length < 3) out.push('Abzaslara böl: giriş, 2 əsas abzas, nəticə. Abzassız yazı Coherence üzrə band 5-dən yuxarı çətin qalxır.');
+  const s = text.split(/[.!?]+\s/).filter(x => x.trim());
+  const long = s.filter(x => x.split(/\s+/).length > 38);
+  if (long.length) out.push(`${long.length} cümlə 38 sözdən uzundur. İki cümləyə böl, səhv ehtimalı azalar.`);
+  if (/\b\w+(n't|'re|'ve|'ll)\b/i.test(text) && min >= 150) out.push('Akademik yazıda qısaltma işlətmə: do not, cannot, it is.');
+  const stop = new Set('the and that this with from they their have has are was were for not but can will would should could also more most many some people which than when there about into other because what been these those such only very your our his her its one may use'.split(' '));
+  const c = {};
+  w.forEach(x => { x = x.toLowerCase(); if (x.length > 3 && !stop.has(x)) c[x] = (c[x] || 0) + 1; });
+  const rep = Object.entries(c).filter(([, k]) => k >= 6 && k / n > 0.018).map(([x, k]) => `${x} (${k})`);
+  if (rep.length) out.push(`Çox təkrarlanan sözlər: ${rep.slice(0, 5).join(', ')}. Sinonim və ya əvəzlik işlət.`);
+  const dull = [...new Set((text.match(/\b(very|really|good|bad|big|nice|a lot of|things?|stuff|get|got)\b/gi) || []).map(x => x.toLowerCase()))];
+  if (dull.length >= 3) out.push(`Sadə sözlər: ${dull.join(', ')}. Daha dəqiq seçim: significant, harmful, substantial, beneficial, numerous.`);
+  const link = (text.match(/\b(moreover|furthermore|in addition|additionally|besides|firstly|secondly|thirdly|however|therefore)\b/gi) || []).length;
+  if (n > 100 && link / s.length > 0.45) out.push('Bağlayıcılar həddindən artıqdır. Hər cümləni Moreover və ya Furthermore ilə başlamaq band 6 əlamətidir.');
+  return out;
+}
