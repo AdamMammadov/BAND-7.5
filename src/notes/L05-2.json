@@ -27,20 +27,15 @@
 ]
 },
 "14": {
-"ex": "Könüllülər əməkhaqqı almır, lakin hər il sabit məbləğ və çağırış pulu alırlar, bu da \"fixed sum every year\" ifadəsi ilə verilir.",
+"ex": "\"Called out twice a week\" çağırışların sayını, \"a fixed sum every year\" isə ödənişi təsdiqləyir. Təlim bazar ertəsi axşamıdır, növbədə olanlar evdə və ya işdə gözləyir, qalmaq səbəbi isə dostluqdur.",
 "pp": [
 [
 "receive some money",
 "get a fixed sum every year"
-]
-]
-},
-"15": {
-"ex": "Üzvlərin qalma səbəbi həmkarları ilə qurduqları münasibətdir, bunu \"friendships they've made\" ifadəsi izah edir. Həyəcan faktorunu isə natiq rədd edir.",
-"pp": [
+],
 [
-"the people they work with",
-"the friendships they've made"
+"calls come",
+"are called out"
 ]
 ]
 },

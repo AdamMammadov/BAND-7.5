@@ -86,14 +86,13 @@ Q What does Joe worry about most? >> It's heat that worries me
 + hot weather
 - rain
 - the medical team
-Q Volunteers should bring >> bring a snack as well, because lunch might be late
-+ something to eat.
-- an orange T-shirt.
-- a badge.
-Q What do volunteers receive as a reward? >> All volunteers can have a guaranteed place in next year's race
-+ the right to take part next year
-- a free place in next year's race
-- a medal
+== multi
+Q Which TWO things will all the volunteers be given? >> it's bright orange this year
++ a brightly coloured T-shirt >> it's bright orange this year
++ the right to run in next year's race >> All volunteers can have a guaranteed place in next year's race
+- a pair of comfortable shoes
+- a snack during the morning
+- some money to buy lunch
 == match | What does Joe tell each group? Choose FIVE answers from the box.
 Registration = They must check people's identity carefully. >> please be strict about it
 Baggage = They should organise things immediately. >> put them in the order of their numbers, straight away

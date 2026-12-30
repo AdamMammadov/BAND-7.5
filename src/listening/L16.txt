@@ -80,14 +80,14 @@ Q What happens when people bring something to the café? >> You stay and watch, 
 + They take part in the repair.
 - They leave it and collect it later.
 - They exchange it for something else.
-Q The café gets the money for its tools from >> There's a box on the table, and people put in what they like
-+ gifts from visitors.
-- the church.
-- the sale of repaired things.
-Q Which things are the most difficult to repair? >> The ones that beat us are usually the newest ones
-+ modern ones
-- things from the 1970s
-- cheap ones
+== multi
+Q Which TWO things are true of the repair café? >> people put in what they like
++ Visitors decide how much money they give. >> people put in what they like
++ New products are often harder to repair than old ones. >> The ones that beat us are usually the newest ones
+- It has to pay the church for the hall.
+- Almost everything that is brought in can be mended.
+- It borrows its tools from a shop.
+== mcq
 Q What does Helen say about the people who come? >> they can't bear to throw it away
 + Many of them bring things with personal value.
 - Most of them have very little money.

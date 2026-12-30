@@ -81,14 +81,13 @@ Q What does the speaker think is the most important quality in a firefighter? >>
 + paying attention to instructions
 - physical strength
 - being brave
-Q What does the speaker say about payment? >> you do get a fixed sum every year, and then an amount for each call
-+ Volunteers receive some money.
-- Volunteers receive a monthly salary.
-- Volunteers receive nothing.
-Q Most members stay in the service because of >> They talk about the friendships they've made
-+ the people they work with.
-- the excitement of the job.
-- the training they receive.
+== multi
+Q Which TWO things does the speaker say about life as a volunteer? >> our people are called out twice a week
++ Calls come twice a week on average. >> our people are called out twice a week
++ Volunteers receive some money. >> you do get a fixed sum every year, and then an amount for each call
+- The training takes place at weekends.
+- Volunteers wait at the station while they are on call.
+- Most of them stay because the job is exciting.
 == flow ONE WORD ONLY | How to become a volunteer firefighter
 - Complete an online form and give the names of two people
 - Attend an evening at the station, where you climb a [[ladder]]

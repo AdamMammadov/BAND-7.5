@@ -83,14 +83,13 @@ Q How were the stallholders chosen? >> everything on sale has to be produced wit
 + by where their products come from
 - by how much rent they could pay
 - by how low their prices were
-Q On Fridays the music stops at >> the music will finish at 9
-+ 9 pm.
-- 6 pm.
-- 10 pm.
-Q Visitors can get some money back if they >> we'll give you back the price of your bus ticket
-+ travel to the market by bus.
-- come with a disabled person.
-- park for less than an hour.
+== multi
+Q Which TWO things does Rachel say about visiting the market? >> the music will finish at 9, an hour before we close
++ The music will end before the market closes. >> the music will finish at 9, an hour before we close
++ People who come by bus can get their fare back. >> we'll give you back the price of your bus ticket
+- It will be open every day of the week.
+- There will be free parking for all customers.
+- It will close at 10 pm on most evenings.
 == match | What does the speaker say about each of the following traders? Choose FIVE answers from the box.
 bakery = offers lessons >> they'll teach you how to do it
 cheese stall = has received awards >> she's won more prizes than I can count

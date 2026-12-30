@@ -139,14 +139,14 @@ Q What did the students find out about having a single queue? >> the average wai
 + It does not reduce the waiting time much.
 - It is used in most supermarkets.
 - It takes up less space.
-Q Why do people prefer a single queue? >> Nobody who came after you gets served before you
-+ People are served in the right order.
-- They have to wait for less time.
-- They can talk to other people.
-Q What surprised the students? >> when there were a lot of people behind them, they felt better
-+ People were pleased to see others behind them.
-- People did not mind talking to them.
-- People hated long queues.
+== multi
+Q Which TWO things did the students find out about people in queues? >> They hardly mentioned the time
++ They care more about fairness than about time. >> They hardly mentioned the time
++ They feel better if many people are behind them. >> when there were a lot of people behind them, they felt better
+- They become angry when somebody talks to them.
+- They like to have several lines to choose from.
+- They usually pick the line that moves fastest.
+== mcq
 Q What problem does Dr Hart notice? >> So by asking them about it, we changed it
 + The interviews affected the results.
 - Too few people were interviewed.

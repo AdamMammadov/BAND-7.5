@@ -146,14 +146,14 @@ Q What was most important to the elderly people? >> it should be easy to switch 
 + being able to stop the robot easily
 - being able to talk to the robot
 - the robot's appearance
-Q How have the students dealt with the problem of the battery? >> it'll go back to a charging point by itself after every job
-+ The robot will recharge itself often.
-- They have bought a bigger one.
-- They have made the legs stronger.
-Q What does Callum say about the cost? >> We saved a lot by printing the body
-+ They reduced it by making one part themselves.
-- It has gone over the limit.
-- The body was the most expensive part.
+== multi
+Q Which TWO things do the students say about building the robot? >> it'll go back to a charging point by itself after every job
++ It will be able to charge itself after each task. >> it'll go back to a charging point by itself after every job
++ They made part of it with a printer. >> We saved a lot by printing the body on the 3D printer
+- They have decided to use a bigger battery.
+- They have spent more than they were allowed to.
+- The motors were cheaper than they had expected.
+== mcq
 Q What does Priya worry about most at first? >> For me it's hot drinks
 + safety
 - weight

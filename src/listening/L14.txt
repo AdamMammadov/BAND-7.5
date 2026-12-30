@@ -81,14 +81,13 @@ Q What should new members do about a camera? >> you can borrow one for a month
 + borrow one from the club at first
 - buy one before the first meeting
 - ask the other members which one is best
-Q At which meeting do people learn the most? >> Each of you brings one picture
-+ when they discuss each other's photographs
-- when they listen to an expert
-- when they meet a journalist
-Q What did members photograph on the last trip? >> The last one was to a steel factory
-+ a factory
-- fishing boats
-- insects
+== multi
+Q Which TWO things can members do at the meetings? >> On the first one of the month there's a speaker
++ listen to a talk by a guest >> On the first one of the month there's a speaker
++ get comments on one of their own pictures >> Each of you brings one picture, just one, and the rest of us talk about it
+- buy cameras that nobody needs any more
+- borrow a camera for a whole year
+- take part in a competition every month
 == match | What advice does Richard give about each of the following? Choose SIX answers from the box.
 title = Think about it carefully. >> Spend some time on it
 size = Choose a small one. >> Most of last year's winners were small

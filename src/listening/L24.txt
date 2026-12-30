@@ -83,14 +83,13 @@ Q What will be different about the new seats? >> there'll be 40 fewer of them, s
 + There will be more space between them.
 - They will have a modern design.
 - There will be more of them.
-Q Which volunteers does the cinema need most? >> The job that's hard to fill is the projectionist
-+ people who can operate the equipment
-- people who can sell tickets
-- people who can clean the building
-Q What does the speaker say about the price of tickets? >> it's been £6 since the day we opened
-+ It has never changed.
-- It will go up soon.
-- It pays for the heating.
+== multi
+Q Which TWO things does Keith say about the cinema today? >> The job that's hard to fill is the projectionist
++ It needs a person who can learn to show the films. >> The job that's hard to fill is the projectionist
++ Its tickets cost the same as in 2018. >> it's been £6 since the day we opened
+- It employs a large number of staff.
+- It is looking for people to sell tickets.
+- It earns nothing from selling food.
 == match | What does the speaker say about each event? Choose FIVE answers from the box.
 Baby Cinema = It is really intended for parents. >> It's so that parents can see a film for adults
 Silver Screen = The price includes something to drink. >> you get a cup of tea and a biscuit with your ticket

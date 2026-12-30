@@ -18,20 +18,11 @@
 ]
 },
 "23": {
-"ex": "Batareya problemini həll etmək üçün robot \"go back to a charging point by itself after every job\" edəcək.",
+"ex": "Batareya kiçik qalır, amma robot \"go back to a charging point by itself\". Gövdəni özləri çap ediblər: \"printing the body on the 3D printer\". Limit 300, xərc 280 funtdur, mühərriklər isə ən bahalı hissə olub.",
 "pp": [
 [
-"recharge itself often",
-"it'll go back to a charging point by itself after every job"
-]
-]
-},
-"24": {
-"ex": "Xərcləri azaltmaq üçün \"saved a lot by printing the body\" üsulundan istifadə ediblər, yəni hissəni özləri çap ediblər.",
-"pp": [
-[
-"making one part themselves",
-"printing the body on the 3D printer"
+"charge itself after each task",
+"go back to a charging point by itself after every job"
 ]
 ]
 },

@@ -69,15 +69,14 @@ S: Next, there's Harbour House. That's a hotel these days, and a very expensive 
 S: After lunch, we walk through Penrose Farm. The people there have stopped using chemicals, and the fields are full of wild flowers again. In June people come from all over the country to see them. We're a bit late for the best of them, but there'll still be plenty.
 S: And finally, the Old Mill, at Seaton Bay. For years it stood empty. Now a group of volunteers have repaired it, and it's producing flour again. You can buy a bag of it, and there's a café, where I think we'll all be ready for a cup of tea.
 S: Right, has everybody got water? Then let's go.
+== multi
+Q Which TWO things does the guide say about today's walk? >> We offered a longer version last year
++ It is shorter than last year's walk. >> We offered a longer version last year
++ It will be windy on the cliffs. >> there's a strong wind up there
+- It is flat from beginning to end.
+- It will start to rain before lunch.
+- It will be done without any stops.
 == mcq
-Q What does the guide say about the length of the walk? >> We offered a longer version last year, and people were too tired
-+ It is shorter than it used to be.
-- It takes longer if the weather is bad.
-- It is the same as last year.
-Q What should people be prepared for? >> there's a strong wind up there
-+ wind
-- rain
-- heat
 Q The path was originally made for >> officers had to be able to walk along the whole length of it at night
 + officials who were trying to stop crime.
 - fishermen who were looking for fish.

@@ -150,14 +150,14 @@ Q What does Holly say about the lottery study? >> There were only 22 winners
 + It was too small to be reliable.
 - It showed that money makes people unhappy.
 - It has been confirmed by recent research.
-Q What did Max think of writing down good things? >> Then in the second week it became a duty
-+ It stopped being useful after a while.
-- It was useless from the beginning.
-- It was better than drinking coffee.
-Q According to Holly, writing down good things works best if people do it >> People who did it on Sundays only got more out of it
-+ less often.
-- every evening.
-- together with friends.
+== multi
+Q Which TWO opinions about writing down good things are mentioned? >> Then in the second week it became a duty
++ It can become boring if it is done every day. >> Then in the second week it became a duty
++ It is more effective when it is done once a week. >> People who did it on Sundays only got more out of it
+- It has no effect in the first week.
+- It should be done together with a friend.
+- It is better to do it in the morning.
+== mcq
 Q What is Holly going to write about? >> I'm going to write about friendship
 + relationships
 - health

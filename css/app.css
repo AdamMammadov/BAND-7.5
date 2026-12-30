@@ -127,6 +127,7 @@ td,th{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);verti
 .exam.one{display:block}.exam.one>.qs{height:auto;overflow:visible;padding-left:0;max-width:860px}
 .partline{background:var(--soft);padding:9px 14px;border-radius:6px;margin:0 0 12px;font-size:16px}.partline b{margin-right:6px;font-family:Onest,sans-serif}
 .passage .sub{font-size:17px;font-style:italic}
+html:has(main.testing){scroll-padding:76px 0 84px}
 main.testing{padding-top:12px;padding-bottom:76px}
 @media(min-width:1001px){body.exam-on{height:100dvh;overflow:hidden}.exam-on .exambar{position:static;margin:0;padding:0 0 10px;flex:none}.exam-on main.testing{height:100dvh;display:flex;flex-direction:column;padding-bottom:0;overflow:hidden}.exam-on .exam{flex:1;min-height:0}.exam-on .exam>.passage,.exam-on .exam>.qs{height:100%}.exam-on .exam.one{overflow-y:auto}.exam-on .exam.one>.qs{height:auto}.exam-on .qnav{margin:0}}
 .sizes{display:flex;gap:4px}

@@ -1,14 +1,14 @@
 {
 "11": {
-"ex": "Ötən il \"longer version\" təklif edildiyi və insanların yorulduğu qeyd olunur, deməli hazırkı gəzinti qısa olub.",
-"pp": []
-},
-"12": {
-"ex": "Yuxarıda güclü küləyin olacağı \"strong wind\" ifadəsi ilə vurğulanır. İstilik və ya yağış deyil, məhz küləyə hazır olmaq lazımdır.",
+"ex": "\"A longer version last year\" bu ilki yolun daha qısa olduğunu göstərir. \"A strong wind up there\" küləyə hazır ol deməkdir. Hava günortadan sonraya qədər qurudur, dörd saata fasilələr də daxildir.",
 "pp": [
 [
-"wind",
-"strong wind"
+"shorter than last year",
+"a longer version last year"
+],
+[
+"windy",
+"there's a strong wind"
 ]
 ]
 },

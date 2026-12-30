@@ -18,19 +18,14 @@
 ]
 },
 "23": {
-"ex": "\"at first it did lose money\" ifadəsi xidmətin əvvəlcə gəlirli olmadığını, yəni zərər etdiyini göstərir.",
+"ex": "\"At first it did lose money\": əvvəl zərər etdi. \"You believe that the product is good\": insanlar keyfiyyətə inandı. İdeya sahibindən gəldi, menecerlər əksini istəyirdi, təmir kiçik ödənişlə idi və yeni gödəkçələrin satışı 40 faiz artdı.",
 "pp": [
 [
-"not profitable",
-"lose money"
-]
-]
-},
-"24": {
-"ex": "\"believe that the product is good\" müştərilərin keyfiyyətə olan inamını əks etdirir. \"mend what it sells\" isə təmir xidmətidir.",
-"pp": [
+"cost the company money at the beginning",
+"at first it did lose money"
+],
 [
-"confidence in the quality",
+"believe in the quality",
 "believe that the product is good"
 ]
 ]

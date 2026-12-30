@@ -22,24 +22,15 @@
 ]
 },
 "13": {
-"ex": "\"People put in what they like\" könüllü ödənişi, yəni \"gifts from visitors\" bildirir. \"Church\" binanı verir, pulu yox.",
+"ex": "\"Put in what they like\" məbləği hər kəsin özü seçdiyini bildirir. \"The ones that beat us\" bacarmadıqları əşyalardır, onlar ən yenilərdir. Zal pulsuzdur, təmir isə üç əşyadan ikisində alınır.",
 "pp": [
 [
-"gifts from visitors",
-"people put in what they like"
-]
-]
-},
-"14": {
-"ex": "\"The ones that beat us\" ifadəsi \"most difficult\" deməkdir, \"newest ones\" isə \"modern ones\" ilə eynidir.",
-"pp": [
-[
-"most difficult to repair",
-"beat us"
+"decide how much money they give",
+"put in what they like"
 ],
 [
-"modern ones",
-"newest ones"
+"harder to repair",
+"the ones that beat us"
 ]
 ]
 },

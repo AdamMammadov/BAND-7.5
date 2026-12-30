@@ -79,14 +79,13 @@ Q Why is the farm closed on Mondays? >> It's the animals who need a day of rest
 + to give the animals a break
 - because the staff are on holiday
 - so that it can be cleaned
-Q Why are there no bottles of hand gel at the farm? >> gel doesn't kill the germs that animals carry
-+ They do not work well enough.
-- They are too expensive.
-- Children tried to drink from them.
-Q What happened last month? >> one of the sheep became very ill from eating bread
-+ A visitor's food made an animal ill.
-- The farm ran out of food.
-- The price of animal food went up.
+== multi
+Q Which TWO things does Joanne ask visitors to do? >> wash your hands with soap and warm water
++ wash their hands after touching the animals >> wash your hands with soap and warm water
++ give the animals only food that is sold at the farm >> you can buy a bag of the right food at the entrance
+- use the bottles of gel next to the gates
+- keep away from the pigs
+- bring some bread for the sheep
 == match | What information is given about each activity? Choose FIVE answers from the box.
 Farm Hands = It begins early in the day. >> They arrive at 7 in the morning
 Wool Week = Children can take something home. >> the children keep what they've made

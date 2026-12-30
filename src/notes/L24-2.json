@@ -27,20 +27,15 @@
 ]
 },
 "14": {
-"ex": "\"Hard to fill\" ifadəsi ən çox ehtiyac duyulan könüllünün məhz \"projectionist\" olduğunu göstərir. \"Sell tickets\" üçün kifayət qədər adamın olduğu qeyd olunub, bu isə çaşdırıcı məlumatdır.",
+"ex": "\"Hard to fill\" yer üçün adam tapmaq çətindir deməkdir, bu \"projectionist\"dir və onu öyrədirlər. Bilet açılışdan bəri 6 funtdur, açılış ili isə 2018-dir. Bilet satan kifayət qədərdir, popkorn isə istilik pulunu ödəyir.",
 "pp": [
 [
-"operate the equipment",
-"projectionist"
-]
-]
-},
-"15": {
-"ex": "\"Since the day we opened\" qiymətin heç vaxt dəyişmədiyini vurğulayır. \"Popcorn\" isə istilik xərclərini ödəyir, lakin bilet qiyməti ilə əlaqəli deyil.",
-"pp": [
+"needs a person",
+"the job that's hard to fill"
+],
 [
-"never changed",
-"been £6 since the day we opened"
+"cost the same as in 2018",
+"it's been £6 since the day we opened"
 ]
 ]
 },

@@ -145,14 +145,14 @@ Q What was Northfell's problem in 2010? >> Customers bought one, and they never 
 + Its products did not need to be replaced.
 - People had forgotten its name.
 - Its products were too expensive.
-Q What happened when the repair service began? >> at first it did lose money
-+ It was not profitable to begin with.
-- The managers supported it.
-- Customers were not interested in it.
-Q According to Ben, sales of new jackets rose because >> If a company offers to mend what it sells, you believe that the product is good
-+ customers had more confidence in the quality.
-- the jackets became cheaper.
-- customers saw advertisements in the shops.
+== multi
+Q Which TWO things do the students say about Northfell's repair service? >> at first it did lose money
++ It cost the company money at the beginning. >> at first it did lose money
++ It made people believe in the quality of the clothes. >> If a company offers to mend what it sells, you believe that the product is good
+- It was suggested by the managers.
+- Customers did not have to pay for it.
+- It reduced the sales of new jackets.
+== mcq
 Q What does the tutor criticise about the draft? >> Your draft reads a bit like an advertisement for Northfell
 + It is too positive about the company.
 - It is based on too few interviews.

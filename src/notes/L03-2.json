@@ -27,20 +27,15 @@
 ]
 },
 "14": {
-"ex": "\"9 pm\" vaxtı \"the music will finish at 9\" cümləsində dəqiq göstərilir. \"6 pm\" adi günlərin bağlanış saatıdır, \"10 pm\" isə bazarın ümumi bağlanış vaxtıdır.",
+"ex": "\"The music will finish at 9, an hour before we close\": musiqi bazardan bir saat əvvəl bitir. \"Give you back the price of your bus ticket\": avtobusla gələn pulunu geri alır. Bazar ertəsi bağlıdır, parkinq isə satıcılar və əlil ziyarətçilər üçündür.",
 "pp": [
 [
-"stops",
-"finish"
-]
-]
-},
-"15": {
-"ex": "\"Bus ticket\" kompensasiyası \"we'll give you back the price of your bus ticket\" ifadəsinə əsaslanır. \"Disabled person\" yalnız parkinq yerlərinə aiddir.",
-"pp": [
+"end before the market closes",
+"finish at 9, an hour before we close"
+],
 [
-"travel to the market by bus",
-"bus ticket"
+"get their fare back",
+"give you back the price of your bus ticket"
 ]
 ]
 },

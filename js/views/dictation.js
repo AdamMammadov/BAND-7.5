@@ -2,7 +2,7 @@ import { $, $$, esc } from '../util.js';
 import { S, save, track, mark } from '../store.js';
 import { byId, tests, lines, lineTimes } from '../tests.js';
 import { player } from '../player.js';
-import { clean } from '../quiz.js';
+import { same } from '../quiz.js';
 
 /* sentences of real recordings, each with its place in the audio */
 export async function sentencesOf(id, min = 4, max = 26) {
@@ -19,7 +19,7 @@ export async function picker(el, title, text, base) {
 }
 export function diff(a, b) {
   const x = a.split(' '), y = b.split(' ').filter(Boolean), m = Array.from({ length: x.length + 1 }, () => new Array(y.length + 1).fill(0));
-  const eq = (p, q) => clean(p.replace(/[^\w'’-]/g, '')) === clean(q.replace(/[^\w'’-]/g, ''));
+  const bare = w => w.replace(/[^\w'’-]/g, ''), eq = (p, q) => same(bare(p), [bare(q)]);
   for (let p = x.length - 1; p >= 0; p--) for (let q = y.length - 1; q >= 0; q--) m[p][q] = eq(x[p], y[q]) ? 1 + m[p + 1][q + 1] : Math.max(m[p + 1][q], m[p][q + 1]);
   let p = 0, q = 0;
   const out = [];
