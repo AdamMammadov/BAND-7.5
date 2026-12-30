@@ -1,0 +1,17 @@
+# A05 | Alone together | C1 | Esse: tənhalıq niyə artır və texnologiya burada nə rol oynayır.
+A=da:Narrator
+A: In 2018 the British government appointed a minister for loneliness. Abroad this was received with some amusement. It sounded like a post from a children's book, somewhere between the minister for rain and the minister for lost gloves. The doctors who had asked for it were not amused. According to several large studies, people who feel lonely for years have a considerably higher risk of dying early, about as high as that of people who smoke.
+A: One must distinguish between two things that look alike. To be alone is a fact, and it can be delightful. To be lonely is a feeling, and one can have it in a marriage, in an office or at a party. The psychologist John Cacioppo compared it to hunger. It is an unpleasant signal, he said, and that is precisely its purpose. It is meant to drive us back to the others, on whom our ancestors depended for their survival.
+A: Unfortunately the signal has a weakness. Someone who has been lonely for a long time becomes watchful. He sees rejection where there is none. A colleague does not greet him, because she is thinking about her tax return, and he concludes that she dislikes him. So he withdraws a little further. Hunger makes us better at finding food, but loneliness makes us worse at finding friends.
+A: Is the telephone to blame? It would be convenient. In fact the results of research are rather contradictory. For a pensioner whose daughter lives in Australia a screen is a blessing. For a boy who is teased at school it can be the place where he finds people like himself, or the place where the teasing goes on until midnight. What seems to matter is whether we use it to arrange a meeting or to replace one.
+A: Other causes are older and less talked about. More people live alone than ever before, in some cities every second household consists of one person. We change our jobs and our flats more often. And we have done away with many places in which one could be among people without having to have a reason. The village shop, the bench at the bus stop, the counter at the bank where one was asked about one's knee: all these have been replaced by something more efficient.
+A: A Dutch supermarket has drawn an interesting conclusion from this. In some of its branches there is a till at which one is not supposed to be quick. It is called the chat till. Whoever stands in that queue has time, and so has the cashier. The managers had expected that it would be used by the old. It turned out that it was used by nearly everybody, students, young mothers, and men in suits who had nothing in their baskets but a lemon.
+A: I find this encouraging. It does not take a ministry, it seems, nor a program of twelve steps. It takes a place where slowness is permitted, and somebody who asks what the lemon is for.
+== words
+distinguish between | fərqləndirmək
+depend on | asılı olmaq
+be to blame | günahkar olmaq
+do away with | ləğv etmək, aradan qaldırmaq
+draw a conclusion | nəticə çıxarmaq
+turn out | məlum olmaq
+be meant to | nəzərdə tutulmaq

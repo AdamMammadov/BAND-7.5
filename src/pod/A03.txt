@@ -1,0 +1,16 @@
+# A03 | What a school is for | C1 | Məqalə: məktəb nə üçündür, bilik, bacarıq, yoxsa birgə yaşayış?
+A=is:Narrator
+A: If you ask ten parents what a school is for, you will get at least four answers. It should prepare children for work. It should pass on the knowledge of the past. It should teach them to live together. And, although people say this more quietly, it should look after them until five o'clock. Most arguments about education are really arguments about which of these comes first.
+A: Those who put work first have a difficulty that is seldom mentioned. A child who starts school this year will retire at some time after 2080. Nobody has the slightest idea what people will be doing then. In 1995 experts were quite sure that every pupil had to learn how to use a certain program for writing letters. It disappeared before they had left school.
+A: For this reason it has become fashionable to say that children need skills rather than knowledge. They should learn to think critically and to solve problems, since facts can be looked up in any case. It sounds convincing, and it is only half true. One cannot think critically about something of which one knows nothing. In a well-known experiment weak readers who knew a lot about baseball understood a text about a baseball game better than strong readers who did not. What we call a skill is very often knowledge that has been forgotten and has left its shape behind.
+A: The third answer is the one that I should like to defend. A school is one of the last places in which people meet who have not chosen each other. On the internet we find those who think as we do. We live in streets with neighbours who earn about as much as we do. But in a good public school the son of a dentist sits next to the daughter of a bus driver, and next to a boy who has been in the country for five months, and they have to get a volcano made of paper to work by Friday.
+A: Nothing of this can be measured. No international study compares how well children of different nations wait for one another, or how they behave when somebody bursts into tears during a mathematics test. And because it cannot be measured it is the first thing to be dropped when time is short. Breaks are shortened, trips are cancelled, and the choir practises before breakfast.
+A: I once asked an old headmaster how he knew whether a year had been a good one. I expected him to talk about examination results. He said that he looked at the lost property box. When children look after each other's things, he explained, the box is almost empty, because somebody runs after you with your scarf. I have since visited a great many schools, and I always ask to see it.
+== words
+pass on | ötürmək
+come first | birinci gəlmək, ən vacib olmaq
+look up | axtarıb tapmaq
+in any case | onsuz da
+burst into tears | qəfil ağlamaq
+run after | arxasınca qaçmaq
+have not the slightest idea | zərrə qədər təsəvvürü olmamaq

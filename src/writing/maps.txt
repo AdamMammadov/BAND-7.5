@@ -1,0 +1,272 @@
+# map | A school in 2005 and today
+The plans below show a school in 2005 and the same school today.
+@ 2005
+road h 232
+b 20 20 90 44 Classrooms
+b 20 80 44 60 Library
+b 130 20 70 44 Hall
+green 130 84 150 116 Sports field
+b 220 20 64 44 Bicycle shed
+gate 90 214 Entrance
+@ Today
+road h 232
+b 20 20 90 44 Classrooms
+b 20 80 90 60 Library and IT centre
+b 130 20 70 44 Theatre
+green 130 84 80 116 Sports field
+b 220 84 64 54 Swimming pool
+b 220 148 64 52 Car park
+b 220 20 64 44 Café
+gate 90 214 Entrance
+= The plans compare the layout of a school in 2005 with its present layout.
+Overall, the school has been modernised and offers more facilities than before, particularly for sport and technology. Most of the changes have been made on the eastern side of the site, at the expense of the sports field, while the classrooms and the entrance have remained where they were.
+In 2005, there was a small library south of the classrooms on the western side. This has since been extended and now also contains an IT centre. The hall, which stands to the east of the classrooms, has kept its position and size but has been turned into a theatre.
+The most significant alterations can be seen in the east. The large sports field that used to cover this part of the grounds has been reduced to about half of its original size. A swimming pool and a car park have been built on the land that became available. In the north-east corner, the bicycle shed has been replaced by a café, which suggests that more people now arrive by car.
+The classrooms in the north-west and the entrance from the road in the south are the only features that have not been altered at all.
+* Zaman: "has been extended", "have been built" (indi görünən nəticə), "used to cover" (keçmiş vəziyyət).
+* Yer bildirən ifadələr: south of, in the north-east corner, on the western side, to the east of.
+* "at the expense of the sports field": nəyin hesabına dəyişdiyini göstərir.
+
+# map | The centre of a town, 1990 and 2020
+The maps below show the centre of the town of Harwick in 1990 and in 2020.
+@ 1990
+road h 130
+road v 150
+b 16 20 60 40 Bank
+b 84 20 52 40 Post office
+b 176 20 104 40 Factory
+b 16 150 50 34 Shop
+b 76 150 56 34 Shop
+b 176 150 104 80 Houses
+b 16 196 116 34 Market
+@ 2020
+path h 130
+road v 150
+b 16 20 60 40 Bank
+b 84 20 52 40 Café
+b 176 20 104 40 Shopping centre
+b 16 150 116 34 Restaurants
+green 16 196 116 40 Town garden
+b 176 150 104 80 Houses
+
+# map | An island before and after a hotel was built
+The two maps below show an island before and after the construction of facilities for tourists.
+@ Before
+sea
+island 30 40 240 180
+trees 80 100 5
+trees 180 90 4
+text 60 200 Beach
+@ After
+sea
+island 30 40 240 180
+trees 200 90 4
+b 120 110 60 34 Reception
+b 120 60 60 28 Restaurant
+b 66 96 34 26 Huts
+b 66 130 34 26 Huts
+b 206 130 34 26 Huts
+path h 160 100 206
+b 128 206 44 24 Pier
+text 60 200 Beach
+= The maps illustrate how a small island was developed for tourism.
+Overall, the island was completely transformed. While it had originally been uninhabited and had nothing but a beach and some trees, it now has accommodation, a restaurant and a landing place for boats. In spite of this, a good part of its natural character has been preserved.
+Before the development there were no buildings at all. A group of trees stood in the west of the island and a smaller one in the east, and there was a beach on the south-western shore.
+The centre of the island is now occupied by a reception building, with a restaurant immediately to the north of it. Accommodation has been provided in the form of small huts. Two of these are situated in the west, where the trees had to be cut down to make room for them, and there is another in the east. The huts are connected by a footpath that runs across the island south of the reception.
+A pier has been built on the southern coast so that visitors can arrive by boat. The beach in the south-west has not been touched, and the trees in the north-east have also been left standing.
+* "had originally been uninhabited": keçmişdən əvvəlki vəziyyət üçün past perfect.
+* "In spite of this": qarşılaşdırma, overview daha dolğun olur.
+* Coğrafi istiqamətlər: in the west, to the north of, on the southern coast.
+
+# map | A library now and in the future
+The plans below show the ground floor of a public library at present and the changes that are planned for next year.
+@ Now
+wall
+b 24 24 80 60 Newspapers
+b 24 110 80 90 Fiction
+b 120 24 160 60 Study tables
+b 200 110 80 90 CDs and DVDs
+b 120 130 60 40 Desk
+gate 150 232 Entrance
+@ Next year
+wall
+b 24 24 80 60 Café
+b 24 110 80 90 Fiction
+b 120 24 72 60 Meeting room
+b 204 24 76 60 Computers
+b 200 110 80 90 Children's books
+b 120 180 60 26 Self-service
+gate 150 232 Entrance
+= The plans show the current ground floor of a public library and how it will look after it has been redesigned next year.
+Overall, the library will be changed from a quiet place for reading into a more varied and sociable one, with space for children, meetings and refreshments. Technology is also going to play a greater role. Only the fiction section and the entrance will stay as they are.
+At present, there is a newspaper area in the top left-hand corner, which will be turned into a café. The rest of the upper part of the room is filled with study tables. These are going to be removed, and the space will be divided into two, with a meeting room on the left and an area for computers on the right.
+On the right-hand side, the collection of CDs and DVDs, which few people presumably still borrow, will make way for children's books. The information desk, which now stands in the middle of the room, will disappear. It is to be replaced by self-service machines, which will be installed closer to the entrance.
+The shelves with fiction on the left-hand side will not be affected by these changes.
+* Gələcək planlar: will be turned into, are going to be removed, is to be replaced, will make way for.
+* Plan üçün "top left-hand corner, on the right-hand side" (xəritə üçün isə north, east).
+* "It is to be replaced by": rəsmi plan üçün band 8 quruluşu.
+
+# map | A village on the coast
+The maps below show the village of Pebmarsh Bay in 1970 and today.
+@ 1970
+coast
+road v 150 60
+b 30 80 60 34 Harbour
+b 30 140 90 34 Fishermen's houses
+green 180 80 100 120 Farmland
+b 180 214 60 26 Station
+@ Today
+coast
+road v 150 60
+b 30 80 60 34 Marina
+b 100 80 40 34 Museum
+b 30 140 90 34 Holiday flats
+b 180 80 100 50 Hotel
+green 180 140 100 60 Golf course
+b 180 214 60 26 Car park
+
+# map | A sports centre
+The plans below show a sports centre now and after its planned extension.
+@ Now
+wall
+b 24 24 110 70 Swimming pool
+b 24 110 60 60 Changing rooms
+b 160 24 120 146 Gym
+b 24 186 60 34 Office
+gate 150 232 Entrance
+@ After the extension
+wall
+b 24 24 110 70 Swimming pool
+b 24 110 60 60 Changing rooms
+b 160 24 56 70 Gym
+b 224 24 56 70 Dance studio
+b 160 104 120 66 Sports hall
+b 24 186 60 34 Office
+b 200 186 80 34 Café
+gate 150 232 Entrance
+
+# map | Two plans for a new airport building
+The plans below show the southern building of an airport today and after its reconstruction next year.
+@ Today
+wall
+b 24 24 256 34 Gates 1-8
+b 24 80 256 34 Security
+b 24 136 110 44 Check-in
+b 160 136 120 44 Baggage
+b 24 196 60 26 Café
+gate 150 232 Doors
+@ Next year
+wall
+b 24 24 256 34 Gates 1-18 (Sky Train)
+b 24 80 256 24 Shops
+b 24 114 256 24 Security
+b 24 150 70 34 Check-in
+b 104 150 60 34 Bag drop
+b 174 150 106 34 Baggage
+b 24 196 60 26 Café
+b 94 196 44 26 ATM
+b 174 196 106 26 Car hire
+gate 156 232 Doors
+
+# map | Growth of a village
+The maps below show how the village of Chorley grew between 1900 and 2000.
+@ 1900
+road h 130
+b 60 80 50 34 Houses
+b 124 80 40 34 Church
+green 180 30 100 84 Fields
+green 20 150 260 80 Forest
+@ 2000
+road h 130
+road v 210
+b 60 80 50 34 Houses
+b 124 80 40 34 Church
+b 20 30 90 34 New houses
+b 226 40 60 60 School
+b 226 150 60 40 Supermarket
+green 20 150 100 80 Forest
+b 130 150 64 34 Station
+
+# map | A park in the city
+The maps below show a public park in 1920 and today.
+@ 1920
+frame
+green 24 24 80 60 Rose garden
+b 190 24 90 40 Glasshouse
+circle 150 130 26 Fountain
+b 24 170 70 40 Bandstand
+green 200 160 80 60 Roses
+gate 150 240 Gate
+@ Today
+frame
+green 24 24 80 60 Rose garden
+b 190 24 90 40 Water garden
+circle 150 130 26 Roses
+b 24 170 70 50 Open-air theatre
+b 200 100 80 40 Playground
+b 200 160 80 60 Café
+gate 150 240 Gate
+= The maps show the layout of a public park in 1920 and at the present time.
+Overall, although the shape of the park and the position of its gate are the same as a century ago, nearly all of its features have been replaced. The park of today is aimed at active visitors and families, whereas the old one was mainly a place in which to admire plants.
+In 1920, the centre of the park was marked by a fountain. This has been removed, and roses now grow in its place. The glasshouse in the north-east corner has also disappeared, and a water garden has been laid out on the same spot.
+In the southern half, the bandstand in the west, where concerts used to be given, has made way for a slightly larger open-air theatre. The rose bed that once lay in the south-east has been replaced by a café. Directly to the north of it, a playground for children has been added in an area that was previously empty.
+The only part of the original park that has survived unchanged is the rose garden in the north-west.
+* Tək-tək saymaq əvəzinə overview-da ümumi istiqamət deyilir: bitkilərdən fəal istirahətə.
+* "has made way for", "has been laid out", "has survived unchanged": xəritə üçün hazır ifadələr.
+* "where concerts used to be given": əlavə məlumat relative clause ilə.
+
+# map | A road junction
+The maps below show a road junction near a town before and after it was changed.
+@ Before
+road h 130
+road v 150
+b 20 40 100 60 Houses
+b 180 40 100 60 Fields
+b 20 160 100 60 Petrol station
+b 180 160 100 60 Factory
+@ After
+road h 130
+road v 150
+circle 150 130 30 Roundabout
+b 20 40 90 60 Houses
+b 192 40 90 60 Supermarket
+b 20 164 90 56 Petrol station
+b 192 164 90 56 Offices
+path h 112 0 110
+
+# map | A university campus, now and planned
+The maps below show a university campus today and the plan for 2030.
+@ Today
+frame
+b 24 24 100 50 Science building
+b 24 100 60 60 Library
+b 170 24 110 90 Car park
+green 110 100 40 110 Lawn
+b 170 130 110 80 Student housing
+@ 2030
+frame
+b 24 24 100 50 Science building
+b 24 100 60 60 Library
+b 24 170 60 40 Bicycle park
+green 170 24 110 60 Garden
+b 170 92 110 30 Sports hall
+green 110 100 40 110 Lawn
+b 170 130 110 80 Student housing (6 floors)
+
+# map | A farm that became a museum
+The maps below show a farm in 1950 and the same place today.
+@ 1950
+frame
+b 24 24 90 44 Farmhouse
+b 24 90 90 60 Cow shed
+b 180 24 100 70 Barn
+green 140 120 140 100 Vegetable field
+circle 70 190 20 Pond
+@ Today
+frame
+b 24 24 90 44 Museum
+b 24 90 90 60 Restaurant
+b 180 24 100 70 Farm shop
+green 140 120 64 100 Garden
+b 214 120 66 100 Car park
+circle 70 190 20 Pond

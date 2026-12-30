@@ -1,0 +1,104 @@
+{
+"1": {
+"ex": "Mətndə Schulze-nin dostlarını əyləndirdiyi qeyd olunur, lakin kəşfinin ictimaiyyətə açıqlanıb-açıqlanmadığı barədə məlumat yoxdur. \"Amused his friends\" sadəcə şəxsi bir hərəkətdir, ictimaiyyətə açıqlama demək deyil.",
+"pp": []
+},
+"2": {
+"ex": "\"He could find no way to stop the process\" ifadəsi şəkillərin qalıcı olmadığını təsdiqləyir. \"Stop the process\" burada şəklin qaralmasının qarşısını almaq, yəni onu saxlamaq mənasındadır.",
+"pp": [
+[
+"not able to make his pictures last",
+"could find no way to stop the process"
+]
+]
+},
+"3": {
+"ex": "\"Some experts now think that it was several days\" ifadəsi dəqiq vaxtın məlum olmadığını göstərir. \"Some experts\" və \"think\" sözləri qeyri-müəyyənliyi vurğulayır.",
+"pp": [
+[
+"not certain how long it took",
+"some experts now think that it was several days"
+]
+]
+},
+"4": {
+"ex": "Mətndə Niépce-nin oğlunun hökumətdən \"pension\" aldığı deyilir, lakin onun Daguerre-ə kömək etdiyi barədə heç bir məlumat yoxdur. \"Pension\" almaq işdə iştirak etmək demək deyil.",
+"pp": []
+},
+"5": {
+"ex": "\"Gave it to the world as a present\" ifadəsi hökumətin prosesi satmadığını, əksinə, pulsuz hədiyyə etdiyini göstərir. \"Sold\" sözü ilə birbaşa ziddiyyət təşkil edir.",
+"pp": [
+[
+"sold the process",
+"gave it to the world as a present"
+]
+]
+},
+"6": {
+"ex": "\"The results were less sharp than Daguerre's plates\" ifadəsi Talbot-un şəkillərinin daha az detallı olduğunu bildirir. \"Less sharp\" ifadəsi \"more detail\" iddiasını təkzib edir.",
+"pp": [
+[
+"showed more detail",
+"results were less sharp"
+]
+]
+},
+"7": {
+"ex": "\"Asked him not to tell anyone about it\" rəhbərliyin ixtiranı gizli saxlamaq istədiyini və onu bazara çıxarmaqda maraqlı olmadığını göstərir. \"Not to tell anyone\" bu texnologiyanın istifadə olunmadığını təsdiqləyir.",
+"pp": [
+[
+"not interested in making use of",
+"asked him not to tell anyone about it"
+]
+]
+},
+"8": {
+"ex": "\"Washed away with oil of lavender\" cümləsində \"oil\" sözü boşluğu tamamlayır. \"Removed\" və \"washed away\" sinonim kimi istifadə olunub.",
+"pp": [
+[
+"unwanted parts were removed",
+"washed away"
+]
+]
+},
+"9": {
+"ex": "\"He used copper plates with a coating of silver\" cümləsində \"copper\" sözü tələb olunan cavabdır. \"Coating\" və \"layer\" sözləri bir-birini əvəz edir.",
+"pp": [
+[
+"layer of silver",
+"coating of silver"
+]
+]
+},
+"10": {
+"ex": "\"He used paper\" cümləsi Talbot-un hansı materialdan istifadə etdiyini göstərir.",
+"pp": []
+},
+"11": {
+"ex": "\"From this negative any number of positive copies could be made\" cümləsində \"negative\" sözü cavabı verir. \"Any number of\" və \"many\" ifadələri uyğunlaşır.",
+"pp": [
+[
+"many copies",
+"any number of positive copies"
+]
+]
+},
+"12": {
+"ex": "\"Already loaded with a film\" ifadəsi kameranın içində nə olduğunu göstərir.",
+"pp": [
+[
+"camera with a ... inside",
+"loaded with a film"
+]
+]
+},
+"13": {
+"ex": "\"One sent the whole camera to the factory\" cümləsində kameranın hara göndərildiyi dəqiq qeyd olunub.",
+"pp": [
+[
+"camera was sent back",
+"sent the whole camera"
+]
+]
+}
+}

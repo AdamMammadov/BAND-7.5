@@ -1,0 +1,105 @@
+# R32 | Time zones, the science of habits, the last generation without the internet
+@@ What time is it, please? | How the railways gave us one clock
+Until well into the nineteenth century every town had its own time. It was noon when the sun stood at its highest point, and since the sun needs a little while to travel from east to west it was noon in Bristol ten minutes later than in London. Nobody was troubled by this. A coach needed the whole day for the journey, and its guard carried a watch that had been adjusted to lose exactly as many minutes as the journey required. In the United States there were more than three hundred local times, and in the state of Wisconsin alone there were thirty-eight.
+The railway made this impossible. A timetable makes no sense if ten past eight means something different at every station. Moreover, trains going in opposite directions often used the same track, and were kept apart only by the clock. In August 1853 two trains collided in Rhode Island because the watch of one of the guards was slow, and fourteen people were killed. In Britain the Great Western Railway had introduced London time at all of its stations as early as 1840, and by 1855 nearly all public clocks in the country followed. A few towns resisted. In Oxford the great clock of Christ Church had two minute hands for a time, one for the city and one for the railway, and the cathedral there still holds its services five minutes after the hour by the rest of the world.
+In North America the matter was more complicated, for the country was too wide for a single time. Each company used the time of the city where it had its head office, and in the station of Pittsburgh there were six different clocks. A schoolteacher, Charles Dowd, was the first to propose that the land should be divided into zones, and spent more than ten years trying to convince the managers of the railways. In the end they adopted a similar plan by one of their own people. On Sunday 18 November 1883, the "day of two noons", clocks all over the country were stopped, and started again when a telegraph signal arrived. No law had been passed. The railways had simply decided it. Some preachers protested that the sun had been set in its place by God and not by a railway company. As for Dowd, he received a free ticket for all the lines as a sign of gratitude, and was killed by a train in 1904.
+Sandford Fleming, a Canadian engineer, wanted to go further. He is said to have missed a train in Ireland in 1876 because the timetable had confused morning and afternoon. He suggested a clock with twenty-four hours, and a system of twenty-four zones for the entire earth. For this the nations had to agree on a line from which to begin. In October 1884 the delegates of twenty-five countries met in Washington. There were several candidates, among them Paris, Berlin, the pyramids and Jerusalem. Greenwich won, chiefly because nearly three quarters of the world's ships already used charts that were based on it. The French did not vote for it. For another twenty-seven years they kept to Paris time, and when they finally gave in the law spoke only of "Paris time, less nine minutes and twenty-one seconds", without mentioning the name of Greenwich.
+On paper the zones are straight strips of fifteen degrees. In reality their borders wander about the map as politics requires. China, which is wide enough for five, has had only one since 1949, and in the far west of the country the sun rises in winter at about ten in the morning. Spain has been on the same time as Berlin since 1940, when its dictator wished to do Hitler a favour, and nobody has changed it back. This is one of the reasons why the Spanish eat their dinner so late. India and several other countries differ from their neighbours by half an hour, and Nepal by a quarter. When the island nation of Kiribati moved the date line in 1995, so that all of its islands should have the same day of the week, it became the first country in the world to greet the new millennium, and earned a good deal from it.
+Do we need zones at all? Two professors at Johns Hopkins University, an economist and an astronomer, have proposed that the whole world should use a single time. Pilots have been doing it for decades. It would be nine o'clock everywhere at the same moment, and in New York people would go to work at two in the afternoon and have lunch at five. No one would ever miss a telephone conference again. It sounds absurd, but no more so than Greenwich time must have sounded to a farmer in 1850. The sun has long ceased to tell us when to get up. It is only that we have not told it yet.
+== tfng
+T Before the railways, differences in local time did not cause problems. >> Nobody was troubled by this
+NG The accident in Rhode Island led to a new law. >> In August 1853 two trains collided in Rhode Island
+F American railway managers accepted Dowd's plan immediately. >> spent more than ten years trying to convince the managers
+T Greenwich was chosen mainly for a practical reason. >> chiefly because nearly three quarters of the world's ships already used charts that were based on it
+NG People in the west of China would like to have their own time zone. >> China, which is wide enough for five, has had only one since 1949
+F Spain has gone back to the time that it used before 1940. >> nobody has changed it back
+== notes ONE WORD ONLY | People, places and time
+- The [[guard]] of a coach had a watch that ran slowly on purpose
+- In Oxford, one clock had two minute [[hands]]
+- 1883: American clocks were restarted after a signal by [[telegraph]]
+- Fleming is said to have missed a [[train@He is said to have missed a train]] because of a mistake in a timetable
+- The time in [[Nepal]] differs from that of its neighbours by fifteen minutes
+- Kiribati changed the position of the [[date@moved the date line]] line
+- A single world time is already used by [[pilots]]
+
+@@ The twenty-one-day myth | What it really takes to form a habit
+A It takes twenty-one days to form a new habit. The sentence can be found in hundreds of books and on thousands of websites, and it can be traced back to a plastic surgeon. Maxwell Maltz noticed in the 1950s that his patients needed about three weeks to get used to a new nose. He also observed that he himself needed about the same time to feel at home in a new house. In 1960 he wrote a book in which he said that it took "a minimum of about twenty-one days". The book sold thirty million copies. In the course of time the words "a minimum of about" were lost.
+B Phillippa Lally, a psychologist at University College London, wished to know more precisely. In 2009 she asked ninety-six people to choose one thing that they wanted to do every day in the same situation, for example to drink a glass of water after breakfast or to run for fifteen minutes before dinner. Every day they reported whether they had done it, and how automatic it had felt. On average it took sixty-six days before the action no longer needed a decision. The glass of water was quicker, and the running slower. The differences between people were enormous, from eighteen days to two hundred and fifty-four. There was some comfort in the figures too. Those who had missed a single day were hardly thrown back at all.
+C What happens in the head during this time has been studied most closely in rats. Ann Graybiel, at the Massachusetts Institute of Technology, let them run through a simple maze at the end of which there was chocolate. At first their brains were busy the whole way. After some hundred runs they were active only at the beginning, when a sound was heard, and at the end, when the reward came. In between they were almost at rest. The brain had made one packet out of a long series of actions. This saves energy, and it is what allows us to drive home while we think about something else. It also explains why habits are so hard to get rid of. When there was no more chocolate the packet seemed to disappear, but a single piece was enough to bring it back in its complete form.
+D Wendy Wood, of the University of Southern California, let people write down every hour what they were doing. About forty-three per cent of their actions were done almost every day in the same place, usually while they were thinking of something different. We like to believe that we act because we want something. In reality it is often the place that acts. In one of her experiments people were given popcorn in a cinema. Some of it was fresh, and some was a week old and tasted of rubber. Those who were used to eating popcorn at the cinema ate just as much of the old as of the new, though they said that they did not like it. When the same people were shown music videos in a meeting room they left the old popcorn alone.
+E From this follows a piece of advice that is seldom given, because it does not flatter us. Do not rely on your will. People with strong self-control, as Wood and others have found, do not fight against temptation more successfully than others. They meet it less often. They do not have chocolate in the house, and they have put their running shoes in front of the door. A habit that is to disappear must be made a little more difficult, and one that is to grow a little easier. When Americans were asked how far they travelled to their gym, those who had to go about six kilometres went once a month, and those who had to go about four and a half went five times.
+F There are moments at which it is easier than usual to begin something new. Bas Verplanken, of the University of Bath, visited eight hundred households and encouraged them to live in a more environmentally friendly way. Half of them had moved to a new house in the last few months. They changed much more than the others, but only if they were reached within about three months of the move. After that the window had closed. When the old surroundings disappear the old signals disappear too, and for a short time we have to think about what we are doing. Anybody who starts a new job, has a child, or retires has such a window.
+G Is it desirable, then, to turn as much of life as possible into habit? William James, who called habit "the enormous fly-wheel of society", believed that one ought to hand over the details of daily life to it, so that the mind would be free for its proper work. There is a good deal in this. But a habit does not ask whether it is still good for us. It is a useful servant who has been told once what to do, thirty years ago, and has not been spoken to since.
+== paragraph
+an example of a statement that has been repeated incorrectly >> In the course of time the words "a minimum of about" were lost
+a comparison of the behaviour of the same people in two places >> When the same people were shown music videos in a meeting room
+the most suitable time for changing one's behaviour >> only if they were reached within about three months of the move
+an explanation of why habits can come back >> a single piece was enough to bring it back in its complete form
+== features researcher
+Phillippa Lally = The time that is needed to form a habit varies greatly. >> The differences between people were enormous
+Ann Graybiel = The brain has to do less work when an activity has become a habit. >> In between they were almost at rest
+Wendy Wood = A large part of what we do each day is connected with a particular place. >> done almost every day in the same place
+William James = Habits allow us to concentrate on more important things. >> so that the mind would be free for its proper work
+x: Maxwell Maltz
+== mcq
+Q What did Lally's study show about people who did not perform an action on one day? >> Those who had missed a single day were hardly thrown back at all
++ Their progress was not greatly affected.
+- They usually gave up.
+- They needed twice as long as the others.
+- They had chosen an activity that was too difficult.
+Q What is said about people with strong self-control? >> They meet it less often
++ They arrange their lives so that they are not tempted.
+- They are better at resisting temptation.
+- They take more exercise than others.
+- They do not like sweet things.
+Q What does the example of the gym illustrate? >> A habit that is to disappear must be made a little more difficult, and one that is to grow a little easier
++ Small obstacles have a large effect on what we do.
+- People do not enjoy sport.
+- Americans live too far from their workplace.
+- Exercise is more effective when it is done regularly.
+== summary ONE WORD ONLY | Not a perfect servant
+According to William James, habits can free the [[mind@so that the mind would be free]] from small decisions. The writer agrees, but compares a habit to a [[servant]] who goes on obeying an old order without asking whether it still makes sense.
+
+@@ Before and after | Those who remember life without the internet are getting fewer. What do they know?
+At some time in the 2050s, if one may believe the statisticians, somebody will die who was the last person on earth to have been grown up before the internet. There will be no announcement, and perhaps nobody will notice. The Canadian writer Michael Harris had this thought in his early thirties, when he was sitting between two screens with a telephone in his hand, and he wrote a book about it. We are, he says, the only people in history who will have known both, the life before and the life after. If we do not say what the difference was no one will ever be able to say it.
+I belong to these people, and I have been trying for some time to describe the difference to my students. It is harder than one would think. They know, of course, that we had to look things up in books and to meet at the station under the clock. They find this charming, as I used to find the stories about ration cards charming. But it is not a matter of the tools. A generation ago one could not be reached. I do not mean that one had switched something off. For the greater part of the day it was simply the case, as it is the case that one cannot fly. When I went for a walk nobody in the world knew where I was, and it did not occur to anyone, least of all to me, that this was a state that needed an explanation.
+Harris calls what has been lost "absence". I am not sure that he is not making it more beautiful than it was. There was a great deal of absence, and much of it was dreadful. I spent the whole summer of 1987 waiting for a letter from Prague. A boy in my village who did not like girls believed until he was twenty that he was the only one of his kind on earth, and today he would have found a hundred friends in an afternoon. My aunt died of an illness that anybody can now look up in three minutes. Whoever longs for the old days should be asked which of these things he would like to have back.
+And yet there is something that I miss, and the scholars have begun to find names for it. Betsy Sparrow, a psychologist at Columbia, showed in 2011 that we remember a fact less well when we expect to be able to look it up again, though we remember better where it can be found. This has been reported as a catastrophe. I do not think that it is one. Plato made the same complaint about writing, as we know because it was written down. What matters more to me is something that happens before remembering, namely wondering. In a restaurant in 1990 four people could argue for an entire evening about whether the capital of Australia was Sydney or Canberra. Nobody knew. Somebody told a story about a cousin in Melbourne, another drew a map on the tablecloth, and we ended, I believe, with kangaroos. Today it takes four seconds. The question has been answered, and there is silence.
+My students, when I tell them this, are polite. One of them asked me last term what we had done when we were bored, and wrote down the answer. But it would be a mistake to think that they have noticed nothing. In surveys nearly half of young people now say that they would rather have grown up in a world without the internet, and there has been a small fashion for telephones that can do nothing but telephone. I do not take the figure too seriously. It is easy to wish for something that one is certain never to get. It is remarkable all the same that they feel homesick for a country in which they have never been.
+What can we do for them, we who come from that country? Certainly not preach. Our own generation invented all this, after all, and is glued to the screen just as firmly; at the last dinner that I attended it was not the children who had to be told to put it away. Perhaps it is enough to pass on some of the customs of the place. That one may leave a question open until the next day. That one can go to a concert and have no proof of it. That a friend who does not answer for three days is not angry, but has a life. None of these is forbidden by any machine. They have merely gone out of use, like a path that is still there under the grass.
+Languages have been saved, as is well known, by a few old people who went on speaking them to their grandchildren. The grandchildren did not give up the new language on that account. They had two. I should be quite satisfied with that.
+== mcq
+Q Why does the writer think that his or her generation has a special role? >> If we do not say what the difference was no one will ever be able to say it
++ It is the only one that can compare two ways of living.
+- It is the first one that has used the internet at school.
+- It is the last one that will read books.
+- It invented the machines that we use today.
+Q What does the writer want to explain to students about the past? >> it did not occur to anyone, least of all to me, that this was a state that needed an explanation
++ Being out of contact was completely normal.
+- People used to switch off their telephones.
+- Life was more charming than it is today.
+- It was difficult to meet other people.
+Q Why does the writer mention the boy in the village? >> Whoever longs for the old days should be asked which of these things he would like to have back
++ to show that the past had serious disadvantages
+- to argue that people were less friendly in the past
+- to support Harris's idea of "absence"
+- to explain why people moved to the city
+Q What does the writer think of Sparrow's findings? >> This has been reported as a catastrophe. I do not think that it is one
++ They are not a reason to be worried.
+- They are not correct.
+- They prove that Plato was right.
+- They have not received enough attention.
+Q What is the point of the story about the restaurant? >> The question has been answered, and there is silence
++ Quick answers can bring an end to conversation.
+- People used to know less about geography.
+- People used to spend too much time in restaurants.
+- It is useful to have a map.
+== ynng
+Y The internet has made life easier for people who feel different from those around them. >> today he would have found a hundred friends in an afternoon
+NG The writer's students spend less time on the internet than other young people. >> My students, when I tell them this, are polite
+N The results of surveys of young people should be taken very seriously. >> I do not take the figure too seriously
+Y Older people are no better than young people at putting their telephones away. >> it was not the children who had to be told to put it away
+N Modern technology makes it impossible to keep old customs. >> None of these is forbidden by any machine
+== wordbank | Two languages
+The writer does not want to [[lecture@Certainly not preach]] young people, but would like them to learn some customs from the past. For example, they need not find an [[answer@one may leave a question open until the next day]] to everything at once. These customs have not disappeared, but are like a [[path@like a path that is still there under the grass]] that nobody uses. Just as children can grow up with two languages, young people could learn both ways of life without [[abandoning@did not give up the new language on that account]] the new one.
+x: understanding, mistake, warn, bridge, letter

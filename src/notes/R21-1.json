@@ -1,10 +1,28 @@
 {
 "1": {
-"ex": "\"The zip fastener is not one of them\" ifadəsi \"popular as soon as it had been invented\" fikrini birbaşa təkzib edir.",
-"pp": []
+"ex": "\"welcomed as soon as they appear\" dərhal populyarlaşmağı bildirir, lakin mətndə \"not one of them\" ifadəsi ilə bunun zəncirbəndə aid olmadığı vurğulanır.",
+"pp": [
+[
+"popular",
+"welcomed"
+]
+]
 },
 "2": {
-"ex": "\"Tended to jam\" və \"burst open\" ifadələri cihazın \"unreliable\" olduğunu göstərir.",
+"ex": "\"twenty million people\" ziyarətçi sayıdır, \"sold twenty\" isə satış sayıdır; rəqəmlər qarışdırılmamalıdır.",
+"pp": [
+[
+"Many visitors",
+"twenty million people"
+],
+[
+"bought",
+"sold"
+]
+]
+},
+"3": {
+"ex": "\"tended to jam\" və \"burst open\" cihazın işləmədiyini, yəni etibarsız olduğunu göstərir.",
 "pp": [
 [
 "unreliable",
@@ -12,34 +30,29 @@
 ]
 ]
 },
-"3": {
-"ex": "\"Twenty of them\" ifadəsi \"many visitors\" iddiasını təkzib edir, çünki bu çox kiçik bir rəqəmdir.",
-"pp": [
-[
-"Many visitors",
-"twenty of them"
-]
-]
-},
 "4": {
-"ex": "Mətndə Sundback-in işi və həyatı haqqında məlumat verilir, lakin onun və Judson-un maddi vəziyyətləri müqayisə edilmir.",
+"ex": "Mətndə Sundback-in iş prosesindən bəhs olunur, lakin onun və ya Judson-un maddi vəziyyəti barədə heç bir məlumat yoxdur.",
 "pp": []
 },
 "5": {
-"ex": "\"The boots were called Zippers\" cümləsi \"zipper\" sözünün əvvəlcə ayaqqabıya aid olduğunu təsdiqləyir.",
+"ex": "\"The boots were called Zippers\" ifadəsi adın əvvəlcə ayaqqabıya aid olduğunu, sonra isə zəncirbəndə keçdiyini təsdiqləyir.",
 "pp": [
 [
-"zipper",
-"Zippers"
+"kind of footwear",
+"boots"
+],
+[
+"first",
+"passed from the boot to the fastener"
 ]
 ]
 },
 "6": {
-"ex": "\"Not to hide the opening\" ifadəsi \"make the zips... invisible\" fikrini birbaşa təkzib edir.",
+"ex": "\"not to hide\" ifadəsi müəllifin zəncirbəndi gizlətmək əvəzinə, əksinə, \"draw attention to it\" ilə diqqəti ona çəkmək istədiyini göstərir.",
 "pp": [
 [
-"make the zips... invisible",
-"not to hide the opening"
+"make invisible",
+"hide"
 ]
 ]
 },
@@ -48,56 +61,55 @@
 "pp": []
 },
 "8": {
-"ex": "\"Pulled a row of hooks into a row of eyes\" cümləsi \"joined hooks and eyes\" mənasını verir.",
+"ex": "\"row of hooks into a row of eyes\" hissəsi cihazın necə birləşdiyini dəqiq izah edir.",
 "pp": [
 [
-"joined hooks and",
-"pulled a row of hooks into a row of"
+"by means of a slide",
+"a slide"
 ]
 ]
 },
 "9": {
-"ex": "\"Small metal teeth\" ifadəsi \"small teeth\" ilə eyni mənanı daşıyır.",
+"ex": "\"small metal teeth\" hissəsi Sundback-in istifadə etdiyi və bir-birinə keçən hissələri təsvir edir.",
 "pp": [
 [
 "small",
 "small metal"
+],
+[
+"fitted into each other",
+"fitted into the hollow of the next"
 ]
 ]
 },
 "10": {
-"ex": "\"For the money belts of sailors\" ifadəsi \"used by sailors\" mənasını verir.",
-"pp": [
-[
-"used by",
-"for the money belts of"
-]
-]
+"ex": "\"money belts of sailors\" və \"suits of airmen\" ifadələri zəncirbəndin kimlər tərəfindən istifadə edildiyini göstərir.",
+"pp": []
 },
 "11": {
-"ex": "\"Reached clothing by way of children\" ifadəsi \"recommended for the clothes of children\" mənasını verir.",
+"ex": "\"reached clothing by way of children\" zəncirbəndin uşaq geyimləri vasitəsilə populyarlaşdığını bildirir.",
 "pp": [
 [
-"clothes of",
-"clothing by way of"
+"recommended for",
+"reached clothing by way of"
 ]
 ]
 },
 "12": {
-"ex": "\"The decisive battle was fought over men's trousers\" cümləsi \"accepted for men's trousers\" mənasını verir.",
+"ex": "\"decisive battle was fought over men's trousers\" cümləsi zəncirbəndin bu geyim növü üçün qəbul edildiyini göstərir.",
 "pp": [
 [
-"accepted for men's",
-"fought over men's"
+"accepted for",
+"decisive battle was fought over"
 ]
 ]
 },
 "13": {
-"ex": "\"Certain of the quality\" ifadəsi \"control the quality\" mənasını verir.",
+"ex": "\"certain of the quality\" ifadəsi Yoshida-nın hər şeyi özünün istehsal etmə səbəbini, yəni keyfiyyətə nəzarəti açıqlayır.",
 "pp": [
 [
-"control the",
-"certain of the"
+"control",
+"be certain of"
 ]
 ]
 }

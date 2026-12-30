@@ -1,33 +1,28 @@
 {
 "27": {
-"ex": "\"concealed my prejudice\" ifadəsi müəllifin öz qərəzini gizlətmədiyini, yəni \"not neutral\" olduğunu etiraf etdiyini göstərir. \"I mention this... so that no one can say later that I had concealed my prejudice\" cümləsi birbaşa cavabdır.",
+"ex": "\"concealed my prejudice\" ifadəsi müəllifin öz qərəzini gizlətmədiyini, yəni \"not neutral\" olduğunu etiraf etdiyini göstərir.",
 "pp": [
 [
 "admit openly that he or she is not neutral",
-"concealed my prejudice"
+"so that no one can say later that I had concealed my prejudice"
 ]
 ]
 },
 "28": {
-"ex": "\"The reasons that the company gave were reasonable enough\" ifadəsi qərarın iqtisadi cəhətdən başa düşülən olduğunu bildirir. \"reasonable enough\" sözü \"understandable\" ilə eynidir.",
+"ex": "\"reasonable enough\" qərarın iqtisadi baxımdan başa düşülən olduğunu bildirir.",
 "pp": [
 [
 "understandable from an economic point of view",
-"reasons that the company gave were reasonable enough"
+"The reasons that the company gave were reasonable enough"
 ]
 ]
 },
 "29": {
-"ex": "Avstriya dəmiryolu şəbəkəni birləşdirərək uğur qazanıb. \"It had understood that the network was the point\" və \"trains that are divided and joined together... can connect a dozen cities\" hissəsi bunu təsdiqləyir.",
-"pp": [
-[
-"combined several routes with one another",
-"connect a dozen cities"
-]
-]
+"ex": "\"network was the point\" və müxtəlif qatarların birləşdirilməsi marşrutların əlaqələndirildiyini göstərir.",
+"pp": []
 },
 "30": {
-"ex": "Müəllif iqlim arqumentinin düzgün olduğunu, lakin təsirinin çox kiçik olduğunu düşünür. \"I do not entirely trust it\" və \"hardly be noticed in the statistics\" ifadələri təsirin az olduğunu göstərir.",
+"ex": "\"do not entirely trust it\" və statistikada \"hardly be noticed\" ifadələri arqumentin düzgün olsa da, təsirinin az olduğunu vurğulayır.",
 "pp": [
 [
 "effect is too small to matter much",
@@ -36,11 +31,11 @@
 ]
 },
 "31": {
-"ex": "Mətndə qatarların səs-küy səviyyəsi haqqında məlumat yoxdur. \"do not care to hear a stranger snore\" yalnız məxfilikdən bəhs edir, ona görə də məlumat çatışmır.",
+"ex": "Mətndə kabinələrin şəxsi olması haqqında məlumat var, lakin qatarların səs-küy səviyyəsinin dəyişməsi barədə heç nə deyilmir.",
 "pp": []
 },
 "32": {
-"ex": "Müəllif yanacaq vergisinin iqlimə daha çox kömək edəcəyini vurğulayır. \"would do more good by making sure that kerosene is taxed as petrol is\" cümləsi təsdiq edir.",
+"ex": "\"do more good\" ifadəsi təyyarə yanacağına vergi qoyulmasının iqlimə daha çox fayda verəcəyini təsdiqləyir.",
 "pp": [
 [
 "Taxes on fuel for planes would help the climate more than night trains",
@@ -49,25 +44,34 @@
 ]
 },
 "33": {
-"ex": "Mətn qatarların xərclərinin daha yüksək olduğunu göstərir. \"A train is charged for every kilometre of rail that it uses\" cümləsi təyyarələrin havaya pul ödəməməsi ilə ziddiyyət təşkil edir.",
+"ex": "\"charged for every kilometre\" və \"pays nothing for the air\" qatarların bu baxımdan üstünlüyü olmadığını, əksinə, xərc çəkdiyini göstərir.",
 "pp": [
 [
-"Trains have an advantage over planes with regard to the cost of using their routes",
-"A train is charged for every kilometre of rail that it uses"
+"advantage over planes with regard to the cost of using their routes",
+"A train is charged for every kilometre of rail that it uses, whereas an aircraft pays nothing for the air"
 ]
 ]
 },
 "34": {
-"ex": "Yeni yataq vaqonlarının alınması çox baha deyil. \"The cost would be about that of thirty kilometres of motorway\" ifadəsi bunun əlçatan olduğunu göstərir, \"too expensive\" fikrini təkzib edir.",
+"ex": "\"no secret\" ifadəsi nə edilməli olduğunun məlum olduğunu göstərir, yəni \"nobody knows\" fikri yanlışdır.",
 "pp": [
 [
-"too expensive for governments",
-"cost would be about that of thirty kilometres of motorway"
+"Nobody knows how the number of night trains could be increased",
+"What would have to be done is no secret"
 ]
 ]
 },
 "35": {
-"ex": "Avropa Komissiyası ideyaları dəstəkləyir, lakin konkret iş görmür. \"It welcomes a good many ideas\" ifadəsi, onların yalnız danışdığını, lakin real addım atmadığını göstərir.",
+"ex": "\"about that of thirty kilometres\" xərcin müqayisə oluna biləcəyini, lakin \"far more\" olmadığını göstərir.",
+"pp": [
+[
+"cost governments far more than new roads",
+"The cost would be about that of thirty kilometres of motorway"
+]
+]
+},
+"36": {
+"ex": "\"welcomes a good many ideas\" komissiyanın çoxlu ideyaları dəstəklədiyini, lakin əməli iş görmədiyini bildirir.",
 "pp": [
 [
 "talks more about the problem than it does",
@@ -75,8 +79,8 @@
 ]
 ]
 },
-"36": {
-"ex": "Yataq vaqonu daha az gəlir gətirir. \"they pay once, and in the daytime it stands in a siding\" ifadəsi adi vaqonun gündə bir neçə dəfə satılması ilə müqayisədə az gəlirli olduğunu göstərir.",
+"37": {
+"ex": "\"pay once\" və \"stands in a siding\" yataq vaqonlarının adi vaqonlardan daha az gəlir gətirdiyini göstərir.",
 "pp": [
 [
 "produces less income than an ordinary carriage",
@@ -84,17 +88,17 @@
 ]
 ]
 },
-"37": {
-"ex": "Yeni qatarlar tək səyahət edənlər üçün daha çox məxfilik təklif edir. \"with small cabins for people who travel alone\" hissəsi \"offer more privacy\" ilə üst-üstə düşür.",
+"38": {
+"ex": "\"small cabins for people who travel alone\" tək səyahət edənlər üçün məxfilik təmin edir.",
 "pp": [
 [
 "offer more privacy to single passengers",
-"small cabins for people who travel alone"
+"with small cabins for people who travel alone"
 ]
 ]
 },
-"38": {
-"ex": "Relslərdə işlər gecə aparılır. \"at night, when at last there is room on the tracks, they are repaired\" cümləsi gecə qatarlarının işlədiyi vaxtda təmirin aparıldığını təsdiqləyir.",
+"39": {
+"ex": "\"at night\" və \"when at last there is room\" təmir işlərinin gecə aparıldığını göstərir.",
 "pp": [
 [
 "usually carried out at the time when night trains are running",
@@ -102,12 +106,12 @@
 ]
 ]
 },
-"39": {
-"ex": "\"European Sleeper\" şirkətinin qurucuları vaqon tapmaqda çətinlik çəkiblər. \"It then took two years to find carriages\" cümləsi \"found it difficult\" fikrini təsdiqləyir.",
+"40": {
+"ex": "\"took two years to find\" vaqon tapmağın çətin olduğunu bildirir.",
 "pp": [
 [
 "found it difficult to obtain suitable carriages",
-"took two years to find carriages"
+"It then took two years to find carriages"
 ]
 ]
 }

@@ -1,0 +1,18 @@
+# A01 | Why cities are getting hotter | C1 | Məqalə: şəhərlər niyə kənddən isti olur və bu istiliyi necə azaltmaq olar.
+A=em:Narrator
+A: On a summer evening, somebody who cycles from the centre of a large city to its outskirts can feel the temperature fall on his skin. The difference may be as much as seven degrees. Scientists call it the urban heat island, and it has been known for two hundred years. An English pharmacist, Luke Howard, measured it in London as early as 1818.
+A: The causes are simple. Asphalt and concrete soak up the heat of the sun all day long and give it back at night, just when people are trying to sleep. Tall buildings stop the wind. Cars, factories and air conditioners add warmth of their own. An air conditioner, after all, does not destroy heat. It only moves it from the living room to the street, where the neighbours have to deal with it.
+A: What is missing is water. In the countryside a large part of the sun's energy is used up when moisture evaporates from leaves and soil. In a city the rain runs into the drains within minutes, and there is nothing left to evaporate.
+A: This is more than a question of comfort. Heat kills more people than storms and floods, although it seldom appears in the headlines, because its victims die quietly, at home, and most of them are old. During the heatwave of 2003 some seventy thousand people lost their lives in Europe. The number of deaths was highest on the top floors of old buildings, right under the roof.
+A: It is also a question of justice. In many cities the wealthy districts are full of trees, while the poorer ones consist mainly of stone. In some American towns the difference between two neighbourhoods on the same afternoon is five degrees or more, and one can still recognise on the temperature map which areas were refused loans by the banks ninety years ago.
+A: The good news is that hardly any other problem of this size can be dealt with by such ordinary means. A street with trees is several degrees cooler than one without. A roof that is painted white reflects most of the sunlight. In Medellin, in Colombia, the city planted thirty green corridors along its main roads and rivers, with the help of gardeners who had previously been unemployed, and within a few years the temperature there had dropped by about two degrees.
+A: Paris has opened its school yards, tearing up the asphalt and replacing it with soil, grass and shade. After lessons and at weekends the gates remain open, so that the neighbours can sit there as well. It is not an expensive idea. It only required somebody to notice that a school yard is a piece of a city, and that nobody uses it for two months every summer.
+A: A tree that is planted today will give real shade in about twenty years. That is the difficulty, for elections take place every four or five. Whoever plants it will hardly be thanked for it. But then, somebody planted the ones that we are sitting under now.
+== words
+soak up | udmaq, hopdurmaq
+use up | sərf edib qurtarmaq
+deal with | məşğul olmaq, həll etmək
+a heatwave | istilik dalğası
+lose one's life | həyatını itirmək
+tear up | söküb çıxarmaq
+the outskirts | şəhərin kənarı

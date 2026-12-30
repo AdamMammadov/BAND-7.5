@@ -42,11 +42,11 @@ function groups(blocks, first, src, id, listening) {
   const order = (hits, tag) => { let p = -1; for (const h of hits) { const c = h.u * 1e5 + h.k; if (c < p - (listening ? 0 : 0)) bad(`${id} ${tag} not in order: ${h.loc.slice(0, 60)}`); p = c; } };
   for (const b of blocks) {
     const [head, ...rest] = b.trim().split('\n');
-    const [h1, title = ''] = head.split('|').map(x => x.trim());
+    const [h1, title = '', fig] = head.split('|').map(x => x.trim());
     const [kind, ...lim_] = h1.split(' ');
     const lim = lim_.join(' '), L = rest.filter(l => l.trim());
     const start = n;
-    if (['form', 'notes', 'summary', 'flow', 'sentence', 'table', 'wordbank'].includes(kind)) {
+    if (['form', 'notes', 'summary', 'flow', 'sentence', 'table', 'wordbank', 'diagram'].includes(kind)) {
       const extra = L.filter(l => l.startsWith('x:')).flatMap(l => l.slice(2).split(',').map(s => s.trim()));
       const body = L.filter(l => !l.startsWith('x:')).join('\n');
       const a = {}, loc = {}, ex = {}, hits = [];
@@ -63,7 +63,7 @@ function groups(blocks, first, src, id, listening) {
       if (kind === 'wordbank') {
         const opts = [...Object.values(a).map(x => x[0]), ...extra].sort((x, y) => x.localeCompare(y)).map((o, i) => [LET[i], o]);
         out.push({ t: 'match', tag: 'wordbank', reuse: false, title, lead: `Complete the summary using the list of words, A-${LET[opts.length - 1]}, below.`, summary: text, opts, items: Object.keys(a).map(k => ({ n: +k, q: '', a: opts.find(o => o[1] === a[k][0])[0], loc: loc[k] })) });
-      } else out.push({ t: 'gap', tag: kind === 'table' ? 'notes' : kind, look: kind, lim, title, text, a, ex, loc });
+      } else out.push({ t: 'gap', tag: kind === 'table' ? 'notes' : kind, look: kind, fig, lim, title, text, a, ex, loc });
     } else if (['tfng', 'ynng'].includes(kind)) {
       const hits = [], items = L.map(l => { const m = l.match(/^(T|F|NG|Y|N)\s+(.*)$/), [q, s, x] = cut(m[2]), h = cite(s, q); hits.push(h); return { n: n++, q, a: m[1], loc: h.loc, ex: x }; });
       order(hits, kind);

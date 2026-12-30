@@ -1,0 +1,62 @@
+# P04 | The language of money | B2-C1 | Pul vərdişləri haradan gəlir və niyə ağıllı adamlar pis qərar verir.
+L=is:Laura, K=fa:Karim
+L: Today we're going to talk about something that people find harder to discuss than their health or their marriage. Karim, what is it?
+K: Their bank account.
+L: Why is that? If I ask you how old you are, you'll tell me. If I ask you what you earn, you'll look at the floor.
+K: Because we treat it as a mark out of ten for our whole life. If I tell you my salary, I'm afraid you'll think that's what I'm worth. And so nobody talks about it, and everyone believes that they're the only person who hasn't got a clue.
+L: You were a bank adviser for twelve years. What did you see on the other side of the desk?
+K: Very clever people doing very silly things. I had a surgeon who earned more in a month than I did in a year, and he was in debt up to his ears. And I had a school cleaner who owned two flats. There was hardly any connection between what people earned and how well they slept.
+L: So what made the difference?
+K: Habits, and most of them were older than the people thought. If you grew up in a family where money was always about to run out, you might become extremely careful. Or you might do the opposite, and spend it the moment you have it, because experience has taught you that it's going to disappear anyway.
+L: That's interesting, because from the outside the second person just looks irresponsible.
+K: Exactly. But from his point of view it makes perfect sense.
+L: Let's talk about some of the tricks that our minds play on us.
+K: My favourite is what's called mental accounting. Imagine you find fifty euros in the street. What do you do with it?
+L: I'd probably go out for a nice dinner.
+K: And if you got fifty euros more in your salary this month?
+L: I wouldn't even notice.
+K: It's the same fifty euros. It buys the same bread. But we put money into different boxes in our heads, and found money goes into the fun box.
+L: And is that a bad thing?
+K: Not if you know you're doing it. The dangerous one is when people have savings that earn one per cent, and at the same time a credit card debt that costs them twenty. I'd say, "Why don't you use the savings to pay off the card?" And they'd look at me as if I'd suggested selling a child. "But that's our holiday money."
+L: I have to admit that I've done that.
+K: Almost everybody has.
+L: What about shopping? Are there things that shops do that we don't notice?
+K: Plenty. The most effective one is also the oldest. If you put three wines on a shelf, for eight euros, fifteen and forty, most people will buy the one for fifteen. Take away the most expensive one, and suddenly most of them buy the one for eight.
+L: Even though nobody was ever going to buy the bottle for forty.
+K: It isn't there to be bought. It's there to make fifteen look reasonable. You'll find the same thing in coffee shops, with phone contracts, and with cars.
+L: So how do you protect yourself?
+K: With one simple rule. For anything over a certain sum, and you can choose it yourself, for me it's a hundred euros, I wait three days. I write it down with the date, and I go home. After three days I usually can't remember why I wanted it.
+L: And if you still want it?
+K: Then I buy it, and I enjoy it without feeling guilty. That's important. I'm not against spending. I'm against spending that you don't remember.
+L: What do you mean by that?
+K: I used to ask my customers to go through last month's statement with a red pen and underline everything that had made them happy. It was usually about a tenth. A dinner with friends, a book, a train ticket to visit somebody. The rest had just leaked out, a subscription here, a delivery there. Nobody had really decided to spend it.
+L: That's a rather sad picture.
+K: I think it's a hopeful one. It means that you can spend less without losing anything.
+L: Should children learn about this at school?
+K: Definitely, but not with worksheets. Give them a small amount, let them make mistakes with it, and don't rescue them. If you waste ten euros at the age of ten, it's the cheapest lesson you'll ever get. If you make the same mistake at thirty, it has three more zeros.
+L: And finally, what's the one thing you'd like people to take away from this?
+K: Talk about it. Ask a friend what they pay for their rent. Ask a colleague what they earn. The first minute is dreadful, and after that it's one of the most interesting conversations you'll ever have.
+L: So, Karim, what do you earn?
+K: I think we've run out of time.
+== words
+haven't got a clue | heç xəbəri yoxdur
+be in debt up to your ears | boğaza qədər borc içində olmaq
+run out | qurtarmaq
+from someone's point of view | kiminsə baxışından
+pay off | (borcu) tam ödəmək
+feel guilty | özünü günahkar hiss etmək
+leak out | sızıb getmək
+take away | (dərs kimi) götürmək, yadda saxlamaq
+== quiz
+Q What did Karim notice about his customers?
++ A high income did not mean that people managed money well.
+- Rich people never had debts.
+- People who earned little could not save.
+Q Why do shops offer a very expensive bottle of wine?
++ to make another one seem reasonable
+- because rich customers ask for it
+- because it brings the most profit
+Q What does Karim do before he buys something expensive?
++ He waits for three days.
+- He asks a friend for advice.
+- He compares the prices online.

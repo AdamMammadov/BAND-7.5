@@ -1,0 +1,60 @@
+# P03 | Tomorrow, I promise | B2 | Niyə vacib işi sonraya saxlayırıq və buna qarşı nə edə bilərik.
+A=al:Alice, D=da:Daniel
+A: Before we start, Daniel, when did you prepare for this programme?
+D: In the taxi.
+A: On the way here?
+D: On the way here. Which, I would argue, makes me the perfect guest for a programme about putting things off.
+A: Fair enough. So let me ask you, as somebody who has written a book on the subject. How late was the book?
+D: Fourteen months. My publisher has it framed on her wall, the letter in which I promised to deliver it in spring.
+A: Most of us think that people who put things off are lazy. Are we right?
+D: No, and that's the most important thing I've learned. A lazy person sits on the sofa and is perfectly happy. Somebody who's procrastinating is miserable. He's cleaning the oven, he's answering emails from last March, he's doing everything except the one thing that he ought to be doing. That isn't laziness. It's avoidance.
+A: Avoidance of what?
+D: Of a feeling, usually. We don't avoid the task, we avoid the way it makes us feel. If I open that document, I'll have to admit that I don't know how to begin. If I ring the dentist, I'll have to think about my teeth. And the moment we close the document we feel better. It's a tiny reward, and the brain learns very quickly from rewards.
+A: So we're actually training ourselves to do it.
+D: Exactly. Every time we run away, running away becomes a little easier.
+A: Then deadlines must be a good thing.
+D: They help, but only when they're close. A deadline in three months might as well be on another planet. There was a nice study with students who had to write three papers. One group was free to hand them all in at the end of the term. The other group had to choose fixed dates for each of them, with a penalty if they were late. You'd think that the free group would do better, since they had more flexibility. In fact they did worse.
+A: Because they left everything to the last week.
+D: As I would have done.
+A: But some people say that they work best under pressure.
+D: They say that because they only ever work under pressure. They've got nothing to compare it with. It's true that you become very focused the night before. What you don't have is time to notice that your main argument is wrong.
+A: All right, let's be practical. It's Sunday evening, I've got an essay to write, and I'm looking at my phone. What should I do?
+D: Make it smaller. Don't write the essay. Write one bad sentence. I mean it, a deliberately bad one. "This essay is about traffic and traffic is annoying." You can't fail at that. And then something interesting happens, because now there's a sentence on the page that is annoying you, and you want to fix it.
+A: So the hardest part is starting.
+D: The hardest part is always starting. We believe that we need to be motivated in order to act. It's mostly the other way round. You act, and then the motivation turns up, a bit late, like me.
+A: What about the phone?
+D: Put it in another room. Don't put it face down on the desk, that's what everybody does. Your brain knows it's there. It's like trying to diet with a cake on the table and a napkin over it.
+A: That's a horrible image.
+D: It works, though. The other trick is to finish in the middle. The writer Ernest Hemingway used to stop work when he knew what was going to happen next. So the following morning he didn't have to face an empty page. He just carried on.
+A: I've never heard that. I always try to get to the end of a chapter.
+D: And then the next day you're at the beginning of a new one, with nothing. Try stopping in the middle of a sentence. It feels wrong, and you can hardly wait to get back to it.
+A: Is there ever a good reason to put something off?
+D: Oh yes. Sometimes we delay because part of us knows that it's a bad idea. I put off buying a boat for ten years, and I'm very grateful to myself. And there's a kind of waiting that's useful. You read the question, you go for a walk, and your mind works on it in the background. The difference is simple. If you've started, a break is a break. If you haven't started, a break is an excuse.
+A: I'm going to write that down.
+D: When?
+A: Later.
+D: You see?
+A: Daniel, thank you so much. The book is called "Tomorrow", and it's out now.
+D: Finally.
+== words
+put something off | sonraya saxlamaq
+procrastinate | vacib işi yubatmaq
+fair enough | razıyam, haqlısan
+the other way round | əksinə
+turn up | gəlib çıxmaq
+carry on | davam etmək
+in the background | arxa planda
+an excuse | bəhanə
+== quiz
+Q According to Daniel, people who procrastinate are
++ avoiding an unpleasant feeling.
+- simply lazy.
+- usually happy.
+Q What did the study with students show?
++ Those with fixed dates did better.
+- Those with more freedom did better.
+- Penalties had no effect.
+Q Why did Hemingway stop before he had finished?
++ so that it would be easy to begin the next day
+- because he was tired
+- because he worked under pressure

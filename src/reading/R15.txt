@@ -53,7 +53,7 @@ x: Paul Broca
 == sentence ONE WORD ONLY
 - Information from every sense except smell passes through the [[thalamus]].
 - The Jahai find it as easy to name a smell as other people find it to name a [[colour/color]].
-- Problems with the sense of smell may be an early sign of [[disease@Parkinson's disease]].
+- A test with scented [[pens]] might help doctors to recognise some diseases early.
 
 @@ Too many hours | Would children learn more if they spent less time at school?
 Every autumn, when the results of international tests are published, ministers of education look at Finland and are puzzled. Finnish children start school at seven. They have about six hundred and fifty hours of lessons a year in the first classes, while Australian children have around a thousand. They get little homework, and between lessons they are sent out into the snow. And although the Finnish results are not what they were fifteen years ago, they are still better than those of many countries where pupils sit at their desks for half as long again.

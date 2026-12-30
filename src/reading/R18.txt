@@ -12,12 +12,12 @@ T People were wrong about what kind of substance graphite was. >> scholars thoug
 T The mine at Borrowdale was protected against thieves. >> was then flooded with water to keep out thieves
 F Conté's pencils were not as good as English ones. >> The result was not only as good as English graphite
 NG Thoreau made pencils while he was living in the woods. >> he wished to live simply in the woods
-F In the 1890s only yellow pencils contained graphite from Siberia. >> other makers painted theirs yellow as well, whatever was inside
+F All yellow pencils were of the same quality as the Koh-i-Noor. >> other makers painted theirs yellow as well, whatever was inside
 F Reckendorfer made a large profit from Lipman's patent. >> The buyer, Joseph Reckendorfer, was unlucky
 == table ONE WORD ONLY | People in the history of the pencil
 | Person | What he or she did | Result or detail |
 | Scheele | showed that graphite is a kind of [[carbon]] | the name "graphite" was introduced later |
-| the Bernacottis | put graphite inside a piece of [[wood@two pieces of wood]] | probably the first real pencil |
+| the Bernacottis | put graphite inside a piece of [[wood/juniper@two pieces of wood]] | probably the first real pencil |
 | Conté | mixed graphite with [[clay@mixed it with clay]] and heated it | pencils could be made harder or softer |
 | Thoreau | invented a [[machine]] for grinding graphite | the pencils won [[prizes]] |
 | Lipman | added an [[eraser]] to the pencil | a court decided that the patent was not valid |

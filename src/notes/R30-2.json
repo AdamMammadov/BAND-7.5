@@ -1,0 +1,104 @@
+{
+"14": {
+"ex": "İşıq miqdarının müqayisəsi ofis və çöl işığını qarşılaşdırır: \"500 lux\" və \"10,000\" rəqəmləri fərqi göstərir.",
+"pp": []
+},
+"15": {
+"ex": "Gözün funksiyasının kəşfi yeni bir hüceyrə növünün tapılmasıdır: \"new kind of cell\" və \"measure how bright it is\" bu funksiyanı izah edir.",
+"pp": []
+},
+"16": {
+"ex": "İnkişaf etdirilən məhsullar araşdırmadan sonra yaranan əşyalardır: \"spectacles\", \"special lamps\" və \"night mode\" birbaşa nümunələrdir.",
+"pp": []
+},
+"17": {
+"ex": "İnsanların niyə gec yatmasının səbəbi məzmunun insanı saxlamasıdır: \"always another one\" ifadəsi filmlərin və oyunların davamlı olduğunu bildirir.",
+"pp": [
+[
+"reason why people go to bed later",
+"Films, games and news are made in such a way that there is always another one"
+]
+]
+},
+"18": {
+"ex": "Görmə ilə əlaqəsi olmayan hüceyrələr görmə funksiyasını yerinə yetirmir: \"do not take part in seeing\" ifadəsi bunu təsdiqləyir.",
+"pp": [
+[
+"nothing to do with vision",
+"do not take part in seeing"
+]
+]
+},
+"19": {
+"ex": "Yuxunu gecikdirmək ekran oxumağın təsiridir: \"took them longer to fall asleep\" eyni mənaya gəlir.",
+"pp": [
+[
+"delayed sleep",
+"took them longer to fall asleep"
+]
+]
+},
+"20": {
+"ex": "Əvvəlki fəaliyyətdən asılıdır gün ərzindəki vəziyyəti vurğulayır: \"been out of doors\" günün əvvəlindəki fəaliyyəti göstərir.",
+"pp": [
+[
+"depends on what people have done earlier",
+"Someone who has been out of doors for some hours is well protected"
+]
+]
+},
+"21": {
+"ex": "Yuxunu yaxşılaşdırmadı ekran rənginin təsirsiz olduğunu göstərir: \"no difference\" müqayisə olunan qruplar arasında fərq olmadığını bildirir.",
+"pp": [
+[
+"did not improve sleep",
+"There was no difference between the first two"
+]
+]
+},
+"22": {
+"ex": "\"most sensitive to blue light\" gözün mavi işığa qarşı həssaslığını bildirir.",
+"pp": [
+[
+"react most strongly to",
+"most sensitive to"
+]
+]
+},
+"23": {
+"ex": "\"hormone\" melatonin maddəsini izah edir: \"releases a hormone called melatonin\" cümləsində qeyd olunur.",
+"pp": [
+[
+"a ... that prepares the body for sleep",
+"a hormone called melatonin, which tells the body that it is night"
+]
+]
+},
+"24": {
+"ex": "\"fire\" keçmişdəki işıq mənbəyini təsvir edir: \"only light in the evening comes from a fire\" ifadəsi ilə müqayisə edilir.",
+"pp": [
+[
+"light of a",
+"light in the evening comes from a fire"
+]
+]
+},
+"25": {
+"ex": "\"morning\" günün əvvəlində çölə çıxmağı tövsiyə edir: \"Go out in the morning\" mətnin son hissəsindədir.",
+"pp": [
+[
+"spending time outside in the",
+"Go out in the morning"
+]
+]
+},
+"26": {
+"ex": "\"room\" telefonun saxlanılacağı yeri bildirir: \"Put the telephone in another room\" birbaşa tövsiyədir.",
+"pp": [
+[
+"leaving the telephone in another",
+"Put the telephone in another room"
+]
+]
+}
+}

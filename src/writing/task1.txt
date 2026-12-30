@@ -1,0 +1,684 @@
+# line | % | Electricity production by fuel
+The line graph below shows the share of electricity produced from four sources in one European country between 1990 and 2020.
+x: 1990, 1995, 2000, 2005, 2010, 2015, 2020
+Coal: 58, 50, 42, 39, 31, 17, 4
+Gas: 6, 18, 33, 36, 40, 37, 35
+Nuclear: 24, 25, 20, 18, 16, 18, 16
+Renewables: 3, 3, 4, 6, 11, 26, 43
+= The line graph illustrates how the proportions of electricity generated from coal, gas, nuclear power and renewable sources changed in a European country over the 30 years to 2020.
+Overall, coal lost its dominant position almost completely, while renewables went from being negligible to being the largest single source. Gas also became far more important, whereas the contribution of nuclear power fell only modestly.
+In 1990, coal accounted for 58% of all electricity, more than twice as much as nuclear power, which came second with 24%. Its share then declined in every period, and the fall became steeper after 2010, so that by 2020 it stood at a mere 4%. Nuclear energy followed a much gentler path, fluctuating between 16% and 25% throughout.
+The other two sources moved in the opposite direction. The figure for gas soared from 6% to 33% in the first decade, overtook coal by 2010, when it peaked at 40%, and then slipped back slightly to 35%. Renewables, by contrast, were insignificant until 2005, when they supplied only 6%. Their share almost doubled in the following five years and then quadrupled, reaching 43% in 2020 and thus exceeding that of gas for the first time.
+* Overview-da dörd xəttin hamısı bir-iki cümlə ilə müqayisə olunub, rəqəm yoxdur.
+* Abzaslar istiqamətə görə bölünüb: düşənlər və qalxanlar.
+* "quadrupled", "almost doubled": özün hesabladığın müqayisə balı qaldırır.
+
+# line | million | Passengers on three kinds of transport
+The line graph below shows the number of passengers who used three kinds of public transport in a city each year between 2000 and 2024.
+x: 2000, 2004, 2008, 2012, 2016, 2020, 2024
+Bus: 210, 198, 185, 176, 168, 74, 131
+Metro: 120, 134, 156, 181, 205, 88, 214
+Tram: 35, 38, 37, 52, 66, 31, 79
+
+# line | kg | Fish and meat eaten per person
+The graph below shows how much of four kinds of food the average person in one country ate each year from 1980 to 2020.
+x: 1980, 1990, 2000, 2010, 2020
+Beef: 24, 21, 16, 13, 10
+Chicken: 11, 17, 24, 29, 33
+Pork: 19, 18, 17, 17, 14
+Fish: 8, 8, 9, 11, 12
+= The graph compares the average annual consumption of beef, chicken, pork and fish per person in one country over a 40-year period starting in 1980.
+Overall, people turned away from red meat and ate considerably more chicken, which rose from third place to become by far the most popular of the four. Fish also gained ground, although it remained a relatively minor part of the diet.
+At the beginning of the period, beef was the most widely eaten meat, at 24 kg per person, followed by pork at 19 kg. Consumption of beef then dropped steadily and had fallen by more than half, to just 10 kg, by 2020. The decrease in pork was much less marked. It stayed at around 17 to 18 kg until 2010 and only then dipped to 14 kg.
+Chicken showed the reverse trend. Starting at 11 kg, it overtook both pork and beef during the 1990s and tripled over the whole period, reaching 33 kg in the final year, which was nearly as much as the other three put together. The figure for fish remained flat at 8 kg for the first ten years, but had increased to 12 kg by 2020, slightly above that for beef.
+* "rose from third place", "gained ground": sadə artma feilindən daha dəqiqdir.
+* Hər rəqəmi yazmaq lazım deyil: pork üçün aralıq ("around 17 to 18 kg") kifayətdir.
+* "nearly as much as the other three put together": 33 və 36, yoxlanılmış hesab.
+
+# line | % | People living in cities
+The line graph below gives information about the percentage of the population living in cities in four countries from 1960 to 2020, with a forecast until 2040.
+x: 1960, 1980, 2000, 2020, 2040
+Brazil: 46, 65, 81, 87, 91
+China: 16, 19, 36, 61, 76
+Egypt: 38, 44, 43, 43, 50
+Kenya: 7, 16, 20, 28, 38
+
+# line | hours | Average working week
+The graph below shows the average number of hours worked per week by full-time employees in four countries between 1970 and 2020.
+x: 1970, 1980, 1990, 2000, 2010, 2020
+Country A: 48, 46, 44, 41, 38, 36
+Country B: 42, 41, 40, 40, 40, 39
+Country C: 44, 42, 39, 36, 34, 33
+Country D: 39, 41, 43, 45, 46, 44
+
+# line | % | Adults who smoke
+The line graph below shows the proportion of men and women who smoked in one country between 1960 and 2020.
+x: 1960, 1970, 1980, 1990, 2000, 2010, 2020
+Men: 61, 55, 46, 35, 29, 22, 15
+Women: 28, 36, 38, 31, 26, 19, 13
+
+# line | thousand | Visitors to three museums
+The line graph below shows the number of visitors to three museums in one city each month in 2023.
+x: Jan, Mar, May, Jul, Sep, Nov
+Science Museum: 42, 55, 58, 91, 60, 49
+Art Gallery: 38, 44, 63, 84, 71, 40
+History Museum: 21, 25, 27, 22, 26, 24
+
+# line | % | Shopping on the internet
+The graph below shows the percentage of adults in four age groups who bought goods online at least once a month between 2008 and 2024.
+x: 2008, 2012, 2016, 2020, 2024
+16-24: 31, 48, 66, 84, 88
+25-44: 36, 55, 70, 87, 91
+45-64: 18, 29, 44, 71, 79
+65+: 4, 9, 17, 46, 55
+
+# line | °C | Temperatures in three cities
+The line graph below shows the average temperature in three cities in different months of the year.
+x: Jan, Mar, May, Jul, Sep, Nov
+Oslo: -4, 1, 12, 18, 12, 1
+Nairobi: 20, 21, 19, 17, 19, 19
+Sydney: 24, 22, 16, 13, 17, 21
+
+# line | million tonnes | Household waste
+The graph below shows how much household waste was treated in three different ways in one country from 1995 to 2020.
+x: 1995, 2000, 2005, 2010, 2015, 2020
+Landfill: 24, 25, 21, 13, 7, 4
+Recycled: 2, 4, 8, 12, 14, 15
+Burned for energy: 3, 3, 4, 6, 9, 12
+= The graph shows the amounts of household waste that were sent to landfill, recycled or burned to produce energy in one country between 1995 and 2020.
+Overall, there was a radical change in the way in which waste was dealt with. Landfill, which had been by far the most common method, became the least common, whereas the other two grew steadily.
+In 1995, 24 million tonnes of rubbish were buried in landfill sites, eight times as much as was burned and twelve times as much as was recycled. The figure rose marginally to 25 million tonnes in 2000, but this was followed by a sharp and continuous decline. By 2010 the amount had almost halved, and in 2020 it stood at only 4 million tonnes.
+Recycling, on the other hand, expanded rapidly, from 2 million tonnes to 12 million tonnes by 2010, by which time it had nearly caught up with landfill. After that growth slowed down, and the figure levelled off at about 15 million. Burning waste for energy remained at around 3 million tonnes for the first five years, but then climbed to 12 million, with most of this increase taking place in the second half of the period.
+It is also noticeable that the total amount of waste changed very little, as it was 29 million tonnes at the beginning and 31 million at the end.
+* Son cümlə "gizli" məlumatdır: üç xəttin cəmi demək olar dəyişməyib.
+* "by which time it had nearly caught up with": past perfect yerində işlənib.
+* "marginally", "sharp and continuous", "levelled off": dəyişmə sürətinin üç fərqli təsviri.
+
+# line | $ | Price of three metals
+The line graph below shows the price per kilogram of three metals between 2012 and 2024.
+x: 2012, 2014, 2016, 2018, 2020, 2022, 2024
+Copper: 8, 7, 5, 6.5, 6, 9, 9
+Nickel: 17, 17, 9.5, 13, 14, 26, 17
+Tin: 21, 22, 18, 20, 17, 31, 30
+
+# line | % | Unemployment in three regions
+The line graph below shows the rate of unemployment in three regions of one country from 2005 to 2023.
+x: 2005, 2008, 2011, 2014, 2017, 2020, 2023
+North: 9, 8, 14, 12, 9, 11, 7
+Centre: 5, 5, 8, 6, 4, 7, 4
+South: 11, 10, 19, 21, 17, 18, 13
+
+# line | thousand | Students of three languages
+The graph below gives information about the number of students who took three foreign languages at universities in one country between 1985 and 2020.
+x: 1985, 1990, 1995, 2000, 2005, 2010, 2015, 2020
+French: 48, 47, 43, 38, 33, 29, 24, 19
+Spanish: 12, 15, 21, 28, 36, 41, 44, 43
+Mandarin: 1, 1, 2, 4, 9, 16, 19, 15
+
+# line | litres | Coffee, tea and soft drinks
+The line graph below shows the average amount of three drinks bought per person each week in one country between 1974 and 2014.
+x: 1974, 1984, 1994, 2004, 2014
+Tea: 1.9, 1.6, 1.2, 0.9, 0.7
+Coffee: 0.5, 0.7, 0.9, 1.1, 1.2
+Soft drinks: 0.6, 0.9, 1.3, 1.8, 1.5
+
+# line | % | Homes that people own or rent
+The graph below shows the percentage of households in one country that owned their home, rented it privately or rented it from the state between 1950 and 2020.
+x: 1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020
+Owned: 32, 42, 50, 57, 67, 70, 66, 64
+Rented privately: 50, 32, 19, 11, 9, 10, 16, 20
+Rented from the state: 18, 26, 31, 32, 24, 20, 18, 16
+= The graph shows how the proportions of households that owned their homes, or rented them from private landlords or the state, changed in one country between 1950 and 2020.
+Overall, owning a home became much more common, although this trend reversed slightly after 2000. Private renting, which was the most usual arrangement at the start, lost most of its importance before recovering somewhat, while the figure for state housing rose and then fell back.
+In 1950, exactly half of all households rented from a private landlord, compared with about a third (32%) that owned their homes. Within ten years the two had changed places. Home ownership went on growing without interruption until 2000, when it peaked at 70%, whereas private renting plunged to just 9% in 1990.
+Meanwhile, the proportion of people in state housing increased from 18% to 32% in the first three decades and overtook private renting in the 1960s. From 1980 onwards it declined steadily, and it ended the period at 16%, close to its original level.
+The most recent years saw a partial return to earlier patterns. Ownership dropped by six percentage points between 2000 and 2020, while the share of private tenants doubled to 20%, putting it ahead of state housing once again.
+* Dörd abzas: ümumi, sonra dövrlərə görə qruplaşdırma.
+* "the two had changed places", "putting it ahead of ... once again": müqayisəni qısa verir.
+* "percentage points" ilə "per cent" fərqi düzgündür: 70-dən 64-ə 6 percentage points.
+
+# line | % | Young people with a driving licence
+The line graph below shows the percentage of people in three age groups who had a driving licence in one country between 1980 and 2020.
+x: 1980, 1990, 2000, 2010, 2020
+17-20: 44, 48, 41, 36, 33
+21-29: 69, 75, 73, 66, 62
+70+: 15, 32, 45, 58, 68
+
+# bar | % | Reasons for choosing a university
+The bar chart below shows the reasons that students from two countries gave for choosing their university in 2023.
+x: Good reputation, Low cost, Near home, Particular course, Friends go there
+Country A: 46, 18, 12, 38, 9
+Country B: 27, 41, 36, 25, 17
+= The bar chart compares the reasons why students in two countries decided on a particular university in 2023.
+Overall, students in Country A were guided mainly by academic considerations, while those in Country B paid more attention to practical matters such as money and distance. In both countries, the presence of friends was the least important factor.
+The most frequent answer in Country A was the good reputation of the university, which was given by 46% of students, followed by the wish to take a particular course, at 38%. In Country B these two reasons were mentioned considerably less often, by 27% and 25% respectively.
+The pattern was reversed for the more practical factors. Low cost was the leading reason in Country B, where 41% of students named it, more than double the proportion in Country A (18%). Similarly, over a third of those in Country B wanted to study near home, which was three times the figure for Country A, where only 12% did so.
+Finally, relatively few respondents had been influenced by their friends, although this was nearly twice as common in Country B (17%) as in Country A (9%).
+* Əsas fikir qruplaşdırmadır: "academic considerations" və "practical matters".
+* Sorğu dili: the most frequent answer, was given by, named it, respondents.
+* "more than double", "three times the figure for": hər cütlük üçün hesab.
+
+# bar | minutes | Travelling to work
+The chart below shows the average time that people in five cities needed to travel to work by car and by public transport in 2022.
+x: Baku, Bogotá, Copenhagen, Manila, Toronto
+By car: 38, 52, 24, 61, 34
+Public transport: 46, 67, 29, 74, 55
+
+# bar | % | Free time of teenagers in 1995 and 2025
+The bar chart below compares how teenagers in one country spent their free time in 1995 and 2025.
+x: Meeting friends, Watching TV, Playing sport, Reading, Computer games
+1995: 34, 31, 17, 12, 6
+2025: 22, 14, 15, 7, 42
+
+# bar | € billion | Government spending
+The bar chart below shows how much the government of one country spent on five areas in 2000, 2010 and 2020.
+x: Health, Education, Pensions, Defence, Transport
+2000: 42, 38, 55, 24, 15
+2010: 61, 47, 74, 22, 19
+2020: 88, 52, 97, 25, 18
+= The bar chart shows the sums that a government spent on health, education, pensions, defence and transport in three different years between 2000 and 2020.
+Overall, spending increased in all five areas, but by very different amounts. Pensions were the largest item throughout, and health showed the fastest growth, whereas the budgets for defence and transport hardly changed.
+In 2000, the government spent 55 billion euros on pensions, compared with 42 billion on health and 38 billion on education. Over the next two decades, expenditure on pensions rose by about three quarters, to 97 billion. Health grew even more rapidly and more than doubled, reaching 88 billion in 2020, so that the gap between these two items narrowed.
+Education also received more money, although the increase was less impressive. It went up from 38 billion to 47 billion in the first decade, but only to 52 billion in the second, and as a result it had fallen far behind health by the end of the period.
+The figures for the remaining areas were much lower and more stable. Defence dipped slightly to 22 billion in 2010 before returning to about its original level, at 25 billion, while spending on transport remained below 20 billion in all three years.
+* Overview həm ortaq cəhəti ("increased in all five areas"), həm fərqi göstərir.
+* "by about three quarters": 55-dən 97-yə, artım 76%.
+* Az dəyişən iki sahə bir abzasda birlikdə verilib.
+
+# bar | % | Men and women in six professions
+The bar chart below shows the percentage of men and women in six professions in one country in 2021.
+x: Nursing, Teaching, Law, Medicine, Engineering, Police
+Women: 89, 72, 51, 48, 16, 31
+Men: 11, 28, 49, 52, 84, 69
+
+# bar | litres | Water needed to produce food
+The bar chart below shows how many litres of water are needed to produce one kilogram of six kinds of food.
+x: Beef, Cheese, Rice, Eggs, Bread, Potatoes
+Water: 15400, 5000, 2500, 3300, 1600, 290
+
+# bar | % | Sources of news by age
+The chart below shows the main source of news of people in four age groups in 2024.
+x: 18-29, 30-44, 45-59, 60+
+Social media: 58, 39, 21, 8
+News websites: 27, 34, 30, 17
+Television: 12, 22, 39, 58
+Newspapers: 3, 5, 10, 17
+= The bar chart illustrates where people in four different age groups mainly got their news in 2024.
+Overall, there was a clear divide between the generations. Younger people relied chiefly on social media, whereas older people preferred television. Printed newspapers were the least popular source, or shared last place but one, in every group.
+More than half of those aged 18 to 29 (58%) turned to social media for their news. This proportion decreased steadily with age, to 39% in the next group and 21% among people aged 45 to 59, and was a mere 8% among the over-60s. The figures for television were almost a mirror image of this. Only 12% of the youngest group named it as their main source, while exactly the same share of the oldest group, 58%, did so.
+News websites were most common among people in the middle of their lives, with around a third of those aged 30 to 44 and 30% of the next group using them. They were less important for the oldest respondents, at 17%.
+Newspapers were read by hardly anyone under 45, at 5% or less. Even in the oldest group they were the main source for only about one person in six, although this was twice as many as used social media.
+* "almost a mirror image": iki əks trendi bir ifadə ilə müqayisə edir.
+* "about one person in six": 17% üçün başqa deyim, eyni sözün təkrarından qaçır.
+* Yaş qrupları üçün fərqli adlar: the over-60s, the oldest respondents, those aged 30 to 44.
+
+# bar | thousand | Tourists from four regions
+The bar chart below shows the number of tourists from four regions who visited an island in summer and in winter in 2023.
+x: Europe, Asia, North America, Oceania
+Summer: 340, 120, 95, 18
+Winter: 160, 145, 40, 52
+
+# bar | % | Repairing or throwing away
+The bar chart below shows what people in one country did with five kinds of broken products in 2022.
+x: Clothes, Phones, Furniture, Bicycles, Kitchen machines
+Repaired: 24, 31, 28, 72, 15
+Thrown away: 58, 22, 41, 11, 63
+Kept unused: 18, 47, 31, 17, 22
+
+# bar | million | Books sold
+The bar chart below shows the number of printed books, e-books and audiobooks sold in one country in four years.
+x: 2009, 2014, 2019, 2024
+Printed books: 235, 180, 191, 196
+E-books: 5, 62, 48, 41
+Audiobooks: 4, 7, 19, 38
+
+# bar | % | Households with modern appliances
+The bar chart below shows the percentage of households that had certain appliances in 1980, 2000 and 2020.
+x: Washing machine, Dishwasher, Microwave, Freezer
+1980: 74, 3, 1, 41
+2000: 91, 25, 82, 87
+2020: 97, 52, 94, 95
+
+# bar | hours | Housework of men and women
+The chart below shows the average number of hours per week that men and women in four countries spent on housework and childcare in 2019.
+x: Sweden, Italy, Japan, Canada
+Women: 26, 36, 33, 28
+Men: 21, 14, 7, 18
+
+# bar | % | Pupils who learn a musical instrument
+The bar chart below shows the percentage of pupils who learned to play an instrument at three types of school between 2005 and 2020.
+x: 2005, 2010, 2015, 2020
+Primary schools: 38, 42, 35, 27
+State secondary schools: 21, 19, 15, 11
+Private secondary schools: 46, 47, 51, 50
+
+# bar | kg | Carbon dioxide from one journey
+The bar chart below shows the amount of carbon dioxide produced per passenger by four means of transport on journeys of two different lengths.
+x: Plane, Car (one person), Bus, Train
+200 km: 50, 34, 6, 7
+800 km: 125, 136, 22, 28
+
+# bar | % | What older people worry about
+The bar chart below shows the results of a survey in which people over 65 in two countries were asked what worried them most.
+x: Health, Money, Loneliness, Crime, Family
+Country A: 41, 12, 27, 9, 11
+Country B: 33, 35, 10, 14, 8
+
+# bar | % | Pupils who walk to school
+The bar chart below shows how children aged 5 to 10 travelled to school in one country in 1975 and 2015.
+x: On foot, By car, By bus, By bicycle
+1975: 71, 12, 11, 6
+2015: 46, 45, 7, 2
+
+# pie | % | How families spend their money
+The pie charts below show how an average household in one country spent its money in 1970 and 2020.
+x: Food, Housing, Transport, Clothing, Leisure, Other
+1970: 32, 18, 12, 11, 8, 19
+2020: 14, 31, 16, 5, 17, 17
+= The pie charts compare the spending of an average household in one country in 1970 and 2020.
+Overall, the share of money that was spent on basic goods such as food and clothing fell sharply, while housing and leisure took up a much larger part of the budget. Housing replaced food as the greatest expense.
+In 1970, nearly a third of household spending (32%) went on food, which was considerably more than on any other item. Fifty years later this proportion had dropped to 14%. Similarly, the figure for clothing more than halved, from 11% to only 5%, making it the smallest category in 2020.
+In contrast, housing accounted for 18% of expenditure in the first year but for as much as 31% in the second. The most striking relative increase was in leisure. It had been the least significant item in 1970, at 8%, yet its share more than doubled to 17% and thus exceeded that of food.
+Changes in the remaining categories were minor. Transport rose from 12% to 16%, and all other expenses decreased slightly, from 19% to 17%.
+* Pie chart-da "share, proportion, accounted for" işlət, "increased money" yazma: məbləğ yox, pay dəyişib.
+* "making it the smallest category": -ing quruluşu ilə nəticə.
+* Kiçik dəyişikliklər son abzasda bir cümlədə toplanıb.
+
+# pie | % | Energy used in a home
+The pie charts below show how energy was used in an average home in a cold and in a warm country in 2020.
+x: Heating, Cooling, Hot water, Appliances, Lighting
+Cold country: 57, 1, 19, 17, 6
+Warm country: 8, 34, 22, 27, 9
+
+# pie | % | Where people meet their partner
+The pie charts below show how couples in one country had first met in 1990 and in 2020.
+x: Friends, Work, School, Internet, Other
+1990: 35, 20, 21, 1, 23
+2020: 20, 11, 9, 41, 19
+
+# pie | % | Languages on the internet
+The pie charts below compare the languages of websites with the native languages of internet users in 2021.
+x: English, Chinese, Spanish, Arabic, Other
+Websites: 59, 2, 5, 1, 33
+Users: 26, 19, 8, 5, 42
+
+# pie | % | What an office throws away
+The pie charts below show the kinds of waste produced by offices, schools and restaurants in one city.
+x: Paper, Food, Plastic, Glass, Other
+Offices: 58, 12, 16, 4, 10
+Schools: 41, 29, 17, 2, 11
+Restaurants: 9, 55, 14, 16, 6
+
+# pie | % | Origin of students at a university
+The pie charts below show where the students of one university came from in 2000 and 2020.
+x: Same city, Same country, Europe, Asia, Other
+2000: 38, 44, 9, 5, 4
+2020: 21, 36, 14, 23, 6
+
+# pie | % | How a journey to work begins
+The pie charts below show how people in the centre and in the suburbs of a city usually travel to work.
+x: Car, Bus, Train or metro, Bicycle, On foot
+Centre: 14, 17, 28, 22, 19
+Suburbs: 56, 13, 24, 5, 2
+= The pie charts compare the ways in which people who live in the centre of a city and those who live in its suburbs normally get to work.
+Overall, the most noticeable difference concerns the car, which dominates in the suburbs but is the least common choice in the centre. People in the centre use a much more balanced mixture of transport, and many of them need no vehicle with an engine at all.
+In the suburbs, more than half of all workers (56%) go by car, which is four times the figure for the centre, where only 14% do so. By contrast, 22% of those in the centre cycle to work and a further 19% walk. Together these account for about two fifths of all journeys there, compared with only 7% in the suburbs, where distances are presumably longer.
+Public transport is of similar importance in both areas. Trains and the metro are the most popular option in the centre, at 28%, and come second in the suburbs with a slightly lower share of 24%. The bus is used by 17% of people in the centre and by 13% of those in the suburbs.
+* "Together these account for about two fifths": iki dilimi toplayıb müqayisə et.
+* "presumably" ehtiyatlı şərhdir; Task 1-də səbəb uydurma, bir söz kifayətdir.
+* Fərq birinci, oxşarlıq ikinci abzasdadır.
+
+# pie | % | Crops grown on farmland
+The pie charts below show the crops that were grown on farmland in one region in 1960, 1990 and 2020.
+x: Wheat, Maize, Rice, Vegetables, Other
+1960: 42, 9, 21, 12, 16
+1990: 35, 22, 18, 13, 12
+2020: 24, 41, 10, 17, 8
+
+# table | Hotels in four resorts
+The table below gives information about hotels in four holiday resorts in 2024.
+Resort | Number of hotels | Average price per night (€) | Rooms occupied in summer (%) | Rooms occupied in winter (%)
+Alta | 24 | 140 | 58 | 94
+Belmare | 86 | 115 | 97 | 22
+Corvo | 41 | 78 | 83 | 47
+Dunes | 12 | 260 | 76 | 71
+= The table provides information about the number and price of hotels in four holiday resorts and shows how full they were in summer and winter in 2024.
+Overall, the resorts differ greatly in size and price, and most of them depend heavily on one season. The smallest resort, Dunes, is the most expensive, and it is the only one that attracts guests almost equally throughout the year.
+Belmare has by far the most hotels, with 86, which is more than twice as many as Corvo and seven times as many as Dunes. It is a typical summer resort: practically all of its rooms (97%) are taken in the warm months, but fewer than a quarter in winter. The opposite is true of Alta, where 94% of rooms are occupied in winter and only 58% in summer.
+Corvo, the second largest resort, is also busier in summer, at 83%, although nearly half of its rooms are still in use in winter. It is the cheapest of the four, at 78 euros a night. In Dunes a room costs an average of 260 euros, more than three times as much. Nevertheless, over 70% of its rooms are booked in both seasons.
+* Cədvəldə bütün rəqəmləri köçürmə: oxşar və əks nümunələri seç.
+* "The opposite is true of Alta": iki sətri bir cümlə ilə bağlayır.
+* "Nevertheless": qiymət və doluluq arasında əlaqə göstərir.
+
+# table | Four ways of learning a language
+The table below shows the results of a study in which adults learned a language for six months by four different methods.
+Method | Hours per week | Cost per month (€) | Still learning after six months (%) | Average score (out of 100)
+Evening class | 4 | 90 | 61 | 64
+Private teacher | 2 | 240 | 82 | 71
+App | 3 | 10 | 18 | 42
+Living abroad | 30 | 1,100 | 95 | 88
+
+# table | Population of six cities
+The table below shows the population (in millions) of six cities in 1970, 2000 and 2030 (forecast).
+City | 1970 | 2000 | 2030
+Lagos | 1.4 | 7.3 | 20.6
+Delhi | 3.5 | 15.7 | 38.9
+London | 7.5 | 7.3 | 10.2
+Osaka | 15.3 | 18.7 | 18.7
+São Paulo | 7.6 | 17.0 | 23.8
+Milan | 2.9 | 2.9 | 3.2
+
+# table | Sleep of six animals
+The table below gives information about how long six mammals sleep, how much they weigh and how long they live.
+Animal | Sleep per day (hours) | Weight (kg) | Length of life (years)
+Bat | 20 | 0.01 | 16
+Cat | 13 | 4 | 15
+Human | 8 | 70 | 79
+Cow | 4 | 700 | 20
+Horse | 3 | 500 | 28
+Elephant | 3 | 5,000 | 65
+
+# table | Underground railways
+The table below gives details of the underground railway systems of five cities.
+City | Opened | Length (km) | Stations | Passengers per year (million)
+London | 1863 | 402 | 272 | 1,180
+Paris | 1900 | 226 | 308 | 1,480
+Tokyo | 1927 | 304 | 285 | 3,160
+Baku | 1967 | 41 | 27 | 230
+Shanghai | 1993 | 831 | 408 | 3,660
+
+# table | Satisfaction of passengers
+The table below shows the percentage of passengers who were satisfied with different aspects of a railway company in 2015 and 2023.
+Aspect | 2015 (%) | 2023 (%)
+Punctuality | 72 | 54
+Price | 38 | 31
+Cleanliness | 55 | 78
+Friendly staff | 81 | 83
+Internet on board | 24 | 69
+Information about delays | 41 | 63
+
+# table | Fair trade products
+The table below shows the sales of coffee and bananas with a fair trade label in five countries in 2010 and 2020 (in millions of euros).
+Country | Coffee 2010 | Coffee 2020 | Bananas 2010 | Bananas 2020
+United Kingdom | 38 | 62 | 47 | 55
+Switzerland | 14 | 41 | 18 | 24
+Germany | 21 | 97 | 9 | 38
+Belgium | 5 | 11 | 3 | 7
+Sweden | 9 | 34 | 2 | 12
+
+# table | Working from home
+The table below shows the percentage of employees in five sectors who worked from home at least one day a week in 2018, 2021 and 2024.
+Sector | 2018 | 2021 | 2024
+IT | 34 | 91 | 78
+Finance | 15 | 82 | 61
+Education | 9 | 77 | 14
+Retail | 3 | 12 | 6
+Health care | 2 | 11 | 8
+= The table shows what proportion of employees in five sectors worked from home for at least one day a week in three different years between 2018 and 2024.
+Overall, working from home became far more common in every sector in 2021 and then declined again. However, only in IT and finance did it remain a normal part of working life, and in retail and health care it was rare throughout.
+In 2018, about a third of IT staff (34%) worked at home at least once a week, more than twice as many as in finance. In the other three sectors fewer than one in ten employees did so. Three years later the picture had changed dramatically. The figure for IT had risen to 91%, while those for finance and education had increased more than fivefold and eightfold, to 82% and 77% respectively.
+By 2024 these sectors had developed in different directions. Almost four fifths of IT workers and 61% of those in finance still spent part of the week at home. In education, on the other hand, the figure had collapsed to 14%, only slightly above its original level.
+Retail and health care, where most tasks require direct contact with people, reached no more than 12% and 11% even in 2021, and these numbers had fallen to 6% and 8% by the end of the period.
+* Üç il üçün üç mərhələ: əvvəl, sıçrayış, sonra ayrılma.
+* "only in IT and finance did it remain": inversiya, band 8 qrammatikası.
+* "more than fivefold and eightfold ... respectively": 15-82 (5.5 dəfə), 9-77 (8.6 dəfə).
+
+# table | Four mobile phones
+The table below compares four mobile phones that were sold in 2024.
+Model | Price (€) | Weight (g) | Battery life (hours) | Sold in first month (thousand)
+Nova 5 | 290 | 178 | 31 | 410
+Orbit X | 1,090 | 221 | 24 | 265
+Pico | 450 | 129 | 14 | 92
+Terra | 520 | 264 | 58 | 57
+
+# mixed | Tourism on an island
+The charts below show the number of tourists who visited an island between 2005 and 2020 and the reasons for their visit in 2020.
++ line | thousand | Tourists per year
+x: 2005, 2010, 2015, 2020
+Tourists: 120, 190, 410, 640
++ pie | % | Reasons for the visit
+x: Beaches, Nature, Culture, Business
+2020: 48, 27, 16, 9
+= The line graph shows how many tourists came to an island each year between 2005 and 2020, and the pie chart gives the reasons for which people visited it in the final year.
+Overall, the island became much more popular, with the number of visitors growing more than fivefold. Most of those who came in 2020 did so in order to enjoy the beaches or the natural surroundings, and very few had professional reasons.
+In 2005, the island received 120,000 tourists. The figure rose moderately to 190,000 over the following five years, after which growth accelerated considerably. The number of visitors more than doubled between 2010 and 2015, to 410,000, and by 2020 it had reached 640,000.
+As regards the purpose of these visits, beaches were the main attraction for almost half of all tourists (48%). This would correspond to roughly 300,000 people, more than twice the total number of visitors in 2005. A further 27% came for the island's nature, while 16% were interested in its culture. Business trips made up the remaining 9%.
+* İki qrafik: hər birinə bir abzas, amma overview ikisini birləşdirir.
+* "This would correspond to roughly 300,000 people": iki qrafiki əlaqələndirən hesab (48% of 640,000).
+* "after which growth accelerated considerably": sürət dəyişməsi.
+
+# mixed | Causes of land damage
+The pie chart below shows the main reasons why farmland becomes less productive. The table shows how three regions of the world were affected by these causes.
++ pie | % | Causes worldwide
+x: Too many animals, Cutting down trees, Over-farming, Other
+Worldwide: 35, 30, 28, 7
++ table | Causes by region (% of land damaged)
+Region | Trees cut down | Over-farming | Too many animals | Total
+North America | 0.2 | 3.3 | 1.5 | 5.0
+Europe | 9.8 | 7.7 | 5.5 | 23.0
+Oceania | 1.7 | 0.0 | 11.3 | 13.0
+
+# mixed | Rainfall and temperature in a city
+The bar chart and the line graph below give information about the average rainfall and temperature in one city.
++ bar | mm | Rainfall
+x: Jan, Mar, May, Jul, Sep, Nov
+Rainfall: 12, 24, 85, 210, 160, 30
++ line | °C | Temperature
+x: Jan, Mar, May, Jul, Sep, Nov
+Day: 14, 21, 32, 33, 31, 22
+Night: 3, 9, 20, 25, 21, 10
+
+# mixed | Water use around the world
+The graph below shows how much water was used for three purposes worldwide in the twentieth century. The table shows water use in two countries in 2000.
++ line | km³ | Water used worldwide
+x: 1900, 1920, 1940, 1960, 1980, 2000
+Farming: 500, 700, 1000, 1500, 2300, 3000
+Industry: 30, 70, 150, 350, 700, 1050
+Homes: 20, 30, 50, 100, 200, 340
++ table | Water use in two countries, 2000
+Country | Population (million) | Irrigated land (km²) | Water used per person (m³)
+Brazil | 176 | 26,500 | 359
+Congo | 5.2 | 100 | 8
+
+# mixed | A company and its employees
+The charts below show the number of employees of a company between 1995 and 2020 and where they worked in 2020.
++ bar | thousand | Employees
+x: 1995, 2000, 2005, 2010, 2015, 2020
+Employees: 4, 7, 13, 12, 18, 21
++ pie | % | Where they worked in 2020
+x: Production, Research, Sales, Administration
+2020: 34, 31, 24, 11
+
+# mixed | Cinema visits
+The graph below shows how often people went to the cinema in one country, and the table shows the price of a ticket in the same years.
++ line | visits | Visits per person per year
+x: 1990, 1998, 2006, 2014, 2022
+Under 25: 5.1, 6.8, 6.2, 4.4, 2.3
+25 and over: 1.2, 1.9, 2.4, 2.6, 1.4
++ table | Average ticket price
+Year | Price (€)
+1990 | 3.80
+1998 | 5.10
+2006 | 6.90
+2014 | 8.40
+2022 | 10.70
+
+# mixed | Bicycles in a city
+The charts below give information about cycling in one city.
++ bar | % | Journeys made by bicycle
+x: 2008, 2012, 2016, 2020, 2024
+Journeys: 4, 7, 12, 19, 26
++ bar | % | Why people do not cycle (2008 and 2024)
+x: Danger, Weather, Distance, Theft
+2008: 61, 14, 17, 8
+2024: 23, 31, 28, 18
+
+# mixed | Electric cars
+The graph below shows the share of electric cars among new cars in three countries, and the table shows the number of charging points in 2024.
++ line | % | Share of electric cars
+x: 2014, 2016, 2018, 2020, 2022, 2024
+Country A: 13, 24, 39, 54, 79, 89
+Country B: 1, 2, 3, 6, 18, 27
+Country C: 0, 1, 1, 2, 6, 9
++ table | Charging points in 2024
+Country | Charging points | Points per 100 km of road
+Country A | 27,000 | 28
+Country B | 118,000 | 14
+Country C | 196,000 | 3
+
+# process | How honey is produced
+The diagram below shows how honey is produced and brought to the shops.
+Bees collect nectar from flowers
+Nectar stored in cells of the comb in the hive
+Bees fan it with their wings until water content falls to 18%
+Cells closed with wax
+Beekeeper removes frames from the hive
+Wax cut off with a warm knife
+Frames turned in a machine; honey runs out
+Honey filtered and left to stand for 2 days
+Filled into jars and labelled
+Sold in shops
+= The diagram illustrates the stages by which honey is made by bees and then prepared for sale.
+Overall, the process consists of ten stages and falls into two clearly different phases. The first four take place naturally inside and around the hive, while the remaining six are carried out by the beekeeper.
+To begin with, nectar is collected from flowers by bees and stored in the cells of the comb. The insects then fan it with their wings, which causes the water to evaporate, until its water content has fallen to 18%. When this point has been reached, the cells are sealed with wax.
+In the second phase, the frames that hold the comb are taken out of the hive by the beekeeper, and the wax is cut off with a warm knife. The frames are subsequently placed in a machine and turned, so that the honey runs out. After it has been filtered, the honey is left to stand for two days. Finally, it is poured into jars, which are labelled and delivered to shops.
+* Overview: mərhələ sayı + iki faza (təbii və insan işi).
+* Active (bees fan) və passive (is collected, are sealed) yerinə görə seçilib.
+* "until ... has fallen", "When this point has been reached": present perfect prosesin ardıcıllığını göstərir.
+
+# process | Making chocolate
+The diagram below shows how chocolate is made from cocoa beans.
+Cocoa fruits cut from the tree (twice a year)
+Fruits opened; beans and white flesh removed
+Beans covered with banana leaves for 5 to 7 days
+Dried in the sun for 1 week
+Transported by ship in bags of 60 kg
+Roasted at 130°C
+Shells removed
+Beans crushed to a thick liquid
+Mixed with sugar, milk and cocoa butter
+Poured into forms and cooled
+
+# process | From rain to tap water
+The diagram below shows how river water is treated before it reaches people's homes.
+Water taken from the river through a metal screen
+Chemicals added in a mixing tank
+Dirt sticks together and sinks to the bottom of a second tank
+Water passes through sand and gravel
+Chlorine added to kill bacteria
+Quality tested in a laboratory
+Water pumped to a tower on a hill
+Flows through pipes to homes
+
+# process | The life of a salmon
+The diagram below shows the life cycle of the salmon.
+Eggs laid among stones in the upper river (autumn)
+Young fish (3 to 8 cm) leave the eggs after 5 to 6 months
+Live in slow-moving water of the lower river for about 4 years
+Grow to 12 to 15 cm and swim to the sea
+Live in the open sea for about 5 years
+Grow to 70 to 76 cm
+Return to the river in which they were born
+Lay eggs and die
+loop
+= The diagram shows the different stages in the life of the salmon.
+Overall, this is a cycle that takes roughly ten years and in which the fish lives in three different environments: the upper river, the lower river and the open sea. It grows considerably on the way and finally returns to the place where it was born.
+The cycle begins in autumn, when eggs are laid among the stones of the upper river. After about five to six months the young fish, which are only between 3 and 8 cm long, leave the eggs. They then move to the lower river, where the water flows more slowly, and remain there for approximately four years.
+Once they have reached a length of 12 to 15 cm, the salmon swim out to sea. This is where most of their growth takes place. During the following five years they become about five times as long, measuring up to 76 cm.
+As adults, they make the journey back to the river from which they came. There they lay their eggs, after which they die, and the cycle starts again.
+* Təbii prosesdə active voice üstündür (fish move, swim, grow), sənaye prosesində passive.
+* "Overall": dövrün uzunluğu + üç mühit.
+* "in which", "where", "from which": relative clause-lar cümlələri bağlayır.
+
+# process | Recycling glass bottles
+The diagram below shows how glass bottles are recycled.
+Bottles left in containers in the street
+Collected by lorry
+Washed with high-pressure water
+Sorted by colour (brown, green, clear)
+Broken into small pieces
+Melted in an oven at 1,500°C with sand
+Shaped into new bottles
+Filled in a factory and sold in shops
+loop
+
+# process | Solar power for a home
+The diagram below shows how solar panels provide electricity for a house.
+Sunlight reaches panels on the roof
+Panels produce direct current
+Inverter changes it to alternating current
+Electricity used by lights and appliances
+Extra electricity stored in a battery
+Battery full: electricity sold to the public network
+At night: electricity comes from the battery, then from the network
+
+# process | How bread is made in a factory
+The diagram below shows how bread is produced in a large bakery.
+Wheat cleaned and ground to flour
+Flour mixed with water, yeast and salt (5 minutes)
+Dough cut into pieces of 800 g
+Left to rise in a warm room (50 minutes)
+Baked at 230°C (25 minutes)
+Cooled for 2 hours
+Cut into slices
+Put into bags and delivered during the night
+
+# process | Coffee from plant to cup
+The diagram below shows how coffee is grown and prepared for the shops.
+Young plants grown in shade for 1 year
+Planted in fields; first fruits after 3 to 4 years
+Red cherries picked by hand
+Flesh removed by machine
+Beans washed and dried in the sun (2 weeks)
+Sorted by size and colour
+Shipped to other countries
+Roasted at 220°C (12 to 15 minutes)
+Ground
+Packed without air and sold
+
+# process | Olive oil
+The diagram below shows how olive oil is made.
+Olives picked in autumn by hand or machine
+Leaves and small branches removed
+Olives washed in cold water
+Crushed to a paste between stones
+Paste stirred slowly for 30 to 40 minutes
+Pressed; oil and water run out
+Oil separated from water in a spinning machine
+Stored in steel tanks in the dark
+Filled into dark bottles
+
+# process | How rain is formed
+The diagram below shows the water cycle.
+Sun heats the sea
+Water evaporates (80% of water in the air comes from the oceans)
+Vapour rises, cools and forms clouds
+Wind carries clouds over the land
+Rain and snow fall
+Water flows into rivers and lakes
+Some water sinks into the ground
+Water returns to the sea
+loop
+
+# process | Making a cotton T-shirt
+The diagram below shows how a cotton T-shirt is produced.
+Cotton picked and seeds removed
+Cotton pressed and transported to a factory
+Cleaned and combed by machine
+Spun into thread
+Knitted into cloth
+Cloth washed and dyed
+Cut into pieces by laser
+Sewn together
+Checked, folded and packed
+
+# process | How a brick is made
+The diagram below shows how bricks are manufactured for the building industry.
+Clay dug out of the ground
+Placed on a metal grid; stones removed
+Mixed with sand and water
+Shaped by a wire cutter or in a mould
+Dried in an oven (24 to 48 hours)
+Heated at 200 to 980°C, then up to 1,300°C
+Cooled for 48 to 72 hours
+Packed and delivered

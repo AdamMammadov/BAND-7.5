@@ -1,0 +1,84 @@
+{
+"1": {
+"ex": "Mətndə çariçə Leizunun çay içdiyi və əfsanənin ümumi faktları ehtiva etdiyi bildirilir, lakin onun ipəyi geyinən ilk şəxs olması barədə heç bir məlumat verilmir.",
+"pp": []
+},
+"2": {
+"ex": "İpəkqərdəyinin insan qayğısına o qədər öyrəşdiyi və çöldə \"would not survive\" sağ qalmayacağı qeyd olunur.",
+"pp": [
+[
+"depends on human beings",
+"human care"
+]
+]
+},
+"3": {
+"ex": "İpəyin pul əvəzinə \"in place of money\" istifadə olunduğu birbaşa təsdiqlənir.",
+"pp": [
+[
+"means of payment",
+"place of money"
+]
+]
+},
+"4": {
+"ex": "Plininin ipəyin ağaclarda böyüdüyünə inandığını bildirən \"believed that it grew on trees\" ifadəsi onun bu prosesi bilmədiyini sübut edir.",
+"pp": []
+},
+"5": {
+"ex": "Demək olar ki, heç bir tacirin bütün məsafəni qət etmədiyini göstərən \"Hardly any trader\" ifadəsi iddiaya ziddir.",
+"pp": []
+},
+"6": {
+"ex": "Pasterin həyatında heç vaxt ipəkqurduna toxunmadığını bildirən \"never touched a silkworm in his life\" ifadəsi onun təcrübəsizliyini təsdiqləyir.",
+"pp": [
+[
+"had no experience",
+"never touched a silkworm in his life"
+]
+]
+},
+"7": {
+"ex": "İpəyin dünya tekstilinin beşdə bir faizindən az hissəsini təşkil etdiyini bildirən \"less than a fifth of one per cent\" ifadəsi onun hələ də geniş istifadə olunduğunu təkzib edir.",
+"pp": []
+},
+"8": {
+"ex": "Tırtılların təxminən bir ay ərzində yalnız tut ağacının yarpaqlarını yediyini bildirən \"eat nothing but the leaves\" ifadəsindən cavab əldə olunur.",
+"pp": [
+[
+"fed on",
+"eat"
+]
+]
+},
+"9": {
+"ex": "Barama qurdlarının çərçivəyə dırmaşıb üç gün ərzində işi bitirdiyini göstərən \"three hundred thousand times in three days\" ifadəsi cavabı verir.",
+"pp": [
+[
+"produce a cocoon",
+"begin to spin"
+]
+]
+},
+"10": {
+"ex": "Kəpənəyin sapı qırmaması üçün baramaların buxara verildiyini bildirən \"put into steam\" ifadəsi cavabdır.",
+"pp": [
+[
+"treated with",
+"put into"
+]
+]
+},
+"11": {
+"ex": "Sapların toxuna bilməsi üçün bir neçəsinin birlikdə burulmalı olduğunu qeyd edən \"strong enough to be woven\" ifadəsindən tapılır.",
+"pp": []
+},
+"12": {
+"ex": "Şahzadənin yumurtaları saçında gizlətdiyini bildirən \"hidden the eggs in her hair\" ifadəsi cavabı göstərir.",
+"pp": []
+},
+"13": {
+"ex": "Sınıq sümüklər üçün ipəkdən kiçik vintlərin düzəldildiyini bildirən \"tiny screws for broken bones\" ifadəsindən müəyyən edilir.",
+"pp": []
+}
+}

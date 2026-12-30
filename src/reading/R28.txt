@@ -1,0 +1,111 @@
+# R28 | Coffee houses, how babies learn to walk, the right to be forgotten
+@@ Penny universities | The coffee houses of London
+In 1652 a young man from the Ottoman city of Smyrna, Pasqua Rosée, opened a stall in a narrow lane in the City of London and began to sell a black, bitter drink that had been known in Yemen for two centuries. He had come to England as the servant of a merchant, whose friends had called so often to taste his coffee that the merchant could no longer get any work done, and helped him to set up a business of his own. Rosée advertised it with a printed sheet, according to which it was good for the eyes, prevented headaches and coughs, and would "make you fit for business". It did not please everybody. Those who tasted it for the first time compared it to ink, soot, mud and old shoes. Yet within a couple of years he is said to have sold more than six hundred dishes a day, and by the end of the century there were several hundred coffee houses in the city.
+It was not for the taste that people came. Water was unsafe, and until then most Londoners had been slightly drunk from morning until night, since they drank weak beer at breakfast. Coffee, for which water had to be boiled, produced a sober crowd for the first time. For one penny a guest received a cup, a place near the fire, the newspapers, and the conversation of anyone who happened to sit at the same long table. He was expected to turn to his neighbour and ask, "What news have you?" Rank was left at the door, at least in theory. A lord might find himself next to a bookseller. Because a person who listened well could pick up a good education in this way, the houses were called penny universities.
+Each of them soon had its own public. Doctors met at one and lawyers at another, clergymen argued at Child's, and at the Grecian members of the Royal Society are said to have cut up a dolphin on a table. Isaac Newton was among the guests there. At Edward Lloyd's, near the docks, there were captains and shipowners, and Lloyd supplied them with reliable news about ships that had arrived or been lost. Merchants who were prepared to carry a part of the risk of a voyage, in return for a payment, wrote their names under a contract. From this grew Lloyd's of London, which is still one of the largest insurance markets in the world, and whose attendants are called waiters to this day. The Stock Exchange began in the same way at Jonathan's.
+Not everyone was pleased with so much conversation. King Charles II suspected that plots against him were being made over the cups, and in December 1675 he ordered that all coffee houses should be closed. The protest was so loud, and came from so many directions, that he withdrew the order after eleven days, two days before it was to come into force. A year earlier a pamphlet had appeared with the title "The Women's Petition against Coffee". It complained that the "drying" drink had robbed husbands of their strength, and that they were never at home. It is doubtful whether it was written by women at all. There was also an answer, in which the men defended themselves. Women were, as a rule, not to be seen in the coffee houses, except behind the counter, where a good many of them were the owners.
+Visitors from abroad were astonished by the freedom with which everything was discussed. The Abbé Prévost called the coffee houses "the seats of English liberty". It is tempting to see in them the beginning of modern journalism, and with some reason. The Tatler, which Richard Steele started in 1709, dated its articles from various coffee houses according to their subject, poetry from Will's and foreign news from the St James's. At Button's there was a lion's head of marble with an open mouth, into which readers could throw their letters to the editor.
+By the middle of the eighteenth century the great time was over. Some houses had been turned into private clubs for the rich, where nobody had to sit next to a bookseller any more. Others became simple eating places or taverns. Above all, the English had begun to drink tea. The East India Company, which had to buy its coffee from others but had good connections with China, did everything to promote it, and tea was easy to make at home. A coffee bean has to be roasted, ground and boiled, while for tea one needs only hot water. With it the conversation moved from the street into the living room, and women took part in it, or even led it.
+In our own time the coffee house has come back, and it is fuller than ever. One gets a cup, a warm place and something that connects one with the news of the whole world. Only the long table is missing, and hardly anyone would think of turning to his neighbour to ask what news he has.
+== tfng
+T A merchant helped Pasqua Rosée because his own work was being interrupted. >> the merchant could no longer get any work done
+F Most people enjoyed the taste of coffee when they first drank it. >> compared it to ink, soot, mud and old shoes
+F Different professions usually met in the same coffee houses. >> Doctors met at one and lawyers at another
+NG Isaac Newton preferred coffee to tea. >> Isaac Newton was among the guests there
+F The coffee houses had to close for eleven days in 1675. >> he withdrew the order after eleven days, two days before it was to come into force
+T Some coffee houses were run by women. >> a good many of them were the owners
+NG Tea was cheaper than coffee in the eighteenth century. >> tea was easy to make at home
+== notes ONE WORD ONLY | The importance of coffee houses
+## Everyday life
+- People became more sober, because coffee replaced weak [[beer]] at breakfast
+- For a small sum, guests could read [[newspapers]] and take part in discussions
+## Business
+- Lloyd's began as a meeting place for people who were connected with [[ships]], and is now an important market for [[insurance]]
+## Politics and the press
+- King Charles II was afraid of [[plots]]
+- Letters to a newspaper could be put into the mouth of a [[lion/lion's]]
+
+@@ Fourteen thousand steps | How babies learn to walk, and what we can learn from them
+A At the age of about twelve months a human being does something that no other mammal has ever made its habit. It lets go of the sofa, rises on its hind legs, and walks. To the parents it looks as if a switch had been turned on. Karen Adolph, who runs a laboratory for infants at New York University, knows that it is not so. She has fitted small children with sensors, filmed them for thousands of hours, and counted. In one hour of play a child who has just learned to walk takes on average 2,368 steps and falls seventeen times. In the course of a day this would come to some fourteen thousand steps, a distance equal to forty-six football fields, and about a hundred falls.
+B Why do they put up with it? An experienced crawler can go wherever he wants to, quickly and without pain. Adolph found the answer in her numbers. Children who begin to walk do not fall any more often than crawlers do if one takes into account how far they have travelled. They simply go much further and much faster. And they see more. When a child crawls its eyes are fixed mainly on the floor. As soon as it stands up it can see the whole room, the faces of its parents, and the cat, and it can carry something to them in its hands.
+C Until the middle of the last century it was believed that walking developed by itself as the nerves ripened, in the same order and at about the same time in every child. The American Arnold Gesell drew up tables on the basis of this theory, and they are still hanging in some doctors' waiting rooms. They have caused a great deal of unnecessary worry. In parts of northern China babies used to spend many hours a day lying on their backs in bags of fine sand, which kept them dry, and they walked several months later than American children. In some parts of Kenya and Jamaica, on the other hand, mothers massage and stretch their children and let them practise sitting and standing, and there they walk at ten months or even earlier. All of these children walk equally well in the end.
+D What babies learn is, surprisingly, not a fixed movement. Adolph built a platform with a slope whose angle could be changed. Babies who had been crawling for some months knew exactly which slopes they could manage and which they could not. When the same babies began to walk they marched over the edge without hesitation, and had to be caught again and again. It took them weeks of practice before their judgement was as good as it had been. They had not learned to be afraid of heights. They had learned what their bodies could do in a certain position, and with a new position they had to begin again.
+E Nor do they go anywhere in particular. In another study infants were watched in a room full of toys, and later in the same room when it was empty. They walked about just as much in both. Most of their journeys had no recognisable aim. They stopped in the middle of the room, turned round, and went off in a different direction. Adults, who prefer to do things efficiently, would call this a waste of energy. But a child who always took the shortest way to its goal would learn only one way of walking. By doing everything in every possible manner it becomes able to deal with a carpet, a step and a wet floor.
+F Engineers have taken note. For a long time robots were programmed with exact instructions for each movement, and fell over as soon as a cable lay in their path. Jitendra Malik and Ashish Kumar, at Berkeley, took a different course. They let a robot with four legs practise in a computer simulation in which the ground was constantly being changed, sometimes slippery, sometimes soft or uneven, and in which it was allowed to fall as often as it liked. After it had gathered experience equal to several years it was put on a real mountain path, and walked. Adolph has herself worked with programmers. Robots that had been trained on the winding paths of real infants, she reports, played football better than those that had been trained to walk in straight lines and squares.
+G It would be a mistake to turn this into a method of education. Nobody needs a training plan for a baby, and studies of the frames on wheels in which babies are placed so that they can "walk" earlier have shown that they delay walking and cause thousands of accidents a year. Canada has forbidden them. What a child needs is a floor, something interesting, and adults who do not cry out every time it falls. Anyone who has watched it for an hour may ask himself when he last did something a hundred times badly in one day, and went on because he wanted to see the cat.
+== paragraph
+a product that has a harmful effect >> they delay walking and cause thousands of accidents a year
+a theory that has made parents anxious >> They have caused a great deal of unnecessary worry
+a comparison of what children can see in two positions >> When a child crawls its eyes are fixed mainly on the floor
+evidence that children lose an ability for a time >> they marched over the edge without hesitation
+== multi
+Q Which TWO statements about infants who are learning to walk are made in the passage? >> Most of their journeys had no recognisable aim
++ They often walk without wanting to reach anything.
++ They walk at different ages in different cultures.
+- They walk more when there are toys in the room.
+- They fall more often for each metre than children who crawl.
+- They walk better in the end if they begin early.
+== sentence ONE WORD ONLY
+- In northern China, babies used to lie in bags filled with [[sand]].
+- Kumar and Malik's robot learned to walk in a computer [[simulation]].
+- Robots that copied the paths of infants were better at playing [[football@played football better]].
+== mcq
+Q What did Karen Adolph find out about new walkers? >> They simply go much further and much faster
++ They fall more often mainly because they move more.
+- They prefer crawling when they are tired.
+- They fall about as often as adults.
+- They become afraid of falling after some time.
+Q According to the passage, a child learns to walk well by >> By doing everything in every possible manner
++ trying out many different ways of moving.
+- repeating exactly the same movement.
+- always choosing the shortest way.
+- being held by its parents.
+Q Why were the first robots not good at walking? >> were programmed with exact instructions for each movement
++ They were not able to react to unexpected situations.
+- They were too heavy.
+- They had only two legs.
+- They had not been tested for long enough.
+Q What does the writer suggest in the last sentence? >> when he last did something a hundred times badly in one day
++ Adults could learn from the persistence of children.
+- Adults should watch their children more carefully.
+- Adults should walk more every day.
+- Adults have forgotten how they learned to walk.
+
+@@ The right to be forgotten | The internet never forgets. Should it be made to?
+In 1998 a Spanish newspaper printed a short notice. The house of a man named Mario Costeja González was to be sold by auction, because he had debts. The debts were paid, and the matter would have been forgotten, as such matters have been forgotten at all times. But some years later the newspaper put its old issues on the internet, and from then on anyone who typed Mr Costeja's name into a search engine learned as the first thing about him that he had once been unable to pay his bills. He was a lawyer, and he went to court. In May 2014 the highest court of the European Union decided that he was right. Since then a search engine has been obliged, at the request of a citizen, to remove links to information about him that is "inadequate, irrelevant or no longer relevant". It is one of the smaller ironies of legal history that he is now known all over the world as the man with the debts.
+In the United States the judgement was received with horror. A society in which people can have the truth removed, it was said, is on the way to a dictatorship. George Orwell was quoted, as he always is on such occasions. I understand the concern, but I think that it is based on a misunderstanding. Nothing was removed from the archive of the newspaper. Anyone who wishes to study the auctions of the year 1998 can still do so. What has gone is only the arrow that pointed at the notice whenever somebody looked for the man. There is a difference between a book that has been burnt and a book that is no longer lying open on the table at every dinner party.
+Human beings have always been able to rely on the fact that others forget. It was never a virtue, only a weakness, and it was a very useful one. The drunken speech at a cousin's wedding faded, and after ten years there were three different versions of it. Societies have even built this weakness into their laws. In most countries a minor crime is deleted from the records after some time, so that a man who stole a bicycle at eighteen can become a bus driver at thirty. Viktor Mayer-Schönberger, a professor at Oxford, has pointed out that for thousands of years remembering was difficult and expensive, while forgetting happened by itself. Computers have reversed this. It now takes no effort to keep everything, and a great deal of effort to throw something away.
+That does not mean that every wish to be forgotten deserves respect. Since 2014 Google has received requests concerning more than six million pages, and has refused about half of them. Among those who applied were a politician who did not wish to be reminded of a scandal, and a surgeon who had been suspended after a serious mistake. A patient would like to know about such things. The court was aware of this, and stated that the interest of the public must be weighed against that of the individual. A person who has chosen a public role must put up with more than a baker. It is a sensible rule. The odd thing is who applies it. It is not a judge who decides whether the surgeon has a right to a second chance, but an employee of a private company in California, whose name we do not know and whose reasons are seldom explained to anyone.
+This seems to me the real weakness of the system, and it is hardly ever mentioned by its opponents. We have handed a question that belongs in a court to the very firm whose power we wanted to limit. One could set up an independent office, as there is for complaints about the press, with public rules and a right of appeal. It would cost money, and the search engines could very well be asked to pay for it.
+Young people know the problem best. They have been photographed since before they were born. A study has estimated that the average British child has appeared in some thirteen hundred pictures on the internet by the age of thirteen, put there by proud parents whom nobody had asked for permission, least of all the child. California, which has little sympathy for the European judgement, has given anyone under eighteen the right to have deleted what he has published himself. But it is not our own foolishness that we usually have to fear. It is the friend with the telephone.
+We shall not get the old forgetfulness back. Even if every link were cut there would be copies, and the machines that have been trained with all these texts can hardly be made to unlearn them. What we can change is how we judge. If everybody's youth can be looked up, it will at some time occur to us that everybody had one. A generation of employers that finds a silly photograph of each applicant will have to stop caring about silly photographs, or do the work themselves. I am more hopeful about this than about any law. Forgetting has become impossible. Forgiving was always an alternative.
+== mcq
+Q What is ironic about the case of Mr Costeja? >> he is now known all over the world as the man with the debts
++ His attempt to be forgotten made him famous.
+- He was a lawyer but lost his case.
+- He had to pay his debts twice.
+- The newspaper was not interested in him.
+Q Why does the writer mention a book on a table at a dinner party? >> What has gone is only the arrow that pointed at the notice
++ to explain that the information still exists but is less easy to find
+- to argue that books are better than the internet
+- to show that people are too interested in others
+- to compare the judgement with the acts of a dictatorship
+Q What does the writer say about forgetting in the past? >> it was a very useful one
++ It had advantages for people and societies.
+- It was considered to be a virtue.
+- It was often caused by drinking.
+- It made it difficult to punish criminals.
+Q According to the writer, what is wrong with the present system? >> We have handed a question that belongs in a court to the very firm whose power we wanted to limit
++ Decisions are made by a private company.
+- Too many requests are refused.
+- Politicians are treated better than other people.
+- It costs the public too much money.
+== summary ONE WORD ONLY | Children and the internet
+According to a study, there are about 1,300 [[pictures]] of an average British child on the internet by the time it is thirteen. Most of them have been published by [[parents]] who have not asked for [[permission]]. In California young people can have their own posts removed. The writer thinks that a greater danger comes from a [[friend]] who takes photographs.
+== ynng
+N The notice in the Spanish newspaper can no longer be read. >> Nothing was removed from the archive of the newspaper
+NG Most people whose requests are refused go to court. >> has refused about half of them
+Y A person with a public role has to accept that more is known about him. >> A person who has chosen a public role must put up with more than a baker
+Y Search engines should pay for an independent office. >> the search engines could very well be asked to pay for it
+N It will be possible in the future to remove all information about a person. >> Even if every link were cut there would be copies
+N Laws are the most promising solution to the problem. >> I am more hopeful about this than about any law

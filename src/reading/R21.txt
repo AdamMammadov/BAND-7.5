@@ -80,7 +80,7 @@ NG Night trains are quieter than they used to be. >> do not care to hear a stran
 Y Taxes on fuel for planes would help the climate more than night trains. >> would do more good by making sure that kerosene is taxed as petrol is
 N Trains have an advantage over planes with regard to the cost of using their routes. >> A train is charged for every kilometre of rail that it uses
 N Nobody knows how the number of night trains could be increased. >> What would have to be done is no secret
-N Buying new sleeping cars would be too expensive for governments. >> The cost would be about that of thirty kilometres of motorway
+N New sleeping cars would cost governments far more than new roads. >> The cost would be about that of thirty kilometres of motorway
 Y The European Commission talks more about the problem than it does. >> It welcomes a good many ideas
 == endings
 A sleeping car = produces less income than an ordinary carriage. >> they pay once, and in the daytime it stands in a siding

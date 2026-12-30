@@ -1,0 +1,57 @@
+# P05 | What the city sounds like at three in the morning | B2-C1 | Gecə işləyənlər: şəhər yatanda kim oyaqdır?
+R=li:Ruth, J=le:Joe
+R: It's three o'clock in the morning. Most of the city is asleep. But somebody is baking your bread, somebody is cleaning your office, and somebody is sitting in a small room full of screens, making sure that the water comes out of your tap. My guest has spent the last year walking around at night with a microphone. Joe, why on earth would anyone do that?
+J: Because I couldn't sleep. That's the honest answer. I'd had insomnia for months, and one night I got so fed up with staring at the ceiling that I put my coat on and went out. I expected the streets to be empty. They weren't.
+R: Who did you meet?
+J: The first person was a man called Winston, who drives a night bus. I was the only passenger. After a while he said, "Are you going anywhere, or are you just riding?" I said I was just riding. And he said, "Thursday's my night for those. You're the third."
+R: The third person who couldn't sleep?
+J: Yes. He'd been driving that route for nineteen years, and he knew all of them. There was a retired teacher who got on every Thursday, went to the end of the line and back, and never said a word except "good evening". He'd started after his wife died.
+R: That's very touching.
+J: It is. Winston told me that when the company wanted to cut the route, because there weren't enough passengers, he wrote to them. He said, you're counting the wrong thing.
+R: And did they keep it?
+J: They kept it.
+R: What surprised you most about the people who work at night?
+J: How proud they are, and how invisible they feel. I talked to a woman called Grace, who cleans offices in the business district. She's cleaned the same desk for eight years. She knows that the man who sits there has two daughters, because there are photographs. She knew when he was getting divorced, because one of the photographs disappeared. He has no idea that she exists.
+R: Did she ever leave him a note?
+J: I asked her that. She said, "No, that would frighten him. But I water his plant."
+R: Does he know?
+J: He probably thinks he's good with plants.
+R: Is it healthy to work at night? We hear a lot about the risks.
+J: It isn't, to be honest. Doctors are pretty clear about that. The body never quite gets used to it. People eat at the wrong times, they sleep five hours instead of seven, and there's a higher risk of heart disease. Many people do it because it's better paid, or because it means that one parent is always at home with the children. A nurse told me that she and her husband communicate mainly by means of the fridge.
+R: By leaving messages on it?
+J: Yes. She said, "It's a very good marriage. We've never had an argument. We've never had the time."
+R: And yet you say that some of them love it.
+J: Some of them wouldn't swap it for anything. I met a baker who starts at one. He told me that there's a moment, at about half past four, when the first loaves come out of the oven and the birds start singing, and the street's still dark. He said, "Everybody else gets the day second-hand. I get it new."
+R: What a wonderful line.
+J: I nearly gave up my job when I heard that.
+R: You recorded the sounds as well. What does a city sound like at that hour?
+J: Much louder than you'd think, but in a different way. In the daytime it's one big roar. At night you can hear single things. A fridge in a closed shop. Traffic lights clicking. A fox. There's a bridge that hums when it's cold, and I'd crossed it for ten years and had never noticed.
+R: And did you get your sleep back in the end?
+J: I did, oddly enough. I think I'd been afraid of the night, afraid of lying there on my own. Once I knew how many people were awake, I wasn't on my own any more. So I went to sleep.
+R: That's a beautiful way to finish. But I must ask you one more thing. The man on the bus, the teacher. Is he still riding?
+J: Every Thursday. Only he's got company now. The second one, the lady who gets on at the hospital, has started sitting next to him.
+R: Don't tell me they talk.
+J: Winston says it's hard to get a word in.
+R: Joe, thank you.
+== words
+make sure | əmin olmaq, təmin etmək
+why on earth | axı niyə (təəccüb)
+fed up with | bezmiş
+second-hand | işlənmiş, ikinci əl
+wouldn't swap it for anything | heç nəyə dəyişməz
+oddly enough | qəribə də olsa
+on your own | tək
+can't get a word in | söz deməyə imkan tapmamaq
+== quiz
+Q Why did Joe first go out at night?
++ He could not sleep.
+- He was making a programme.
+- He had lost his job.
+Q What did Winston mean by "you're counting the wrong thing"?
++ The bus was important to a few people.
+- The company had made a mistake in its figures.
+- There were more passengers at the weekend.
+Q What did the baker like about his work?
++ the early morning before other people are awake
+- the higher pay
+- working with a team

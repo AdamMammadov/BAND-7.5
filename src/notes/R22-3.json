@@ -1,6 +1,6 @@
 {
 "27": {
-"ex": "Müəllif etiraz edənlərin əslində əllə yazmadığını vurğulayır: \"hardly anyone\" onların çox az yazdığını, hətta yalnız \"shopping list\" ilə kifayətləndiyini göstərir.",
+"ex": "\"Hardly anyone who took part in it can have written more than a shopping list by hand\" ifadəsi etiraz edənlərin əllə çox yazmadıqlarını göstərir. Bu, onların əslində əl yazısından istifadə etmədiklərini bildirir.",
 "pp": [
 [
 "did not write much by hand",
@@ -9,7 +9,7 @@
 ]
 },
 "28": {
-"ex": "Müəllif köhnə məktubları oxuya bilməməyi qaçılmaz hesab edir: \"every generation loses something\" ifadəsi bunun kifayət qədər güclü arqument olmadığını bildirir.",
+"ex": "\"Every generation loses something of this kind\" müəllifin bu fikri qəbul etdiyini, lakin bunun əl yazısını öyrətmək üçün kifayət qədər əsas olmadığını vurğulayır.",
 "pp": [
 [
 "not a sufficient reason",
@@ -18,16 +18,16 @@
 ]
 },
 "29": {
-"ex": "Uşaqlar hərfləri müxtəlif formalarda yazdıqca öyrənirlər: \"each A... looks different\" müxtəlifliyin beyni inkişaf etdirdiyini göstərir.",
+"ex": "\"Each A that a child writes looks different\" müxtəlifliyin uşağın beyininə hərfin nə olduğunu öyrətdiyini göstərir. Bu, əl ilə yazmağın faydasını izah edir.",
 "pp": [
 [
-"variety of the letters",
-"Each A that a child writes looks different"
+"learn from the variety",
+"from all these crooked examples the brain learns what an A is"
 ]
 ]
 },
 "30": {
-"ex": "Müəllif bu tədqiqatın nəticələrinə şübhə ilə yanaşır: \"would rather not build a house on it\" ifadəsi tədqiqatın etibarsız olduğunu bildirir.",
+"ex": "\"I would rather not build a house on it\" ifadəsi araşdırmanın nəticələrinə etibar etmədiyini və onun etibarsız olduğunu göstərir.",
 "pp": [
 [
 "not reliable enough",
@@ -36,7 +36,7 @@
 ]
 },
 "31": {
-"ex": "Əlyazma yazıçının tərəddüdlərini və düzəlişlərini aşkar edir: \"hesitated, crossed out\" prosesin görünən olduğunu sübut edir.",
+"ex": "\"I can see where he hesitated, crossed out a word\" əl yazısının yazma prosesini görünən etdiyini sübut edir. Bu, kompüterdə mümkün olmayan bir şeydir.",
 "pp": [
 [
 "makes the process of writing visible",
@@ -45,7 +45,7 @@
 ]
 },
 "32": {
-"ex": "Müəllif uşaqların saatlarla \"copying loops\" etməsinin lazım olmadığını qeyd edir, bu da verilən fikri təkzib edir.",
+"ex": "\"It does not mean that children should spend hours in copying loops\" müəllif əksini deyir, yəni saatlarla məşq etmək lazım deyil. Bu, verilən fikri təkzib edir.",
 "pp": [
 [
 "practise joined-up letters for many hours",
@@ -54,59 +54,68 @@
 ]
 },
 "33": {
-"ex": "Müəllif uşaqların iki barmaqla yazmasını \"scandal\" adlandırır, yəni düzgün öyrənməmələri yanlışdır.",
+"ex": "\"whether the letters are joined or not is of no importance at all\" mətndə bu fikrin doğruluğu birbaşa təsdiqlənir.",
 "pp": [
 [
-"wrong that most children do not learn to type properly",
-"scandal that nobody writes to the newspapers about"
+"no difference whether children join their letters or not",
+"whether the letters are joined or not is of no importance at all"
 ]
 ]
 },
 "34": {
-"ex": "Mətndə oxu vərdişlərinin 2016-dan sonra pisləşməsi barədə heç bir məlumat yoxdur; \"reading depends on it\" sadəcə oxunun əlyazmadan asılı olduğunu bildirir.",
-"pp": []
+"ex": "\"which is a scandal that nobody writes to the newspapers about\" müəllif uşaqların düzgün yazmağı (typing) öyrənməməsini \"scandal\" adlandırır.",
+"pp": [
+[
+"wrong that most children do not learn to type properly",
+"most of them do it with two fingers, which is a scandal"
+]
+]
 },
 "35": {
-"ex": "Məktəblərdə vaxtın az olması bəhanədir: müəllif məktəb proqramında \"does less good\" olan mövzuların çox olduğunu qeyd edir.",
+"ex": "Mətndə oxumağın əl yazısından asılı olduğu deyilir, lakin 2016-cı ildən əvvəlki vəziyyətlə müqayisə yoxdur. Bu məlumat mətndə çatışmır.",
+"pp": []
+},
+"36": {
+"ex": "\"contain a good deal that takes up more time and does less good\" məktəblərdə vaxtın çatmaması fikrini yanlış çıxarır, çünki daha az faydalı olan mövzular var.",
 "pp": [
 [
 "do not have enough time",
-"takes up more time and does less good"
-]
-]
-},
-"36": {
-"ex": "Noutbuk istifadə edənlər mühazirəni \"word for word\" qeyd edirdilər.",
-"pp": [
-[
-"almost every word",
-"word for word"
+"contain a good deal that takes up more time and does less good"
 ]
 ]
 },
 "37": {
-"ex": "Qələm istifadə edənlər (\"used a pen\") daha yavaş yazırdılar.",
+"ex": "\"others who used a pen\" ifadəsi tələbələrin istifadə etdiyi aləti göstərir.",
 "pp": [
 [
-"students with a pen",
+"others a",
 "others who used a pen"
 ]
 ]
 },
 "38": {
-"ex": "Qələmlə yazanlar \"ideas\" haqqında suallara daha yaxşı cavab verirdilər.",
+"ex": "\"wrote down nearly everything, word for word\" tələbələrin qeydlərinin həcmini və tərzini izah edir.",
 "pp": [
 [
-"questions about ideas",
-"ideas rather than facts"
+"noted down almost every",
+"wrote down nearly everything, word for word"
 ]
 ]
 },
 "39": {
-"ex": "Tədqiqat daha çox \"participants\" ilə təkrarlandıqda nəticələr dəyişdi.",
+"ex": "\"asked about ideas rather than facts they did better\" tələbələrin hansı mövzuda daha yaxşı cavab verdiklərini göstərir.",
 "pp": [
 [
-"larger number of participants",
+"better answers to questions about",
+"asked about ideas rather than facts they did better"
+]
+]
+},
+"40": {
+"ex": "\"more participants\" araşdırmanın təkrarlandığı zaman iştirakçı sayının artdığını bildirir.",
+"pp": [
+[
+"larger number of",
 "more participants"
 ]
 ]

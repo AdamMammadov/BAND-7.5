@@ -1,86 +1,81 @@
 {
 "1": {
-"ex": "Qəzet Tudorun planını gülünc hesab edib, çünki yükün \"made the local newspaper laugh\" olduğu qeyd olunur. Bu, planın əla hesab edilməsi ilə ziddiyyət təşkil edir.",
+"ex": "\"made the local newspaper laugh\" ifadəsi qəzetin bu plana istehza ilə yanaşdığını göstərir, ona görə də \"excellent idea\" fikri yanlışdır.",
 "pp": [
 [
-"thought that Tudor's plan was an excellent idea",
+"excellent idea",
 "made the local newspaper laugh"
 ]
 ]
 },
 "2": {
-"ex": "Gəmi kapitanları buzun əriməsindən narahat idilər, çünki onların \"afraid that it would melt and sink the ship\" olduqları bildirilir.",
+"ex": "Gəmi sahibləri \"afraid that it would melt and sink the ship\" dedikləri üçün onların narahatlığı doğrudur.",
 "pp": [
 [
-"worried about the effect of ice on their ships",
-"afraid that it would melt and sink the ship"
+"worried",
+"afraid"
 ]
 ]
 },
 "3": {
-"ex": "Mətndə Tudorun gəmi aldığı bildirilir, lakin pulu ailəsindən borc alıb-almadığı barədə heç bir məlumat yoxdur. \"Tudor had been obliged to buy one of his own\" ifadəsi sadəcə məcburiyyətdən gəmi aldığını göstərir.",
+"ex": "Mətndə Tudorun gəmini özünün aldığı qeyd olunur (\"obliged to buy one of his own\"), lakin pulu kimdən aldığı barədə məlumat yoxdur.",
 "pp": []
 },
 "4": {
-"ex": "Tudor barmenlərə \"offered barmen free ice for a year\" təklif edərək, əvvəlcə pulsuz buz verib.",
-"pp": [
-[
-"gave ice to barmen without charging for it at first",
-"offered barmen free ice for a year"
-]
-]
+"ex": "\"offered barmen free ice for a year\" ifadəsi barmenlərə pulsuz buz verildiyini birbaşa təsdiqləyir.",
+"pp": []
 },
 "5": {
-"ex": "Kalkuttada buz olmasa da, \"dirty kind of slush\" mövcud idi, yəni tamamilə buzsuz deyildilər. \"No ice of any kind\" ifadəsi yanlışdır.",
+"ex": "Kalkuttada \"dirty kind of slush\" (çirkli qar/buz qarışığı) olduğu üçün \"no ice of any kind\" iddiası yanlışdır.",
 "pp": [
 [
-"no ice of any kind",
-"only a dirty kind of slush"
+"no ice",
+"dirty kind of slush"
 ]
 ]
 },
 "6": {
-"ex": "Thoreau sadəcə buz kəsənləri \"saw a hundred men cutting it up\" müşahidə edib, şirkətə şikayət etməsi barədə mətndə heç nə deyilmir.",
+"ex": "Mətndə Thoreau-nun buz kəsənləri gördüyü yazılır, lakin şirkətin ona ödəniş edib-etmədiyi barədə heç bir məlumat yoxdur.",
 "pp": []
 },
 "7": {
-"ex": "Həkimlər təbii buzun xəstəlik yaya biləcəyi barədə \"doctors warned that natural ice might carry disease\" xəbərdarlıq ediblər, bu da onun təhlükəli hesab edildiyini göstərir.",
+"ex": "\"doctors warned that natural ice might carry disease\" cümləsi təbii buzun sağlamlıq üçün təhlükəli hesab edildiyini sübut edir.",
 "pp": [
 [
-"thought to be a danger to health",
-"might carry disease"
+"danger to health",
+"carry disease"
 ]
 ]
 },
 "8": {
-"ex": "Buzun əriməsinin qarşısını almaq üçün ən yaxşı material \"best material was sawdust\" kimi qeyd olunur.",
+"ex": "\"best material was sawdust\" və \"sawmills of Maine were glad to give away\" hissələri cavabı dəqiqləşdirir.",
 "pp": [
 [
-"best way to stop ice from melting was to pack it in",
+"best way to stop ice from melting",
 "best material was sawdust"
 ]
 ]
 },
 "9": {
-"ex": "Buz anbarlarının \"ice houses with double walls\" tikildiyi bildirilir.",
+"ex": "\"ice houses with double walls\" ifadəsi buzun saxlandığı yerin divarlarını təsvir edir.",
 "pp": [
 [
-"stored it in buildings that had double",
-"ice houses with double walls"
+"double",
+"double walls"
 ]
 ]
 },
 "10": {
-"ex": "Wyeth buz kəsmək üçün \"invented a kind of plough\" adlı alət hazırlayıb.",
+"ex": "\"invented a kind of plough\" və \"pulled by a horse\" hissələri Wyeth-in ixtirasını göstərir.",
 "pp": [
 [
-"Wyeth invented a",
+"invented a",
 "invented a kind of plough"
 ]
 ]
 },
 "11": {
-"ex": "Bu alət \"pulled by a horse\" vasitəsilə çəkilirdi.",
+"ex": "\"pulled by a horse\" ifadəsi buzu kəsən alətin nə ilə çəkildiyini bildirir.",
 "pp": [
 [
 "pulled by a",
@@ -89,19 +84,19 @@
 ]
 },
 "12": {
-"ex": "Buz bloklarının \"break off blocks of exactly the same size\" kəsilməsi mümkün olub.",
+"ex": "\"blocks of exactly the same size\" ifadəsi kəsilən buz parçalarının ölçüsünü bildirir.",
 "pp": [
 [
-"cut the ice into blocks of the same",
-"break off blocks of exactly the same size"
+"same",
+"exactly the same size"
 ]
 ]
 },
 "13": {
-"ex": "Bloklar \"without gaps\" bir-birinə sıx şəkildə yerləşdirilirdi.",
+"ex": "\"without gaps\" ifadəsi buzların bir-birinə sıx yığıldığını və boşluq qalmadığını göstərir.",
 "pp": [
 [
-"left no",
+"no",
 "without gaps"
 ]
 ]

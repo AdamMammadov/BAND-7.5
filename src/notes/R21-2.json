@@ -1,33 +1,33 @@
 {
 "14": {
-"ex": "\"If you ask a thousand people for the capital of Brazil\" nümunəsi göstərir ki, insanlar çox vaxt səhv cavab verirlər, çünki əksəriyyət \"Rio de Janeiro\" deyir, lakin paytaxt \"Brasília\"-dır.",
+"ex": "\"If you ask a thousand people for the capital of Brazil\" hissəsi insanların çoxunun səhv cavab verəcəyi bir suala nümunədir, çünki çoxları \"Rio de Janeiro\" deyəcək.",
 "pp": [
 [
-"most people would answer wrongly",
-"the most frequent answer may well be Rio de Janeiro"
+"an example of a question that most people would answer wrongly",
+"ask a thousand people for the capital of Brazil the most frequent answer may well be Rio de Janeiro"
 ]
 ]
 },
 "15": {
-"ex": "\"they will cancel each other out\" ifadəsi izah edir ki, fərdi səhvlər bir-birini tarazlaşdıranda orta göstərici dəqiq olur.",
+"ex": "\"they will cancel each other out\" ifadəsi səhvlərin bir-birini tarazladığını və nəticədə doğru bilginin qaldığını izah edir.",
 "pp": [
 [
 "reason why the average of many guesses is often good",
-"they will cancel each other out"
+"mistakes are independent of each other, some will be too high and others too low, and they will cancel each other out"
 ]
 ]
 },
 "16": {
-"ex": "\"six others, who had been instructed beforehand\" hissəsi iştirakçıların əvvəlcədən nə deyəcəklərinin tapşırıldığı təcrübəni təsvir edir.",
+"ex": "\"six others, who had been instructed beforehand\" ifadəsi iştirakçıların əvvəlcədən nə deyəcəklərinin tapşırıldığı eksperimenti təsvir edir.",
 "pp": [
 [
-"description of an experiment in which some people had been told what to say",
+"some people had been told what to say",
 "six others, who had been instructed beforehand"
 ]
 ]
 },
 "17": {
-"ex": "\"in order to calculate how stupid the public was\" Galton-un əvvəlki niyyətini göstərir, lakin nəticələr onun gözləntisinin əksinə oldu və bu niyyət yerinə yetirilmədi.",
+"ex": "\"in order to calculate how stupid the public was\" Galton-un ilkin niyyətini göstərir, lakin nəticələr onun gözləntisinin əksinə oldu.",
 "pp": [
 [
 "original intention that was not fulfilled",
@@ -36,7 +36,7 @@
 ]
 },
 "18": {
-"ex": "\"he has learned from them how to run the meetings of his department\" cümləsi arıların qərar qəbul etməsi ilə iş yerindəki iclasların müqayisəsini yaradır.",
+"ex": "\"he has learned from them how to run the meetings of his department\" arıların qərar vermə prosesi ilə iş yerindəki iclasların idarə edilməsi arasında bir müqayisədir.",
 "pp": [
 [
 "comparison of animals' decisions with those of people at work",
@@ -45,16 +45,16 @@
 ]
 },
 "19": {
-"ex": "\"in which he named the conditions under which it works\" James Surowiecki-nin qrupların düzgün qərar verməsi üçün zəruri şərtləri təsvir etdiyini göstərir.",
+"ex": "\"in which he named the conditions under which it works\" James Surowiecki-nin qrup qərarlarının uğurlu olması üçün lazım olanları izah etdiyini göstərir.",
 "pp": [
 [
-"described what is necessary for a group to make good judgements",
+"what is necessary for a group to make good judgements",
 "named the conditions under which it works"
 ]
 ]
 },
 "20": {
-"ex": "\"but they did not become more accurate\" Jan Lorenz-in təcrübəsində başqalarının fikirlərini bilməyin nəticələri yaxşılaşdırmadığını sübut edir.",
+"ex": "\"but they did not become more accurate\" Jan Lorenz-in digərlərinin fikirlərini bilməyin nəticəni yaxşılaşdırmadığını sübut etdiyini göstərir.",
 "pp": [
 [
 "information about the opinions of others does not improve results",
@@ -63,7 +63,7 @@
 ]
 },
 "21": {
-"ex": "\"Small groups that talk, and that do not talk to each other\" Joaquin Navajas-ın müzakirə və müstəqilliyin birləşməsinin uğurlu olduğunu göstərən tapıntısıdır.",
+"ex": "\"Small groups that talk, and that do not talk to each other\" Joaquin Navajas-ın müzakirə və müstəqilliyin birləşməsinin uğurlu olduğunu tapdığını göstərir.",
 "pp": [
 [
 "combination of discussion and independence is successful",
@@ -72,43 +72,48 @@
 ]
 },
 "22": {
-"ex": "\"a minority who really know something can be heard above the noise\" Dražen Prelec-in məlumatlı insanları tapmaq üçün hazırladığı metodun nəticəsidir.",
+"ex": "\"a minority who really know something can be heard above the noise\" Dražen Prelec-in məlumatlı insanları tapmaq üçün hazırladığı metodu təsvir edir.",
 "pp": [
 [
-"method of finding the people who are well informed",
+"finding the people who are well informed",
 "a minority who really know something can be heard above the noise"
 ]
 ]
 },
 "23": {
-"ex": "\"several hundred scouts fly out\" arıların yeni ev axtararkən göndərdikləri kəşfiyyatçıları ifadə edir.",
+"ex": "\"several hundred scouts fly out\" arıların yeni ev axtararkən kəşfiyyatçıları göndərdiyini bildirir.",
 "pp": [
 [
-"send out",
-"fly out"
+"Bees that are looking for a new home send out",
+"several hundred scouts fly out"
 ]
 ]
 },
 "24": {
-"ex": "\"reports on what it has found by means of a dance\" arıların kəşfləri haqqında digərlərinə məlumat vermək üçün istifadə etdikləri üsulu göstərir.",
+"ex": "\"by means of a dance\" arıların kəşfləri haqqında digərlərinə məlumat vermək üçün istifadə etdikləri üsuldur.",
 "pp": [
 [
 "performing a",
-"by means of a"
+"by means of a dance"
 ]
 ]
 },
 "25": {
-"ex": "\"everyone should examine the facts for himself\" Seeley-nin insanların faktları müstəqil şəkildə araşdırmalı olduqları tövsiyəsini əks etdirir.",
+"ex": "\"everyone should examine the facts for himself\" insanların müstəqil şəkildə araşdırmalı olduğu məqamı vurğulayır.",
 "pp": [
 [
 "study the",
-"examine the"
+"examine the facts for himself"
 ]
 ]
 },
 "26": {
-"ex": "\"the vote should be secret\" Seeley-nin qrup üzvlərinin gizli səsvermədə iştirak etməli olduqları təklifidir.",
-"pp": []
+"ex": "\"the vote should be secret\" Seeley-nin qrup qərarları üçün tövsiyə etdiyi səsvermə növüdür.",
+"pp": [
+[
+"take part in a",
+"the vote should be secret"
+]
+]
 }
 }

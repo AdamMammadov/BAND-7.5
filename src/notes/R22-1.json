@@ -1,15 +1,10 @@
 {
 "1": {
-"ex": "Avropa dəyirmanlarında oxun \"horizontal\", İran dəyirmanlarında isə şaquli olduğu qeyd edilir.",
-"pp": [
-[
-"different positions",
-"horizontal"
-]
-]
+"ex": "Mətn onun sadəcə \"looked after\" (baxdığını) qeyd edir, lakin dövlət tərəfindən ödəniş alıb-almadığı barədə məlumat yoxdur.",
+"pp": []
 },
 "2": {
-"ex": "Fikrin Şərqdən gəldiyinin \"still debated\" (hələ də müzakirə olunduğu) bildirilməsi onun qəti olmadığını göstərir.",
+"ex": "Mətndə bu məsələnin \"still debated\" (hələ də mübahisəli) olduğu bildirilir, yəni \"certain\" (dəqiq) deyil.",
 "pp": [
 [
 "certain",
@@ -18,20 +13,29 @@
 ]
 },
 "3": {
-"ex": "Mətndə onların yaşlı adam tərəfindən qorunduğu deyilir, lakin dövlət tərəfindən pul ödənilib-ödənilmədiyi barədə məlumat yoxdur.",
-"pp": []
-},
-"4": {
-"ex": "Dəyirmanların \"only\" (yalnız) su çıxarmaq üçün deyil, \"also used in industry\" (sənayedə də) işlədildiyi vurğulanır.",
+"ex": "İran dəyirmanlarında \"upright axle\" (şaquli ox), Avropada isə \"horizontal\" (üfüqi) ox istifadə olunub, bu da fərqli mövqeləri göstərir.",
 "pp": [
 [
-"remove water from the land",
-"lifted water out of the low land"
+"axles in different positions",
+"upright axle"
+],
+[
+"axles in different positions",
+"axle was horizontal"
+]
+]
+},
+"4": {
+"ex": "Mətndə dəyirmanların həm də \"industry\" (sənaye) üçün istifadə olunduğu vurğulanır, ona görə də \"only\" (yalnız) sözü yanlışdır.",
+"pp": [
+[
+"only to remove water",
+"also used in industry"
 ]
 ]
 },
 "5": {
-"ex": "Yelkənlərin saxlanıldığı mövqeyin qonşulara nəsə söylədiyi, yəni \"told the neighbours something\" mesaj ötürüldüyünü sübut edir.",
+"ex": "Dəyirman yelkənlərinin \"position\" (vəziyyəti) qonşulara müəyyən məlumatlar ötürmək üçün istifadə olunurdu.",
 "pp": [
 [
 "send messages",
@@ -40,74 +44,74 @@
 ]
 },
 "6": {
-"ex": "Kənd sakinlərinin razı qalması deyil, əksinə təklifi \"refused it\" (rədd etdikləri) qeyd olunur.",
+"ex": "Kənd sakinləri təklifi qəbul etməyib, əksinə \"refused\" (imtina ediblər) ediblər, çünki bunu şeytan işi hesab edirdilər.",
 "pp": [
 [
-"offer",
-"offered"
+"grateful for Blyth's offer",
+"refused it"
 ]
 ]
 },
 "7": {
-"ex": "Ən qədim növün qalın dirək üzərində taxta qutu olması \"thick post\" ifadəsi ilə göstərilir.",
+"ex": "\"Oldest type\" (ən qədim növ) 12-ci əsrə aiddir və \"wooden box on a thick post\" (qalın dirək üzərində taxta qutu) kimi təsvir edilir.",
 "pp": [
 [
-"post",
-"thick post"
+"mill on a",
+"wooden box on a thick post"
 ]
 ]
 },
 "8": {
-"ex": "Sabit qülləli dəyirmanda yalnız qapağın fırladılması \"only the cap\" hissəsi ilə təsdiqlənir.",
+"ex": "14-cü əsrdə \"fixed tower\" (sabit qüllə) üzərində yalnız \"cap\" (başlıq) fırlanırdı.",
 "pp": [
 [
-"had to be turned",
-"turn round"
+"only the ... had to be turned",
+"let only the cap"
 ]
 ]
 },
 "9": {
-"ex": "Taxta kəsmək üçün düzəldilən dəyirman \"cut wood\" sözləri ilə verilib.",
+"ex": "1594-cü ildəki dəyirman \"cut wood\" (taxta kəsmək) üçün istifadə olunurdu.",
 "pp": [
 [
-"cutting",
-"cut"
+"a mill for cutting",
+"cut wood"
 ]
 ]
 },
 "10": {
-"ex": "İkinci kiçik təkərin əlavə olunması \"much smaller wheel\" birləşməsi ilə izah olunur.",
+"ex": "Ceyms Blaytın 1887-ci ildə qurduğu maşının yelkənləri \"sails of cloth\" (parça yelkənlər) idi.",
 "pp": [
 [
-"smaller",
-"much smaller"
+"sails made of",
+"sails of cloth"
 ]
 ]
 },
 "11": {
-"ex": "Yelkanları parçadan olan maşın \"sails of cloth\" ifadəsi ilə qeyd edilib.",
+"ex": "Maşın \"ten lamps\" (on lampa) üçün elektrik təchiz edirdi.",
 "pp": [
 [
-"sails made of",
-"sails of"
+"supplied electricity for ten",
+"lit his ten lamps"
 ]
 ]
 },
 "12": {
-"ex": "Qurğunun on lampanı işıqlandırması \"ten lamps\" sözləri ilə bildirilir.",
+"ex": "Dəyirmanlara baxan könüllülər \"pass an examination\" (imtahandan keçmək) məcburiyyətindədirlər.",
 "pp": [
 [
-"supplied electricity for",
-"lit"
+"must people pass",
+"pass an examination"
 ]
 ]
 },
 "13": {
-"ex": "Müasir turbinlərdə istiqaməti \"a computer\" idarə etdiyi qeyd olunur.",
+"ex": "Müasir turbinlərdə \"computer\" (kompüter) istiqaməti tənzimləyir.",
 "pp": [
 [
-"modern turbine",
-"The turbines that now stand far out in the North Sea"
+"controls the direction",
+"a computer has taken the place of Lee's little wheel"
 ]
 ]
 }

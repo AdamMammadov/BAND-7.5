@@ -1,45 +1,33 @@
 {
 "14": {
-"ex": "\"repeated in textbooks for more than a hundred years\" ifadəsi \"survived for a long time\" fikrini təsdiqləyir. \"Mistaken belief\" isə \"this was a mistake\" cümləsi ilə əlaqəlidir.",
+"ex": "\"repeated in textbooks for more than a hundred years\" uzun müddət davam edən yanlış inancı göstərir.",
 "pp": [
 [
-"mistaken belief",
-"this was a mistake"
-],
-[
-"survived for a long time",
+"mistaken belief that survived for a long time",
 "repeated in textbooks for more than a hundred years"
 ]
 ]
 },
 "15": {
-"ex": "\"it is only two steps to the amygdala\" cümləsi qoxunun beyinə necə çatdığını izah edir.",
+"ex": "\"only two steps to the amygdala\" qoxu siqnallarının beyinə necə çatdığını izah edir.",
 "pp": [
 [
-"explanation of how smells travel",
-"structure of the brain"
-],
-[
-"certain parts of the brain",
-"amygdala"
+"explanation of how smells travel to certain parts of the brain",
+"only two steps to the amygdala"
 ]
 ]
 },
 "16": {
-"ex": "\"felt cut off from the world\" ifadəsi qoxu hissini itirməyin emosional təsirini göstərir.",
+"ex": "\"felt cut off from the world\" qoxu hissini itirməyin insanda yaratdığı emosional təsiri təsvir edir.",
 "pp": [
 [
-"emotional effects",
+"emotional effects of losing the ability to smell",
 "felt cut off from the world"
-],
-[
-"losing the ability to smell",
-"Loss of the sense of smell"
 ]
 ]
 },
 "17": {
-"ex": "\"pump the smell of fresh bread\" mağazaların qoxudan kommersiya məqsədilə istifadə etdiyini göstərən nümunədir.",
+"ex": "\"pump the smell of fresh bread\" mağazaların qoxudan kommersiya məqsədilə istifadəsini göstərir.",
 "pp": [
 [
 "commercial use of smells",
@@ -52,12 +40,12 @@
 "pp": [
 [
 "reference to a work of fiction",
-"Marcel Proust's great novel"
+"the first volume of Marcel Proust's great novel"
 ]
 ]
 },
 "19": {
-"ex": "\"no more precise and no more detailed than the others\" qoxu ilə bağlı xatirələrin daha dəqiq olmadığını, \"led further back\" isə erkən dövrə aid olduğunu bildirir.",
+"ex": "\"no more precise and no more detailed\" qoxu ilə yaddaşın daha dəqiq olmadığını, \"led further back\" isə uşaqlıq illərini xatırlatdığını bildirir.",
 "pp": [
 [
 "Memories that are caused by smells are not more exact than other memories",
@@ -70,7 +58,7 @@
 ]
 },
 "21": {
-"ex": "\"Some of them were given only the word, and others the smell\" müqayisəni göstərir.",
+"ex": "\"given only the word, and others the smell\" onların söz və qoxunun təsirini müqayisə etdiyini göstərir.",
 "pp": [
 [
 "compared the effects of words and smells",
@@ -79,7 +67,7 @@
 ]
 },
 "22": {
-"ex": "\"reported much stronger emotions\" Herz-in tapıntısıdır.",
+"ex": "\"reported much stronger emotions\" onun qoxuların yaddaşı daha emosional etdiyini tapdığını təsdiqləyir.",
 "pp": [
 [
 "smells make memories more emotional",
@@ -88,50 +76,38 @@
 ]
 },
 "23": {
-"ex": "\"showed that this was a mistake\" McGann-ın ümumi fikri təkzib etdiyini göstərir.",
+"ex": "\"showed that this was a mistake\" onun insan qabiliyyəti ilə bağlı ümumi fikri təkzib etdiyini göstərir.",
 "pp": [
 [
-"corrected a common view of human abilities",
+"corrected a common view",
 "showed that this was a mistake"
 ]
 ]
 },
 "24": {
-"ex": "\"central office, the thalamus\" digər duyğuların keçdiyi yeri bildirir.",
+"ex": "\"first sent to a kind of central office, the thalamus\" digər duyğuların buradan keçdiyini, qoxunun isə keçmədiyini bildirir.",
 "pp": [
 [
-"Information from every sense except smell",
-"The sense of smell is the only one that does not go through it"
-],
-[
 "passes through the",
-"sent to a kind of central office"
+"sent to a kind of central office, the thalamus"
 ]
 ]
 },
 "25": {
-"ex": "\"name a smell as easily and quickly as we can name a colour\" müqayisəni tamamlayır.",
+"ex": "\"name a smell as easily and quickly as we can name a colour\" Jahai qəbiləsinin qoxuları adlandırmaq bacarığını rənglərlə müqayisə edir.",
 "pp": [
 [
-"Jahai find it as easy to name a smell",
-"can name a smell as easily and quickly"
-],
-[
-"other people find it to name a",
-"we can name a colour"
+"name a smell as other people find it to name a",
+"name a smell as easily and quickly as we can name a colour"
 ]
 ]
 },
 "26": {
-"ex": "\"Loss of the sense of smell is often one of the first signs of Parkinson's disease\" xəstəliyin erkən əlamətini göstərir.",
+"ex": "\"test with a set of scented pens\" həkimlərin xəstəlikləri erkən diaqnoz etməsinə kömək edə bilər.",
 "pp": [
 [
-"Problems with the sense of smell",
-"Loss of the sense of smell"
-],
-[
-"early sign of",
-"one of the first signs of"
+"test with scented",
+"test with a set of scented pens"
 ]
 ]
 }

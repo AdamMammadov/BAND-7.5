@@ -1,0 +1,96 @@
+# R31 | Canals and locks, rumours, who may call it art
+@@ Ships that climb hills | The canal and the lock
+In 1759 the Duke of Bridgewater, who was twenty-three and had been unlucky in love, withdrew to his estates near Manchester and turned his attention to coal. He owned mines at Worsley, but it was so expensive to carry the coal to the city on the backs of horses that hardly anyone bought it. The duke had seen canals in France, and he decided to have one built. His engineer, James Brindley, could scarcely read or write, and when he had a difficult problem he went to bed for a day or two until he had solved it. He led the canal over the valley of the river Irwell on a bridge of stone, twelve metres above the water, so that people could stand on the bank and watch one ship sail over another. When it was opened in 1761 the price of coal in Manchester fell by half.
+A horse can pull about two tonnes on a good road. On still water, where there is hardly any resistance, the same horse can move fifty. This had been known for a long time. The Chinese had begun to connect their rivers more than two thousand years earlier, and the Grand Canal, which brought rice from the south to the capital, was finished in the seventh century, and is still the longest in the world. But water has the disadvantage that it lies flat, and the land does not. On gentle slopes the Chinese dragged their boats up a ramp with ropes, and many of them broke in the process, or were robbed while they lay there. In 984 an official named Qiao Weiyue had two gates built at a distance of about seventy-six metres from each other, and thus invented the lock.
+The principle has not changed since. A lock is a chamber with a gate at each end. Suppose that a boat is coming from the lower part of the canal. The lower gates are open, and it enters the chamber. The gates are closed behind it. Now small openings near the bottom of the upper gates, called paddles, are raised by means of a handle, and water flows in from above. The boat rises with it. When the water in the chamber is as high as that of the upper canal the upper gates can be opened, and the boat goes on its way. No pump is needed, and no engine. The only thing that is used up is water, about two hundred thousand litres each time, and this is why every canal that crosses a hill needs a reservoir at its highest point.
+The gates themselves were improved by no less a person than Leonardo da Vinci, who worked as an engineer for the Duke of Milan. Until then they had been lifted like the blade of a guillotine. Leonardo used two doors that meet at an angle, in the form of a V that points towards the higher water. The more strongly the water presses, the more tightly they are closed. As long as the levels are different, nobody could open them if he wanted to. As soon as they are equal one person is enough, who leans with his back against the long wooden beam that is fixed to the top of each door.
+After Bridgewater's success Britain was seized by canal mania. Within seventy years more than six thousand kilometres were dug, by hand, by gangs of workers who were called navigators, or "navvies" for short. The canals carried coal, iron and grain, and also the plates and cups of Josiah Wedgwood, who had found that a third of his goods arrived in pieces when they were sent by road. Whole families lived on the boats, in a cabin of about three metres by two, which they painted with roses and castles. To save money the engineers had made many of the locks only a little over two metres wide, and this was later to prove a fatal mistake. When the railways came the narrow boats could not carry enough to compete with them. Many canals were bought by railway companies and allowed to decay.
+In the middle of the twentieth century they were almost forgotten, full of mud and old bicycles. That they were saved is due to a small group of enthusiasts, among them the writer Tom Rolt, who had spent his honeymoon on a boat and described the journey in a book in 1944. Volunteers dug out hundreds of kilometres in their free time. Today there are more boats on the British canals than at the height of the Industrial Revolution, though they carry holidaymakers instead of coal. In Scotland, where eleven locks had been filled in, a giant wheel was opened at Falkirk in 2002. It lifts boats twenty-four metres into the air in four minutes, and as the weight on both sides is always the same it uses no more electricity for this than is needed to boil eight kettles of water.
+== tfng
+T Bridgewater wanted to reduce the cost of transporting coal. >> it was so expensive to carry the coal to the city
+NG Brindley had built other canals before he worked for the duke. >> His engineer, James Brindley, could scarcely read or write
+T Boats were sometimes damaged before the invention of the lock. >> many of them broke in the process
+F Wedgwood preferred to send his goods by road. >> a third of his goods arrived in pieces when they were sent by road
+F The British canals became more successful after the arrival of the railways. >> could not carry enough to compete with them
+T There are more boats on British canals now than in the past. >> more boats on the British canals than at the height of the Industrial Revolution
+NG The wheel at Falkirk was more expensive than new locks would have been. >> a giant wheel was opened at Falkirk in 2002
+== diagram ONE WORD ONLY | How a canal lock works | lock
+A the lock [[chamber@A lock is a chamber]], into which the boat moves
+B openings in the gate, called [[paddles]], which let water in
+C the upper [[canal@as high as that of the upper canal]]
+D gates that meet in the shape of a [[V]]
+E a wooden [[beam]], which one person can push to open the gate
+== short ONE WORD ONLY
+What must there be at the highest point of a canal, because locks use so much water? = reservoir@needs a reservoir at its highest point
+
+@@ Have you heard? | How rumours are born, and why they are so hard to kill
+A In January 1934 there was a severe earthquake in the Indian province of Bihar. In the villages that had been spared a rumour arose in the days that followed: a second, much stronger one would come at the next eclipse of the moon. The psychologist Jamuna Prasad collected thousands of such rumours at the time, and was puzzled. Why should people whose nerves were already on edge invent something that would frighten them even more? The American Leon Festinger, who read the report years later, suggested an answer. The people were afraid already, although nothing had happened to them. The rumour did not cause the fear. It gave them a reason for it.
+B This was a new way of looking at the matter. During the Second World War Gordon Allport and Leo Postman had studied rumours for the American government, and compared them to a children's game. They showed a picture to a volunteer, who had to describe it to a second one who had not seen it, and so on through a chain of six or seven. After a few steps the story had become shorter and simpler, some details had been exaggerated, and others had been changed so that they agreed with what people expected. In one of the pictures a white man was holding a razor in front of a black man in the underground. By the end of the chain the razor was often in the hand of the black man.
+C They also tried to put the subject into a formula: a rumour is strong if the matter is important and the situation is unclear. If one of these is lacking there is none. This has turned out to be broadly correct, and it explains why rumours flourish in wars, in epidemics, and in companies that are about to be sold. It also shows what helps against them. A manager who says openly, "We do not know yet, and I shall tell you on Friday," can prevent more rumours than one who says that there is no reason for concern.
+D Why do people pass on what they do not know to be true? Seldom from malice. Whoever has news gets attention, and shows that he belongs to those who are well informed. In 2018 Soroush Vosoughi and two colleagues at the Massachusetts Institute of Technology examined a hundred and twenty-six thousand stories that had been spread on Twitter by about three million people. False news travelled faster, further and to more people than true news, and it took the truth about six times as long to reach fifteen hundred readers. The authors first suspected that computer programs were responsible. When they removed these from their figures the result remained the same. It was human beings. False stories were simply more novel, and aroused surprise and disgust, while the truth, as so often, was something that one had heard before.
+E It is not true, though, that people are unable to tell the difference. Gordon Pennycook and David Rand showed headlines to more than a thousand Americans. When they were asked whether these were accurate most of them judged quite well. But when they were asked only whether they would share them, the truth hardly mattered. They had not thought of it. A simple question at the right moment, "Do you think that this headline is accurate?", was enough to make people noticeably more careful with the ones that came afterwards.
+F What can one do once a rumour is in the world? For a time psychologists advised against repeating it, even in order to deny it, since what has been heard twice sounds familiar, and what is familiar seems true. More recent studies have shown that this danger was overestimated. A denial does help. But it has to do more than say "This is wrong." The rumour has filled a gap, and if one takes it away there is a hole. One has to offer something better to put in its place. When it was said that a shop had burned down because of paint in the cellar, and this was corrected, people went on believing in the paint until they were told that it had been arson.
+G In Côte d'Ivoire and other countries of West Africa there are now "rumour trackers" in many health offices. They read what is said on the internet, listen at markets and in buses, and pass it on within a day to those who can answer it. They have learned not to laugh. Behind the claim that a vaccine makes women infertile there is usually a real experience, a nurse who gave no explanation or a promise that was not kept. A rumour, one of them says, is a question that nobody has answered yet.
+== headings
+A: An explanation for a frightening story >> It gave them a reason for it
+B: How a message changes on its way >> After a few steps the story had become shorter and simpler
+C: The conditions that rumours need >> a rumour is strong if the matter is important and the situation is unclear
+D: The attraction of false stories >> False stories were simply more novel
+E: The effect of making people think >> was enough to make people noticeably more careful
+F: Replacing one story by another >> One has to offer something better to put in its place
+G: Learning from what people say >> A rumour, one of them says, is a question that nobody has answered yet
+x: The punishment of people who tell lies
+x: How children play with language
+== features researcher
+Leon Festinger = Rumours can be a way of explaining feelings that people already have. >> The people were afraid already
+Allport and Postman = People change a story in accordance with their expectations. >> changed so that they agreed with what people expected
+Soroush Vosoughi = People, and not machines, are responsible for the success of false news. >> When they removed these from their figures the result remained the same
+Pennycook and Rand = People do not always consider whether something is true before they share it. >> They had not thought of it
+x: Jamuna Prasad
+== sentence ONE WORD ONLY
+- A company can prevent rumours if a [[manager]] admits that something is not yet known.
+- People continued to believe that [[paint@went on believing in the paint]] had caused a fire until they heard a different explanation.
+
+@@ My child could do that | What do we mean when we call something art?
+In the summer of 2015 a young man put his glasses on the floor of the San Francisco Museum of Modern Art, stepped back, and waited. It did not take long. Visitors gathered round them. One bent down to look at them more closely, and another lay on his stomach in order to take a photograph. The pictures of this scene have been seen by millions of people, nearly all of whom drew the same conclusion: modern art is a swindle, and those who admire it are fools.
+I have worked in museums for thirty years, and I laughed too. But I do not think that the joke proves what it is supposed to prove. A museum is a place in which we have agreed to look at things attentively. Somebody who looks attentively at a pair of glasses on the floor of a museum is not a fool; he is doing what the place asks of him. It would be more worrying if he had walked past. The young man himself said afterwards that he had seen a teddy bear on a blanket in the next room and had wondered whether it was really so impressive. That is a perfectly good question, and it is about a hundred years old.
+It was first asked by Marcel Duchamp, who in 1917 sent a urinal to an exhibition in New York for which, according to the rules, every work had to be accepted. It was rejected all the same. Duchamp had not made it, he had bought it in a shop. What he had made was a decision. If an artist is someone who chooses, and not someone who can do something that others cannot, he asked, what is left? Many people have felt ever since that they were being made fun of, and they were not altogether wrong. But a joke that people are still angry about after a century must have touched something.
+"My child could do that" is the sentence that I have heard most often in my life. In 2011 two psychologists in Boston, Angelina Hawley-Dolan and Ellen Winner, put it to the test. They showed people pairs of abstract paintings. One was by a recognised artist, and the other by a child, a monkey or an elephant. The participants had to say which they preferred, and which was better. In about two thirds of the cases they chose the artist, even if the labels had been exchanged in order to mislead them. That is clearly more than chance. It is also a good deal less than a hundred per cent, and I would advise my colleagues not to celebrate too loudly. What the participants said they had recognised was intention. In the pictures of the artists, somebody seemed to have meant something.
+The price is another matter, and it causes most of the anger. In 2019 a banana that had been fixed to a wall with tape was sold in Miami for a hundred and twenty thousand dollars, and five years later another copy of the same work, that is to say another banana, brought more than six million. I have been asked to defend this, and I decline. It tells us something about rich people, about taxes, and about the pleasure of owning what others are talking about. It tells us as little about art as the price of a football player tells us about football. The mistake is to believe that whoever dislikes the market must dislike the work, or the other way round. For what it is worth, I think that the banana was quite a good joke, and that it would have been a better one at three dollars.
+What I should like to say to those who are angry is something different. Nobody is obliged to like anything. There is a kind of museum visitor who stands in front of a grey rectangle and feels stupid, because he believes that everyone else can see something in it. Very often they cannot. I walk past nine works out of ten myself. But I have learned to be careful with the tenth, for it has happened to me several times that a thing that had annoyed me for years, and which I had complained about to anyone who would listen, was suddenly the only one in the room that I wished to see again. Annoyance is a form of attention. Indifference is the only verdict from which a work of art does not recover.
+I am therefore against explanations on the wall that are longer than the title. They are usually written by people who are afraid, and in a language that nobody speaks. "The artist interrogates the notion of space." If a visitor has read this he has been given a reason not to look. I would rather have a bench. If I were allowed to change one thing in the museums of the world I would have half of the labels removed and twice as many chairs put in. People would sit down because their feet hurt. After five minutes, since there was nothing else to do, they would begin to see.
+== mcq
+Q What does the writer say about the visitors who looked at the glasses? >> he is doing what the place asks of him
++ Their behaviour was reasonable in a museum.
+- They knew that it was a joke.
+- They should have asked for an explanation.
+- They did not look carefully enough.
+Q What does the writer say about Duchamp's work? >> must have touched something
++ It raised a question that is still important.
+- It showed that he was a skilled artist.
+- It was accepted by the exhibition because of the rules.
+- It was intended only to make people laugh.
+Q What was the result of the experiment by Hawley-Dolan and Winner? >> In about two thirds of the cases they chose the artist
++ People could often, but not always, recognise the work of artists.
+- People were not able to tell the difference between artists and children.
+- People always believed the labels.
+- People preferred the pictures by animals.
+Q Why does the writer mention a football player? >> It tells us as little about art as the price of a football player tells us about football
++ to argue that price and quality are separate questions
+- to complain that artists earn less than sportsmen
+- to show that art is a kind of game
+- to defend the price of the banana
+== ynng
+N The writer was offended by the joke with the glasses. >> and I laughed too
+Y Visitors should not feel ashamed if a work of art means nothing to them. >> Nobody is obliged to like anything
+N The writer enjoys most of the works in a museum. >> I walk past nine works out of ten myself
+Y It is better for a work of art to annoy people than to leave them cold. >> Indifference is the only verdict from which a work of art does not recover
+N Long explanations help visitors to look at works of art more closely. >> he has been given a reason not to look
+NG Museums cannot afford to buy more chairs. >> I would rather have a bench
+== endings
+The young man in San Francisco = wanted to know why an object was considered to be art. >> had wondered whether it was really so impressive
+Abstract paintings by artists = gave people the impression that there was a purpose behind them. >> somebody seemed to have meant something
+Some museum visitors = wrongly believe that others understand more than they do. >> because he believes that everyone else can see something in it
+People who sit down in a museum = would begin to look at the works properly. >> they would begin to see
+x: were not allowed to take photographs.
+x: are willing to pay high prices for a joke.

@@ -1,6 +1,6 @@
 {
 "27": {
-"ex": "Müəllif \"dramatic number\" istifadə etməyin zərərli olduğunu vurğulayır, çünki \"the number turns out to be wrong\" olanda bu, ümumi işə ziyan vurur. Bu, şişirtməyə qarşı xəbərdarlıqdır.",
+"ex": "Müəllif \"dramatic number\" (dramatik rəqəm) ifadəsinin yanlış olduğunu qeyd edərək, \"does the cause no good\" (işə zərər vurduğunu) bildirir və bununla da \"exaggeration\" (mübaliğə) etməyə qarşı xəbərdarlıq edir.",
 "pp": [
 [
 "warn against exaggeration",
@@ -9,7 +9,7 @@
 ]
 },
 "28": {
-"ex": "Dilin ölməsinin əsas səbəbi valideynlərin \"stop speaking to their children\" qərarıdır. Mətndə qeyd olunan digər amillər köməkçi olsa da, əsas səbəb valideynlərin seçimidir.",
+"ex": "Mətndə valideynlərin \"stop speaking to their children\" (uşaqları ilə danışmağı dayandırması) dilin ölməsinin əsas səbəbi kimi göstərilir.",
 "pp": [
 [
 "parents decide not to pass them on",
@@ -18,7 +18,7 @@
 ]
 },
 "29": {
-"ex": "Tarixi faktlar bu fikri təkzib edir, çünki \"shared a language\" olan ölkələrdə belə müharibələr baş verib. Mətndəki \"does not support this hope\" ifadəsi tarixin bu iddianı dəstəkləmədiyini göstərir.",
+"ex": "Müəllif \"history of Ireland, Korea and Rwanda\" nümunələrini çəkərək, ortaq dilin müharibələrin qarşısını alması fikrinin \"does not support this hope\" (bu ümidi doğrultmadığını) bildirir.",
 "pp": [
 [
 "contradicted by history",
@@ -27,87 +27,81 @@
 ]
 },
 "30": {
-"ex": "Avstraliya icması \"north\" və \"south\" istifadə edərək mütəxəssislərin \"no language could manage without\" (sağ/sol) fikrini yanlış çıxarır. Bu, kiçik dillərin ekspertlərin yanıldığını sübut etdiyini göstərir.",
+"ex": "Dilçilər \"sworn that no language could manage without\" (heç bir dilin onsuz keçinə bilməyəcəyinə and içərdilər) deyə düşünürdülər, lakin Avstraliya icması onların \"experts are mistaken\" (ekspertlərin yanıldığını) sübut etdi.",
 "pp": [
 [
-"prove that experts are mistaken",
+"experts are mistaken",
 "many of them would have sworn that no language could manage without the latter pair"
 ]
 ]
 },
 "31": {
-"ex": "Müəllif elmi arqumentlərin əsasən \"apply for money\" üçün lazım olduğunu bildirir. Bu, maliyyə vəsaiti almaq məqsədi daşıyır.",
+"ex": "Mətndə elmi arqumentlərin \"apply for money\" (pul üçün müraciət etmək) məqsədilə istifadə edildiyi bildirilir.",
 "pp": [
 [
-"obtaining",
-"apply for"
+"obtaining funds",
+"apply for money"
 ]
 ]
 },
 "32": {
-"ex": "Dilin ailə və yerlə yanaşı, insanların \"jokes of their grandparents\" ilə bağlı olduğu qeyd olunur. Bu, yumor hissini ifadə edir.",
+"ex": "\"jokes of their grandparents\" (babalarının zarafatları) ifadəsi \"humour\" (yumor) anlayışı ilə eynidir.",
 "pp": [
 [
-"humour",
-"jokes"
+"special kind of humour",
+"jokes of their grandparents"
 ]
 ]
 },
 "33": {
-"ex": "Dil insanın kimliyinin bir hissəsidir, mətndə \"part of who they are\" ifadəsi ilə verilib.",
+"ex": "\"part of who they are\" (kim olduqlarının bir parçası) ifadəsi \"identity\" (şəxsiyyət/kimlik) ilə üst-üstə düşür.",
 "pp": [
 [
-"identity",
+"part of their identity",
 "part of who they are"
 ]
 ]
 },
 "34": {
-"ex": "Dilin qorunması üçün başqa bir \"justification\" (əsas/səbəb) lazım deyil, ailə fotosunu saxlamaq istəyi kifayətdir.",
+"ex": "\"needs no more justification\" (daha çox əsaslandırmaya ehtiyac yoxdur) ifadəsi \"sufficient reason\" (kifayət qədər səbəb) ilə eyni mənaya gəlir.",
 "pp": [
 [
-"reason",
-"justification"
+"sufficient reason",
+"needs no more justification"
 ]
 ]
 },
 "35": {
-"ex": "Metod Havayda ixtira edilməyib, əksinə \"borrowed from the Maori\" olub. Mətndəki \"borrowed\" sözü metodun yerli olmadığını göstərir.",
-"pp": [
-[
-"invented there",
-"borrowed from the Maori of New Zealand"
-]
-]
+"ex": "Mətndə metodun Havayda ixtira olunmadığı, \"borrowed from the Maori\" (Maorilərdən götürüldüyü) qeyd olunur.",
+"pp": []
 },
 "36": {
-"ex": "Mətndə ivrit dilinin uğurundan bəhs olunsa da, onun havay dilindən daha asan öyrənilməsi barədə heç bir müqayisə yoxdur.",
+"ex": "Mətndə İvrit dilinin uğurundan bəhs olunur, lakin onun Havay dilindən daha asan olub-olmadığı barədə müqayisəli məlumat yoxdur.",
 "pp": []
 },
 "37": {
-"ex": "Uğur professorlardan yox, valideynlərin uşaqlarla danışmağa hazır olmasından asılıdır. Mətndə \"does not depend on dictionaries, or on professors\" qeyd olunaraq valideynlərin rolu önə çəkilir.",
+"ex": "Müəllif uğurun \"dictionaries, or on professors\" (lüğətlərdən və ya professorlardan) deyil, \"adults are ready to speak to small children\" (böyüklərin uşaqlarla danışmağa hazır olmasından) asılı olduğunu vurğulayır.",
 "pp": [
 [
-"parents is more important",
-"depends on whether adults are ready to speak to small children"
+"behaviour of parents",
+"adults are ready to speak to small children"
+],
+[
+"work of experts",
+"dictionaries, or on professors"
 ]
 ]
 },
 "38": {
-"ex": "Texnologiyanın yalnız mənfi təsiri yoxdur, mətndə \"can also help the small\" ifadəsi ilə onun müsbət rolu da vurğulanır. \"Only\" sözü mətndəki məlumatı təkzib edir.",
-"pp": [
-[
-"only had a negative effect",
-"can also help the small"
-]
-]
+"ex": "\"only\" sözü mətndəki \"can also help\" (həm də kömək edə bilər) ifadəsi ilə ziddiyyət təşkil edir.",
+"pp": []
 },
 "39": {
-"ex": "Mətndə yeniyetmələrin bu dildə mahnı yazdığı deyilir, lakin bu mahnıların Çilidən kənarda populyar olub-olmaması barədə məlumat yoxdur.",
+"ex": "Mətndə yeniyetmələrin Huilliche dilində mahnı yazdıqları deyilir, lakin bu mahnıların Çilidən kənarda populyar olub-olmadığı qeyd olunmur.",
 "pp": []
 },
 "40": {
-"ex": "Dilin yaşaması üçün onun ciddi olmayan məqsədlərlə istifadəsi vacibdir. Mətndə \"used for something silly\" ifadəsi bu fikri təsdiqləyir.",
+"ex": "\"something silly\" (əyləncəli/ciddi olmayan bir şey) ifadəsi \"unserious use\" (ciddi olmayan istifadə) ilə eynidir.",
 "pp": [
 [
 "unserious use",

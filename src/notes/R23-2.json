@@ -1,0 +1,114 @@
+{
+"14": {
+"ex": "\"Hospitals\" və \"dementia\" xəstələrinə kömək edən dəyişikliyi göstərir. \"Exchanged for blue ones\" (mavi qablarla əvəz etmək) xəstələrin daha çox yeməsinə səbəb olub.",
+"pp": [
+[
+"people who were ill",
+"Old people with dementia"
+]
+]
+},
+"15": {
+"ex": "\"Brian Wansink's famous studies\" haqqında məlumatın geri götürülməsi (\"withdrawn\") onun etibarsız olduğunu bildirir. \"Not treated his data honestly\" ifadəsi tədqiqatın saxta olduğunu göstərir.",
+"pp": [
+[
+"could not be trusted",
+"not treated his data honestly"
+]
+]
+},
+"16": {
+"ex": "\"Charles Spence\" tərəfindən aparılan təcrübədə \"potato crisps\" yeyərkən eşidilən səs \"louder\" (daha yüksək) və \"strengthened the high notes\" (yüksək notlar gücləndirilib) edilərək dəyişdirilib.",
+"pp": [
+[
+"sound was changed",
+"made it louder and strengthened the high notes"
+]
+]
+},
+"17": {
+"ex": "\"At a table by the sea\" mühitinin dad qavrayışına təsirini göstərir. Eyni şərabın evdə (\"wet evening in November\") fərqli dadması yerin təsirini sübut edir.",
+"pp": [
+[
+"place can influence taste",
+"at a table by the sea"
+]
+]
+},
+"18": {
+"ex": "\"Tongue\" (dil) orqanının məhdudiyyəti \"knows only five things\" (yalnız beş şeyi bilir) ifadəsi ilə açıqlanır. Digər dadlar burun və beyin tərəfindən müəyyən edilir.",
+"pp": [
+[
+"limits of one part of the body",
+"tongue knows only five things"
+]
+]
+},
+"19": {
+"ex": "\"Dry air\" və \"low pressure\" (\"condition of the air\") və \"noise\" (\"level of noise\") yeməyin dadının dəyişməsinin səbəbləridir. \"Colour of the plates\" başqa hissədədir, \"weight of the spoons\" isə başqa təcrübədədir.",
+"pp": [
+[
+"condition of the air",
+"dry air and the low pressure"
+],
+[
+"level of noise",
+"noise"
+]
+]
+},
+"21": {
+"ex": "\"Coloured\" (rəngləmək) üçün \"dye\" (boya) istifadə edilib. \"Appearance\" (görünüş) dedikdə şərabın rəngi nəzərdə tutulur.",
+"pp": [
+[
+"change the appearance",
+"coloured"
+]
+]
+},
+"22": {
+"ex": "Beyin təcrübəyə əsaslanaraq \"red things\" (qırmızı şeylər) üçün \"ripe\" (yetişmiş) qənaətinə gəlir.",
+"pp": [
+[
+"red food",
+"red things"
+]
+]
+},
+"23": {
+"ex": "\"Heavy\" (ağır) qaşığın istifadəsi \"weight\" (çəki) amilini göstərir.",
+"pp": [
+[
+"weight",
+"heavy"
+]
+]
+},
+"24": {
+"ex": "\"On the ground\" (yerüstü) içilməyən \"tomato juice\" (tomat şirəsi) təyyarədə çox içilir.",
+"pp": [
+[
+"do not usually drink it",
+"never touch it on the ground"
+]
+]
+},
+"25": {
+"ex": "\"Light and healthy\" kimi təsvirlər yeməyi daha az cəlbedici edir. \"Spoils a vegetable\" (tərəvəzi korlayır) ifadəsi \"less attractive\" (daha az cəlbedici) mənasını verir.",
+"pp": [
+[
+"less attractive",
+"spoils a vegetable"
+]
+]
+},
+"26": {
+"ex": "Şokoladın forması dəyişdikdə (\"rounding its corners\"), müştərilər dadın dəyişdiyini (\"too sweet\") iddia ediblər. Əslində şəkər azaldılmışdı, lakin insanlar bunu dadın dəyişməsi kimi qəbul etdilər.",
+"pp": [
+[
+"taste had changed",
+"become too sweet"
+]
+]
+}
+}
