@@ -93,7 +93,7 @@ Return JSON: {"bands":{"task":n,"coherence":n,"lexical":n,"grammar":n},"overall"
 });
 export const gradeTalk = (parts) => gemini(parts, {
   json: true, temp: 0.2,
-  system: `You are an experienced IELTS Speaking examiner. ${who()} You receive the questions and the student's recorded answers. Listen carefully to pronunciation, hesitation and grammar. ${BANDS} ${AZ} If a recording is silent or contains no English, say so and give band 0-1.
+  system: `You are an experienced IELTS Speaking examiner. ${who()} You receive the questions and the student's recorded answers. Listen carefully to pronunciation, hesitation and grammar. ${BANDS} ${AZ} If a recording is silent or contains no English, say so and give band 0-1. If the student speaks English but off the topic, still transcribe and grade the language normally, and mention the topic problem in the summary.
 Return JSON: {"bands":{"fluency":n,"lexical":n,"grammar":n,"pronunciation":n},"overall":n,"summary":"2-3 sentences in Azerbaijani","criteria":{"fluency":"...","lexical":"...","grammar":"...","pronunciation":"..."} (Azerbaijani, concrete examples from the recording),
 "transcript":"what the student said","errors":[{"wrong":"...","right":"...","why":"Azerbaijani","tag":"one of: article, agreement, tense, preposition, plural, word-choice, collocation, pronunciation, word-order, sentence"}],"upgrade":[{"from":"...","to":"...","az":"..."}],"sample":"a band 8 version of the student's answer, about the same length","next":["3 steps in Azerbaijani"]}`
 });

@@ -35,12 +35,12 @@ function place(q) {
   if (innerWidth < 640) { box.className = 'sheet'; box.style = ''; return; }
   box.className = '';
   const w = box.offsetWidth, h = box.offsetHeight;
-  const left = Math.max(10, Math.min(innerWidth - w - 10, q.left + q.width / 2 - w / 2));
+  const left = Math.max(innerWidth > 820 ? 242 : 10, Math.min(innerWidth - w - 10, q.left + q.width / 2 - w / 2));
   const top = q.bottom + 8 + h < innerHeight ? q.bottom + 8 : Math.max(10, q.top - h - 8);
   box.style.left = left + 'px';
   box.style.top = top + 'px';
 }
-export const hide = () => { box.hidden = true; range = null; };
+export const hide = () => { box.hidden = true; range = null; CSS.highlights?.delete('pick'); };
 
 function paint() {
   if (!range || !CSS.highlights) return;
