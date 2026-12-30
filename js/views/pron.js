@@ -157,7 +157,12 @@ async function shadow(el, id) {
     $('#ai').onclick = async e => {
       e.target.disabled = true;
       $('#air').innerHTML = '<p class="mute">Dinləyir</p>';
-      try { $('#air').innerHTML = md(await ai.pronounce(items[i].t, await base64(await wav(blob, 16000)))); } catch (x) { $('#air').innerHTML = `<p class="bad">${esc(x.message)}</p>`; }
+      try {
+        const data = await base64(await wav(blob, 16000)), t = items[i].t, h = await ai.transcribe(data), r = diff(t, h);
+        if (!h) $('#air').innerHTML = '<p>Səs eşidilmədi. Mikrofona yaxın danış və yenidən yaz.</p>';
+        else if (r.p < 0.4) $('#air').innerHTML = `<p>AI bunu eşitdi: <b class="en">${esc(h)}</b></p><p>Bu, ekrandakı cümləyə oxşamır. Cümləni bir də dinlə və yenidən yaz.</p>`;
+        else { $('#air').innerHTML = `<p class="en fix" style="font-size:19px">${r.html}</p><p class="mute">Dinləyir</p>`; $('#air').innerHTML = `<p class="en fix" style="font-size:19px">${r.html}</p>${md(await ai.pronounce(t, h, data))}`; }
+      } catch (x) { $('#air').innerHTML = `<p class="bad">${esc(x.message)}</p>`; }
       e.target.disabled = false;
     };
     result();

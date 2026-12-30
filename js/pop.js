@@ -60,6 +60,7 @@ function markRange(r) {
     x.setEnd(n, b);
     x.surroundContents(m);
   }
+  document.dispatchEvent(new Event('marked'));
 }
 
 async function showWord({ word, r }) {

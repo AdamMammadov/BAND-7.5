@@ -1,0 +1,112 @@
+{
+"1": {
+"ex": "\"Against his will\" onun istəmədən getdiyini bildirir. İfadədə isə \"wanted to work\" deyilir, bu əksdir.",
+"pp": [
+[
+"wanted to work",
+"against his will"
+]
+]
+},
+"2": {
+"ex": "\"It made no difference\" deyir ki, düyməyə yavaş və ya güclü basmaq səsi dəyişmirdi. İfadə eyni fikri başqa sözlə verir.",
+"pp": [
+[
+"could not be changed",
+"it made no difference"
+],
+[
+"the way in which a key was touched",
+"touched the key gently or struck it with force"
+]
+]
+},
+"3": {
+"ex": "\"Came back to his solutions\" o deməkdir ki, ustalar təxminən yüz il sonra yenə Cristofori-nin həllinə qayıtdılar. \"Improve permanently\" bunun əksidir.",
+"pp": [
+[
+"later makers",
+"came back to his solutions"
+]
+]
+},
+"4": {
+"ex": "\"Complained\" şikayət etdi deməkdir. Bach yüksək notların zəif olduğunu dedi, deməli razı qalmamışdı.",
+"pp": [
+[
+"was pleased with",
+"complained"
+]
+]
+},
+"5": {
+"ex": "Mətndə Beethoven-in simləri qırdığı yazılıb, amma onun dəmir çərçivəli pianosu olub-olmadığı deyilmir. Dəmir çərçivə mətndə ayrıca, başqa ustalarla bağlı keçir.",
+"pp": []
+},
+"6": {
+"ex": "\"Whether or not anybody could play it\" göstərir ki, piano çalan olmasa da alınırdı.",
+"pp": [
+[
+"although nobody in the family could play it",
+"whether or not anybody could play it"
+]
+]
+},
+"7": {
+"ex": "Jerram camaşırxanada insanların hər həftə görüşüb \"never spoke\" (heç danışmadığını) görmüşdü. Pianolar bu problemi həll etmək üçün idi.",
+"pp": [
+[
+"make people talk to each other",
+"never spoke"
+]
+]
+},
+"8": {
+"ex": "Boşluqdan əvvəl \"a part of a\" var, deməli isim lazımdır. \"Quill\" lələyin sərt hissəsidir: \"the quill of a feather\".",
+"pp": [
+[
+"a part of a feather",
+"the quill of a feather"
+],
+[
+"always equally loud",
+"it made no difference"
+]
+]
+},
+"9": {
+"ex": "Cristofori-nin yeniliyi: simlər dartılmır, \"struck by little hammers\". Cəm forması lazımdır, çünki artikl yoxdur.",
+"pp": []
+},
+"10": {
+"ex": "\"It had a frame of wood\" Mozart dövrünün pianosuna aiddir. \"Made of\" mətndə sadəcə \"of\" ilə verilib.",
+"pp": [
+[
+"a frame made of",
+"a frame of"
+]
+]
+},
+"11": {
+"ex": "\"From a single piece of iron\": \"one piece\" ilə \"a single piece\" eynidir. Boşluqda material adı olmalıdır.",
+"pp": [
+[
+"one piece of",
+"a single piece of"
+]
+]
+},
+"12": {
+"ex": "Steinway \"iron frame\"-i \"bass strings that crossed over the others\" ilə birləşdirdi. Boşluq \"strings\" sözünün qabağındakı təyindir.",
+"pp": []
+},
+"13": {
+"ex": "Sərgi \"the exhibition of Paris in 1867\" adlanır. \"A great success\" mətndə \"the sensation\" sözü ilə verilib.",
+"pp": [
+[
+"a great success",
+"the sensation"
+]
+]
+}
+}

@@ -121,7 +121,8 @@ Return JSON: {"title":"...","voices":{"A":"f","B":"m"},"names":{"A":"...","B":".
 });
 export const saveGen = g => { S.gen.unshift(g); S.gen = S.gen.slice(0, 80); save(); };
 
-export const pronounce = (line, data) => gemini([{ text: `The student repeats this sentence: "${line}"` }, { inlineData: { mimeType: 'audio/wav', data } }], { fast: true, temp: 0.2, system: `You are a pronunciation coach. ${who()} ${AZ} Listen to the recording and give honest feedback in at most 90 words: 1) which words were unclear or wrong and how to say them, 2) word stress, linking and intonation, 3) one thing to repeat now. If the recording is silent, say so. An accent itself is not a mistake.` });
+export const transcribe = async data => (await gemini([{ text: 'Write down the English words in this recording, exactly as they are said, with any mistakes. Output only the words. If nobody speaks, output NONE.' }, { inlineData: { mimeType: 'audio/wav', data } }], { fast: true, temp: 0 })).trim().replace(/^NONE\.?$/, '');
+export const pronounce = (line, heard, data) => gemini([{ text: `The student repeats this sentence: "${line}"\nA separate transcript of the recording: "${heard}"` }, { inlineData: { mimeType: 'audio/wav', data } }], { fast: true, temp: 0.2, system: `You are a pronunciation coach. ${who()} ${AZ} Listen to the recording and give honest feedback in at most 90 words: 1) which words were unclear or wrong and how to say them, 2) word stress, linking and intonation, 3) one thing to repeat now. Words that differ between the sentence and the transcript are the most likely problems, so start with them. Do not invent problems: if a word was clear, do not mention it. An accent itself is not a mistake.` });
 
 export const converse = (parts, history, { topic, part, left }) => gemini(parts, {
   history, json: true, fast: true, temp: 0.7,

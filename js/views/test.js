@@ -62,6 +62,22 @@ export default async function (el, [id, which = '1', mode]) {
     $$('.script b', host).forEach((b, i) => { b.onclick = () => (t ? pl.seg(t[i][0], 1e6) : pl.seg(i)); b.onkeydown = e => e.key === 'Enter' && b.onclick(); });
     return i => $$('.script p', host).forEach((x, k) => x.classList.toggle('now', k === i));
   }
+  /* highlights survive a change of part and a reload, as in the computer test */
+  const paras = () => $$('.passage p.en:not(.sub)', el);
+  const keepMarks = () => {
+    if (!read || res) return;
+    (d.marks ||= {})[cur] = paras().flatMap((p, i) => $$('mark:not(.loc)', p).map(m => { const r = document.createRange(); r.setStart(p, 0); r.setEndBefore(m); const a = r.toString().length; return [i, a, a + m.textContent.length]; }));
+    save();
+  };
+  const putMarks = () => (d.marks?.[cur] || []).forEach(([i, a, b]) => {
+    const p = paras()[i], w = p && document.createTreeWalker(p, NodeFilter.SHOW_TEXT);
+    let c = 0;
+    while (w?.nextNode()) {
+      const n = w.currentNode, len = n.length;
+      if (a >= c && b <= c + len) { const r = document.createRange(), m = document.createElement('mark'); r.setStart(n, a - c); r.setEnd(n, b - c); r.surroundContents(m); return; }
+      c += len;
+    }
+  });
   const playLoc = async q => {
     const p = T.parts[cur], i = lines(p).findIndex(l => l.t.toLowerCase().includes(q.toLowerCase()));
     if (i < 0) return;
@@ -80,6 +96,7 @@ export default async function (el, [id, which = '1', mode]) {
       body.innerHTML = `<article class="passage" tabindex="0" aria-label="Mətn" ${lock ? 'data-exam' : ''}><h2 class="en">${esc(p.title)}</h2>${p.sub ? `<p class="mute sub en">${esc(p.sub)}</p>` : ''}${p.paras.map((x, k) => { const L = 'ABCDEFGHIJ'[k], q = heads && heads.items.find(z => z.q === `Paragraph ${L}`); return `${q ? `<div class="head-slot" data-for="${q.n}"></div>` : ''}<p class="en">${lettered ? `<b class="par">${L}</b>` : ''}${esc(x)}</p>`; }).join('')}</article><div class="split" role="separator" aria-orientation="vertical" tabindex="0" aria-label="Sütunların eni"></div><div class="qs" ${lock ? 'data-exam' : ''}>${qs}</div>`;
       if (heads) heads.items.forEach(z => { const s = $(`[data-slot="${z.n}"]`, el), h = $(`[data-for="${z.n}"]`, el); if (s && h) { s.closest('.q').remove(); h.dataset.q = z.n; h.append(s); } });
       split();
+      if (!res) putMarks();
     } else {
       if (!lock || !pl) { pl?.stop(); pl = null; }
       const keep = lock && pl ? $('#pl', el) : null;
@@ -113,20 +130,20 @@ export default async function (el, [id, which = '1', mode]) {
   const more = f => { const b = document.createElement('button'); b.className = 'ghost small'; b.textContent = 'Səsin mətnini göstər (kömək)'; b.onclick = () => { b.remove(); f(); }; $('#tx', el).append(b); };
   /* reading time before each part and checking time after it, as in the real test */
   let wait = 0;
-  const pause = (n, en, f) => {
+  const pause = (n, en, f, label) => {
     clearInterval(wait);
-    const p = () => { const m = $('#pl .tm', el); if (m) m.textContent = `${en} ${mmss(n)}`; };
+    const p = () => { const m = $('#pl .tm', el); if (m) { m.textContent = `${en} ${mmss(n)}`; $('#pl .pp', el).textContent = label; } };
     p();
     wait = setInterval(() => { if (dead || res) return clearInterval(wait); n--; p(); if (n <= 0) { clearInterval(wait); f(); } }, 1000);
   };
   function chain(i) {
     const host = $('#pl', el), first = i === idx[0], ns = nums[idx.indexOf(i)];
     pl = player(host, `audio/${T.id}-${i + 1}.mp3`, { exam: true, onEnd: () => {
-      if (i + 1 < T.parts.length) pause(20, 'Now check your answers.', async () => { pl = null; $('#pl', el).innerHTML = ''; await show(i + 1); });
+      if (i + 1 < T.parts.length) pause(20, 'Now check your answers.', async () => { pl = null; $('#pl', el).innerHTML = ''; await show(i + 1); }, 'Yoxlama vaxtı');
       else { tail = 120; toast('Səs bitdi. Yoxlama üçün 2 dəqiqən var.'); }
     } });
     const b = $('.pp', host), start = () => { b.textContent = 'Səslənir'; pl.audio.play().catch(() => { b.disabled = false; b.textContent = 'Davam et'; b.onclick = () => pl.audio.play(); }); };
-    const read_ = () => { b.disabled = true; pause(first ? 30 : 25, `You now have some time to look at questions ${ns[0]}-${ns.at(-1)}.`, start); b.textContent = 'Oxu vaxtı'; };
+    const read_ = () => { b.disabled = true; pause(first ? 30 : 25, `You now have some time to look at questions ${ns[0]}-${ns.at(-1)}.`, start, 'Oxu vaxtı'); };
     if (first) b.onclick = () => { pl.audio.muted = true; pl.audio.play().then(() => { pl.audio.pause(); pl.audio.currentTime = 0; pl.audio.muted = false; }).catch(() => { pl.audio.muted = false; }); read_(); };
     else read_();
   }
@@ -220,5 +237,14 @@ export default async function (el, [id, which = '1', mode]) {
     paint();
     await show(cur);
   }
-  return () => { dead = true; clearInterval(tick); clearInterval(wait); leaveCoach?.(); pl?.stop(); document.body.classList.remove('exam-on', 'locked'); if (!res) save(); };
+  document.addEventListener('marked', keepMarks);
+  body.addEventListener('click', e => {
+    const m = exam && !res && !getSelection().toString().trim() && e.target.closest('.passage mark');
+    if (!m) return;
+    const p = m.parentNode;
+    m.replaceWith(...m.childNodes);
+    p.normalize();
+    keepMarks();
+  });
+  return () => { dead = true; document.removeEventListener('marked', keepMarks); clearInterval(tick); clearInterval(wait); leaveCoach?.(); pl?.stop(); document.body.classList.remove('exam-on', 'locked'); if (!res) save(); };
 }
