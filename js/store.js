@@ -1,7 +1,7 @@
 import { day, addDays, uid } from './util.js';
 
 const DEF = {
-  set: { key: '', model: '', theme: 'auto', target: 7.5, exam: '', name: '', newWords: 15, voice: 'en-GB', rate: 1, size: 18 },
+  set: { key: '', key2: '', model: '', theme: 'auto', target: 7.5, exam: '', name: '', newWords: 15, voice: 'en-GB', rate: 1, size: 18 },
   hist: [], stats: {}, errors: [], cards: {}, notes: [], draft: {}, log: {}, essays: [], talks: [], chat: [], gen: [], tr: {}, seen: {}, read: {}, done: {}, why: {}, heard: {}, level: '', mock: null, plan: {}
 };
 export const S = structuredClone(DEF);
@@ -48,21 +48,22 @@ export const files = {
 
 export function backup() {
   const s = structuredClone(S);
-  s.set.key = '';
+  s.set.key = s.set.key2 = '';
   return JSON.stringify({ app: 'band75', v: 1, date: day(), state: s });
 }
 export function restore(txt) {
   const j = JSON.parse(txt);
   if (j.app !== 'band75' || !j.state) throw new Error('Bu fayl Band 7.5 ehtiyat nüsxəsi deyil.');
-  const key = S.set.key;
+  const { key, key2 } = S.set;
   merge(j.state);
-  if (!S.set.key) S.set.key = key;
+  S.set.key ||= key;
+  S.set.key2 ||= key2;
   flush();
 }
 export function wipe() {
-  const key = S.set.key;
+  const { key, key2 } = S.set;
   Object.assign(S, structuredClone(DEF));
-  S.set.key = key;
+  Object.assign(S.set, { key, key2 });
   flush();
 }
 

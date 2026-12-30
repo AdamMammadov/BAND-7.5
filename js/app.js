@@ -67,5 +67,15 @@ addEventListener('online', () => shell(location.hash.slice(2).split('/')[0]));
 addEventListener('offline', () => shell(location.hash.slice(2).split('/')[0]));
 $('#fab').onclick = () => openDock();
 setInterval(() => { if (!document.hidden) track('min'); }, 60000);
-await go();
-if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').then(() => navigator.serviceWorker.ready).then(r => r.active.postMessage('texts')).catch(console.warn);
+go();
+if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+  const sw = navigator.serviceWorker, had = !!sw.controller;
+  sw.register('sw.js').then(r => { setInterval(() => r.update().catch(() => 0), 18e5); return sw.ready; }).then(r => r.active.postMessage('texts')).catch(console.warn);
+  sw.addEventListener('controllerchange', () => {
+    if (!had) return;
+    sw.controller?.postMessage('texts');
+    const b = $('#fresh');
+    b.hidden = false;
+    b.onclick = () => location.reload();
+  });
+}

@@ -2,20 +2,37 @@ import { S, save } from './store.js';
 import { words } from './util.js';
 
 const URL_ = 'https://generativelanguage.googleapis.com/v1beta/models/';
-const MAIN = ['gemini-3-flash-preview', 'gemini-3.5-flash-lite', 'gemini-flash-lite-latest', 'gemini-flash-latest', 'gemini-3.1-flash-lite-preview'];
-const FAST = ['gemini-3.5-flash-lite', 'gemini-flash-lite-latest', 'gemini-3.1-flash-lite-preview', 'gemini-3-flash-preview'];
+const MAIN = ['gemini-helium', 'gemini-4-hydrogen', 'gemini-3.8-flash', 'gemini-3.6-flash', 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-flash-latest'];
+const FAST = ['gemini-helium', 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-4-hydrogen', 'gemini-3.8-flash', 'gemini-flash-lite-latest'];
 const rest = {};
 
-export const ready = () => !!S.set.key;
-export class AiError extends Error {}
+export const ready = () => !!(S.set.key || S.set.key2);
+export class AiError extends Error {
+  constructor(code, raw = '', link = '') { super(MSG[code] || code); Object.assign(this, { code, raw, link }); }
+}
 
 const MSG = {
   nokey: 'AI müəllim üçün Ayarlar bölməsində pulsuz Gemini açarını əlavə et.',
   offline: 'İnternet yoxdur. AI müəllim yalnız online işləyir.',
-  key: 'Gemini açarı düzgün deyil. Ayarlar bölməsində yoxla.',
-  quota: 'Gemini-nin pulsuz limiti bu gün üçün dolub. Sabah yenidən işləyəcək, ya da Ayarlardan başqa model seç.',
-  fail: 'Gemini serveri indi yüklüdür. Bir dəqiqə sonra yenidən yoxla.'
+  verify: 'Açar düzgündür, amma Google layihəni telefonla təsdiqləməyi istəyir. Linki aç, "Verify device" bas, QR kodu telefonun kamerası ilə oxut. Sonra yenidən yoxla.',
+  bad: 'Google bu açarı tanımır. AI Studio-da açarın yanındakı kopyala düyməsi ilə bütöv götür və ya yeni açar yarat.',
+  auth: 'Google açarı hələ qəbul etmir. Yeni açar təxminən 1 dəqiqəyə aktivləşir. Bir az sonra yenidən yoxla, alınmasa yeni açar yarat.',
+  leak: 'Google bu açarı sızmış sayıb bağlayıb. AI Studio-da yeni açar yarat və heç yerdə paylaşma.',
+  site: 'Açara məhdudiyyət qoyulub və bu saytdan işləmir. AI Studio-da məhdudiyyətsiz yeni açar yarat.',
+  off: 'Bu layihədə Gemini API söndürülüb. Açarı Google Cloud-da yox, AI Studio-da yeni layihə ilə yarat.',
+  region: 'Google bu ölkədən pulsuz API-ni bağlayıb. VPN açıqdırsa söndür və yenidən yoxla.',
+  denied: 'Google bu layihəyə icazə vermir. AI Studio-da hesabda xəbərdarlıq varmı bax, sonra yeni layihə ilə yeni açar yarat.',
+  net: 'Brauzer AI serverinə qoşula bilmədi. Reklam bloklayıcını, VPN-i və ya antivirusun veb qorumasını bu sayt üçün söndürüb yoxla.',
+  quota: 'Pulsuz limit indi dolub. Bir dəqiqə gözlə. Yenə olmasa, limit sabah açılır, ya da Ayarlarda ehtiyat açar əlavə et.',
+  fail: 'AI serveri indi yüklüdür. Bir dəqiqə sonra yenidən yoxla.',
+  audio: 'Səsi dinləmək üçün Gemini və ya Groq açarı lazımdır.'
 };
+const VERIFY = 'https://aistudio.google.com/projects', KEYS = 'https://aistudio.google.com/api-keys';
+
+/* AI Studio now gives keys that begin with AQ., older ones begin with AIza */
+const KEY = /AQ\.[\w.-]{20,}|AIza[\w-]{30,}|gsk_\w{20,}|sk-or-[\w-]{20,}/;
+export const cleanKey = s => String(s || '').match(KEY)?.[0] || String(s || '').replace(/[\s"'\u200b-\u200d\ufeff]/g, '');
+export const kind = k => (/^gsk_/.test(k) ? 'groq' : /^sk-or-/.test(k) ? 'router' : KEY.test(k) ? 'gemini' : '');
 
 const str = { type: 'STRING' }, int = { type: 'INTEGER' };
 const A = items => ({ type: 'ARRAY', items }), O = p => ({ type: 'OBJECT', properties: p, required: Object.keys(p) });
@@ -26,57 +43,141 @@ const SHAPE = {
   listening: O({ title: str, voices: O({ A: str, B: str }), names: O({ A: str, B: str }), lines: A(A(str)), mcq: A(O({ q: str, o: A(str), a: str, ex: str })), gap: GAP })
 };
 
-export async function gemini(parts, { system, json, shape, fast, history = [], temp = 0.6, tries } = {}) {
-  if (!ready()) throw new AiError(MSG.nokey);
-  if (!navigator.onLine) throw new AiError(MSG.offline);
-  if (typeof parts === 'string') parts = [{ text: parts }];
+function why(status, txt) {
+  let e = {};
+  try { e = JSON.parse(txt).error || {}; } catch { /* not JSON */ }
+  const raw = e.message || txt.slice(0, 300), all = `${raw} ${(e.details || []).map(d => d.reason || '').join(' ')}`;
+  const link = raw.match(/https:\/\/aistudio\.google\.com\/verify[^\s"]*?(?=[.,]?(\s|$))/)?.[0];
+  const code = /VERIFICATION_REQUIRED|must be verified|aistudio\.google\.com\/verify/i.test(all) ? 'verify' : /leaked/i.test(all) ? 'leak' : /API_KEY_INVALID|API key not valid|API key expired/i.test(all) ? 'bad'
+    : /REFERRER|IP_ADDRESS_BLOCKED|API_KEY_SERVICE_BLOCKED/i.test(all) ? 'site' : /SERVICE_DISABLED|has not been used in project/i.test(all) ? 'off' : /location is not supported/i.test(all) ? 'region' : status === 401 ? 'auth' : status === 403 ? 'denied' : '';
+  return code && new AiError(code, raw, code === 'verify' ? link || VERIFY : /bad|leak|site|off|denied|auth/.test(code) ? KEYS : '');
+}
+const FINAL = /verify|leak|bad|site|off|region/;
+
+function parse(t) {
+  t = t.replace(/^\s*```(json)?|```\s*$/gm, '').trim();
+  try { return JSON.parse(t); } catch (e) {
+    const a = t.search(/[[{]/), z = Math.max(t.lastIndexOf('}'), t.lastIndexOf(']'));
+    if (a < 0 || z <= a) throw e;
+    return JSON.parse(t.slice(a, z + 1));
+  }
+}
+
+async function google(parts, { system, json, shape, fast, history = [], temp = 0.6, tries }) {
   const list = tries || [...new Set([...(S.set.model && !fast ? [S.set.model] : []), ...(fast ? FAST : MAIN)])];
-  const body = {
-    contents: [...history, { role: 'user', parts }],
-    generationConfig: { temperature: temp, ...(json ? { responseMimeType: 'application/json' } : {}), ...(shape ? { responseSchema: SHAPE[shape] } : {}) }
-  };
+  const body = { contents: [...history, { role: 'user', parts }], generationConfig: { temperature: temp, ...(json ? { responseMimeType: 'application/json' } : {}), ...(shape ? { responseSchema: SHAPE[shape] } : {}) } };
   if (system) body.systemInstruction = { parts: [{ text: system }] };
-  let quota = false, full = [];
+  let quota = '', hard = null, gone = 0;
+  const full = [];
   const once = async m => {
-    if (rest[m] > Date.now()) { quota = true; return; }
+    if (rest[m] > Date.now()) { quota ||= 'limit'; return; }
+    const cfg = fast && /helium|hydrogen/.test(m) ? { ...body, generationConfig: { ...body.generationConfig, thinkingConfig: { thinkingLevel: 'low' } } } : body;
     try {
-      const r = await fetch(`${URL_}${m}:generateContent`, {
-        method: 'POST',
-        headers: { 'content-type': 'application/json', 'x-goog-api-key': S.set.key },
-        body: JSON.stringify(body),
-        signal: AbortSignal.timeout(fast ? 25000 : 90000)
-      });
-      if (r.status === 429) { rest[m] = Date.now() + (/PerDay/.test(await r.text()) ? 36e5 : 6e4); quota = true; return; }
-      if (r.status === 400 || r.status === 401 || r.status === 403) {
+      const r = await fetch(`${URL_}${m}:generateContent`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': S.set.key }, body: JSON.stringify(cfg), signal: AbortSignal.timeout(fast ? 30000 : 100000) });
+      if (!r.ok) {
         const t = await r.text();
-        if (/API key|API_KEY|PERMISSION/i.test(t)) throw new AiError(MSG.key);
+        if (r.status === 429) { rest[m] = Date.now() + (/PerDay/.test(t) ? 36e5 : 45e3); quota = t; return; }
+        if (r.status >= 500) { full.push(m); return; }
+        const e = why(r.status, t);
+        if (e && FINAL.test(e.code)) throw e;
+        if (e) hard ||= e; else gone++;
         return;
       }
-      if (!r.ok) { full.push(m); return; }
-      const j = await r.json();
-      const text = (j.candidates?.[0]?.content?.parts || []).filter(p => !p.thought).map(p => p.text || '').join('');
+      const j = await r.json(), text = (j.candidates?.[0]?.content?.parts || []).filter(p => !p.thought).map(p => p.text || '').join('');
       if (!text) return;
+      last.model = m;
       return json ? parse(text) : text;
     } catch (e) {
       if (e instanceof AiError) throw e;
+      if (e instanceof TypeError) hard ||= new AiError('net', e.message);
     }
   };
-  for (const m of list) { const x = await once(m); if (x) return x; }
+  for (const m of list) { const x = await once(m); if (x) return x; if (hard?.code === 'net') break; }
   if (full.length) {
-    await new Promise(f => setTimeout(f, 3000));
-    for (const m of full.slice()) { const x = await once(m); if (x) return x; }
-    quota = false;
+    await new Promise(f => setTimeout(f, 2500));
+    for (const m of full.slice(0, 4)) { const x = await once(m); if (x) return x; }
+    throw new AiError('fail');
   }
-  throw new AiError(quota ? MSG.quota : MSG.fail);
+  if (quota) throw new AiError('quota', quota === 'limit' ? '' : why(0, quota)?.raw || quota.slice(0, 400));
+  if (gone && !tries && !hard) {
+    const more = (await models()).filter(m => !list.includes(m)).slice(0, 4);
+    if (more.length) return google(parts, { system, json, shape, fast, history, temp, tries: more });
+  }
+  throw hard || new AiError('fail');
 }
-function parse(t) {
-  t = t.replace(/^```(json)?|```$/gm, '').trim();
-  return JSON.parse(t);
+
+/* second provider with an OpenAI-style interface, used when Gemini does not answer */
+const SPARE = {
+  groq: { url: 'https://api.groq.com/openai/v1', want: [/gpt-oss-120b/, /kimi/, /llama-4/, /llama-3\.3-70b/, /qwen/, /gpt-oss/, /llama/] },
+  router: { url: 'https://openrouter.ai/api/v1', want: [/gpt-oss-120b:free/, /qwen.*:free/, /deepseek.*:free/, /llama.*70b.*:free/, /gemma.*:free/, /:free$/] }
+};
+const lists = {};
+async function spare(key, parts, { system, json, history = [], temp = 0.6 }) {
+  const k = kind(key), p = SPARE[k], head = { authorization: `Bearer ${key}` };
+  const call = async (path, o = {}) => {
+    let r;
+    try { r = await fetch(p.url + path, { ...o, headers: { ...head, ...o.headers }, signal: AbortSignal.timeout(90000) }); } catch (e) { throw new AiError('net', e.message); }
+    if (r.ok) return r.json();
+    const t = (await r.text()).slice(0, 300);
+    throw new AiError(r.status === 401 ? 'bad' : r.status === 429 ? 'quota' : 'fail', t);
+  };
+  const ids = (lists[key] ||= (await call('/models')).data.map(m => m.id));
+  const say = [];
+  for (const x of parts) {
+    if (x.text) { say.push(x.text); continue; }
+    const w = ids.find(i => /whisper.*turbo/.test(i)) || ids.find(i => /whisper/.test(i));
+    if (k !== 'groq' || !w) throw new AiError('audio');
+    const f = new FormData(), b = atob(x.inlineData.data);
+    f.append('file', new Blob([Uint8Array.from(b, c => c.charCodeAt(0))], { type: x.inlineData.mimeType }), 'answer.wav');
+    f.append('model', w);
+    f.append('language', 'en');
+    say.push(`[Transcript of the student's recording: "${(await call('/audio/transcriptions', { method: 'POST', body: f })).text.trim()}"]`);
+  }
+  const best = [...new Set(p.want.flatMap(r => ids.filter(i => r.test(i) && !/guard|whisper|tts|vision/.test(i))))].slice(0, 4);
+  const messages = [...(system ? [{ role: 'system', content: system }] : []), ...history.map(h => ({ role: h.role === 'model' ? 'assistant' : 'user', content: h.parts.map(q => q.text || '').join('\n') })), { role: 'user', content: say.join('\n') + (json ? '\nAnswer with JSON only.' : '') }];
+  let bad;
+  for (const model of best) {
+    try {
+      const j = await call('/chat/completions', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ model, messages, temperature: temp }) });
+      const t = (j.choices?.[0]?.message?.content || '').replace(/<think>[\s\S]*?<\/think>/, '').trim();
+      if (!t) continue;
+      last.model = model;
+      return json ? parse(t) : t;
+    } catch (e) { if (e.code === 'bad' || e.code === 'net') throw e; bad = e; }
+  }
+  throw bad || new AiError('fail');
+}
+
+export const last = { model: '' };
+export async function gemini(parts, o = {}) {
+  if (!ready()) throw new AiError('nokey');
+  if (!navigator.onLine) throw new AiError('offline');
+  if (typeof parts === 'string') parts = [{ text: parts }];
+  const main = S.set.key && kind(S.set.key), two = S.set.key2;
+  if (main && main !== 'gemini') return spare(S.set.key, parts, o);
+  if (!S.set.key) return spare(two, parts, o);
+  try { return await google(parts, o); } catch (e) {
+    if (!two || !SPARE[kind(two)]) throw e;
+    try { return await spare(two, parts, o); } catch (x) { throw x.code === 'audio' || x instanceof SyntaxError ? x : e; }
+  }
 }
 export async function models() {
   const r = await fetch(`${URL_.slice(0, -1)}?pageSize=200`, { headers: { 'x-goog-api-key': S.set.key } });
-  if (!r.ok) throw new AiError(MSG.key);
-  return (await r.json()).models.filter(m => m.supportedGenerationMethods?.includes('generateContent') && /gemini.*(flash|pro)/.test(m.name) && !/image|tts|audio|live|robot|omni|computer|embed|transcribe/.test(m.name)).map(m => m.name.replace('models/', ''));
+  if (!r.ok) throw why(r.status, await r.text()) || new AiError('fail');
+  const l = (await r.json()).models.filter(m => m.supportedGenerationMethods?.includes('generateContent')).map(m => m.name.replace('models/', '')).filter(m => /^gemini/.test(m) && !/image|tts|audio|live|robot|omni|computer|embed|transcribe|banana|decision/.test(m));
+  return l.sort((a, b) => (MAIN.includes(b) - MAIN.includes(a)) || MAIN.indexOf(a) - MAIN.indexOf(b));
+}
+/* a real question to the server, step by step, for the settings page */
+export async function probe(key, say) {
+  const k = kind(key);
+  if (k === 'groq' || k === 'router') { await spare(key, [{ text: 'Say OK.' }], {}); return last.model; }
+  for (let i = 0; ; i++) {
+    try { await google([{ text: 'Say OK.' }], { fast: true }); return last.model; } catch (e) {
+      if (e.code !== 'auth' || i >= 5) throw e;
+      say(`Yeni açar aktivləşir, 15 saniyədən bir yoxlanılır (${i + 1}/5)`);
+      await new Promise(f => setTimeout(f, 15000));
+    }
+  }
 }
 
 const who = () => {
