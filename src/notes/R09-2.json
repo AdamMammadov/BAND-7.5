@@ -1,0 +1,100 @@
+{
+"14": {
+"ex": "\"men who had been informed that it could cause problems\" hissəsi \"harmful effect\" anlayışını izah edir. \"Nocebo effect\" termininin mənası məhz budur.",
+"pp": [
+[
+"information having a harmful effect",
+"informed that it could cause problems"
+]
+]
+},
+"15": {
+"ex": "\"somebody who sat down, listened, touched their hand\" ifadəsi terapevtin xəstəyə münasibətinin müalicədəki rolunu göstərir.",
+"pp": [
+[
+"attitude of a therapist",
+"somebody who sat down, listened, touched their hand"
+]
+]
+},
+"16": {
+"ex": "\"felt considerably less pain than those who had been told that it had been reduced to ten cents\" cümləsi qiymətin ağrıya təsirini göstərir.",
+"pp": [
+[
+"influence of price",
+"told that it had been reduced to ten cents"
+]
+]
+},
+"17": {
+"ex": "\"Many illnesses... go away by themselves\" hissəsi Beecher-in statistikasının niyə etibarsız olduğunu izah edir. Xəstəliklərin öz-özünə sağalması statistikanın etibarlılığı üçün bir yayındırıcı məqamdır.",
+"pp": [
+[
+"statistic was not reliable",
+"Many illnesses, such as colds and headaches, go away by themselves"
+]
+]
+},
+"18": {
+"ex": "\"A placebo does not shrink a tumour or kill a bacterium\" cümləsi plasebonun həll edə bilmədiyi problemləri dəqiq göstərir.",
+"pp": [
+[
+"kinds of problem that placebos cannot solve",
+"does not shrink a tumour or kill a bacterium"
+]
+]
+},
+"19": {
+"ex": "\"an injection works better than a pill\" formanın təsirini, \"explained that the pills contained only sugar... They worked nevertheless\" isə xəstənin plasebo olduğunu bildiyi halda təsir göstərməsini sübut edir.",
+"pp": [
+[
+"effect depends partly on the form",
+"an injection works better than a pill"
+]
+]
+},
+"21": {
+"ex": "\"A nurse gave one of the men an injection of salt water\" cümləsi Beecher hekayəsindəki \"salt\" sözünü təsdiqləyir.",
+"pp": []
+},
+"22": {
+"ex": "\"Since the 1960s every serious trial has therefore compared the real medicine with an imitation\" cümləsi \"imitation\" sözünün istifadəsini təsdiqləyir.",
+"pp": []
+},
+"23": {
+"ex": "\"The brain had been producing painkillers\" cümləsi Levine-in \"brain\" haqqındakı kəşfini göstərir.",
+"pp": [
+[
+"produce substances that reduce pain",
+"producing painkillers"
+]
+]
+},
+"24": {
+"ex": "\"needles that did not enter the skin\" hissəsi Kaptchuk-un tədqiqatında istifadə olunan \"needles\" vasitəsini göstərir.",
+"pp": [
+[
+"needles that did not go into the skin",
+"needles that did not enter the skin"
+]
+]
+},
+"25": {
+"ex": "\"The pain came back\" cümləsi plasebonun sadəcə xəyal olmadığını, çünki naloxone verildikdə ağrının geri qayıtdığını sübut edir.",
+"pp": [
+[
+"not merely imagined",
+"The pain came back"
+]
+]
+},
+"26": {
+"ex": "\"the cheapest improvement in medicine might be a clock that runs a little more slowly\" cümləsi həkimlərin xəstələrlə daha çox vaxt keçirməsinin vacibliyini vurğulayır.",
+"pp": [
+[
+"Doctors should spend more time with their patients",
+"a clock that runs a little more slowly"
+]
+]
+}
+}

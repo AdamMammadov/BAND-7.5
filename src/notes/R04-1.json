@@ -1,0 +1,117 @@
+{
+"1": {
+"ex": "\"mostly grain\" ifadəsi cavabın açarıdır, çünki mətndə \"those who eat mostly grain\" olanların duz çatışmazlığı yaşadığı birbaşa qeyd olunur.",
+"pp": [
+[
+"ate mainly",
+"eat mostly"
+]
+]
+},
+"2": {
+"ex": "Mətndə \"Meat and fish\" birlikdə qeyd olunur, bu da duzun hər ikisini xarab olmaqdan qoruduğunu göstərir.",
+"pp": [
+[
+"keep ... from going bad",
+"did not go bad"
+]
+]
+},
+"3": {
+"ex": "\"sun had dried it\" hissəsi dəniz suyunun necə qurudulduğunu açıq şəkildə izah edir.",
+"pp": [
+[
+"dried by",
+"sun had dried it"
+]
+]
+},
+"4": {
+"ex": "Mətndə \"clothing\" sözü \"tools\" və \"body\" ilə birlikdə sadalanır, bu da onların hamısının qorunub saxlandığını təsdiqləyir.",
+"pp": [
+[
+"preserved",
+"has preserved"
+]
+]
+},
+"5": {
+"ex": "\"used the profit to pay for\" ifadəsi Venesiyanın qazancı nəyə xərclədiyini göstərir.",
+"pp": [
+[
+"spent the profits ... on",
+"used the profit to pay for"
+]
+]
+},
+"6": {
+"ex": "\"mosque\" sözü mətndə \"houses\" ilə yanaşı, duzdan tikilən obyekt kimi qeyd olunur.",
+"pp": [
+[
+"build",
+"built of"
+]
+]
+},
+"7": {
+"ex": "\"exchanged for\" ifadəsi ticarət mənasını verir və \"gold\" cavabını dəqiq göstərir.",
+"pp": [
+[
+"traded for",
+"exchanged for"
+]
+]
+},
+"8": {
+"ex": "\"income\" və \"pay for the army\" ifadələri Çində duz gəlirlərinin hərbi məqsədlər üçün istifadə edildiyini təsdiqləyir.",
+"pp": [
+[
+"money from salt",
+"income"
+],
+[
+"military purposes",
+"pay for the army"
+]
+]
+},
+"9": {
+"ex": "\"different in every region\" ifadəsi verginin ölkənin hər yerində eyni olması fikrini tamamilə təkzib edir.",
+"pp": [
+[
+"the same in all parts",
+"different in every region"
+]
+]
+},
+"10": {
+"ex": "Mətndə qadınların duz gizlətdiyi deyilsə də, qaçaqmalçıların əksəriyyətinin qadın olduğu haqqında məlumat yoxdur.",
+"pp": []
+},
+"11": {
+"ex": "\"Even some of his friends\" ifadəsi hamının razılaşmadığını göstərir, bu da \"all agreed\" fikrini təkzib edir.",
+"pp": [
+[
+"all agreed",
+"Even some of his friends thought"
+]
+]
+},
+"12": {
+"ex": "\"not changed at once\" ifadəsi qanunun dərhal dəyişdirilmədiyini göstərir, bu da \"as soon as\" iddiasına ziddir.",
+"pp": []
+},
+"13": {
+"ex": "\"Most of it\" və \"chemical industry\" ifadələri istehsal olunan duzun böyük hissəsinin sənayedə istifadə edildiyini təsdiqləyir.",
+"pp": [
+[
+"greater part",
+"Most of it"
+],
+[
+"used by industry",
+"goes to the chemical industry"
+]
+]
+}
+}

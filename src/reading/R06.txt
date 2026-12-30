@@ -1,0 +1,102 @@
+# R06 | Coral gardens, sleep in two parts, the open-plan office
+@@ Gardeners of the sea | Can coral reefs be planted like forests?
+Coral reefs cover less than one per cent of the ocean floor, but about a quarter of all the species in the sea spend at least part of their lives on them. They feed hundreds of millions of people, and they break the force of the waves before these reach the shore. Although a coral looks like a plant or a rock, it is a colony of tiny animals called polyps. Each of them builds a cup of limestone around itself, and over centuries the cups of dead polyps form the reef on which the living ones grow. The polyps catch some of their food at night, but most of what they need comes from microscopic algae that live inside their bodies. The algae receive shelter, and in return they supply sugar, and also the bright colours for which reefs are famous.
+This partnership is easily disturbed. If the water stays just one degree above the normal summer maximum for several weeks, the coral drives out its algae and turns white, a process known as bleaching. A bleached coral is not dead, and if the temperature falls soon enough the algae may return. If it does not, the animal starves. Bleaching on a large scale was hardly known before 1980. Since then it has affected reefs all over the world, and the periods between one event and the next have become too short for many of them to recover. Pollution, careless tourism and fishing with explosives add to the damage.
+In several countries people are now trying to help. The basic method was discovered partly by accident. In the 1990s Ken Nedimyer, who raised tropical fish for sale in Florida, noticed that young staghorn corals, a species that was disappearing from the region, had settled on the rocks in his underwater farm. He cut off some small pieces and fixed them to other rocks, and they grew. Today his method has become a routine. Fragments of healthy coral, as long as a finger, are hung on lines or on frames that look like trees, where the current brings them food and where snails cannot reach them. After six to nine months they are ready to be taken to a damaged reef, and fixed to it with cement or a special glue. In the Florida Keys alone, tens of thousands of corals are planted out in this way every year.
+Corals that look like branches grow quickly, by as much as ten centimetres a year. The large, round species that form the solid body of a reef may need a hundred years to reach the size of a football. Here, too, chance played a part. David Vaughan, a marine biologist, was moving a coral in his laboratory in 2006 when it broke, and some tiny pieces were left on the floor of the tank. He supposed that they were dead. A week or so later he found that they had grown several times faster than normal, apparently because the animal hurries to repair a wound. He began to cut corals on purpose, with a saw, into pieces of about one square centimetre. If several pieces from the same parent are placed near each other, they recognise one another and join together. A colony that would have taken decades to form can be produced in two or three years.
+Planting pieces of the same few corals has a disadvantage. They are all copies of each other, and a disease that kills one may kill them all. For this reason some projects rely on reproduction. Once a year, usually a few nights after a full moon, the corals of a reef release their eggs and sperm into the water at the same moment. Divers collect them in fine nets, and the young corals are raised in tanks until they are strong enough to be set free. Each of them is genetically different, and some may prove to be better at bearing heat. At the Australian Institute of Marine Science, researchers are going further, and are breeding corals from the warmer north of the Great Barrier Reef with others from the south.
+Does it work? An analysis published in 2020 looked at more than 360 projects in 56 countries. On average about two thirds of the planted corals were still alive at the end of the study period, which sounds encouraging. But most of the projects had been observed for less than eighteen months, and the average area was about a hundred square metres, while the Great Barrier Reef alone covers some 344,000 square kilometres. The costs differ enormously, from a few thousand dollars to more than a million for each hectare. And in the summer of 2023, when the sea off Florida reached the temperature of a warm bath, many of the nurseries lost nearly everything, although volunteers had worked day and night to bring thousands of corals to tanks on land.
+Few of those who do this work believe that it can save the world's reefs by itself. That will depend on how quickly the seas stop getting warmer. They see it rather as a way of winning time, and of keeping alive as many kinds of coral as possible until conditions improve. There is also a benefit that does not appear in any table. Fishermen in Belize and Indonesia who have planted corals with their own hands no longer allow anyone to drop an anchor on them.
+== notes ONE WORD ONLY | Corals and their problems
+- Reefs protect the coast against [[waves]]
+- The coral animal builds a structure of [[limestone]]
+- Algae provide the coral with colour and [[sugar]]
+- When the water is too warm, the coral loses its algae and becomes [[white]]
+- Reefs are also harmed by pollution, tourism and the use of [[explosives]]
+== flow ONE WORD ONLY | Growing corals with Nedimyer's method
+- Cut small pieces from a [[healthy@Fragments of healthy coral]] coral
+- Hang them on lines or frames, out of the reach of [[snails]]
+- Wait for up to nine [[months@After six to nine months]]
+- Fix them to a damaged reef with [[cement]] or glue
+== tfng
+T Vaughan made his discovery by chance. >> Here, too, chance played a part
+F Pieces of coral from the same parent compete with each other. >> they recognise one another and join together
+NG Corals raised from eggs grow more slowly than corals grown from pieces. >> Each of them is genetically different
+F Most restoration projects have been studied over a long period. >> most of the projects had been observed for less than eighteen months
+
+@@ The night in two halves | Did our ancestors sleep better than we do?
+A Shortly after two in the morning, Karen Weiss lies awake and listens to the clock. She falls asleep without difficulty at ten, but at about half past one she wakes, and it is an hour or more before she can sleep again. She has tried herbal tea, breathing exercises and pills. Her doctor calls it insomnia of the middle of the night, and it is one of the most common complaints that sleep clinics hear. If she had lived four hundred years ago, she would probably not have mentioned it to anyone, because it would have seemed as ordinary to her as being hungry at noon.
+B In the 1990s Roger Ekirch, a historian at Virginia Tech, was working on a book about the night in the centuries before electric light. In court records, diaries and medical books he kept finding an expression that puzzled him. People spoke of their "first sleep" and their "second sleep" as if everyone knew what was meant. He has since collected more than two thousand such references, in a dozen languages, some of them as old as Homer. In his view they show that the usual way of sleeping in Europe before the industrial age was in two parts, with an hour or two of quiet wakefulness between them.
+C What did people do with that hour? Some got up to look after the fire or the animals. Many stayed in bed and prayed, and there were special prayers for the purpose. Others talked to the person beside them, who might be a stranger, since travellers often shared a bed at an inn. A French doctor of the sixteenth century recommended it as the best time to conceive a child. Above all, people thought about their dreams, from which they had just been woken. Ekirch believes that by losing this pause we have also lost a road into our own minds.
+D Support came from an unexpected direction. At the beginning of the 1990s Thomas Wehr, a psychiatrist at the National Institute of Mental Health near Washington, had asked himself how human beings would sleep if they had no artificial light. For a month, eight healthy men spent fourteen hours of every day in complete darkness. At first they slept for eleven hours a night, as if they were paying back a debt. But by the fourth week a pattern had appeared. They lay awake for an hour or two, slept for about four hours, woke for an hour or more, and then slept for another four. Their blood contained a raised level of prolactin, a hormone connected with calm, and some of them described the time between their two sleeps as similar to meditation.
+E According to Ekirch, it was light that put an end to the old habit. From the end of the seventeenth century, cities such as Paris and Amsterdam began to light their streets. Coffee houses stayed open late, and it became fashionable to be up at night. Then the factories arrived, and with them the idea that time was money. The first sleep moved to a later hour, and the second was squeezed out. References to it become rare in the nineteenth century. By the 1920s it had been forgotten so completely that people who woke at two in the morning began to believe that there was something wrong with them.
+F Not everyone is convinced. Jerome Siegel, of the University of California in Los Angeles, thought that it would be more useful to observe people who live without electricity than to put volunteers in a dark room. His team fitted small measuring devices to ninety-four members of three groups of hunters and gatherers, in Tanzania, Namibia and Bolivia. They went to bed about three hours after sunset, and slept for between six and seven hours, usually without a break. If this is how people lived before farming, then sleep in two parts was perhaps not natural at all, but a response to the long winter nights of northern Europe, where our ancestors arrived only recently. Two of the three groups had no word for insomnia.
+G The two views may not be as far apart as they seem. Other researchers have studied a farming village in Madagascar that has no electricity, and there people do wake after midnight and are active for a while. What all of these studies suggest is that human sleep is flexible, and that it adapts to light, climate and work. The rule that everyone needs eight hours without interruption is a product of the industrial age, and it may do more harm than good. Some sleep specialists now begin the treatment of patients like Karen Weiss with a history lesson. They tell them that waking up at night was once considered normal. For a surprising number, that is enough. They still wake at half past one, but they are no longer afraid of it, and it is mainly the fear that kept them awake.
+== headings
+B: Evidence from old documents >> In court records, diaries and medical books he kept finding an expression
+C: Activities between two sleeps >> What did people do with that hour
+D: An experiment that produced an old pattern >> But by the fourth week a pattern had appeared
+E: How a custom disappeared >> it was light that put an end to the old habit
+F: Findings that point in a different direction >> Not everyone is convinced
+G: A comforting piece of knowledge >> For a surprising number, that is enough
+x: The dangers of sleeping too long
+x: Why people in cities sleep less
+== features researcher
+Roger Ekirch = People have lost a way of understanding themselves. >> we have also lost a road into our own minds
+Thomas Wehr = People change their pattern of sleep when they spend many hours in the dark. >> Their blood contained a raised level of prolactin
+Jerome Siegel = Sleeping in one period may be older than sleeping in two. >> then sleep in two parts was perhaps not natural at all
+x: Karen Weiss
+== sentence ONE WORD ONLY
+- In the past, people who were travelling sometimes slept next to a [[stranger]].
+- In Wehr's study, the men had more of a [[hormone]] that is linked to feeling calm.
+- Siegel's team studied people in three countries who live without [[electricity@people who live without electricity]].
+- Sleep specialists think that many patients stay awake because of [[fear]].
+
+@@ Walls | The rise, and the possible fall, of the open-plan office
+In 1939 the workers of the Johnson Wax company in Wisconsin moved into a building that journalists compared to a cathedral. Frank Lloyd Wright had designed for them a single great hall, with slender columns that opened at the top like water lilies, and light that fell through tubes of glass. There were no walls between the desks. Visitors were deeply impressed, and productivity is said to have risen. Eighty years later the majority of office workers in rich countries sit in rooms without walls, but it is a long time since anybody compared one of them to a cathedral.
+The open office has been defended with two arguments, and it is instructive to separate them. The one that is given in public is that it encourages people to talk to each other. Ideas are born, we are told, when a designer overhears an engineer. The other one is heard mainly in private, at meetings about money. An employee in an open room needs perhaps half the space of an employee with an office. Given the price of a square metre in London or Singapore, a company would need very strong reasons to put the walls back. I do not object to saving money. I object to being told that it is a favour.
+For the first argument can be tested, and it has been. In 2018 Ethan Bernstein and Stephen Turban of Harvard Business School published a study of two large companies that were about to remove their walls. For several weeks before and after the change, employees wore small devices that recorded when they were talking face to face, and with whom. One might have expected conversation to increase. It fell by about seventy per cent. The number of e-mails and messages, on the other hand, rose sharply. People who are visible to everyone, the authors suggested, look for other ways of being private. They put on large headphones, and avoid one another's eyes.
+Then there is noise. It is not the volume that matters most. Workers can get used to the hum of a machine, but not to a human voice, and least of all to half of a telephone conversation, because the brain cannot stop itself from trying to supply the other half. In one well-known experiment, people who could hear somebody talking remembered far less of what they had read than those who worked in silence. And it takes time to return to a task. Gloria Mark of the University of California observed that after an interruption, people needed more than twenty minutes on average before they were fully back at the work they had been doing.
+The effects are not confined to the mind. In Denmark, researchers compared the number of days that employees had been absent because of illness. Those who shared a room with more than six other people were ill sixty-two per cent more often than those who had an office to themselves. Germs travel easily in a crowded room, but that is probably not the whole explanation. Having no control over one's surroundings is known to be a source of stress, and stress weakens the body's defences. It is worth noting that managers, who decide on these arrangements, are the group most likely to have a door that they can close.
+I must be fair, however. Those who hate the open office sometimes write as if the traditional one had been a paradise. It was not. It told everyone, by the number of windows and the thickness of the carpet, exactly how important they were, and new employees could spend a year in it without learning the names of the people next door. There are kinds of work, too, for which a common room is ideal. A newspaper an hour before it goes to press is one example, and the control room of an underground railway is another. What these have in common is that everyone in the room is working on the same thing at the same time. The mistake was to conclude that an accountant and a programmer would profit in the same way.
+The great experiment of 2020, when hundreds of millions of people were suddenly sent home to work, has changed the discussion. Many of them discovered that they could concentrate better at the kitchen table than they ever had at the office, and many others that they were lonely. Employers who want them to come back have to offer something that a kitchen cannot. The answer that some architects now propose is variety: small rooms with doors for those who need to think, large tables for those who need to argue, and sofas for those who only want to gossip. It is an attractive idea, and it is not a new one. A Dutch company tried it out in the 1990s. The difficulty is that it works only if there are enough of the small rooms, and these are always the first thing to be sacrificed when the budget is cut.
+My own guess is that the walls will come back, though we shall have to call them something else. No manager likes to admit that his predecessors spent millions on an error. There will be "focus zones" and "library areas", and somebody will be paid a large fee for having invented them. It does not matter. Virginia Woolf wrote in 1929 that a woman who wished to write needed money and a room of her own. She was speaking of novelists, but she might have been speaking of anyone who is paid to think.
+== mcq
+Q What is the writer's attitude to the way companies explain open offices? >> I object to being told that it is a favour
++ They are not honest about their real motive.
+- They underestimate the cost of removing walls.
+- They should not try to save money on offices.
+- They are right to say that open offices help communication.
+Q What was surprising about the result of Bernstein and Turban's study? >> It fell by about seventy per cent
++ People spoke to each other less after the walls had been removed.
+- People did not want to wear the devices.
+- People wrote fewer e-mails than before.
+- People were pleased to be more visible.
+Q According to the writer, a telephone conversation in an office is disturbing because >> the brain cannot stop itself from trying to supply the other half
++ listeners automatically imagine the words that they cannot hear.
+- it is louder than a normal conversation.
+- it usually lasts for more than twenty minutes.
+- people do not want to hear about others' private lives.
+Q What does the writer suggest about managers? >> are the group most likely to have a door that they can close
++ They do not have to live with the results of their own decisions.
+- They are ill less often because they work less.
+- They are not aware of research on stress.
+- They prefer to share a room with their employees.
+Q The writer mentions a newspaper and an underground railway as examples of places where >> everyone in the room is working on the same thing at the same time
++ people benefit from being in the same room.
+- the traditional office was a paradise.
+- employees suffer from a high level of stress.
+- it is important to know who is in charge.
+== ynng
+N The traditional office was better than the open office in every respect. >> It was not
+NG Most employees would prefer to work at home for the whole week. >> Many of them discovered that they could concentrate better at the kitchen table
+Y After 2020, employers have to give people a good reason to return to the office. >> Employers who want them to come back have to offer something that a kitchen cannot
+N Offering different kinds of rooms is a completely new idea. >> it is not a new one
+Y Companies will avoid saying openly that open offices were a mistake. >> No manager likes to admit that his predecessors spent millions on an error
+== endings
+The hall that Frank Lloyd Wright designed = was admired by the people who saw it. >> Visitors were deeply impressed
+Employees who worked in open offices in Bernstein and Turban's study = found different ways of protecting their privacy. >> look for other ways of being private
+Danish employees who shared a room with many others = were absent from work more often. >> were ill sixty-two per cent more often
+Small rooms in modern offices = are likely to disappear when money is short. >> these are always the first thing to be sacrificed when the budget is cut
+x: had to pay for their own equipment.
+x: were not able to learn the names of their colleagues.

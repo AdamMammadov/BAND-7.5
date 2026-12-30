@@ -1,0 +1,103 @@
+# R23 | The story of the umbrella, tasting with the eyes, the language of science
+@@ Under cover | How the umbrella crossed the world
+The word "umbrella" comes from the Latin for shade, and for the greater part of its history the umbrella had nothing to do with rain. In ancient Egypt and Assyria it was held over kings to protect them from the sun, and also from the eyes of common people. In a carving from Nineveh the king sits in his chariot beneath one that is decorated with a flower, and a law is said to have forbidden anybody else to use one. In Siam the ruler had nine of them, one above the other. In China, where the first that could be folded was probably made about two thousand years ago, the colour showed the rank of the owner. Red and yellow were reserved for the family of the emperor, while everybody else had to be content with blue.
+It was also the Chinese who first thought of rubbing paper with oil and wax so that water ran off it. In Europe the idea of protecting oneself from rain in this way was long considered unmanly. The Greeks and Romans knew the parasol, but only women carried it. After the fall of Rome it disappeared for almost a thousand years, except at the court of the popes. When it came back, in Italy in the sixteenth century, it was heavy, with ribs of whalebone or wood and a cover of leather, and a servant had to carry it. In 1709 a Parisian, Jean Marius, made one that could be folded and weighed less than half a kilogram. The king gave him a monopoly for five years, and it soon became a fashion among French ladies, who used it in all weathers.
+In London things moved more slowly. Jonas Hanway, a merchant who had travelled in Persia and Russia, was the first man who had the courage to walk through the streets there with an umbrella, about the year 1750. Boys threw rubbish at him. The strongest opposition came from the drivers of coaches, who earned most when it rained, and one of them is said to have tried to run him over. There was a social reason for the mockery as well. An umbrella proved that its owner could not afford a carriage. Hanway did not allow himself to be disturbed, and went on carrying his for thirty years. By the time of his death in 1786 it was so common that people simply called it a "Hanway".
+The early models were clumsy. When the cover got wet it became heavy and stuck together, and the ribs of whalebone cracked if they were not dried with care. In 1852 Samuel Fox, who had a wire factory near Sheffield, had the idea of making ribs of steel in the form of a U. They were both lighter and stronger than solid ones. It is often told that he was looking for a use for wire that was left over from ladies' skirts, but there is no evidence of this in the records of his firm. Fox became rich, and "Fox Frames" were sold all over the world. With them the umbrella could be rolled so tightly that it looked like a walking stick, and it became the mark of the English gentleman, who, as foreigners remarked, hardly ever opened it.
+The next great change was made by somebody who had a problem of his own. Hans Haupt, a mining engineer in Berlin, had been wounded in the First World War and needed a stick to walk with. To carry a stick and a long umbrella at the same time was impossible. In 1928 he patented one that could be pushed together like a telescope until it fitted into a bag. He called it Knirps, a German word for a little boy, and it is still in many countries the name for any small umbrella.
+Hardly any object is patented so often. The American patent office has more than three thousand valid patents on umbrellas, and employs several people who do nothing else. There are umbrellas that shine in the dark, that open upside down, or that forecast the weather. Nearly all of these fail for the same reason. An umbrella costs a few dollars, and most people lose it before it breaks. About three hundred thousand are handed in every year at the lost property offices of Tokyo alone, and fewer than one in a hundred is ever collected. Meanwhile more than a billion are produced every year, most of them in China. In one town, Songxia, over a thousand factories make nothing else.
+Perhaps the most surprising chapter of the story was written in Hong Kong. In the autumn of 2014 the police used pepper spray against students who were demonstrating for free elections. They had nothing to defend themselves with except what everyone in that city carries in his bag. Photographs of rows of open umbrellas in clouds of gas went round the world, and gave the movement its name. After three thousand years in which it had been held over the heads of the powerful, the umbrella had changed sides.
+== tfng
+T At first umbrellas were used to give protection from the sun. >> to protect them from the sun
+F In China everyone was free to choose the colour of an umbrella. >> the colour showed the rank of the owner
+NG Jean Marius's umbrella was cheaper than earlier ones. >> made one that could be folded and weighed less than half a kilogram
+T People who drove coaches disliked Hanway's umbrella because it threatened their income. >> who earned most when it rained
+F Hanway stopped using his umbrella because people laughed at him. >> went on carrying his for thirty years
+F It has been proved that Fox used material that was left over from skirts. >> there is no evidence of this in the records of his firm
+NG Umbrellas that forecast the weather are popular in Tokyo. >> or that forecast the weather
+== notes ONE WORD ONLY | The development of the umbrella
+- The Chinese made paper waterproof with [[wax]] and oil
+- Sixteenth-century Italy: the cover was made of [[leather]]
+- 1852: Samuel Fox made ribs of [[steel@making ribs of steel]]
+- 1928: Haupt invented a short umbrella because he also had to carry a [[stick@needed a stick to walk with]]
+- Few new designs are successful, because most people [[lose]] their umbrellas
+- 2014: umbrellas became the symbol of a protest movement of [[students]]
+
+@@ Seeing is tasting | What we taste is decided only in part by the tongue
+In 2001 Frédéric Brochet, a researcher in Bordeaux, invited fifty-four students of wine to a tasting. He put two glasses in front of each of them, a white and a red, and asked them to describe what they tasted. For the white they used words such as "apple", "lemon" and "honey". For the red they spoke of "cherry", "pepper" and "tobacco". The two glasses contained the same white wine. Brochet had coloured one of them with a dye that has no taste at all. Not one of the future experts had noticed it.
+It would be unkind to laugh at them, for the rest of us would have done no better. When we eat we believe that we taste with the tongue. But the tongue knows only five things, sweet, salty, sour, bitter and the savoury taste that is called by its Japanese name, umami. Everything else, the difference between a strawberry and a raspberry or between beef and lamb, is the work of the nose, as everyone can confirm who has ever had a cold. And above the nose sits the brain, which has already formed an opinion before we open our mouths. It knows from experience that red things are ripe, and corrects the message accordingly.
+Charles Spence, a professor at Oxford, has spent more than twenty years in studying how our other senses interfere. In 2008 he was awarded a prize that is given for research which first makes people laugh and then makes them think. He had let volunteers bite into potato crisps in front of a microphone, and had played the sound back to them through headphones. When he made it louder and strengthened the high notes, they found the crisps fresher and crisper, although all of them had come out of the same tin. More than half of them were certain afterwards that there had been different kinds. Spence has also shown that strawberry mousse tastes about ten per cent sweeter from a white plate than from a black one, and that yoghurt seems more expensive when the spoon is heavy.
+Airlines have a particular interest in such questions. It is a common complaint that food on planes tastes of nothing. The dry air and the low pressure are partly to blame, as they weaken the nose. But the noise plays a part as well. Robin Dando, at Cornell University, let people taste different solutions while they listened to the sound of an aircraft cabin, which reaches about eighty-five decibels. Sweet things tasted weaker to them, and umami tasted stronger. This may solve a riddle that had puzzled Lufthansa for a long time, namely why its passengers drink as much tomato juice as beer, although many of them never touch it on the ground.
+The words on the menu can be tasted, too. Brian Wansink's famous studies on this subject have had to be withdrawn, because he had not treated his data honestly, but others have reached similar conclusions by better methods. In a canteen at Stanford University Bradley Turnwald and Alia Crum changed nothing but the labels. When the beans were called "light and healthy", few people took them. When the same beans were called "sizzling" with "crispy shallots" the number went up by a quarter compared with a plain name, and by about forty per cent compared with the healthy one. It appears that nothing spoils a vegetable so thoroughly as the information that it is good for us.
+All this can be used, and it is being used. Manufacturers have reduced the sugar in a chocolate bar by rounding its corners, since round shapes are associated with sweetness, though when one of them did so in 2013 without saying anything, its customers complained that it had become too sweet. Hospitals have had better results. Old people with dementia often eat too little, because they can hardly tell the white fish from the white plate. When the dishes at a hospital in Salisbury were exchanged for blue ones, patients ate almost a third more.
+Is there such a thing as the real taste of a dish, then? Cooks do not like the question. But most of us have known the answer for a long time. The wine that we drank last summer at a table by the sea was the best in the world. We brought home six bottles of it. We opened the first on a wet evening in November, looked at each other, and used the remaining five for cooking.
+== paragraph
+an example of a change that helped people who were ill >> When the dishes at a hospital in Salisbury were exchanged for blue ones
+a reference to research that could not be trusted >> because he had not treated his data honestly
+an experiment in which sound was changed >> When he made it louder and strengthened the high notes
+an illustration of the fact that a place can influence taste >> The wine that we drank last summer at a table by the sea
+an explanation of the limits of one part of the body >> But the tongue knows only five things
+== multi
+Q Which TWO of the following are mentioned as reasons why food tastes different on a plane? >> The dry air and the low pressure are partly to blame
++ the condition of the air
++ the level of noise
+- the colour of the plates
+- the weight of the spoons
+- the way in which the food is described
+== sentence ONE WORD ONLY
+- Brochet used a [[dye]] to change the appearance of a wine.
+- We often believe that red food is [[ripe@red things are ripe]].
+- In one of Spence's experiments, people were influenced by the [[weight/heaviness@when the spoon is heavy]] of a spoon.
+- Many passengers order [[tomato]] juice during a flight, although they do not usually drink it.
+== mcq
+Q What did the study at Stanford University show? >> nothing spoils a vegetable so thoroughly as the information that it is good for us
++ Describing food as healthy can make it less attractive.
+- People prefer vegetables that have a plain name.
+- Students do not read labels carefully.
+- Beans taste better when they are cooked with shallots.
+Q What happened when a company changed the shape of a chocolate bar? >> its customers complained that it had become too sweet
++ People believed that the taste had changed.
+- People bought less of it because it was smaller.
+- People did not notice any difference.
+- People were pleased that it contained less sugar.
+
+@@ In plain English | Science speaks one language. What does it cost the rest of the world?
+Around the year 1900 a chemist who wished to know what was going on in his subject had to read three languages, English, French and German, and it did not occur to him to complain. In 1910 more than a third of all scientific papers were still written in German. Two world wars and Hitler, who drove out the best minds of his own country, put an end to that. Today between ninety and ninety-eight per cent of all publications in the natural sciences appear in English. A researcher in Seoul, São Paulo or Baku who has discovered something can write it down in his own language, but he might just as well put it in a bottle and throw it into the sea.
+There is much to be said for this arrangement. Science is a conversation, and it is of enormous advantage if everybody can take part in it without an interpreter. When the genetic code of a new virus was published in January 2020 thousands of laboratories could start work on the same day. I would not wish to go back. Whoever dreams of a world in which every nation does research in its own tongue should be made to read the literature on wheat in eleven languages. What I miss is not another system, but some awareness of who is paying for this one.
+The bill has recently been added up. Tatsuya Amano, a Japanese biologist who works in Australia, asked more than nine hundred environmental scientists from eight countries about their work. Those whose mother tongue was not English needed up to twice as much time to read a paper in English. Their articles were two and a half times as likely to be rejected because of the language, and twelve times as likely to be sent back to be rewritten. Nearly a third of the younger ones had decided not to go to a conference because they did not feel confident enough to speak there. We should not forget that this is a study of those who had stayed in science. Nobody has asked the others.
+Native speakers rarely notice any of this. How should they? They have been given something at birth for which their colleagues had to work for ten years, and like all inherited wealth it seems natural to those who own it. I have often sat on committees in which a proposal was described as "not very well thought out" when it was merely not very well put. At conferences it is not the Koreans or the Italians who cannot be understood. They have learned to speak slowly, and in short sentences. It is the gentleman from Yorkshire, who makes three jokes about cricket before he comes to his first diagram.
+The loss is not only personal. Knowledge disappears as well. In 2004 the World Health Organization was late in recognising how dangerous a new form of bird flu was, among other reasons because the first report that pigs had been infected had appeared in a Chinese journal on animal medicine, which nobody in Geneva could read. Amano and his colleagues have found that about a third of the literature on the protection of species is written in languages other than English. If one leaves it out, as is usually done, one knows a good deal about British hedgehogs, and very little about the animals of the regions where most animals live.
+And languages themselves are harmed. A language in which one can no longer talk about quantum physics or the immune system has not become useless. But it has lost a floor of its house, and it is the one with the view. In Swedish and Dutch universities whole subjects are now taught in English only, and there are young doctors who know the English word for every part of a cell, and stand helplessly at the bed of an old woman who asks them what is wrong with her.
+What can be done? The usual advice to those who are at a disadvantage is that they should improve their English. They are doing so in any case. Something could for once be asked of the others. Journals could provide a summary in the author's language, which would cost next to nothing now that machines do the first draft. Reviewers could be told to judge the thought and not the article before the noun. Universities could count it as an achievement when somebody explains his results to the people who paid for them, in the language in which they pay their taxes. And native speakers could be offered a course. It would teach them to do without idioms, to finish their sentences, and to stop at the end of each to see whether anyone is still there.
+Translation by computer will perhaps make all this unnecessary within a few years. I hope so, though I notice that it works best between the large languages, and worst for those who need it most. Until then I would suggest a small exercise in politeness. The next time you read a paper by somebody from Hanoi or Lima and stumble over a strange expression, stop for a moment, and imagine that you had to explain your own work in Vietnamese.
+== mcq
+Q What does the writer say about the use of a single language in science? >> I would not wish to go back
++ It has great benefits and should not be given up.
+- It was introduced for political reasons.
+- It should be replaced by a system with three languages.
+- It makes it harder to react to new diseases.
+Q What does the writer suggest by the sentence "Nobody has asked the others"? >> this is a study of those who had stayed in science
++ The real effects of the problem may be greater than the figures show.
+- Amano's study did not include enough countries.
+- Native speakers should have been asked as well.
+- Young scientists do not like to answer questions.
+Q According to the writer, native speakers of English >> like all inherited wealth it seems natural to those who own it
++ are not aware of the advantage that they have.
+- write better proposals than their colleagues.
+- work harder than other scientists.
+- speak more slowly at conferences.
+Q The writer mentions bird flu in order to show that >> which nobody in Geneva could read
++ important information may be missed because of its language.
+- diseases of animals can be dangerous for people.
+- Chinese scientists do not publish their results.
+- international organisations react too quickly.
+== ynng
+Y Research on the protection of animals that ignores other languages is incomplete. >> one knows a good deal about British hedgehogs, and very little about the animals of the regions where most animals live
+N A language that is no longer used in science becomes useless. >> has not become useless
+NG Swedish students would prefer to be taught in Swedish. >> whole subjects are now taught in English only
+N It would be expensive for journals to offer summaries in other languages. >> which would cost next to nothing
+Y Native speakers should learn how to express themselves more simply. >> It would teach them to do without idioms
+N Computer translation works equally well for all languages. >> it works best between the large languages
+== wordbank | The price of English
+According to Amano's study, scientists whose first language is not English need more [[time@needed up to twice as much time to read a paper]] for reading. Their articles are more often [[refused@two and a half times as likely to be rejected because of the language]], even if the research is good. Some of them stay away from [[meetings@had decided not to go to a conference]] because they are afraid of speaking. The writer has also seen that ideas were criticised when only the [[wording@when it was merely not very well put]] was weak.
+x: money, method, praised, laboratories, evidence

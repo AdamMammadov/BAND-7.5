@@ -1,0 +1,118 @@
+{
+"27": {
+"ex": "Müəllif GDP-nin \"so clearly not intended for the purpose for which it is used\" olduğunu qeyd edir, yəni onun hazırkı siyasi gücü nəzərdə tutulmayıb. Bu, GDP-nin əslində siyasi məqsədlər üçün yaradılmadığını göstərir.",
+"pp": [
+[
+"political importance that it was not meant to have",
+"not intended for the purpose for which it is used"
+]
+]
+},
+"28": {
+"ex": "Kuznets öz hesabatında \"the welfare of a nation could scarcely be judged\" deyərək GDP-nin insanların həyat səviyyəsini tam əks etdirə bilməyəcəyini vurğulayıb. O, GDP-nin rifahı ölçmək üçün kifayət olmadığını bildirib.",
+"pp": [
+[
+"could not show how well people were living",
+"the welfare of a nation could scarcely be judged"
+]
+]
+},
+"29": {
+"ex": "Müəllif termometr nümunəsi ilə GDP-nin \"not a bad instrument\" olduğunu, sadəcə öz işini gördüyünü və \"fails to tell us\" kimi çatışmazlıqlarına görə günahlandırılmamalı olduğunu izah edir.",
+"pp": [
+[
+"should not be blamed for what it does not measure",
+"not a bad instrument because it fails to tell us"
+]
+]
+},
+"30": {
+"ex": "İqtisadiyyat böyüsə də, \"the income of the poorer half of the population\" artmayıb, bu da böyümənin əhalinin böyük hissəsinə fayda vermədiyini göstərir.",
+"pp": []
+},
+"31": {
+"ex": "GDP istehsal zamanı \"what was used up\" (istifadə olunan resurslar) barədə məlumat vermir. Mətn bu çatışmazlığı birbaşa qeyd edir.",
+"pp": [
+[
+"nothing about the ____ that are consumed",
+"nothing about what was used up"
+]
+]
+},
+"32": {
+"ex": "Meşələrin satılması \"sells his furniture\" (əşyalarını satmaq) bənzətməsi ilə izah olunur, yəni insanın öz mülkiyyətini satması kimidir.",
+"pp": [
+[
+"selling his ____",
+"sells his furniture"
+]
+]
+},
+"33": {
+"ex": "Şirkətlər gəlirlə yanaşı, \"what it owes\" (borclarını) da hesabatda göstərməlidir. Bu, şirkətlərin hesabatlılıq qaydaları ilə bağlıdır.",
+"pp": [
+[
+"property and their ____",
+"what it owns and what it owes"
+]
+]
+},
+"34": {
+"ex": "Dasgupta təbiətin \"a form of wealth\" (kapital) kimi hesabatlara daxil edilməsini təklif edir. O, təbiəti iqtisadi hesabata daxil etməyin vacibliyini vurğulayır.",
+"pp": [
+[
+"treated as a kind of ____",
+"included in the accounts as a form of wealth"
+]
+]
+},
+"35": {
+"ex": "Təbii sərvətlərin \"fell by nearly forty per cent\" olması ciddi bir azalmanı göstərir. Bu, iqtisadi artım dövründə baş verən mənfi tendensiyadır.",
+"pp": [
+[
+"suffered a serious ____",
+"fell by nearly forty per cent"
+]
+]
+},
+"36": {
+"ex": "Mətndə Yeni Zelandiyanın büdcə təqdim etdiyi deyilir, lakin bunun vətəndaşların həyatını yaxşılaşdırıb-yaxşılaşdırmadığı barədə heç bir məlumat yoxdur.",
+"pp": []
+},
+"37": {
+"ex": "Müəllif \"admire the intention\" deyərək alternativlərin məqsədlərini bəyəndiyini bildirir. Bu, sualdakı müsbət yanaşmanı təsdiqləyir.",
+"pp": [
+[
+"aims of the alternatives... are good",
+"admire the intention in each case"
+]
+]
+},
+"38": {
+"ex": "Müəllif \"doubt that any of them will take the place of GDP\" deyərək, onların GDP-ni əvəz edəcəyinə inanmır. Bu, sualdakı \"will soon replace\" iddiasını təkzib edir.",
+"pp": [
+[
+"will soon replace GDP",
+"doubt that any of them will take the place of GDP"
+]
+]
+},
+"39": {
+"ex": "GDP-nin üstünlüyü onun \"calculated in the same way\" olmasıdır, bu da sualdakı fikri təsdiqləyir. Bütün ölkələrdə eyni metodologiyanın istifadəsi bir üstünlükdür.",
+"pp": [
+[
+"measure it in a similar way",
+"calculated in the same way"
+]
+]
+},
+"40": {
+"ex": "Müəllif \"appears objective\" olan rəqəmlərin arxasında \"a committee with opinions\" olduğunu qeyd edərək, onların subyektiv olduğunu bildirir. Deməli, rəqəmlər şəxsi mühakimədən azad deyil.",
+"pp": [
+[
+"can be free from personal judgement",
+"behind a figure that appears objective there will be a committee with opinions"
+]
+]
+}
+}

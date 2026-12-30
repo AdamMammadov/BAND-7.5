@@ -1,0 +1,104 @@
+{
+"1": {
+"ex": "\"a cheaper fertiliser\" və \"the droppings of sea birds\" fermerlərin niyə \"human waste\" almadığını izah edir.",
+"pp": [
+[
+"something less expensive",
+"a cheaper fertiliser"
+]
+]
+},
+"2": {
+"ex": "\"He was politely ignored\" ifadəsi onun fikirlərinin dərhal qəbul edilmədiyini göstərir.",
+"pp": [
+[
+"quickly accepted",
+"politely ignored"
+]
+]
+},
+"3": {
+"ex": "\"eighteen days\" qısa müddətdir, ona görə də \"took a long time\" yanlışdır.",
+"pp": [
+[
+"took a long time",
+"passed a law in eighteen days"
+]
+]
+},
+"4": {
+"ex": "\"wages of the men who laid them\" tikinti işçilərinin qazancının artdığını təsdiqləyir.",
+"pp": [
+[
+"what builders earned",
+"wages of the men"
+]
+]
+},
+"5": {
+"ex": "Mətndə onun \"Portland cement\" istifadə etdiyi deyilir, lakin bunun ilk və ya sonrakı layihə olması barədə məlumat yoxdur.",
+"pp": []
+},
+"6": {
+"ex": "O, hesablanmış ölçünü ikiqat artırıb, yəni sadəcə hesablanmış ölçünü seçməyib.",
+"pp": [
+[
+"the size of pipe that had been calculated",
+"doubled the diameter"
+]
+]
+},
+"7": {
+"ex": "\"Only one part of London had not yet been connected\" və orada \"nearly all of the deaths occurred\" faktı təsdiqləyir.",
+"pp": [
+[
+"affected mainly an area where the new sewers were not yet in use",
+"nearly all of the deaths occurred"
+]
+]
+},
+"8": {
+"ex": "\"The new toilets\" suyun çuxurlara dolmasına səbəb olurdu.",
+"pp": [
+[
+"Flushing",
+"The new toilets"
+]
+]
+},
+"9": {
+"ex": "Çay həm çirkab sularının axdığı yer, həm də \"drinking water\" mənbəyi idi.",
+"pp": [
+[
+"source of",
+"got their"
+]
+]
+},
+"10": {
+"ex": "Həkimlərin əksəriyyəti xəstəliyin \"bad air\" vasitəsilə yayıldığına inanırdı.",
+"pp": []
+},
+"11": {
+"ex": "Suyun hərəkəti əsasən \"force of gravity\" ilə təmin edilirdi.",
+"pp": []
+},
+"12": {
+"ex": "Aşağı ərazilərdə suyun qaldırılması üçün \"steam engines\" istifadə olunurdu.",
+"pp": [
+[
+"raised by",
+"lifted it"
+]
+]
+},
+"13": {
+"ex": "\"The Embankment\" həm kanalizasiya, həm də \"underground railway\" ehtiva edir.",
+"pp": [
+[
+"contains a sewer and a",
+"contains not only a sewer but an"
+]
+]
+}
+}

@@ -1,0 +1,103 @@
+{
+"1": {
+"ex": "Clusius-un \"refused to sell any\" deməsi onun pul qazanmaq istəmədiyini, sadəcə elmi maraq güddüyünü göstərir.",
+"pp": []
+},
+"2": {
+"ex": "Mətndə \"Nobody could explain why\" ifadəsi o dövrdə insanların lalələrin rəng dəyişməsinin səbəbini bilmədiyini açıq şəkildə göstərir.",
+"pp": []
+},
+"3": {
+"ex": "\"one could buy a bulb that was still in the ground\" cümləsi çiçəklərin görünmədiyi mövsümdə alış-verişin mümkün olduğunu təsdiqləyir.",
+"pp": [
+[
+"not possible to see them",
+"still in the ground"
+]
+]
+},
+"4": {
+"ex": "\"often no more than three and a half per cent\" ifadəsi alıcıların vəd etdikləri məbləğin çox kiçik bir hissəsini ödəyərək müqavilədən azad olduqlarını sübut edir.",
+"pp": [
+[
+"small amount",
+"three and a half per cent"
+]
+]
+},
+"5": {
+"ex": "\"Mackay took it from earlier writers\" mətndə onun öz araşdırmasını aparmadığını, sadəcə başqalarının yazılarına istinad etdiyini göstərir.",
+"pp": []
+},
+"6": {
+"ex": "Mətndə Goldgar-ın araşdırması haqqında məlumat verilsə də, onun kitabının satış sayı ilə bağlı heç bir müqayisə aparılmır.",
+"pp": []
+},
+"7": {
+"ex": "\"would today be thrown away\" ifadəsi bir vaxtlar ev qiymətinə satılan lalələrin indi dəyərsiz olduğunu göstərir.",
+"pp": [
+[
+"most valuable",
+"offered a house"
+],
+[
+"unwanted",
+"thrown away"
+]
+]
+},
+"8": {
+"ex": "Mətndə lalələrin \"Ottoman Empire\" sultanlarının bağlarından gəldiyi qeyd olunur.",
+"pp": [
+[
+"Ottoman",
+"Ottoman Empire"
+]
+]
+},
+"9": {
+"ex": "\"thieves broke in\" və \"began with this theft\" ifadələri ticarətin məhz oğurluq hadisəsindən sonra başladığını göstərir.",
+"pp": [
+[
+"theft",
+"thieves broke in"
+]
+]
+},
+"10": {
+"ex": "Mətndə rəngli ləçəklərin səbəbinin \"a virus\" olduğu açıq şəkildə yazılıb.",
+"pp": [
+[
+"caused by",
+"the cause was"
+]
+]
+},
+"11": {
+"ex": "\"signing a paper\" və \"the papers themselves\" ifadələri ticarət olunan sənədləri göstərir.",
+"pp": [
+[
+"promise payment",
+"promised payment"
+]
+]
+},
+"12": {
+"ex": "\"At a sale in an inn in Haarlem\" cümləsi alıcıların gəlmədiyi yeri dəqiq göstərir.",
+"pp": [
+[
+"buyers stay away",
+"nobody offered a price"
+]
+]
+},
+"13": {
+"ex": "\"What was damaged, she argues, was trust\" cümləsi tacirlər arasında etibarın itdiyini vurğulayır.",
+"pp": [
+[
+"loss of",
+"damaged"
+]
+]
+}
+}

@@ -1,0 +1,113 @@
+{
+"1": {
+"ex": "\"First tea of the season\" ifadəsi \"arrived early in the season\" ilə eynidir. Mətn bu çayın \"higher price\" satıldığını təsdiqləyir.",
+"pp": [
+[
+"arrived early in the season",
+"first tea of the season"
+],
+[
+"more valuable",
+"sold for a higher price"
+]
+]
+},
+"2": {
+"ex": "Mətn East India Company gəmilərinin \"broad and slow\" olduğunu deyərək, onların sürətli olması fikrini təkzib edir.",
+"pp": [
+[
+"designed for speed",
+"broad and slow"
+]
+]
+},
+"3": {
+"ex": "Mətndə Oriental gəmisinin Temza çayına daxil olduğu deyilir, lakin onun \"largest\" olması barədə heç bir məlumat yoxdur.",
+"pp": []
+},
+"4": {
+"ex": "Builders \"gave up a good part of the space for cargo\" ifadəsi, gəmilərin digərlərinə nisbətən daha az yük daşıdığını göstərir.",
+"pp": [
+[
+"carry less",
+"gave up a good part of the space for cargo"
+]
+]
+},
+"5": {
+"ex": "Mətn aydın şəkildə bildirir ki, Süveyş kanalı yelkənli gəmilər üçün \"of no use\" idi.",
+"pp": [
+[
+"used the Suez Canal",
+"of no use to sailing ships"
+]
+]
+},
+"6": {
+"ex": "Mətn \"never won a race\" deyərək, onun yarış qazanması iddiasını birbaşa təkzib edir.",
+"pp": [
+[
+"won several races",
+"never won a race"
+]
+]
+},
+"7": {
+"ex": "Mətndə gəminin geri alındığı qeyd olunur, lakin qiyməti barədə məlumat verilməyib.",
+"pp": []
+},
+"8": {
+"ex": "Mətndə gəminin \"three masts\" üzərində yelkənlər daşıdığı birbaşa qeyd olunur.",
+"pp": [
+[
+"there were three ____",
+"three masts"
+]
+]
+},
+"9": {
+"ex": "Mətndə \"frame of iron\" ifadəsi gəminin karkasının dəmirdən hazırlandığını təsdiqləyir.",
+"pp": [
+[
+"frame that was made of ____",
+"frame of iron"
+]
+]
+},
+"10": {
+"ex": "Çay qutularının \"lined with lead\" olması onların nəmdən qorunması üçün nəzərdə tutulub.",
+"pp": [
+[
+"layer of ____",
+"lined with lead"
+]
+]
+},
+"11": {
+"ex": "Mətndə \"layer of stones\" və köhnə çayın gəmini sabit saxladığı açıq şəkildə yazılıb.",
+"pp": [
+[
+"kept steady by ____",
+"kept the ship steady"
+]
+]
+},
+"12": {
+"ex": "Mətndə \"needed so much coal\" ifadəsi bu yanacağın böyük miqdarda tələb olunduğunu göstərir.",
+"pp": [
+[
+"needed large amounts of ____",
+"needed so much coal"
+]
+]
+},
+"13": {
+"ex": "Mətndə \"became a legend\" ifadəsi gəminin ən uğurlu dövrünün yun daşıdığı vaxt olduğunu göstərir.",
+"pp": [
+[
+"most successful",
+"became a legend"
+]
+]
+}
+}

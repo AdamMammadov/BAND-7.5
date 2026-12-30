@@ -1,0 +1,79 @@
+{
+"31": {
+"ex": "\"High up\" və \"bears cannot get in\" ifadələri mətndəki \"high above the ground\" və \"bears can't reach it\" ilə eynidir.",
+"pp": [
+[
+"High up",
+"high above the ground"
+],
+[
+"cannot get in",
+"can't reach it"
+]
+]
+},
+"32": {
+"ex": "\"The entrance should be small, and it should face south\" cümləsi birbaşa cavabı verir.",
+"pp": []
+},
+"33": {
+"ex": "\"enough space... to store the honey\" ifadəsi \"Enough space to keep honey\" ilə uyğunlaşır. \"40 litres\" is a specific detail, not the answer.",
+"pp": [
+[
+"keep honey",
+"store the honey"
+]
+]
+},
+"34": {
+"ex": "\"It's made by a few hundred of the oldest bees\" cümləsi cavabın \"oldest\" olduğunu təsdiqləyir. \"Queen\" sözü bir distraktordur, çünki onun qərar vermədiyi qeyd olunur.",
+"pp": [
+[
+"decision is made by",
+"It's made by"
+],
+[
+"not by the queen",
+"has nothing to do with the decision"
+]
+]
+},
+"35": {
+"ex": "\"The angle of the dance shows the direction\" cümləsi birbaşa cavabı verir.",
+"pp": []
+},
+"36": {
+"ex": "\"Each one flies out and inspects the place for herself\" cümləsi cavabı təsdiqləyir. \"whoever spoke first\" is a distractor, as it refers to human meetings, not bees.",
+"pp": []
+},
+"37": {
+"ex": "\"make a special sound... that tells all the others to warm up their wings\" cümləsi birbaşa cavabı verir.",
+"pp": []
+},
+"38": {
+"ex": "\"Seeley took some swarms to an island\" və \"chose the best one\" ifadələri \"In a test on an island\" və \"most swarms chose the best box\" ilə uyğunlaşır. \"five boxes\" is a distractor, as it's the number of boxes, not the test location.",
+"pp": [
+[
+"In a test on an island",
+"took some swarms to an island"
+],
+[
+"chose the best box",
+"chose the best one"
+]
+]
+},
+"39": {
+"ex": "\"leader who keeps his opinion to himself until the end\" ifadəsi \"leader should not give an opinion at the beginning\" ilə eyni mənaya gəlir.",
+"pp": [
+[
+"should not give an opinion at the beginning",
+"keeps his opinion to himself until the end"
+]
+]
+},
+"40": {
+"ex": "\"the vote is secret\" cümləsi birbaşa cavabı verir.",
+"pp": []
+}
+}

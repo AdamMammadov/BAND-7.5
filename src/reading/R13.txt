@@ -1,0 +1,100 @@
+# R13 | London and its sewers, two languages in one brain, the right to repair
+@@ The Great Stink | How a hot summer gave London its sewers
+In the first half of the nineteenth century London was the largest city that the world had ever seen, and it was drowning in its own waste. Human waste had always been collected in pits under the houses, and emptied at night by men who sold it to farmers. By 1850 the farms had moved far away as the city grew, and a cheaper fertiliser, the droppings of sea birds, was arriving by ship from South America, so that the night-soil men lost their customers. At the same time the flushing toilet became fashionable. Hundreds of thousands of visitors had paid a penny to use one at the Great Exhibition of 1851. The new toilets sent ten times as much water into the pits, which overflowed into drains that had been built for rain, and from there into the Thames. The river was also where many Londoners got their drinking water.
+Cholera had come to Britain in 1831 and returned again and again, killing more than fourteen thousand people in London in 1849 alone. Doctors agreed almost to a man that such diseases were spread by bad air. John Snow, who was one of the few to doubt it, showed during the outbreak of 1854 that the victims in one district had drunk from the same pump. He was politely ignored. It is one of the ironies of this story that the men who saved London did so on the basis of a theory that was wrong. They wanted to get rid of the smell.
+The smell became impossible to overlook in the summer of 1858. In June the temperature reached thirty-five degrees in the shade, and the river, low and brown, began to ferment. The Houses of Parliament had just been rebuilt on its bank. The curtains were soaked in chloride of lime, but members still fled from the rooms with handkerchiefs over their noses, and there was talk of moving the government to Oxford. For years they had argued over who should pay for new sewers. Now they passed a law in eighteen days.
+The engineer who was given the task was Joseph Bazalgette, a small man of enormous energy. His plan was to build large tunnels from west to east, parallel to the Thames, which would catch the contents of the old drains before they reached the river and carry them some twenty kilometres downstream. As far as possible the water was to run by the force of gravity, with a fall of about forty centimetres in every kilometre. Where the ground was too low, steam engines lifted it. The pumping stations that housed them look like cathedrals, with coloured brick and iron columns in the form of flowers. In all, more than 130 kilometres of main sewers and some 1,800 kilometres of street sewers were built, with 318 million bricks. The demand was so great that the price of bricks in London rose sharply, and so did the wages of the men who laid them.
+Two of his decisions deserve special mention. He used a new material, Portland cement, which grows stronger under water, and as its quality was unreliable he had every delivery tested, something that had never been done before on such a scale. And when he had worked out the size of the pipes, on the basis of the densest population that he could imagine and a generous amount for each person, he is said to have remarked that they were only going to do this once and that there was always the unforeseen, and to have doubled the diameter. If he had not, the system would have been full by the 1960s.
+Along the river, between Westminster and Blackfriars, there was no room for the tunnels, and so Bazalgette moved the river. He built a wall in the water and filled the space behind it. The Embankment, as it is called, contains not only a sewer but an underground railway, and has a broad road on top, with gardens. Few of those who sit there in the sun suspect what is beneath them.
+The Prince of Wales opened the system in 1865, though it was not completed for another ten years. Only one part of London had not yet been connected when cholera returned in 1866, and it was in that part, in the East End, that nearly all of the deaths occurred. It was the last epidemic in the city. In the opinion of many historians Bazalgette saved more lives than any other public servant of his century. He received a knighthood, and a modest monument by the river, where hardly anyone notices it.
+His tunnels are still in use. They were designed for about four million people, and more than nine million now depend on them. After heavy rain they could no longer hold everything, and dozens of times a year the surplus ran into the Thames, just as it had in 1858. A new tunnel, twenty-five kilometres long and wide enough for three buses side by side, was completed in 2025 to put an end to this. The engineers who planned it found, when they examined the old sewers, that the brickwork was in excellent condition.
+== tfng
+T Farmers stopped buying human waste because they could get something less expensive. >> a cheaper fertiliser, the droppings of sea birds
+F John Snow's explanation of cholera was quickly accepted. >> He was politely ignored
+F Politicians took a long time to pass the law in 1858. >> Now they passed a law in eighteen days
+T The building of the sewers had an effect on what builders earned. >> and so did the wages of the men who laid them
+NG Bazalgette had used Portland cement in his earlier projects. >> He used a new material, Portland cement
+F Bazalgette chose the size of pipe that had been calculated as necessary. >> to have doubled the diameter
+T In 1866 cholera affected mainly an area where the new sewers were not yet in use. >> Only one part of London had not yet been connected
+== notes ONE WORD ONLY | London's sewers
+## Problems before 1858
+- Flushing [[toilets]] filled the pits with water
+- Waste flowed into the river, which was a source of [[drinking]] water
+- Most doctors believed that bad [[air@spread by bad air]] caused cholera
+## Bazalgette's system
+- Water moved mainly by the force of [[gravity]]
+- In low areas it was raised by [[steam]] engines
+- The Embankment contains a sewer and a [[railway]]
+
+@@ Two languages, one brain | Does speaking a second language make us cleverer?
+A Until about 1960 parents who spoke two languages at home were often given a warning by doctors and teachers. A child had only so much room in its head, it was said, and a second language would push out part of the first. The child would speak late, confuse the two, and fall behind at school. There were studies that seemed to prove this. Most of them had compared the children of poor immigrants with those of middle-class families who spoke only English, and had tested both groups in English.
+B The change came with a study in Montreal in 1962. Elizabeth Peal and Wallace Lambert compared children who spoke only French with others who spoke both French and English, and took care that they came from the same schools and that their parents had similar jobs. To their own surprise the bilingual children did better in nearly every test, including those that had nothing to do with language. For the next few decades research went from one extreme to the other, and bilingualism began to look like a miracle cure.
+C The best-known explanation was given by Ellen Bialystok, of York University in Toronto. When a bilingual person speaks, both languages are active, even if only one is needed. A German who lives in London and wants to say "dog" has to hold back the word "Hund", and does so thousands of times every day. This, Bialystok argued, is a kind of training for the part of the brain that helps us to ignore what is unimportant and to change from one task to another. In one of her experiments children were asked whether the sentence "Apples grow on noses" was grammatically correct. Children with one language tended to say no, because it was silly. Bilingual children more often managed to put the meaning aside and answer the question that had been asked.
+D Even more striking was what she reported about old age. In 2007 she examined the records of 184 patients with dementia, and found that the symptoms had appeared about four years later in those who had spoken two languages all their lives. No drug can achieve as much. A larger study in Hyderabad, in India, which was led by Suvarna Alladi and published in 2013, came to nearly the same figure. This was of particular interest because in Hyderabad people of every class, even those who have never been to school, speak two or more languages, so that education could not be the real cause.
+E Not everybody was convinced. Kenneth Paap, a psychologist in San Francisco, tried to repeat the experiments on attention and found no difference whatever. He suspected that the positive results had something to do with the way in which science is published, because a study that finds an effect is far more likely to be printed than one that does not. When Angela de Bruin, in Edinburgh, followed up 104 studies that had been presented at conferences, she found that 68 per cent of those that supported the bilingual advantage had later appeared in a journal, but only 29 per cent of those that did not. In 2019 a test of more than eleven thousand people on the internet found no general advantage in twelve different tasks.
+F Where does this leave us? Most researchers would now agree on a few points. A second language does no harm. Bilingual children may know slightly fewer words in each of their languages, but more if the two are added together. Whether there is any advantage for attention probably depends on how the languages are used. Someone who speaks one at home and the other at work gets less practice in choosing than someone who changes between them several times in every conversation. As for dementia, the evidence is still fairly strong, though it comes from hospital records and not from experiments, and it would be hard to obtain it in any other way.
+G There is something odd about the whole discussion. No one learns Italian in order to be better at ignoring the colour of a word on a screen. People learn a language to read, to work, to travel, to fall in love, or to talk to a grandmother in her kitchen. These advantages have never been in doubt, and they do not need to be tested in a laboratory. If it should turn out that the grandmother's language also keeps the mind awake for a few more years, so much the better.
+== headings
+A: A warning based on unfair comparisons >> had tested both groups in English
+B: The study that changed opinions >> The change came with a study in Montreal
+C: A constant exercise for the mind >> This, Bialystok argued, is a kind of training
+D: Possible protection in later life >> the symptoms had appeared about four years later
+E: Doubts about the published evidence >> a study that finds an effect is far more likely to be printed
+F: What can be said with some confidence >> Most researchers would now agree on a few points
+G: The real reasons for learning a language >> People learn a language to read, to work, to travel
+x: How to teach two languages at school
+x: The best age to start a second language
+== features researcher
+Peal and Lambert = They compared children whose backgrounds were alike. >> took care that they came from the same schools and that their parents had similar jobs
+Ellen Bialystok = Bilingual people regularly have to stop themselves from using a word. >> has to hold back the word "Hund"
+Suvarna Alladi = The effect was found among people who had not been to school as well. >> even those who have never been to school
+Kenneth Paap = Bilingual people were not better at tests of attention. >> found no difference whatever
+Angela de Bruin = Some results are less likely than others to appear in a journal. >> but only 29 per cent of those that did not
+x: researchers in the 1950s
+== short NO MORE THAN TWO WORDS
+What kind of activity was used to test eleven thousand people in 2019? = different tasks/tasks/twelve tasks@in twelve different tasks
+
+@@ Broken | Why is it so difficult to have things mended, and who gains from it?
+My grandmother's toaster was made in 1958 and still works. Two of its parts have been replaced. The toaster that I bought four years ago stopped one morning in March, and when I turned it over to see what was wrong I found that it had no screws. It had been glued. The man in the shop looked at me with sympathy, and told me that he could sell me a new one for nineteen pounds.
+Every year the world throws away more than sixty million tonnes of electrical and electronic equipment, enough to fill a line of lorries round the equator. Less than a quarter of it is known to be properly recycled. We are inclined to blame ourselves for this, and our passion for the latest model. There is something in that. But according to surveys by the European Commission more than three quarters of Europeans say that they would rather have their things repaired than buy new ones. They do not do so because it is too expensive, because they cannot find anyone who can do it, or because the spare part no longer exists. Those are not failings of character. They are the results of decisions that somebody has made.
+Consider how the decisions look from the other side. A company that sells telephones in a country where everyone has one can grow only if people buy the next one sooner. It would be too simple to call this a conspiracy. No engineer is told to build something that breaks. He is told to make it thinner, lighter and cheaper, and to fix the battery with glue because that saves two millimetres. But when the same company prints a serial number on a screen, so that the telephone will show a warning if an independent workshop has replaced it, this has nothing to do with thinness. It is hard to see any purpose in it other than to make sure that all repairs go through the company's own hands, at the company's own price.
+The most determined resistance came from an unexpected quarter. American farmers are not known as radicals. But a modern tractor contains more software than an early space shuttle, and when it stops in the middle of the harvest the farmer is not allowed to look at the code that would tell him why. He has to wait for an official mechanic, who may be two hundred miles away, while the rain comes nearer. Some farmers took to using illegal programs from Ukraine. In 2012 the citizens of Massachusetts voted by a majority of 86 per cent for a law that obliged car makers to share repair information with everyone. Others followed for farm machines, wheelchairs and telephones. The manufacturers warned that amateurs would injure themselves, and that hackers would gain control of the machines. When the Federal Trade Commission examined these claims in 2021 it found, in its own dry words, "scant evidence" to support them.
+In Europe the approach has been different. Instead of giving people a right to information, the European Union began by telling manufacturers how to build. Since 2021 anyone who sells washing machines there has had to keep spare parts for ten years, and to make sure that they can be exchanged with ordinary tools. France went further, and gives certain products a mark between one and ten that shows how easy they are to repair. It is printed next to the price. I have watched people in a French shop as they compared two telephones, and I was struck by how quickly they understood it. A law forbids. A number on a label embarrasses, and I suspect that companies fear the second more than the first.
+It would be dishonest to claim that repair is always the better choice. A refrigerator of 1985 uses so much electricity that it would be kinder to the planet to replace it. Nor will repair ever be cheap in countries where an hour of skilled work costs more than an hour of a machine in a factory on the other side of the world. Sweden has halved the tax on repairs, and the effect was modest. As long as the price of a new toaster does not include the cost of getting rid of the old one, the man in the shop is right, and the sum will always come out at nineteen pounds.
+There is, however, a side to the matter that does not appear in any sum. In thousands of towns there are now repair cafés, where volunteers with soldering irons help strangers with their lamps and radios. The first was opened in Amsterdam in 2009 by a journalist, Martine Postma. They save a few tonnes of waste, which is very little. But anyone who has sat there on a Saturday morning, and has seen the face of a man of fifty when a lamp that he had opened with his own hands lit up again, will understand that something else is being mended. We live among objects that we do not understand and are not supposed to open. It makes us feel that the world is finished, and that nothing is left for us but to choose the colour.
+I took the toaster home again and opened it with a bread knife. A crumb had got into the switch. It works, though it does not look very nice.
+== mcq
+Q What is the writer's main point in the second paragraph? >> They are the results of decisions that somebody has made
++ People throw things away because repair has been made difficult.
+- People care too much about having the latest model.
+- People in Europe recycle more than they used to.
+- People do not tell the truth in surveys.
+Q What does the writer say about engineers? >> No engineer is told to build something that breaks
++ They do not intend their products to have a short life.
+- They are not interested in the size of a product.
+- They should refuse to use glue.
+- They are responsible for the high price of repairs.
+Q Why does the writer mention serial numbers on screens? >> this has nothing to do with thinness
++ to show that some practices are intended to prevent independent repairs
+- to explain why modern telephones are so thin
+- to prove that independent workshops do bad work
+- to warn readers about dangerous products
+Q What did the Federal Trade Commission conclude? >> "scant evidence" to support them
++ There was little reason to believe the manufacturers' warnings.
+- Farmers were using illegal software.
+- Amateurs often injure themselves during repairs.
+- Hackers were a serious danger to farm machines.
+== endings
+American farmers = were not permitted to find out what was wrong with their machines. >> the farmer is not allowed to look at the code that would tell him why
+Voters in Massachusetts = supported a rule that made companies give information to others. >> a law that obliged car makers to share repair information with everyone
+Manufacturers of washing machines in Europe = have to be able to supply parts for a long time. >> has had to keep spare parts for ten years
+French customers = can see how well a product can be mended before they buy it. >> gives certain products a mark between one and ten that shows how easy they are to repair
+x: pay less tax when they have something repaired.
+x: must return old products to the shop.
+== ynng
+Y Companies may be more afraid of public information than of laws. >> I suspect that companies fear the second more than the first
+N It is always better for the environment to repair something than to replace it. >> It would be dishonest to claim that repair is always the better choice
+Y The price of new products does not reflect their full cost. >> As long as the price of a new toaster does not include the cost of getting rid of the old one
+NG Most of the volunteers in repair cafés are engineers. >> volunteers with soldering irons help strangers
+N Repair cafés have greatly reduced the amount of waste. >> They save a few tonnes of waste, which is very little
+Y Repairing things has benefits that cannot be measured. >> will understand that something else is being mended

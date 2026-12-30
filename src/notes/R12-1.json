@@ -1,0 +1,109 @@
+{
+"1": {
+"ex": "Qəzet Tudorun planını gülünc hesab edib, çünki yükün \"made the local newspaper laugh\" olduğu qeyd olunur. Bu, planın əla hesab edilməsi ilə ziddiyyət təşkil edir.",
+"pp": [
+[
+"thought that Tudor's plan was an excellent idea",
+"made the local newspaper laugh"
+]
+]
+},
+"2": {
+"ex": "Gəmi kapitanları buzun əriməsindən narahat idilər, çünki onların \"afraid that it would melt and sink the ship\" olduqları bildirilir.",
+"pp": [
+[
+"worried about the effect of ice on their ships",
+"afraid that it would melt and sink the ship"
+]
+]
+},
+"3": {
+"ex": "Mətndə Tudorun gəmi aldığı bildirilir, lakin pulu ailəsindən borc alıb-almadığı barədə heç bir məlumat yoxdur. \"Tudor had been obliged to buy one of his own\" ifadəsi sadəcə məcburiyyətdən gəmi aldığını göstərir.",
+"pp": []
+},
+"4": {
+"ex": "Tudor barmenlərə \"offered barmen free ice for a year\" təklif edərək, əvvəlcə pulsuz buz verib.",
+"pp": [
+[
+"gave ice to barmen without charging for it at first",
+"offered barmen free ice for a year"
+]
+]
+},
+"5": {
+"ex": "Kalkuttada buz olmasa da, \"dirty kind of slush\" mövcud idi, yəni tamamilə buzsuz deyildilər. \"No ice of any kind\" ifadəsi yanlışdır.",
+"pp": [
+[
+"no ice of any kind",
+"only a dirty kind of slush"
+]
+]
+},
+"6": {
+"ex": "Thoreau sadəcə buz kəsənləri \"saw a hundred men cutting it up\" müşahidə edib, şirkətə şikayət etməsi barədə mətndə heç nə deyilmir.",
+"pp": []
+},
+"7": {
+"ex": "Həkimlər təbii buzun xəstəlik yaya biləcəyi barədə \"doctors warned that natural ice might carry disease\" xəbərdarlıq ediblər, bu da onun təhlükəli hesab edildiyini göstərir.",
+"pp": [
+[
+"thought to be a danger to health",
+"might carry disease"
+]
+]
+},
+"8": {
+"ex": "Buzun əriməsinin qarşısını almaq üçün ən yaxşı material \"best material was sawdust\" kimi qeyd olunur.",
+"pp": [
+[
+"best way to stop ice from melting was to pack it in",
+"best material was sawdust"
+]
+]
+},
+"9": {
+"ex": "Buz anbarlarının \"ice houses with double walls\" tikildiyi bildirilir.",
+"pp": [
+[
+"stored it in buildings that had double",
+"ice houses with double walls"
+]
+]
+},
+"10": {
+"ex": "Wyeth buz kəsmək üçün \"invented a kind of plough\" adlı alət hazırlayıb.",
+"pp": [
+[
+"Wyeth invented a",
+"invented a kind of plough"
+]
+]
+},
+"11": {
+"ex": "Bu alət \"pulled by a horse\" vasitəsilə çəkilirdi.",
+"pp": [
+[
+"pulled by a",
+"pulled by a horse"
+]
+]
+},
+"12": {
+"ex": "Buz bloklarının \"break off blocks of exactly the same size\" kəsilməsi mümkün olub.",
+"pp": [
+[
+"cut the ice into blocks of the same",
+"break off blocks of exactly the same size"
+]
+]
+},
+"13": {
+"ex": "Bloklar \"without gaps\" bir-birinə sıx şəkildə yerləşdirilirdi.",
+"pp": [
+[
+"left no",
+"without gaps"
+]
+]
+}
+}

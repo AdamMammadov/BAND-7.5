@@ -1,0 +1,121 @@
+{
+"1": {
+"ex": "\"The rich had the first floor\" ifadəsi liftlər yaranmazdan əvvəl aşağı mərtəbələrin daha prestijli olduğunu göstərir. Yuxarı mərtəbələrdə isə \"tenants poorer\" idi.",
+"pp": [
+[
+"lower floors",
+"first floor"
+],
+[
+"more desirable",
+"The rich had"
+]
+]
+},
+"2": {
+"ex": "\"Roman architect Vitruvius\" qədim dövrdə su ilə işləyən lift mexanizmini təsvir edib, bu da texnologiyanın çoxdan mövcud olduğunu sübut edir.",
+"pp": [
+[
+"ancient times",
+"Roman architect Vitruvius"
+],
+[
+"Lifting machines",
+"Machines for lifting"
+]
+]
+},
+"3": {
+"ex": "\"Otis did not think that it was anything special\" cümləsi onun ixtirasının əhəmiyyətini dərhal anlamadığını sübut edir.",
+"pp": [
+[
+"immediately recognised",
+"did not think that it was anything special"
+]
+]
+},
+"4": {
+"ex": "Mətndə Otis-in nümayişi haqqında məlumat verilsə də, tamaşaçıların bilet alıb-almaması barədə heç bir qeyd yoxdur.",
+"pp": []
+},
+"5": {
+"ex": "\"the customers did not trust it\" ifadəsi liftin populyar olmadığını, əksinə, insanların ona etibar etmədiyini göstərir.",
+"pp": [
+[
+"very popular",
+"did not trust it"
+]
+]
+},
+"6": {
+"ex": "\"Lifts that worked without one were available by 1900\" cümləsi bu texnologiyanın 1945-ci ildən çox əvvəl mövcud olduğunu göstərir.",
+"pp": [
+[
+"did not need an operator",
+"worked without one"
+]
+]
+},
+"7": {
+"ex": "\"He fixed a strong steel spring\" cümləsindəki \"steel spring\" ifadəsi boşluğa uyğun gəlir.",
+"pp": [
+[
+"steel",
+"steel spring"
+]
+]
+},
+"8": {
+"ex": "\"If the rope broke\" hissəsindəki \"rope\" sözü mexanizmin işə düşməsi üçün lazım olan şərtdir.",
+"pp": [
+[
+"breaks",
+"broke"
+]
+]
+},
+"9": {
+"ex": "\"push two hooks into the teeth of the rails\" hissəsindəki \"hooks\" sözü təhlükəsizlik mexanizminin bir hissəsidir.",
+"pp": []
+},
+"10": {
+"ex": "\"teeth of the rails\" ifadəsi \"hooks\" vasitəsilə platformanı saxlayan hissəni bildirir.",
+"pp": [
+[
+"teeth",
+"teeth of the rails"
+]
+]
+},
+"11": {
+"ex": "\"a fire in 1871\" hadisəsi memarların tikinti üslubunu dəyişməsinə səbəb olan əsas amildir.",
+"pp": [
+[
+"After a",
+"a fire in 1871"
+]
+]
+},
+"12": {
+"ex": "\"frame of steel\" istifadəsi divarların qalınlığına olan ehtiyacı aradan qaldırdı.",
+"pp": [
+[
+"structure made of",
+"frame of steel"
+]
+]
+},
+"13": {
+"ex": "\"quiet, fresh air and a view\" siyahısı otel qonaqlarının üst mərtəbələrə üstünlük vermə səbəblərini açıqlayır.",
+"pp": [
+[
+"better air",
+"fresh air"
+],
+[
+"peace",
+"quiet"
+]
+]
+}
+}

@@ -1,0 +1,98 @@
+# R17 | Tea clippers, why we procrastinate, the case for small museums
+@@ Racing with the leaves | The short, glorious life of the tea clipper
+On the evening of 6 September 1866 a crowd had gathered on the docks of London. Three ships had left the Chinese port of Foochow on the same tide ninety-nine days earlier, each loaded with more than a million pounds of tea. They had lost sight of each other for weeks at a time, crossed the Indian Ocean, sailed round the Cape of Good Hope and up the whole length of the Atlantic, a distance of some twenty-five thousand kilometres. Now the Taeping entered her dock twenty-eight minutes before the Ariel, and the Serica followed on the same night. Thousands of pounds had been bet on the result, and newspapers had printed telegrams about it as they do today about a football match. The two captains agreed to share the prize.
+The reason for all this hurry was that the first tea of the season could be sold for a higher price. The British had been buying tea from China since the seventeenth century, and for most of that time nobody was in a hurry. A single company, the East India Company, had a monopoly, and its ships were as broad and slow as floating warehouses. They took down some of the sails at night so that the passengers could sleep. The company lost its rights in 1833, but laws that excluded foreign ships remained in force, and there was still little reason to change. When these laws too were abolished in 1849, the merchants of London had a shock. In December 1850 an American ship, the Oriental, sailed up the Thames with fifteen hundred tons of tea after only ninety-seven days at sea. British ships needed nearly twice as long.
+The Oriental was a clipper, a kind of ship that had been developed on the east coast of the United States. It was long and narrow, with a sharp bow that cut through the waves instead of climbing over them, and it carried an enormous area of sail on three masts that leaned slightly backwards. Speed was everything, and to obtain it the builders gave up a good part of the space for cargo. American clippers had become famous during the gold rush of 1849, when anybody who could reach California quickly could name his price. British shipyards, above all those in Aberdeen and on the Clyde, soon learned to build their own. They were somewhat smaller, and from the 1860s many of them had a frame of iron covered with wood, which was stronger, and allowed more room inside.
+Life on board was hard. A crew of about thirty men had to handle more than thirty sails, in all weathers and at any hour of the night. Good captains were as famous as jockeys. They hardly slept, and changed the position of the sails for every breath of wind. The tea had to be treated with care as well. It was packed in chests lined with lead, to protect it from damp and from the smell of the ship, and Chinese workers fitted the chests together so tightly, with wooden hammers, that the cargo made the hull stiffer. Beneath them lay a layer of stones and of old tea, which kept the ship steady.
+Even while the crowds were cheering in 1866 the end was in sight. In November 1869 the Suez Canal was opened. It shortened the route from China by more than five thousand kilometres, but it was of no use to sailing ships, for the winds in the Red Sea blow from the wrong direction for most of the year. A steamship, which did not depend on the wind, could now do the journey in about sixty days. Until then steamers had needed so much coal that there was no space left for cargo on such a long voyage. With the canal, and with coal stations on the way, that difficulty disappeared.
+Only five days after the canal had been opened a new clipper was launched in Scotland. The Cutty Sark had been ordered by John Willis, who believed neither in steam nor in canals, and who wanted to own the fastest ship in the tea trade. She made eight voyages to China and never won a race. In 1872, when she was some six hundred kilometres ahead of her great rival, the Thermopylae, she lost her rudder in a storm. The ship's carpenter made a new one on deck, in the middle of the ocean, and she arrived in London only a week behind. By 1877 no more tea could be got for her. It was in another trade, carrying wool from Australia, that she became a legend. There the distance was too great and the coal too expensive for steamers, and with strong winds behind her she was the fastest ship on the route for ten years. Once she overtook a modern mail steamer at night, to the astonishment of its officers.
+She was sold to a Portuguese company in 1895, and later bought back by an English captain who had once seen her under full sail as a boy and had never forgotten it. Since 1954 she has stood in a dry dock at Greenwich. A fire broke out there in 2007 while she was being repaired, but by good luck most of the original wood had been taken away beforehand. She is the last of the tea clippers, and more people have now walked across her deck in a single year than sailed in her during the whole of her working life.
+== tfng
+T Tea that arrived early in the season was more valuable. >> the first tea of the season could be sold for a higher price
+F The ships of the East India Company were designed for speed. >> its ships were as broad and slow as floating warehouses
+NG The Oriental was the largest ship that had ever entered the Thames. >> an American ship, the Oriental, sailed up the Thames with fifteen hundred tons of tea
+T Clippers could carry less than other ships of a similar size. >> the builders gave up a good part of the space for cargo
+F Sailing ships used the Suez Canal to reach China faster. >> it was of no use to sailing ships
+F The Cutty Sark won several races when she carried tea. >> never won a race
+NG The English captain bought the Cutty Sark for less than she had cost to build. >> later bought back by an English captain
+== notes ONE WORD ONLY | Tea clippers
+- The shape was long and narrow, and there were three [[masts]]
+- British clippers often had a frame that was made of [[iron]]
+- Tea was kept dry in chests with a layer of [[lead]]
+- The ship was kept steady by [[stones]] and old tea
+- Steamships needed large amounts of [[coal@had needed so much coal]], which was a problem before 1869
+- The Cutty Sark was most successful when she carried [[wool]]
+
+@@ Tomorrow, perhaps | Why we put things off, and what can be done about it
+A Victor Hugo is said to have had a simple method when he was late with a book. In the autumn of 1830 he locked away all his clothes, so that he could not leave the house, bought a bottle of ink and a large grey shawl, and wrote The Hunchback of Notre-Dame in a few months. Not everybody can afford to be as strict as that. About one adult in five describes himself as a chronic procrastinator, and among students the figure is said to be above one half. The word comes from the Latin for "tomorrow". But there is more in it than delay. A person who puts off a decision because he needs more information is not procrastinating. The word means that we delay something although we know that we shall be worse off for it.
+B For a long time this was regarded as a problem of organisation. If we could only manage our time properly, it was thought, we should get everything done, and countless diaries, lists and courses have been sold on the strength of this idea. They do not help very much. Fuschia Sirois, of Durham University, thinks that this is because they aim at the wrong target. What we avoid, she says, is not the work but the unpleasant feelings that are connected with it: boredom, uncertainty, or the fear of being judged. As soon as we decide to do it tomorrow we feel better. We have been rewarded for running away, and so we shall do it again.
+C The price is paid later, and by somebody who seems to us almost a stranger. Hal Hershfield put volunteers into a brain scanner and asked them to think about themselves, about other people, and about themselves in ten years' time. When they thought of their future selves the pattern of activity looked more like the one for other people. If I leave the tax return until Sunday, it appears, I feel as if someone else would have to do it. Those in whom the difference was greatest were also the ones who had saved the least money.
+D One might suppose that people who work under pressure produce better results, and many procrastinators say so. Dianne Tice and Roy Baumeister followed a group of students through a whole term. At the beginning, those who put things off were in better health and under less stress than the others. By the end of the term they were more often ill, they suffered from more stress altogether, and their marks were lower. The pleasure had been brief, and the bill was larger than the loan. It should be added that the same is true outside the university. People who delay are later in going to the doctor, and it has been suggested that this is one reason why they have more trouble with their hearts.
+E What helps? Oddly enough, one thing that does is to be less hard on oneself. Michael Wohl, of Carleton University in Canada, asked students who had started too late to prepare for an examination how they felt about it. Those who had forgiven themselves put off their work less before the next one. Those who had blamed themselves did it again. This is less strange than it sounds. Guilt is one more unpleasant feeling that is attached to the task, and therefore one more reason for avoiding it.
+F Another method is to make the first step so small that it cannot frighten anyone. Do not write the essay; open the file and write the title. The dislike of a task is usually greatest before we start, and falls sharply after a few minutes. Peter Gollwitzer, a German psychologist, recommends that we should decide not only what we want to do, but when and where. In one of his studies students were asked to write a report over the Christmas holidays. Of those who had fixed a time and a place, three quarters handed it in. Of the others it was only one third. A plan of the form "when I have finished breakfast, I shall sit down at the kitchen table and begin" leaves nothing more to be decided, and it is in the moment of deciding that we are lost.
+G Finally one can do what Hugo did, and make it impossible to escape. There are computer programs that block the internet for a certain time, and others that delete what one has written if one stops for more than five seconds. A less brutal solution is company. In many libraries one can see friends who sit together without speaking, each with a different task. None of them could tell you exactly why it works. But a person who gets up for the third time to fetch a glass of water knows that somebody has noticed.
+== paragraph
+a comparison of the condition of two groups at different times >> At the beginning, those who put things off were in better health
+an explanation of what a word means and does not mean >> A person who puts off a decision because he needs more information is not procrastinating
+an example of the influence of other people's presence >> friends who sit together without speaking
+the reason why products that help with planning are not effective >> they aim at the wrong target
+== features researcher
+Fuschia Sirois = We put off tasks in order to escape from negative emotions. >> What we avoid, she says, is not the work but the unpleasant feelings
+Hal Hershfield = We tend to think of ourselves in the future as if we were another person. >> the pattern of activity looked more like the one for other people
+Michael Wohl = Feeling guilty makes it more likely that people will delay again. >> Those who had blamed themselves did it again
+Peter Gollwitzer = A precise plan makes it easier to start. >> decide not only what we want to do, but when and where
+x: Tice and Baumeister
+== sentence ONE WORD ONLY
+- Victor Hugo could not go out because he had locked up his [[clothes]].
+- Students who put off their work were healthier at first, but later had more stress and lower [[marks]].
+- People who delay may have problems with their [[hearts/heart]].
+- Our dislike of a task becomes weaker a few [[minutes]] after we have begun it.
+- Some computer programs prevent people from using the [[internet]] while they are working.
+
+@@ The museum of ordinary things | Why a room above a bakery may matter more than the Louvre
+In the small town of Sigulda, in Latvia, there is a museum of walking sticks. In Iceland there is one for ghosts, in Germany one for pigs, and in Zagreb one for the remains of broken relationships, where one can look at a garden gnome that was thrown at a departing car. There are said to be more than a hundred thousand museums in the world, about twice as many as in 1990, and by far the greater part of them have only one or two rooms. They are run by a retired teacher or by the widow of the collector. The opening hours are written by hand, and one has to ring the bell.
+They are not taken very seriously. When newspapers write about museums they mean about thirty institutions in some fifteen cities, and what they report is mostly numbers. The Louvre had almost nine million visitors last year. A large share of these spent their time in a single room, where they waited in a line for forty minutes in order to spend, on average, less than a minute in front of the Mona Lisa, with their backs to it, as they were taking a photograph of themselves. I do not blame them. If one goes to Paris once in a lifetime one wishes to have been there. But I doubt whether it has much to do with looking at a picture.
+The Turkish novelist Orhan Pamuk has thought about this more deeply than most. In 2012 he opened a museum in an old house in Istanbul, which contains the objects from one of his novels: teacups, keys, a yellow shoe, and 4,213 cigarette ends. He also published a short manifesto. Large national museums, he wrote, were built to tell the story of a state, and they do so with the voice of a state. That story is not without importance, but we have heard it often enough. The future of museums is "inside our own homes". What we need is the story of individuals, and for this the objects of daily life are quite sufficient.
+It may be objected that this is a novelist's fancy, and that a museum has other duties, namely to preserve, to do research and to teach. A single curator with a leaking roof can do none of these properly. Much has certainly been lost in this way. When the widow dies, the children sell the house, and forty years of patient collecting end up in a container. I have seen it happen. Even so the argument proves less than it seems to. Large museums preserve what was considered important, and by whom was it considered so? If we want to know how a washerwoman worked in 1890 we shall look in vain for her in the national gallery, except perhaps as a charming figure in the background. We shall find her tools in some village, in a room above a bakery, with a label on which a word has been spelled wrongly.
+Then there is the question of what a museum does to those who visit it. In a great gallery most of us are slightly ashamed. We do not know enough, our feet hurt, and we read the label before we dare to like the picture. Researchers who followed visitors through the Metropolitan Museum in New York found that they stood in front of each work for about twenty-seven seconds, and that includes the time spent in reading. In a small museum something different happens. The person who sold you the ticket comes after you. He tells you that this is not really a butter churn, as everyone thinks, and he takes it out of the case and puts it into your hands. You did not know that you were interested in butter churns. You are still not certain that you are. But you have been in the presence of somebody who cares passionately about something, and this is a rarer experience than a Leonardo.
+It would be easy to conclude that the state should support such places with money. I should be careful here. It costs little to repair a roof, and the local council ought to do it. But with money come forms, and with forms come visitors' surveys, educational concepts and a café. I know of a museum of fishing in Brittany that received a large grant from Europe. It has now a touch screen and a very good website, and the old fisherman who used to show people round no longer comes, as he had been given a text to learn by heart.
+What they need above all is visitors, and here every one of us can do something. The next time you are on holiday and it rains, do not drive to the famous place, where a thousand others have had the same thought. Look for a sign that has been painted by hand, and ring the bell. It may be dreadful. I have been shown four hundred kinds of barbed wire by a man who loved them all. I remember him better than anything that I have seen in the Louvre.
+== mcq
+Q What does the writer say about the visitors to the Mona Lisa? >> I doubt whether it has much to do with looking at a picture
++ They are not really interested in the painting itself.
+- They should be given more time to look at it.
+- They behave badly towards other visitors.
+- They ought to visit other rooms as well.
+Q What did Orhan Pamuk criticise about large national museums? >> they do so with the voice of a state
++ They do not tell the stories of ordinary individuals.
+- They contain too many everyday objects.
+- They tell stories that are not true.
+- They cannot preserve their objects properly.
+Q Why does the writer mention a washerwoman? >> we shall look in vain for her in the national gallery
++ to show that small museums preserve things that large ones ignore
+- to criticise the way in which women were painted
+- to show that labels in small museums contain mistakes
+- to prove that life in 1890 was hard
+Q In the writer's opinion, what is special about small museums? >> you have been in the presence of somebody who cares passionately about something
++ Visitors experience another person's enthusiasm.
+- Visitors can learn how things were made.
+- Visitors do not have to read labels.
+- Visitors feel ashamed of knowing so little.
+Q What is the writer's point about the museum of fishing in Brittany? >> with money come forms
++ Financial support can destroy what makes a museum attractive.
+- Modern technology helps a museum to attract visitors.
+- Europe should give more money to small museums.
+- The old fisherman did not know enough about fishing.
+== ynng
+NG The number of visitors to small museums has increased since 1990. >> about twice as many as in 1990
+N Most of the museums in the world are large institutions. >> by far the greater part of them have only one or two rooms
+Y Small museums do not get the respect that they deserve. >> They are not taken very seriously
+Y Local authorities should pay for repairs to small museums. >> the local council ought to do it
+N Every small museum is worth a visit. >> It may be dreadful
+== endings
+When the owner of a small museum dies, the collection = may be thrown away. >> forty years of patient collecting end up in a container
+In the Metropolitan Museum, visitors = spent only a short time on each object. >> stood in front of each work for about twenty-seven seconds
+On rainy days, famous places = are likely to be crowded. >> where a thousand others have had the same thought
+The man with the barbed wire = made a lasting impression on the writer. >> I remember him better than anything that I have seen in the Louvre
+x: is usually given to a larger museum.
+x: had to learn a text by heart.

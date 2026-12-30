@@ -1,0 +1,92 @@
+{
+"21": {
+"ex": "Leila riyazi ehtimalı izah edir ki, \"the chance that yours is the fastest is only one in three\". Bu, digər növbələrin daha sürətli hərəkət etməsinin normal olduğunu göstərir.",
+"pp": [
+[
+"It is normal for another queue to be faster",
+"you'll see somebody else getting ahead"
+]
+]
+},
+"22": {
+"ex": "Tələbələr aşkar ediblər ki, \"the average waiting time is about the same\", yəni tək növbə gözləmə müddətini əhəmiyyətli dərəcədə azaltmır.",
+"pp": [
+[
+"It does not reduce the waiting time much",
+"the average waiting time is about the same"
+]
+]
+},
+"23": {
+"ex": "İnsanlar tək növbəni ona görə seçirlər ki, \"Nobody who came after you gets served before you\". Bu, xidmətin düzgün ardıcıllıqla həyata keçirildiyini bildirir.",
+"pp": [
+[
+"People are served in the right order",
+"Nobody who came after you gets served before you"
+]
+]
+},
+"24": {
+"ex": "Tələbələri təəccübləndirən odur ki, \"when there were a lot of people behind them, they felt better\". İnsanlar özlərindən sonra başqalarını görməkdən məmnun olurlar.",
+"pp": [
+[
+"People were pleased to see others behind them",
+"when there were a lot of people behind them, they felt better"
+]
+]
+},
+"25": {
+"ex": "Dr. Hart qeyd edir ki, \"by asking them about it, we changed it\". Müsahibə zamanı sual vermək gözləmə müddətini dəyişərək nəticələrə təsir edib.",
+"pp": [
+[
+"The interviews affected the results",
+"by asking them about it, we changed it"
+]
+]
+},
+"26": {
+"ex": "Dr. Hart problemi \"not a disaster\" adlandırır, lakin tələbələrə \"you have to mention it\" deyərək, bunu işlərində qeyd etməyi tapşırır.",
+"pp": [
+[
+"refer to it in their work",
+"you have to mention it"
+]
+]
+},
+"27": {
+"ex": "Gözləmə müddətini göstərmək \"only if it's true\" şərti ilə faydalıdır, yəni məlumat dəqiq olmalıdır.",
+"pp": [
+[
+"It must be accurate",
+"only if it's true"
+]
+]
+},
+"28": {
+"ex": "Musiqinin faydası yoxdur, çünki \"it makes no difference if people like it\". Bu, gözləmə təcrübəsini yaxşılaşdırmır.",
+"pp": [
+[
+"It does not help",
+"it makes no difference if people like it"
+]
+]
+},
+"29": {
+"ex": "Güzgülər ucuz həlldir, çünki \"it cost him almost nothing\". Bu, xərclərin çox aşağı olduğunu göstərir.",
+"pp": [
+[
+"It is not expensive",
+"it cost him almost nothing"
+]
+]
+},
+"30": {
+"ex": "Növbəni qabaqlamaq üçün ödəniş etmək \"destroys that feeling of fairness\". Bu, digər insanlar üçün ədalətsiz görünür.",
+"pp": [
+[
+"It seems unfair to other people",
+"it destroys that feeling of fairness"
+]
+]
+}
+}

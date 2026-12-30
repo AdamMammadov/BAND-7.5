@@ -1,0 +1,109 @@
+{
+"1": {
+"ex": "Mətn \"nobody thought of it as the future of timekeeping\" deyərək, bu saatın dərhal əhəmiyyətli hesab edilmədiyini bildirir. \"Immediately\" sözü ilə \"nobody thought\" ifadəsi bir-birinə ziddir.",
+"pp": [
+[
+"immediately seen as an important development",
+"nobody thought of it as the future of timekeeping"
+]
+]
+},
+"2": {
+"ex": "Mətn \"unbuttoning a coat to look for a watch was slow and sometimes dangerous\" qeyd edərək, cib saatlarının əlverişsiz olduğunu təsdiqləyir.",
+"pp": [
+[
+"found pocket watches inconvenient",
+"unbuttoning a coat to look for a watch was slow and sometimes dangerous"
+]
+]
+},
+"3": {
+"ex": "Mətndə \"advertisements for watches that had been designed for the wrist\" qeyd olunsa da, onların qiyməti barədə heç bir məlumat yoxdur. Müqayisə edilə biləcək qiymət faktı çatışmır.",
+"pp": []
+},
+"4": {
+"ex": "Cartier dostu üçün saatı \"could not read his pocket watch while he was controlling an aircraft\" problemini həll etmək üçün hazırlayıb.",
+"pp": [
+[
+"solve a problem for a friend",
+"could not read his pocket watch while he was controlling an aircraft"
+]
+]
+},
+"5": {
+"ex": "Mətndə \"When the men came home they went on wearing their watches\" deyilir, bu da \"gave up\" ifadəsinə tamamilə ziddir.",
+"pp": [
+[
+"gave up wearing wristwatches",
+"went on wearing their watches"
+]
+]
+},
+"6": {
+"ex": "Mətndə \"the case was settled before a verdict was reached\" deyilir, lakin qadınların nə qədər pul aldıqları və ya ümumiyyətlə pul alıb-almadıqları barədə məlumat yoxdur.",
+"pp": []
+},
+"7": {
+"ex": "Mətn rəqəmlərin \"painted with radium\" olduğunu qeyd edir, bu da onların qaranlıqda parlamasını təmin edir.",
+"pp": [
+[
+"visible at night",
+"glows in the dark"
+]
+]
+},
+"8": {
+"ex": "Mətndə \"Metal covers protected the glass\" ifadəsi birbaşa cavabı göstərir.",
+"pp": [
+[
+"protected by",
+"protected the glass"
+]
+]
+},
+"9": {
+"ex": "Mətndə saatların \"damaged by the dirt and moisture\" olduğu qeyd olunur.",
+"pp": [
+[
+"harmed by",
+"damaged by"
+]
+]
+},
+"10": {
+"ex": "Mətndə saatın \"wound itself by means of a small weight\" vasitəsilə qurulduğu izah edilir.",
+"pp": [
+[
+"wound by the movement",
+"wound itself by means of a small weight"
+]
+]
+},
+"11": {
+"ex": "Mətndə \"a tiny piece of quartz\" hissəsinin vibrasiya etdiyi bildirilir.",
+"pp": [
+[
+"vibrated very fast",
+"vibrated 8,192 times a second"
+]
+]
+},
+"12": {
+"ex": "Mətndə \"The Astron cost as much as a family car\" ifadəsi ilə qiymətin avtomobilə bərabər olduğu göstərilir.",
+"pp": [
+[
+"price was similar to that of a",
+"cost as much as a"
+]
+]
+},
+"13": {
+"ex": "Mətndə \"a cheap plastic watch\" və onun \"fewer parts\" olduğu qeyd olunur.",
+"pp": [
+[
+"fewer parts than other watches",
+"had only 51 parts, about half the usual number"
+]
+]
+}
+}

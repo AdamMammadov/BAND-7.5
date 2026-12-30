@@ -1,0 +1,92 @@
+{
+"1": {
+"ex": "\"nobody had ever built a lighthouse on a rock in the open sea\" ifadəsi əvvəllər belə bir tikilinin olmadığını göstərir, bu da sualdakı \"often\" sözünü təkzib edir.",
+"pp": [
+[
+"rocks in the sea",
+"a rock in the open sea"
+]
+]
+},
+"2": {
+"ex": "\"two of them had been lost on the Eddystone\" ifadəsi onun öz gəmilərinin bu qayalarda batdığını bildirir ki, bu da şəxsi səbəbi sübut edir.",
+"pp": []
+},
+"3": {
+"ex": "\"ordered that he should be released at once\" ifadəsi kralın onu həbsdə saxlamaq deyil, dərhal azad etməyi əmr etdiyini göstərir.",
+"pp": [
+[
+"French king",
+"King Louis XIV"
+]
+]
+},
+"4": {
+"ex": "Mətndə Rudyerdin peşəsi qeyd olunur, lakin tikililərin qiyməti müqayisə edilmir.",
+"pp": []
+},
+"5": {
+"ex": "\"Nobody believed him\" ifadəsi hər kəsin onun hekayəsinə şübhə ilə yanaşdığını birbaşa təsdiqləyir.",
+"pp": []
+},
+"6": {
+"ex": "\"The lower part was too solid to be removed\" ifadəsi qüllənin aşağı hissəsinin hələ də qayalarda qaldığını göstərir.",
+"pp": [
+[
+"Some of",
+"The lower part"
+],
+[
+"still on the rock",
+"still out there on the rock"
+]
+]
+},
+"7": {
+"ex": "Mətndə işıqların lazım olub-olmadığı müzakirə edilir, lakin onların bağlanacağı barədə heç nə deyilmir.",
+"pp": []
+},
+"8": {
+"ex": "\"the worst storm in English history\" ifadəsi qüllənin məhz qasırğa tərəfindən dağıdıldığını bildirir.",
+"pp": []
+},
+"9": {
+"ex": "\"with a heart of stone\" ifadəsi mərkəzdə daş materialın olduğunu dəqiq göstərir.",
+"pp": [
+[
+"centre",
+"heart"
+]
+]
+},
+"10": {
+"ex": "\"What destroyed it was not water but fire\" cümləsi dağıdıcı amilin məhz yanğın olduğunu açıq şəkildə bildirir.",
+"pp": []
+},
+"11": {
+"ex": "\"He took as his model the trunk of an oak tree\" ifadəsi qüllənin palıd ağacına bənzədilərək tikildiyini göstərir.",
+"pp": [
+[
+"shaped like",
+"took as his model"
+]
+]
+},
+"12": {
+"ex": "\"He also needed a cement\" ifadəsi yeni növ tikinti materialının axtarıldığını təsdiqləyir.",
+"pp": []
+},
+"13": {
+"ex": "\"The sea had made a cave under it\" ifadəsi qayanın altındakı mağaranın qülləni təhlükəli vəziyyətə saldığını izah edir.",
+"pp": [
+[
+"made it unsafe",
+"the tower shook"
+],
+[
+"under the rock",
+"under it"
+]
+]
+}
+}

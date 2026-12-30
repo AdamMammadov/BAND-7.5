@@ -1,0 +1,101 @@
+# R15 | The bridge that danced, memory and smell, the four-day week for schools
+@@ Falling down | What engineers learned from the collapse of a bridge
+When it was opened on 1 July 1940 the bridge across the Tacoma Narrows, in the American state of Washington, was the third longest suspension bridge in the world, and the most elegant. Its main span was more than eight hundred and fifty metres long, but the roadway was only twelve metres wide, with room for one lane in each direction. The first plan had been for a stiffer bridge with steel frames seven and a half metres deep beneath the road. Leon Moisseiff, one of the most admired engineers in the country, offered a lighter and more graceful design with solid plates of steel only two and a half metres high along the sides. It was also cheaper by several million dollars, and the state accepted it with pleasure.
+Even the workers who built the bridge noticed that something was odd. When the wind blew, the road rose and fell in slow waves, and some of the men sucked lemons to avoid feeling sick. After it had been opened, drivers reported that the car in front of them would disappear from sight and come up again a few seconds later. The bridge was soon given the name of Galloping Gertie. On weekends people came from far away to enjoy the ride, and there was three times as much traffic as had been expected. The authorities assured the public that it was perfectly safe. All the same they asked a professor at the University of Washington, Burt Farquharson, to find a remedy. He built a model and tested it in a wind tunnel. On 2 November he presented his recommendations, which were to drill holes in the side plates, or to cover them with curved shields, so that the wind could pass more easily. A contract was about to be signed.
+On the morning of 7 November there was a wind of about sixty-four kilometres an hour, strong but by no means exceptional. For several hours the road moved up and down as it had often done before. Shortly after ten o'clock a steel band that held one of the cables slipped, and the movement suddenly changed. Now the bridge twisted, so that one side of the road was at times more than eight metres higher than the other. Leonard Coatsworth, an editor of the local newspaper, was driving across with his daughter's dog in the car. He got out, crawled back to the towers on his hands and knees, and later said that he had heard the concrete crack. Farquharson, who had come to film the movement for his research, tried to rescue the dog. The animal was so frightened that it bit him in the finger and refused to leave the car. At eleven o'clock a large piece of the road fell into the water, and within minutes most of the rest followed. The dog was the only victim.
+The film that was made that day is still shown to students all over the world, very often with the wrong explanation. It is said that the wind blew in regular gusts that happened to match the natural rhythm of the bridge, as somebody might push a child on a swing. But the wind was steady. What destroyed the bridge was a different effect, now known as flutter. As soon as the road had begun to twist, its own movement changed the flow of the air around it, in such a way that each twist was driven a little further than the last. The bridge took the energy for its own destruction out of a constant wind. The same thing had already been observed in the wings of aircraft, but engineers who built bridges did not read the journals of those who built planes.
+In fact they might have learned something from their own past. In the nineteenth century at least ten suspension bridges had been badly damaged or destroyed by wind, among them the chain pier at Brighton in 1836, and John Roebling, who designed the Brooklyn Bridge, had given it a heavy, stiff road for that very reason. As bridges became longer and lighter, and nothing happened, his successors had forgotten why he had done so. The weight of a road and the force of wind from the side were calculated with the greatest care. That air might lift a bridge was not considered, because it was no longer in the textbooks. Moisseiff had not been careless. He had followed the best theory of his time, and he died of a heart attack three years later.
+There was a curious sequel. The state had insured the bridge with several companies. One of the agents, Hallett French, had been so certain that nothing could happen to it that he had kept the money, and he went to prison. A new bridge was opened in 1950. It is wider, it has open frames of steel ten metres deep, and there are openings in the road through which the wind can escape. Since then a model of every large bridge has been tested in a wind tunnel before it is built. The remains of the first bridge lie at the bottom of the Narrows, where they have become one of the largest artificial reefs in the world, and are protected by law as a home for giant octopuses.
+== tfng
+F Moisseiff's design was chosen although it was more expensive than the first plan. >> It was also cheaper by several million dollars
+T Problems with the bridge were noticed before it was finished. >> Even the workers who built the bridge noticed that something was odd
+F The movement of the bridge kept drivers away. >> there was three times as much traffic as had been expected
+NG Farquharson had earlier worked with Moisseiff on other bridges. >> they asked a professor at the University of Washington, Burt Farquharson
+F The wind on 7 November was the strongest of the year. >> strong but by no means exceptional
+T The film of the bridge is often explained incorrectly. >> very often with the wrong explanation
+== flow ONE WORD ONLY | 7 November 1940
+- For several hours the road moves up and down in the wind
+- A steel [[band@a steel band]] slips, and the road begins to [[twist/twisting@Now the bridge twisted]]
+- Coatsworth leaves his car and reaches the [[towers]]
+- Farquharson tries to save a [[dog@tried to rescue the dog]], but is bitten
+- Most of the road falls into the water
+== short ONE WORD ONLY
+Whose bridge had been built with a heavy road because of the danger from wind? = Roebling/Roebling's@John Roebling, who designed the Brooklyn Bridge
+What can pass through openings in the road of the new bridge? = wind/air@through which the wind can escape
+What kind of animals live among the remains of the first bridge? = octopuses@a home for giant octopuses
+
+@@ The nose remembers | Why smells can bring back the past
+A Early in the first volume of Marcel Proust's great novel the narrator dips a small cake into his tea, and with the taste and smell a whole world comes back to him, the house of his aunt, the streets of the village, the people of his childhood. The scene is so famous that psychologists have named an effect after its author. Almost everybody has experienced something of the kind. A corridor smells of a certain floor polish, and for a second one is seven years old and late for school. Memories of this sort come without being called, and they come with their feelings attached.
+B Is there anything in it, or is it merely good literature? Simon Chu and John Downes, at the University of Liverpool, invited people of about seventy to describe events that were connected with certain things, such as cough medicine or ginger. Some of them were given only the word, and others the smell. When a word was used, most of the memories came from the years between eleven and twenty-five, a period that dominates the memories of older people in general. The smells led further back. The largest number of memories that they called up belonged to the years between six and ten.
+C The difference has been explained by the structure of the brain. What we see, hear or touch is first sent to a kind of central office, the thalamus, which passes it on. The sense of smell is the only one that does not go through it. From the cells high up in the nose it is only two steps to the amygdala, where emotions are formed, and to the hippocampus, which is important for memory. In evolution smell is the oldest of the senses, and one might say that it has kept its private entrance.
+D Rachel Herz, of Brown University, wished to know whether memories that are brought back by smells are more accurate than others. She let volunteers think of an event that was connected with popcorn, freshly cut grass or a campfire, and then gave them a film, a sound or a smell to go with it. The memories that came with the smell were no more precise and no more detailed than the others. But the people who had them reported much stronger emotions, and a feeling of having been carried back to the place. That is perhaps why we trust them so readily. We take the strength of a feeling as proof that something was really so.
+E For a long time it was believed that human beings had a poor sense of smell. The idea goes back to the French anatomist Paul Broca, who noticed in the nineteenth century that the part of the brain which deals with smells was small in relation to the rest, and it was repeated in textbooks for more than a hundred years. In 2017 John McGann, of Rutgers University, showed that this was a mistake. The part is not small in absolute terms, and it contains about as many nerve cells as that of other mammals. For some smells our noses are even better than those of dogs. What we lack is practice, and also words. In most European languages we can only say what something smells like. The Jahai, who live by hunting and gathering in Malaysia, have about a dozen words for kinds of smell, and they can name a smell as easily and quickly as we can name a colour.
+F There is a practical side to the matter. Loss of the sense of smell is often one of the first signs of Parkinson's disease and of Alzheimer's, and may appear years before any other. A simple test with a set of scented pens could one day become part of a normal visit to the doctor. During the pandemic millions of people found out what it means to lose this sense for weeks or for good. Many said that they felt cut off from the world, as if they were looking at it through a sheet of glass, and some became seriously depressed. Before that, when young people in a survey had been asked what they would rather give up, their sense of smell or their telephone, more than half had chosen to keep the telephone.
+G Shops and hotels have discovered the power of the nose, too, and pump the smell of fresh bread or of "white tea" through their ventilators. Whether it makes us buy more is disputed. A happier use has been found in homes for people with dementia. In some of them there are boxes with the smells of an old kitchen, a school or a workshop. A man who has not spoken for days may be handed a piece of wood that smells of tar, and he begins to talk about boats.
+== paragraph
+a mistaken belief that survived for a long time >> it was repeated in textbooks for more than a hundred years
+an explanation of how smells travel to certain parts of the brain >> it is only two steps to the amygdala
+the emotional effects of losing the ability to smell >> Many said that they felt cut off from the world
+an example of the commercial use of smells >> pump the smell of fresh bread
+a reference to a work of fiction >> the first volume of Marcel Proust's great novel
+== multi
+Q Which TWO findings about smell and memory are mentioned in the passage? >> no more precise and no more detailed than the others
++ Memories that are caused by smells often come from an early period of life.
++ Memories that are caused by smells are not more exact than other memories.
+- Young people remember smells better than old people.
+- Pleasant smells are remembered better than unpleasant ones.
+- Smells help us to remember words.
+== features researcher
+Chu and Downes = They compared the effects of words and smells. >> Some of them were given only the word, and others the smell
+Rachel Herz = She found that smells make memories more emotional. >> reported much stronger emotions
+John McGann = He corrected a common view of human abilities. >> showed that this was a mistake
+x: Paul Broca
+== sentence ONE WORD ONLY
+- Information from every sense except smell passes through the [[thalamus]].
+- The Jahai find it as easy to name a smell as other people find it to name a [[colour/color]].
+- Problems with the sense of smell may be an early sign of [[disease@Parkinson's disease]].
+
+@@ Too many hours | Would children learn more if they spent less time at school?
+Every autumn, when the results of international tests are published, ministers of education look at Finland and are puzzled. Finnish children start school at seven. They have about six hundred and fifty hours of lessons a year in the first classes, while Australian children have around a thousand. They get little homework, and between lessons they are sent out into the snow. And although the Finnish results are not what they were fifteen years ago, they are still better than those of many countries where pupils sit at their desks for half as long again.
+It is one of the most stubborn beliefs in education that more is more. When a government wants to show that it cares about schools it adds something: a subject, a test, an hour in the afternoon. It is a natural mistake, because time is easy to measure and easy to announce. But an hour of school is not a quantity like a litre of milk. It is a box, and it depends on what one puts into it. Studies in which observers sat at the back of classrooms with a stopwatch have found that between a quarter and a half of a lesson is spent on handing out paper, on waiting, and on asking for silence.
+In the United States a large experiment is under way that nobody intended as an experiment. Around nine hundred school districts, nearly all of them in the country, open their schools on only four days a week. They did not do this for the sake of learning. They wanted to save money on buses and heating, and when it turned out that they saved very little, about two per cent, they kept to it because it helped them to find teachers. The results have been studied with care, notably by Paul Thompson of Oregon State University. Where the four days had been made longer, so that hardly any lessons were lost, pupils did about as well as before. Where the hours had simply been cut, results in mathematics and reading fell. The effect was not dramatic, but it was real.
+At first sight this seems to settle the matter against me, and I had better admit that it is the strongest argument on the other side. The children who lost most were those whose parents could not replace what the school had taken away. A child with books, a garden and a mother who works at home will do very well with a free Friday. A child whose parents leave for work at six will spend it in front of a screen, and may go without the only hot meal of the day. For such children school is much more than lessons. Whoever wants to shorten it must first answer the question of what is to happen in the time that is left.
+But the conclusion that is usually drawn does not follow. That children do worse when we take lessons away and put nothing in their place does not show that they would do better if we added more. Once a certain amount has been reached, extra hours produce less and less. South Korea is the extreme case. Many pupils there go from school to a private academy, and come home at ten or eleven at night. They are near the top of every table. They are near the top of some others as well, which record sleeplessness and unhappiness, and since 2008 inspectors have gone through the streets of Seoul to make sure that the academies close at ten. When Korean teenagers were asked what they would do with a free afternoon, the commonest answer was to sleep.
+Something ought to be said about sleep, for here at least the evidence is overwhelming. During the teenage years the inner clock moves back by about two hours. To ask a boy of sixteen to do algebra at half past seven is like asking his teacher to do it at half past five. When schools in Seattle put off the start of the day from 7:50 to 8:45 in 2016, pupils slept for thirty-four minutes longer on average, and their marks went up by four and a half per cent. In the poorer of the two schools that were examined, fewer of them came late. It cost practically nothing. I know of no other reform of which one can say as much, and I know of few that meet with so much resistance, mainly from people who have to drive the buses and from trainers of football teams.
+If I were a minister, then, I should not shorten the week, and I should not lengthen it either. I should let the older pupils begin at nine. I should cut the number of subjects that are studied at the same time, so that lessons could be longer and there would be fewer corridors to run through. And I should put breaks back into the day, real ones, outside, in all weathers. American researchers have watched children before and after a break, and found that they fidget less and listen better afterwards, and that this is true above all of those who cannot sit still, who are precisely the ones that are kept in as a punishment.
+None of this would impress voters. It cannot be announced as "an extra hour of mathematics for every child". One would have to explain that a good school is like a good piece of music, in which the rests are written down as carefully as the notes.
+== mcq
+Q Why does the writer mention Finland? >> they are still better than those of many countries where pupils sit at their desks for half as long again
++ to show that good results do not depend on a large number of lessons
+- to argue that children should start school later
+- to explain why its results have become worse
+- to recommend its system to Australia
+Q What does the writer say about governments that increase the time spent at school? >> because time is easy to measure and easy to announce
++ They choose a measure that is simple to present to the public.
+- They want to help parents who work.
+- They do not care about education.
+- They have studied what happens in classrooms.
+Q Why do many American districts keep the four-day week? >> they kept to it because it helped them to find teachers
++ It makes it easier to attract staff.
+- It saves a lot of money.
+- It improves the results of pupils.
+- It is popular with parents.
+Q What does the writer admit about shorter school weeks? >> The children who lost most were those whose parents could not replace what the school had taken away
++ They can harm children from less fortunate families.
+- They are more popular in cities than in the country.
+- They make children watch more television.
+- They have not been studied enough.
+== ynng
+N The American results prove that children would learn more if they had more lessons. >> the conclusion that is usually drawn does not follow
+NG Private academies in Seoul are more expensive than those in other cities. >> Many pupils there go from school to a private academy
+Y South Korea's success has negative effects on young people. >> which record sleeplessness and unhappiness
+Y There is strong evidence that teenagers should start school later. >> here at least the evidence is overwhelming
+N The week at school should be made shorter. >> I should not shorten the week
+N The writer would like pupils to study more subjects at the same time. >> I should cut the number of subjects that are studied at the same time
+== endings
+The change in Seattle = was achieved at very little cost. >> It cost practically nothing
+Bus companies and football trainers = are often against a later start of the school day. >> meet with so much resistance, mainly from people who have to drive the buses
+Children who find it hard to sit still = benefit especially from breaks. >> this is true above all of those who cannot sit still
+The writer's proposals = would not be attractive to politicians. >> None of this would impress voters
+x: have been tried out in several countries.
+x: should be given longer lessons in mathematics.

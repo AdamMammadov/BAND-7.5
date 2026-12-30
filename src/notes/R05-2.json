@@ -1,0 +1,123 @@
+{
+"14": {
+"ex": "\"one should be careful about drawing conclusions\" xəbərdarlıq edir ki, nəticə çıxararkən ehtiyatlı olmaq lazımdır. \"Small\" sözü isə iştirakçı sayının azlığına işarə edir, bu da nəticənin etibarlılığını şübhə altına alır.",
+"pp": [
+[
+"treated with caution",
+"careful about drawing conclusions"
+]
+]
+},
+"15": {
+"ex": "\"their brains seemed to be returning to normal\" cümləsi fəaliyyət dayandıqda beyindəki dəyişikliklərin yox olduğunu göstərir. \"Retired\" sözü fəaliyyətin dayandırılmasını bildirir.",
+"pp": [
+[
+"activity is given up",
+"retired"
+],
+[
+"effect may disappear",
+"returning to normal"
+]
+]
+},
+"16": {
+"ex": "\"Candidates can be seen on Sunday mornings on small motorcycles\" cümləsi imtahana hazırlaşanların nə etdiyini təsvir edir. \"Preparing for it\" sözü hazırlıq prosesini əhatə edir.",
+"pp": [
+[
+"people prepare for a test",
+"Preparing for it"
+]
+]
+},
+"17": {
+"ex": "\"birds and squirrels that hide their food in many places\" cümləsi insan beyni ilə heyvanlar arasında müqayisə aparır. \"Similar animals\" müqayisənin obyekti kimi göstərilir.",
+"pp": [
+[
+"comparison with animals",
+"birds and squirrels"
+]
+]
+},
+"18": {
+"ex": "\"scanned them again three or four years later\" cümləsi tədqiqatın illər sonra təkrar ölçüldüyünü göstərir. \"Followed\" sözü uzunmüddətli izləməni bildirir.",
+"pp": [
+[
+"repeated its measurements",
+"scanned them again"
+]
+]
+},
+"19": {
+"ex": "\"shaped rather like a sea horse\" ifadəsi hippokampın forması haqqında birbaşa məlumat verir. \"Sea horse\" sözü boşluğu tamamlayır.",
+"pp": [
+[
+"look like a sea",
+"shaped rather like a sea horse"
+]
+]
+},
+"20": {
+"ex": "\"drivers of London buses\" qrupu trafikin beyinə təsirini yoxlamaq üçün seçilib. \"Fixed routes\" isə onların taksi sürücülərindən fərqini göstərir.",
+"pp": [
+[
+"drivers of",
+"drivers of London buses"
+]
+]
+},
+"21": {
+"ex": "\"a complicated drawing\" ifadəsi sürücülərin yaddaş testindəki çətinliyini göstərir. \"Reproduce it\" sözü yadda saxlamaq bacarığını əks etdirir.",
+"pp": [
+[
+"reproducing a",
+"reproduce it"
+]
+]
+},
+"22": {
+"ex": "\"reached a junction\" anı hippokampın aktivləşdiyi məqam kimi təsvir olunur. \"Consider the possibilities\" isə beyinin işləmə mexanizmini göstərir.",
+"pp": [
+[
+"came to a",
+"reached a junction"
+]
+]
+},
+"23": {
+"ex": "\"taxi and ambulance drivers\" hər iki peşə sahibinin Alzheimer xəstəliyindən az əziyyət çəkdiyini göstərir. \"Less likely to have died of it\" ifadəsi bu statistikaya əsaslanır.",
+"pp": [
+[
+"taxi drivers and",
+"taxi and ambulance drivers"
+]
+]
+},
+"24": {
+"ex": "\"There was an obvious objection\" cümləsi Maguire-in niyə ikinci araşdırmanı apardığını izah edir. \"Job had not changed the men's brains\" fikri təlimin təsirini yoxlamaq ehtiyacını yaradır.",
+"pp": [
+[
+"find out whether the training had caused the difference",
+"job had not changed the men's brains"
+]
+]
+},
+"25": {
+"ex": "\"what is needed is given space, and what is no longer used is cleared away\" beynin tələblərə uyğunlaşdığını göstərir. \"Small flat\" bənzətməsi beynin məhdud resurslarını necə idarə etdiyini izah edir.",
+"pp": [
+[
+"brain adapts to the demands",
+"what is needed is given space"
+]
+]
+},
+"26": {
+"ex": "\"by thinking first of the main areas and filling in the details later\" sürücülərin planlama üsulunun kompüterdən fərqli olduğunu göstərir. \"No computer knows\" ifadəsi isə kompüterin məhdudiyyətini vurğulayır.",
+"pp": [
+[
+"planning differs from that of a computer",
+"thinking first of the main areas and filling in the details later"
+]
+]
+}
+}

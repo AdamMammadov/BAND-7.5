@@ -1,0 +1,131 @@
+{
+"27": {
+"ex": "Mətndə insanların əşyaları atma səbəbi kimi \"decisions that somebody has made\" göstərilir, yəni təmirin çətinləşdirilməsi qəsdən edilmiş bir seçimdir. \"Passion for the latest model\" fikri insanların özlərini günahlandırması üçün bir tələdir, lakin əsas səbəb deyil.",
+"pp": [
+[
+"throw things away",
+"throws away"
+],
+[
+"repair has been made difficult",
+"decisions that somebody has made"
+]
+]
+},
+"28": {
+"ex": "Mətndə açıq şəkildə \"No engineer is told to build something that breaks\" deyilir, bu da mühəndislərin məqsədinin qısaömürlü məhsul yaratmaq olmadığını təsdiqləyir.",
+"pp": [
+[
+"do not intend their products to have a short life",
+"No engineer is told to build something that breaks"
+]
+]
+},
+"29": {
+"ex": "Müəllif \"serial number\" qoyulmasının \"thinness\" ilə bağlı olmadığını, əksinə \"make sure that all repairs go through the company's own hands\" məqsədi daşıdığını vurğulayır.",
+"pp": [
+[
+"prevent independent repairs",
+"make sure that all repairs go through the company's own hands"
+]
+]
+},
+"30": {
+"ex": "FTC-nin \"scant evidence\" ifadəsi istehsalçıların \"amateurs would injure themselves\" kimi xəbərdarlıqlarının əsassız olduğunu göstərir.",
+"pp": [
+[
+"little reason to believe",
+"scant evidence"
+]
+]
+},
+"31": {
+"ex": "Mətndə fermerlərin \"not allowed to look at the code\" olduğu qeyd olunur, bu da onların nasazlığın səbəbini öyrənməyə icazələri olmadığını göstərir.",
+"pp": [
+[
+"not permitted to find out what was wrong",
+"not allowed to look at the code that would tell him why"
+]
+]
+},
+"32": {
+"ex": "Mətndəki \"law that obliged car makers to share repair information\" ifadəsi seçicilərin şirkətləri məlumat paylaşmağa məcbur edən qaydanı dəstəklədiyini bildirir.",
+"pp": [
+[
+"supported a rule",
+"voted by a majority of 86 per cent for a law"
+],
+[
+"give information to others",
+"share repair information with everyone"
+]
+]
+},
+"33": {
+"ex": "\"Keep spare parts for ten years\" ifadəsi istehsalçıların uzun müddət ehtiyat hissələri təmin etməli olduğunu göstərir.",
+"pp": [
+[
+"supply parts for a long time",
+"keep spare parts for ten years"
+]
+]
+},
+"34": {
+"ex": "Fransadakı sistem \"mark between one and ten\" vasitəsilə məhsulun təmir edilə bilmə dərəcəsini alıcıya alışdan əvvəl göstərir.",
+"pp": [
+[
+"see how well a product can be mended",
+"mark between one and ten that shows how easy they are to repair"
+]
+]
+},
+"35": {
+"ex": "Müəllif \"number on a label\" və \"law\"-u müqayisə edərək, şirkətlərin birincidən daha çox qorxduğunu bildirir.",
+"pp": [
+[
+"Companies may be more afraid of public information than of laws",
+"A law forbids. A number on a label embarrasses, and I suspect that companies fear the second more than the first"
+]
+]
+},
+"36": {
+"ex": "Mətn \"repair is always the better choice\" iddiasının yalan olduğunu deyir, çünki köhnə cihazlar çox enerji sərf edə bilər.",
+"pp": [
+[
+"It is always better",
+"repair is always the better choice"
+]
+]
+},
+"37": {
+"ex": "Yeni məhsulun qiymətinə köhnəsinin utilizasiya xərcləri daxil edilmədiyi üçün, \"full cost\" əks olunmur.",
+"pp": [
+[
+"does not reflect their full cost",
+"does not include the cost of getting rid of the old one"
+]
+]
+},
+"38": {
+"ex": "Mətndə könüllülərin \"soldering irons\" istifadə etdiyi deyilir, lakin onların mühəndis olub-olmadıqları barədə heç bir məlumat yoxdur.",
+"pp": []
+},
+"39": {
+"ex": "Mətndə \"very little\" ifadəsi ilə qənaət edilən tullantı miqdarının çox az olduğu vurğulanır, bu da \"greatly reduced\" iddiasını təkzib edir.",
+"pp": [
+[
+"greatly reduced",
+"save a few tonnes of waste, which is very little"
+]
+]
+},
+"40": {
+"ex": "Mətndə təmirin təkcə fiziki tullantıların azalması deyil, həm də insanların özlərini hiss etdikləri \"mended\" faydaları olduğu qeyd olunur.",
+"pp": [
+[
+"benefits that cannot be measured",
+"understand that something else is being mended"
+]
+]
+}
+}
