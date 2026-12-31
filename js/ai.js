@@ -4,7 +4,7 @@ import { words } from './util.js';
 const URL_ = 'https://generativelanguage.googleapis.com/v1beta/models/';
 const MAIN = ['gemini-helium', 'gemini-4-hydrogen', 'gemini-3.8-flash', 'gemini-3.6-flash', 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-flash-latest'];
 const FAST = ['gemini-helium', 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-4-hydrogen', 'gemini-3.8-flash', 'gemini-flash-lite-latest'];
-const rest = {}, LATE = {};
+const rest = {}, slow = {}, LATE = {};
 
 export const ready = () => !!(S.set.key || S.set.key2);
 export class AiError extends Error {
@@ -65,6 +65,7 @@ function parse(t) {
 
 async function google(parts, { system, json, shape, fast, lead, history = [], temp = 0.6, tries }) {
   const list = tries || [...new Set([...(lead ? [lead] : []), ...(S.set.model && !fast ? [S.set.model] : []), ...(fast ? FAST : MAIN)])];
+  list.sort((a, b) => (slow[a] > Date.now()) - (slow[b] > Date.now()));
   const body = { contents: [...history, { role: 'user', parts }], generationConfig: { temperature: temp, ...(json ? { responseMimeType: 'application/json' } : {}), ...(shape ? { responseSchema: SHAPE[shape] } : {}) } };
   if (system) body.systemInstruction = { parts: [{ text: system }] };
   let quota = '', hard = null, gone = 0;
@@ -93,12 +94,12 @@ async function google(parts, { system, json, shape, fast, lead, history = [], te
     }
   };
   let from = 0;
-  if (fast && list.length > 1) {
-    /* a slow first model gets company after 8 seconds, the first answer wins */
+  if (list.length > 1) {
+    /* a slow first model gets company, the first answer wins */
     const first = once(list[0]);
-    let x = await Promise.race([first, new Promise(f => setTimeout(f, 8000, LATE))]);
+    let x = await Promise.race([first, new Promise(f => setTimeout(f, fast ? 8000 : 35000, LATE))]);
     from = 1;
-    if (x === LATE) { x = await Promise.any([first, once(list[1])].map(p => p.then(v => v || Promise.reject()))).catch(() => null); from = 2; }
+    if (x === LATE) { slow[list[0]] = Date.now() + 18e4; x = await Promise.any([first, once(list[1])].map(p => p.then(v => v || Promise.reject()))).catch(() => null); from = 2; }
     if (x) return x;
   }
   for (const m of list.slice(from)) { if (hard?.code === 'net') break; const x = await once(m); if (x) return x; }
