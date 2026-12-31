@@ -6,7 +6,7 @@ IELTS Academic üçün şəxsi hazırlıq tətbiqi. Brauzerdə açılır, telefo
 
 | Bölmə | Məzmun |
 | --- | --- |
-| Listening | 47 tam test (188 hissə, 1880 sual), onlardan 14-ü çətin, və A1-C1 üçün 5 qısa mətn. Səs imtahan tempindədir, bir test yoxlama vaxtı ilə 30-36 dəqiqə çəkir. Diktə, cümlə təkrarı, sual növünə görə məşq |
+| Listening | 48 tam test (192 hissə, 1920 sual), onlardan 15-i çətin, və A1-C1 üçün 5 qısa mətn. Səs imtahan tempindədir, bir test yoxlama vaxtı ilə 30-36 dəqiqə çəkir. Diktə, cümlə təkrarı, sual növünə görə məşq |
 | Reading | 46 tam Academic test (138 mətn, 1840 sual), onlardan 6-sı çətin və A1-C1 üçün 5 mətn. Sual növünə görə məşq |
 | Writing | 346 tapşırıq (Task 1, Task 2, məktub), 100-dən çox model cavab. Vaxt, söz sayı, AI balı |
 | Speaking | 64 Part 1 mövzusu, 120 cue card, 16 müzakirə mövzusu. Tam imtahan 3 hissədir: 12 sual, 2 dəqiqəlik danışıq, 8-10 müzakirə sualı. AI examiner ilə canlı söhbət. Band 8 nümunə cavablar: hər kart, Part 1-in 256 sualı, Part 3-ün 52 sualı |
