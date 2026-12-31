@@ -138,7 +138,7 @@ export function reading(txt) {
 }
 
 export function listening(txt) {
-  const [head, ...parts] = txt.trim().split(/\n@@ /), [id, title] = head.replace(/^# /, '').split('|').map(s => s.trim());
+  const [head, ...parts] = txt.trim().split(/\n@@ /), [id, title, hard] = head.replace(/^# /, '').split('|').map(s => s.trim());
   let n = 1; seed = hash(id);
   const ps = parts.map((p, i) => {
     const [body, ...blocks] = p.split(/\n== /), [t, who, intro, ...lines] = body.split('\n').map(l => l.trim()).filter(Boolean);
@@ -146,21 +146,21 @@ export function listening(txt) {
     for (const m of who.matchAll(/(\w)=(\w+):([^,]+)/g)) { voices[m[1]] = V[m[2]]; names[m[1]] = m[3].trim(); if (!V[m[2]]) bad(`${id} voice ${m[2]}`); }
     const first = n, last = NEED_L[i], what = i % 2 ? (i === 1 ? 'talk' : 'talk') : i === 2 ? 'discussion' : 'conversation';
     const cutAt = lines.findIndex(l => /^---/.test(l)), mid = cutAt < 0 ? 0 : +lines[cutAt].slice(3);
-    const s = [`N: Part ${WORD[i + 1]}. ${intro}`, `N: First, you have some time to look at questions ${first} to ${mid ? mid - 1 : last}.`, `[p${mid ? 15 : 25}]`, `N: Now listen carefully, and answer questions ${first} to ${mid ? mid - 1 : last}.`];
+    const s = [`N: Part ${WORD[i + 1]}. ${intro}`, `N: First, you have some time to look at questions ${first} to ${mid ? mid - 1 : last}.`, `[p${mid ? 35 : 60}]`, `N: Now listen carefully, and answer questions ${first} to ${mid ? mid - 1 : last}.`];
     for (const l of lines) {
-      if (/^---/.test(l)) s.push(`N: Before you hear the rest of the ${what}, you have some time to look at questions ${mid} to ${last}.`, '[p15]', `N: Now listen, and answer questions ${mid} to ${last}.`);
+      if (/^---/.test(l)) s.push(`N: Before you hear the rest of the ${what}, you have some time to look at questions ${mid} to ${last}.`, '[p30]', `N: Now listen, and answer questions ${mid} to ${last}.`);
       else { if (!voices[l[0]] || l[1] !== ':') bad(`${id}-${i + 1} line: ${l.slice(0, 50)}`); s.push(norm(l)); }
     }
-    s.push(`N: That is the end of part ${WORD[i + 1]}. You now have some time to check your answers.`, '[p8]');
+    s.push(`N: That is the end of part ${WORD[i + 1]}. You now have half a minute to check your answers.`, '[p30]');
     const script = s.join('\n'), src = s.filter(l => !/^\[p/.test(l)).map(l => l.slice(3)), w = src.join(' ').split(/\s+/).length;
-    if (w < 480 || w > 1050) bad(`${id}-${i + 1} has ${w} words`);
+    if (w < 480 || w > (hard ? 1130 : 1050)) bad(`${id}-${i + 1} has ${w} words`);
     const [gs, next] = groups(blocks, n, src, `${id}-${i + 1}`, true);
     if (next - 1 !== last) bad(`${id}-${i + 1} ends at question ${next - 1}`);
     n = next;
     return { title: t, voices, names, words: w, script, groups: notes(`${id}-${i + 1}`, gs) };
   });
   if (ps.length !== 4) bad(`${id} has ${ps.length} parts`);
-  return { id, title, kind: 'full', skill: 'listening', level: 'B2-C1', parts: ps };
+  return { id, title, kind: 'full', skill: 'listening', level: hard ? 'C1' : 'B2-C1', ...(hard ? { hard: true } : {}), parts: ps };
 }
 
 const only = process.argv.slice(2);
@@ -175,7 +175,7 @@ for (const [dir, out, fn] of [['listening', 'l', listening], ['reading', 'r', re
   /* a listening test is listed once all its recordings exist */
   if (dir === 'listening' && !t.parts.every((p, i) => fs.existsSync(`${root}audio/${t.id}-${i + 1}.mp3`))) { wait.push(t.id); continue; }
   const tags = p => [...new Set(p.groups.map(g => g.tag))];
-  index.push({ id: t.id, title: t.title, skill: t.skill, kind: 'full', level: t.level, parts: t.parts.map(p => ({ title: p.title, words: p.words, tags: tags(p), n: p.groups.reduce((s, g) => s + (g.t === 'gap' ? Object.keys(g.a).length : g.t === 'multi' ? 2 : g.items.length), 0) })) });
+  index.push({ id: t.id, title: t.title, skill: t.skill, kind: 'full', level: t.level, ...(t.hard ? { hard: true } : {}), parts: t.parts.map(p => ({ title: p.title, words: p.words, tags: tags(p), n: p.groups.reduce((s, g) => s + (g.t === 'gap' ? Object.keys(g.a).length : g.t === 'multi' ? 2 : g.items.length), 0) })) });
 }
 fs.writeFileSync(`${root}data/bank.json`, JSON.stringify(index));
 if (wait.length) console.log('no audio yet:', wait.join(' '));

@@ -15,29 +15,49 @@ from say import say
 
 ROOT = Path(__file__).resolve().parent.parent
 SR = 24000
+VERSION = 2
 silence = lambda sec: np.zeros(int(SR * sec), dtype=np.float32)
+# words a minute of every voice at speed 1, measured on the first recordings
+NATURAL = dict(af_aoede=211, af_bella=196, af_heart=201, af_kore=191, af_nova=217, af_sarah=202, am_eric=235, am_fenrir=207, am_liam=229, am_michael=181, am_puck=204,
+               bf_alice=211, bf_emma=210, bf_isabella=213, bf_lily=214, bm_daniel=223, bm_fable=217, bm_george=187, bm_lewis=183)
+PACE = dict(A1=125, A2=138, B1=150, C1=172)  # inside a sentence; the pauses bring the whole recording to about 145
+
+
+def sentences(t):
+    out = []
+    for s in re.split(r"(?<=[.!?])\s+(?=[A-Z\"'‘“])", t):
+        if out and (len(out[-1].split()) < 4 or re.search(r"\b(Mr|Mrs|Ms|Dr|St|No)\.$", out[-1])): out[-1] += " " + s
+        else: out.append(s)
+    return out
 
 
 def items():
-    for f in sorted(glob.glob(str(ROOT / "data" / "l" / "*.json"))) + sorted(glob.glob(str(ROOT / "data" / "pod" / "*.json"))):
+    for f in sorted(glob.glob(str(ROOT / "data" / "l" / "*.json")), key=lambda f: ("L34" > Path(f).stem, f)) + sorted(glob.glob(str(ROOT / "data" / "pod" / "*.json"))):
         t = json.loads(Path(f).read_text())
         for i, part in enumerate(t["parts"], 1):
-            yield f"{t['id']}-{i}", part
+            yield f"{t['id']}-{i}", part, PACE.get((t.get("level") or "")[:2], 162)
+    js = "Promise.all(['1','2','-levels'].map(n=>import('./data/listening'+n+'.js'))).then(m=>console.log(JSON.stringify(m.flatMap(x=>Object.values(x).flat()))))"
+    for t in json.loads(subprocess.run(["node", "-e", js], cwd=ROOT, capture_output=True, text=True, check=True).stdout):
+        for i, part in enumerate(t["parts"], 1):
+            yield f"{t['id']}-{i}", part, PACE.get((t.get("level") or "")[:2], 162)
 
 
-def build(tts, part, out):
+def build(tts, part, pace, out):
     chunks, times, pos, prev = [silence(0.6)], [], 0.6, None
     for raw in part["script"].strip().splitlines():
         line = raw.strip()
         pause = re.fullmatch(r"\[p(\d+)\]", line)
         if pause:
-            chunks.append(silence(int(pause[1]))); pos += int(pause[1]); continue
+            chunks.append(silence(int(pause[1]))); pos += int(pause[1]); prev = None; continue
         who, text = line.split(": ", 1)
-        voice, gap = part["voices"][who], 0.6 if who == prev else 0.35
-        audio, sr = tts.create(say(text), voice=voice, speed=part.get("speed", 1.0), lang="en-gb" if voice[0] == "b" else "en-us")
-        assert sr == SR
-        chunks += [silence(gap), audio.astype(np.float32)]
-        start = pos + gap; pos = start + len(audio) / SR
+        voice, gap = part["voices"][who], 0.9 if who == prev else 0.5
+        speed = max(0.7, min(1.0, pace / NATURAL.get(voice, 205)))
+        chunks.append(silence(gap)); start = pos = pos + gap
+        for k, one in enumerate(sentences(text)):
+            audio, sr = tts.create(say(one), voice=voice, speed=speed, lang="en-gb" if voice[0] == "b" else "en-us")
+            assert sr == SR
+            if k: chunks.append(silence(0.4)); pos += 0.4
+            chunks.append(audio.astype(np.float32)); pos += len(audio) / SR
         times.append([round(start, 2), round(pos, 2)]); prev = who
     chunks.append(silence(1))
     wav = out.with_suffix(".wav")
@@ -47,19 +67,24 @@ def build(tts, part, out):
     return times
 
 
+def fresh(k):
+    t = ROOT / "audio" / "t" / f"{k}.json"
+    return (ROOT / "audio" / f"{k}.mp3").exists() and t.exists() and json.loads(t.read_text()).get("v") == VERSION
+
+
 def main():
     d, me, total = Path(sys.argv[1]), int(sys.argv[2]), int(sys.argv[3])
     opt = ort.SessionOptions(); opt.intra_op_num_threads = 2; opt.inter_op_num_threads = 1
     tts = Kokoro.from_session(ort.InferenceSession(str(d / "model.onnx"), opt, providers=["CPUExecutionProvider"]), str(d / "voices.bin"))
     (ROOT / "audio" / "t").mkdir(exist_ok=True)
     while True:
-        todo = [(k, p) for k, p in items() if zlib.crc32(k.encode()) % total == me and not (ROOT / "audio" / f"{k}.mp3").exists()]
+        todo = [x for n, x in enumerate(items()) if n % total == me and not fresh(x[0])]
         if not todo:
             if "--watch" not in sys.argv: break
             time.sleep(20); continue
-        k, p = todo[0]; t0 = time.time()
-        t = build(tts, p, ROOT / "audio" / f"{k}.mp3")
-        (ROOT / "audio" / "t" / f"{k}.json").write_text(json.dumps(dict(h=zlib.crc32(p["script"].encode()), t=t), separators=(",", ":")))
+        k, p, pace = todo[0]; t0 = time.time()
+        t = build(tts, p, pace, ROOT / "audio" / f"{k}.mp3")
+        (ROOT / "audio" / "t" / f"{k}.json").write_text(json.dumps(dict(v=VERSION, h=zlib.crc32(p["script"].encode()), t=t), separators=(",", ":")))
         print(k, round(t[-1][1]), "s audio", round(time.time() - t0), "s work", flush=True)
 
 

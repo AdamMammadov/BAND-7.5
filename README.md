@@ -6,17 +6,18 @@ IELTS Academic üçün şəxsi hazırlıq tətbiqi. Brauzerdə açılır, telefo
 
 | Bölmə | Məzmun |
 | --- | --- |
-| Listening | 24 tam test (96 hissə, 960 sual) və A1-C1 üçün 5 qısa mətn. Hamısı səsli. Diktə, cümlə təkrarı, sual növünə görə məşq |
-| Reading | 32 tam Academic test (96 mətn, 1280 sual) və A1-C1 üçün 5 mətn. Sual növünə görə məşq |
-| Writing | 87 Task 1, 124 Task 2, 2 məktub, 60-dan çox model cavab. Vaxt, söz sayı, AI balı |
-| Speaking | 34 Part 1 mövzusu, 60 cue card, tam imtahan, AI examiner ilə canlı söhbət |
+| Listening | 37 tam test (148 hissə, 1480 sual), onlardan 4-ü çətin, və A1-C1 üçün 5 qısa mətn. Səs imtahan tempindədir, bir test 28-33 dəqiqə çəkir. Diktə, cümlə təkrarı, sual növünə görə məşq |
+| Reading | 40 tam Academic test (120 mətn, 1600 sual) və A1-C1 üçün 5 mətn. Sual növünə görə məşq |
+| Writing | 346 tapşırıq (Task 1, Task 2, məktub), 60-dan çox model cavab. Vaxt, söz sayı, AI balı |
+| Speaking | 64 Part 1 mövzusu, 120 cue card, 16 müzakirə mövzusu. Tam imtahan 3 hissədir: 12 sual, 2 dəqiqəlik danışıq, 8-10 müzakirə sualı. AI examiner ilə canlı söhbət |
+| AI ilə birlikdə | Writing cümlə-cümlə: AI hər cümləni oxuyur, səhvini və balını deyir, necə 7.5-ə qaldırmağı göstərir. Reading və Listening sual-sual, Speaking cavab-cavab |
 | Köməkçi | Hər testdən, essedən və danışıqdan sonra səhvləri addım-addım təhlil: yerini tap, yenidən cavabla, izahını və tələni gör |
-| Qrammatika | A1-C2, 60 mövzu, 309 sual, azərbaycanca izah |
+| Qrammatika | A1-C2, 204 dərs, azərbaycanca izah, MyECO videoları ilə |
 | İfadələr | 206 idiom, 172 phrasal verb, 250 söz birləşməsi: tərcümə, nümunə, səs, məşq |
 | Tələffüz | Səslər, səs cütləri, -ed və -s, vurğu, birləşmə, intonasiya, çətin sözlər, cümlə təkrarı |
-| Podcast və audio | 10 podcast, 6 məqalə, 6 hekayə (mətni ilə, səsli), BBC podcastları, LibriVox səsli kitabları |
-| Lüğət | 10 878 sözlük offline lüğət, 150 IELTS birləşməsi, aralıqlı təkrar kartları |
-| Kitablar və videolar | 14 klassik kitab, 47 seçilmiş YouTube dərsi, öz PDF, EPUB, TXT və MP3 faylların |
+| Podcast və audio | 10 podcast, 6 məqalə, 6 hekayə (mətni ilə, səsli), BBC podcastları, 16 LibriVox səsli kitabı |
+| Lüğət | 14 154 sözlük offline lüğət, onlardan 9 658-i A1-C2 üzrə dərslərə bölünüb, aralıqlı təkrar kartları |
+| Kitablar və videolar | 62 sadələşdirilmiş hekayə (diktor səsi və söz siyahısı ilə), 86 klassik kitab, 246 video dərs, öz PDF, EPUB, TXT və MP3 faylların |
 | Alətlər | Səviyyə testi, tam imtahan, zəif nöqtələr, səhv dəftəri, AI müəllim, tərcümə, mətn yoxlama, qeyd dəftəri |
 
 Tam testin quruluşu rəsmi formata uyğundur: Listening 4 hissə, 40 sual, səs bir dəfə, hissədən əvvəl oxu vaxtı, sonda 2 dəqiqə yoxlama. Reading 3 mətn, 40 sual, 60 dəqiqə. Writing 20 və 40 dəqiqə. Speaking 11-14 dəqiqə. Ekran kompüter imtahanı kimidir: aşağıda sual nömrələri, "Sonra bax" işarəsi, sürüşdürmə, mətndə işarələmə.
@@ -39,11 +40,11 @@ Sonra `http://localhost:8000` ünvanını aç. `index.html` faylını birbaşa i
 
 ## Offline
 
-İlk açılışda proqram, testlər və lüğət cihazda saxlanılır. Səslər və kitablar üçün Ayarlar bölməsində lazım olan qrupun yanında "Yüklə" bas (hamısı təxminən 130 MB).
+İlk açılışda proqram, testlər və lüğət cihazda saxlanılır. Səslər və kitablar üçün Ayarlar bölməsində lazım olan qrupun yanında "Yüklə" bas (hamısı təxminən 350 MB).
 
 | Offline işləyir | İnternet lazımdır |
 | --- | --- |
-| Bütün testlər və səslər, qrammatika, kartlar, kitablar, söz tərcüməsi, qayda yoxlaması, ifadələr, tələffüz, köməkçi, podcastlar, qeydlər, səs yazısı, saxlanmış AI testləri | AI müəllim, AI balı, canlı söhbət, yeni AI testləri, BBC və LibriVox, cümlənin bütöv tərcüməsi, LanguageTool, videolar |
+| Bütün testlər və səslər, qrammatika, kartlar, kitablar, söz tərcüməsi, qayda yoxlaması, ifadələr, tələffüz, köməkçi, podcastlar, qeydlər, səs yazısı, saxlanmış AI testləri | AI müəllim, AI balı, canlı söhbət, yeni AI testləri, BBC, LibriVox və VOA səsləri, cümlənin bütöv tərcüməsi, LanguageTool, videolar |
 
 ## AI müəllim
 
@@ -82,7 +83,7 @@ Məzmunun mətn mənbəyi `src/` qovluğundadır. Onu dəyişəndən sonra müva
 
 - Testlər, dərslər və model cavablar bu layihə üçün AI köməyi ilə yazılıb, heç bir dərslikdən köçürülməyib. Mətnlərdəki və qrafiklərdəki rəqəmlər məşq üçündür, elmi mənbə kimi istifadə etmə. Rəsmi IELTS materialı deyil, IELTS sahibləri ilə əlaqəsi yoxdur. Ballar təxminidir.
 - Lüğətin bir hissəsi [English Wiktionary](https://en.wiktionary.org) məlumatıdır ([kaikki.org](https://kaikki.org) vasitəsilə), CC BY-SA 4.0. Qalan hissəsi Gemini ilə hazırlanıb, səhv ola bilər.
-- Kitablar [Project Gutenberg](https://www.gutenberg.org) mətnləridir.
+- Klassik kitablar [Project Gutenberg](https://www.gutenberg.org) mətnləridir. Sadələşdirilmiş hekayələr və onların səsi [VOA Learning English](https://learningenglish.voanews.com) materialıdır (ictimai mülkiyyət), səs VOA serverindən açılır.
 - Listening, podcast və ifadə səsləri [Kokoro](https://github.com/hexgrad/kokoro) ilə yaradılıb (Apache 2.0).
 - Şriftlər: Literata və Onest (SIL Open Font License).
 - BBC podcastları BBC-nin açıq RSS lentindən, səsli kitablar [LibriVox](https://librivox.org) (ictimai mülkiyyət) serverindən birbaşa səslənir, bu repoda saxlanmır.

@@ -1,0 +1,216 @@
+# L35 | Hiring a boat, changes to a city's transport, a project on packaging and the story of concrete | hard
+
+@@ Hiring a narrowboat
+M=fa:Agent, W=he:Customer
+You will hear a telephone conversation between a woman and a man who works for a company that hires out boats on canals.
+M: Kingswater Canal Holidays, good afternoon. Rob speaking.
+W: Hello. I'd like some information about hiring one of your narrowboats. We've never done anything like it before, so please assume that I know nothing.
+M: That's how most people start! How many of you would there be?
+W: Well, it was going to be six, but my brother-in-law gets seasick in the bath, so he and my sister have dropped out. That leaves my parents, my son and me.
+M: So four. You'd be comfortable on one of our medium-sized boats. They're all named after birds. The Heron has got two proper bedrooms, and the Kingfisher has one bedroom, and then the table in the living room turns into a second bed.
+W: My parents would want a door that they can close. And I'd rather not build a bed every night.
+M: Then you want the Heron. When were you thinking of coming?
+W: In the last week of August, if there's anything left.
+M: That's our busiest time. Let me see. I'm afraid the Heron's out until the 2nd of September. From the 3rd I could give you a full week, or a short break of four nights.
+W: My son goes back to school on the 8th. So it'd have to be the short break.
+M: Four nights from the 3rd, then. That's £640 in high season, but September counts as mid-season, so you're lucky, it's £575.
+W: Does that include everything?
+M: It includes the diesel, the gas for cooking, and your first toilet emptying. Bedding's included too, but not towels. People are often caught out by that.
+W: I'll bring some. Is there anything else that we'd have to pay for?
+M: There's a damage deposit of £150, which you'd get back. And if you'd like to bring a bike, it's £10 each. Oh, and parking's free, but only if you tell us your registration number beforehand.
+W: What about pets? My parents have got an old dog. He's no trouble.
+M: One dog's free. For a second we'd charge £25. I'd just ask you to keep him off the roof. Everybody thinks that it makes a lovely photograph, and then there's a low bridge.
+W: Oh dear! No, he'll stay inside.
+--- 6
+W: Now, I'm a bit nervous about driving it. Do I need a licence?
+M: No, you don't. When you arrive, somebody will spend about an hour with you, and show you how to steer, how to stop, and above all how to work a lock. We won't let you go until you feel safe. It'd help if you watched our film before you come. There's a link to it in the email that you'll get.
+W: How fast do they go?
+M: Four miles an hour is the limit, and most of the time you'll be going at three. People walking their dogs will overtake you. If you're making waves, you're going too fast, because the waves damage the banks.
+W: That suits me. And where could we go in four days? Somebody told me about the famous tunnel at Harley.
+M: It's worth seeing, but it's closed for repairs until October. And going to Stourford and back would take you six days. What I'd recommend is the route to Ellbridge. You go through eleven locks, there and back, so you'll have some exercise, and in the middle there's an old mill where they still make paper. It's open to visitors every day but Tuesday.
+W: That sounds like something for my father. He was a printer. Are there shops on the way?
+M: At Ellbridge there's a supermarket. Before that, only a farm that sells eggs and vegetables. So I'd bring food for the first evening. Or there's a pub at Milton Lock, but they stop serving at eight, and it always takes longer to get there than you think.
+W: I'll bring something, then. Where do we stop at night? Do we have to book a place?
+M: No, you can stop almost anywhere for free, as long as there's a path on that side. Just not near a lock, and not on a bend. You'll have two metal pins and a hammer, and you tie the boat to those.
+W: And what if something goes wrong? If the engine stops, for instance?
+M: There's a number on the wall next to the radio, and there's somebody on duty from eight in the morning till eight at night. In my experience it's hardly ever the engine. Nine times out of ten there's something round the propeller. Usually a piece of rope, or somebody's old coat.
+W: What should we wear? Is there anything special that we need?
+M: Flat shoes that don't slip. Everybody thinks of a raincoat, and that's fine, but the one thing that people always wish they'd brought is gloves. The ropes get wet, and after ten locks your hands will know about it. And bring a torch. There are no street lamps where you're going.
+W: Shoes, gloves, torch. Life jackets?
+M: We've got those here, in all sizes, and for your son we'd insist on it. How old is he?
+W: Twelve. He'll say that he doesn't need one.
+M: They all do. Tell him that the captain decides. Now, on the day itself, you can get on from three o'clock. We ask you not to come much earlier, because we'll be cleaning. And you'd have to be back by nine in the morning on the last day.
+W: Nine! That's early.
+M: I know. Most people spend the last night just round the corner, at Fenny Wharf. Then it's only ten minutes.
+W: Good idea. Can you hold it for me till tomorrow? I ought to ring my mother first.
+M: Of course. I'll put your name on it until tomorrow at noon.
+== form ONE WORD AND/OR A NUMBER | Kingswater Canal Holidays: booking
+| Name of boat | the [[Heron#Kingfisher-də ikinci yataq hər axşam yığılır, o isə qapısı olan otaq istəyir.]] |
+| Arrival | 3rd September, for [[4/four@So it'd have to be the short break#Oğlu 8-də məktəbə qayıdır, tam həftə olmur. ~ nights = a short break of four nights]] nights |
+| Price | £[[575#£640 yüksək mövsümün qiymətidir, sentyabr orta mövsüm sayılır.]] |
+| Not included | [[towels#Yataq dəsti daxildir, bunlar yox. ~ not included = but not]] |
+| Pets | one dog; it must not go on the [[roof#Alçaq körpülərə görə. ~ must not go on = keep him off]] |
+== notes ONE WORD ONLY | Advice for the trip
+- Watch the company's [[film#Link e-poçtda gələcək. ~ before the trip = before you come]] before the trip
+- On the way to Ellbridge, visit a mill where [[paper#Atası çapçı olub, ona maraqlı olacaq. ~ is produced = make]] is produced
+- Problems with the boat are often caused by a piece of [[rope@Usually a piece of rope#"hardly ever the engine": mühərrik yox, pərə dolaşan ip.]] in the propeller
+- Something that people often forget to bring: [[gloves#Hamı plaşı xatırlayır, amma ən çox bunun yoxluğuna peşman olurlar. ~ forget = wish they'd brought]]
+- Guests cannot get on the boat before three because of the [[cleaning#"because we'll be cleaning".]]
+
+@@ Changes to the city's transport
+M=da:Speaker
+You will hear a man from the city's transport department speaking on local radio about changes to buses and trams.
+M: Thank you, Sandra, and good morning to everybody who's listening, especially if you're listening on a bus. As you know, from the first of March a good deal is going to change, and in the last few weeks I've had over 2,000 letters and emails about it. Some of them were even polite! So let me try to answer the questions that come up most often.
+M: First of all, why are we doing this at all? I've read in the newspaper that it's because the city has to save money. If only! In fact we'll be spending about four million more each year. Others think that it's to do with the new shopping centre. It isn't. The truth is much simpler. The network that we've got was drawn in 1974. Since then, whole districts have been built, 40,000 people live north of the river, and to get from there to the hospital, you still have to go into the centre and out again. People live and work in different places now, and the lines haven't followed them.
+M: Now, the biggest change is that most buses won't go through the centre any more. I know that this makes some people angry. They tell me, but I've been taking the 14 from my front door to the market for thirty years. And yes, some of you will have to change to a tram. But look at what you get. At the moment, a bus in the High Street moves at seven kilometres an hour. That's a fast walk. Every one of those buses is late, and because it's late there, it's late everywhere. Once they're out of the centre, they'll run on time. We've tested it for six weeks on two lines, and the number of late buses fell by more than half.
+M: The second question is about tickets. Until now, when you changed, you had to buy a new one, and that's been unfair. From March, one ticket will be good for 90 minutes, on anything, in any direction. We thought about making it an hour, but then we rode around the city with a stopwatch, and a mother with a pushchair needs longer than a planner thinks. The price stays as it is until the end of the year. After that, I can't promise you anything, and I'd be lying if I did.
+M: What about paper tickets? This is the one that I'm asked about most by older listeners. We were going to stop selling them. We've changed our minds. You were right, and we were wrong: not everybody's got a smartphone, and not everybody wants one. So the machines will stay. What you won't be able to do any longer is buy a ticket from the driver, because that's what holds up the bus at every stop.
+M: And night buses. At first there was going to be one every hour, at weekends only. After what the hospital staff told us, we'll have them every night of the week. They finish at two in the morning, on a Tuesday just as on a Saturday.
+--- 16
+M: Now let me go through the new lines, because some of you will want to write this down.
+M: Tram line one hardly changes. It'll go the same way as before, but it'll start earlier. The first one's going to leave at ten to five in the morning, instead of half past, so that people at the airport can get to the early shift.
+M: Tram line two has been the problem child for years, because it's so full in the mornings that people are left standing at the stop. We can't run more trams, since there's no room for them on the bridge. But we've bought longer ones, with space for 70 more people. Please walk down to the end. I've never understood why everybody wants to get in by the first door.
+M: Bus line 14, the one that I get all the letters about. It'll end at the station from now on. I'm sorry about that, I really am. But from there you can take the tram to the market every four minutes, and there's a lift.
+M: Then there's something new, line 30. It's a circle, and it goes round the city without ever touching the centre. The hospital, the university, the big sports ground and all the schools in the north are on it. If you only try out one of the new lines, try this one.
+M: Line 41, which goes out to the villages, has often been almost empty in the middle of the day. We didn't want to close it. So between nine and three it'll only come if you call for it. You ring up, or use the app, at least an hour before, and a small bus will pick you up. It costs exactly the same as an ordinary one.
+M: And finally, line 52, along the river. That's going to be the first one with only electric buses. They're so quiet that we've had to put in a little sound, for safety, when they move off. My daughter says that it sounds like a spaceship that's sorry about something.
+M: You'll find it all in the leaflet that's coming through your door next week. And on the first three days, there'll be people in yellow jackets at all the larger stops. Please ask them. That's what they're there for. And if you want to shout at somebody, then shout at me, not at them.
+== mcq
+Q According to the speaker, why is the network being changed? >> People live and work in different places now // Qənaət və ticarət mərkəzi versiyalarını inkar edir. ~ the city has grown = whole districts have been built
++ The city has grown and people travel in other directions.
+- The transport department needs to save money.
+- A new shopping centre is going to open.
+Q What was the result of the test on two lines? >> the number of late buses fell by more than half // ~ more buses were on time = late buses fell
++ More buses were on time.
+- More people used the buses.
+- Journeys were shorter.
+Q What does the speaker say about the new ticket? >> one ticket will be good for 90 minutes // Bir saat düşünülmüşdü, amma az idi. ~ used for several journeys = when you changed
++ It can be used on several buses and trams.
+- It will be more expensive from March.
+- It will be valid for one hour.
+Q What will passengers no longer be able to do? >> buy a ticket from the driver // Kağız biletlər və avtomatlar qalır. ~ on the bus = from the driver
++ pay on the bus
+- use paper tickets
+- buy tickets from machines
+Q Why will there be night buses during the week? >> They finish at two in the morning // ~ asked for them = what the hospital staff told us
++ People who work at the hospital need them.
+- They were successful at weekends.
+- Students asked for them.
+== match | What does the speaker say about each line? Choose FIVE answers from the box.
+tram line 1 = It will start earlier in the morning. >> The first one's going to leave at ten to five // ~ start earlier = instead of half past
+tram line 2 = There will be more room. >> we've bought longer ones // ~ more room = space for 70 more people
+bus line 14 = It will be shorter than before. >> It'll end at the station from now on // ~ shorter = end at the station
+bus line 30 = It avoids the centre. >> without ever touching the centre // ~ avoids = without ever touching
+bus line 41 = At some times it has to be ordered. >> it'll only come if you call for it // ~ ordered = call for it
+x: It will run more often.
+x: It will use electric buses.
+
+@@ A project on packaging
+W=sa:Mina, M=mi:Josh, T=em:Professor Lang
+You will hear two students, Mina and Josh, talking to their professor about a project on the packaging of food.
+T: Hello, you two. I've got half an hour, so let's use it. You're looking at how packaging influences what people buy. Where are you?
+M: We've finished the experiment, and we're a bit lost, to be honest. The results aren't what we wanted.
+T: That's usually the best kind. Tell me what you did, as if I'd never heard of it.
+W: OK. We took one kind of biscuit, all from the same factory, and put it into three different packets. One was plastic, bright red, the way they usually look. One was plain brown paper. And the third was the same brown paper, but with a small window in it, so that you could see the biscuits. Then we asked 90 people to try them and give them marks for taste.
+T: The same biscuit every time.
+W: The same biscuit. Nobody noticed.
+T: And what did you expect?
+M: That people would say the ones in brown paper tasted healthier, and the ones in red tasted better. That's what all the books say.
+W: And the first half of that was right. They did think that the paper ones were healthier. Some even said that they could taste less sugar. But they didn't enjoy them less. They gave the paper packet with the window the highest marks of all.
+T: Interesting. So why's that a problem?
+M: Because our whole introduction says the opposite. We'd written it already.
+T: Ah. And that, Josh, is why I tell people every year to write the introduction last. Don't bend your results to fit it. Throw it away and write a new one. It'll take you an afternoon.
+M: Mina said the same, last week.
+W: I did.
+T: Let's think about who your 90 people were.
+W: Students, nearly all of them. We stood outside the library.
+T: So what can you say about pensioners, or about families with three children?
+W: Nothing, really.
+T: Then you mustn't write "consumers think". Write "students think". It isn't a weakness as long as you say so. What I'd worry about more is the time of day. When did you do it?
+M: Between twelve and one.
+T: Just before lunch! Everybody's hungry. I'd give high marks to the packet.
+M: We never thought of that. Should we do it all again?
+T: No, there isn't time, and you'd need another 90 people. But do ten or fifteen in the middle of the afternoon, and see if the pattern's the same. If it is, you can sleep well.
+W: We could do that on Thursday.
+--- 26
+T: Good. Now, you're also supposed to look at real companies. Which examples have you chosen?
+M: We've got four. The first one's a tea company that took away the plastic around the box. Everybody thought it was a great idea, and then the tea went stale in the shops. They had to bring it back after a year.
+T: So they meant well, but they hadn't tested it. That's a useful one. And?
+W: Then there's the water that's sold in a can, like beer. It's only water, but it's got a skull on it, and young people love it. They've hardly changed the product at all. They've only made it look dangerous.
+T: I've seen that. It's all about image, then. My son won't drink anything else.
+M: The third's a chocolate bar. They made the packet exactly the same size as before, but the bar inside had got 15 percent smaller. They didn't tell anybody. Somebody noticed, and it was on the news for a week. They said that they were sorry, but people still talk about it.
+T: So they lost people's trust. That's an expensive way to save a bit of chocolate. And the last one?
+W: It's a small company in Finland which sells washing powder. You buy the packet once, and then you fill it up again at a machine in the supermarket. It worked so well that two of the big companies are now doing the same.
+T: So it's been copied. That's the nicest compliment that you can get in business. I like these. Four's enough, and don't let anybody talk you into a fifth.
+M: How should we present it? We've got 20 minutes, and we were thinking of slides.
+T: Everyone will have slides. You've got something that nobody else has got.
+W: The packets!
+T: Bring them. Let the class taste the biscuits before you say a word. Then show them their own marks. They'll never forget it.
+M: But what if it doesn't work with them?
+T: Then you've got something to talk about. Now, two more things. In your list of sources, half of the websites have no date. When did you look at them? Write it down. It's dull, but it's the first thing that I check.
+W: Sorry. We'll do it tonight.
+T: And your title. "Packaging and Its Effects on Consumers". I nearly fell asleep.
+M: We had another one, but we thought it wasn't serious enough. "Same Biscuit, Different Taste".
+T: There you are. Use that, and put the serious one underneath, in small letters.
+== mcq
+Q What was different about the three packets? >> put it into three different packets // Peçenye eyni idi, dəyişən yalnız qablaşdırma idi. ~ only the material and look = One was plastic
++ only the packets themselves
+- the taste of the biscuits
+- the number of biscuits
+Q Which result surprised the students? >> They gave the paper packet with the window the highest marks of all // Sağlam görünəcəyini gözləyirdilər, dadına görə qalib gələcəyini yox.
++ People enjoyed the biscuits in a paper packet most.
+- People thought that the paper packets were healthier.
+- People noticed that all the biscuits were the same.
+Q What does Professor Lang say about the introduction? >> Throw it away and write a new one // ~ start again = write a new one
++ They should start it again.
+- They should make it shorter.
+- They should ask Josh to correct it.
+Q What does Professor Lang think is the most serious problem with the experiment? >> What I'd worry about more is the time of day // Tələbələrin seçimi zəiflik deyil, sadəcə yazılmalıdır. ~ serious = worry about more
++ It took place just before a meal.
+- Only students took part.
+- There were too few people.
+Q What will the students do on Thursday? >> do ten or fifteen in the middle of the afternoon // ~ a small number = ten or fifteen
++ test a small number of extra people
+- repeat the whole experiment
+- interview older people
+== match | What do the speakers say about each company? Choose FOUR answers from the box.
+the tea company = It did not test its idea. >> but they hadn't tested it // Çay köhnəldi, plastiki geri qaytardılar.
+the water company = Its success depends on image. >> They've only made it look dangerous // ~ image = made it look
+the chocolate company = People stopped trusting it. >> So they lost people's trust // ~ stopped trusting = lost trust
+the washing powder company = Others have followed its example. >> So it's been copied // ~ followed its example = copied
+x: It raised its prices.
+x: It uses too much plastic.
+== mcq
+Q What does Professor Lang want the students to do at the start of their talk? >> Let the class taste the biscuits before you say a word // Slaydlar hamıda olacaq.
++ carry out the experiment with the class
+- show some unusual slides
+- explain their sources
+
+@@ The story of concrete
+W=al:Lecturer
+You will hear part of a lecture about the history of concrete.
+W: Good morning. After water, there's one material that human beings use more than any other, and I'm willing to bet that you haven't thought about it today, although you've certainly walked on it. I mean concrete. We make about three tonnes of it every year for every person on Earth. This morning I'd like to look at where it comes from, why it was forgotten for a thousand years, and what we're going to do about it now.
+W: Let me start by separating two words that people confuse. Cement is a powder. Concrete is what you get when you mix that powder with water, sand and small stones. Cement's the flour, if you like, and concrete's the bread. And it doesn't dry, by the way, as people usually say. It goes hard because of a chemical reaction with the water. That's why it can harden at the bottom of the sea.
+W: The people who understood this first on a large scale were the Romans. Their secret was volcanic ash, which they found near the Bay of Naples. When they mixed it with lime, they got something so strong that the roof of the Pantheon in Rome, built around the year 125, is still the largest one in the world made of concrete without any steel in it. For a long time engineers wondered why Roman harbours survive in salt water, while ours fall to pieces after 50 years. We now think that the sea water itself helps. It goes into tiny cracks, and new crystals grow there, so that the material repairs itself.
+W: And then it was lost. After the fall of Rome, nobody in Europe built like that for centuries. It wasn't that people had become stupid. The knowledge was in the heads of the army's engineers, and there was no army any more. There was a book, by a man called Vitruvius, and it was copied again and again by monks, but they copied it for its beautiful language. When it was found again in a Swiss monastery in 1414, it was architects who read it, not builders, so even then very little happened.
+W: The modern story begins with a fire. In 1755 a lighthouse off the south coast of England burnt down, and an engineer called John Smeaton was asked to build a new one, on a rock that's under water twice a day. He needed something that would harden quickly in the wet, so he tried out kinds of limestone from all over the country. And he discovered that the best ones weren't the pure ones, as everybody believed, but those that had some clay in them. Every bag of cement that's sold today goes back to that observation.
+W: The next step came from a very unexpected person, a French gardener. Joseph Monier was annoyed because his flower pots kept breaking. So in the 1860s he put a net of iron wire inside the concrete. He'd solved a problem that had troubled builders for a long time. Concrete's wonderful if you press on it, but if you pull it, it breaks like a biscuit. Iron, and later steel, is the opposite. Put them together, and you can build almost anything. And by pure luck, the two of them grow by nearly the same amount when they get warm. If they didn't, every bridge would tear itself apart on the first hot day.
+W: There's a price for this marriage, though. Steel rusts. When water gets in, the rust needs more room than the steel did, and it breaks the concrete from the inside. So the Pantheon, which has no steel, has lasted for 1,900 years, and the bridge that you drove over this morning was probably designed for a hundred.
+W: And there's a much bigger price. Making cement causes about eight percent of all the carbon dioxide that we put into the air. That's around three times as much as flying. Most people suppose that it's because of the heat, and it's true that you need 1,450 degrees. But more than half of it comes out of the stone itself, when it's turned into cement. So even if you heated the ovens with nothing but sunshine, you'd only solve the smaller part of the problem.
+W: So what can be done? The simplest thing is to use less. A lot of floors are twice as thick as they need to be, simply because it's cheaper to pour concrete than to pay an engineer to think. Then you can replace part of the cement by something else. Ash from power stations works well, but as we close those, there'll be less and less of it. Clay's a better candidate, because it's found nearly everywhere. Perhaps the most charming idea comes from the Netherlands. A biologist there has mixed bacteria into concrete, together with some food for them. They can sleep in there for 200 years. When there's a crack, and water comes in, they wake up, and they produce limestone, and close it.
+W: And finally, we could stop pulling buildings down so quickly. The average office block in some cities is knocked down after 40 years, not because it's weak, but because of fashion. If I had to choose one measure out of all of these, it'd be that one. The greenest building is very often the one that's already there.
+== notes ONE WORD ONLY | Concrete
+## What it is
+- Concrete does not dry; it becomes hard through a reaction with [[water#Buna görə dənizin dibində də bərkiyir.]]
+## Romans
+- They mixed lime with volcanic [[ash#Neapol körfəzinin yaxınlığından.]]
+- In harbours, the material can repair itself when new [[crystals#Duzlu su xırda çatlara girir.]] form in cracks
+- The book by Vitruvius was copied because of its [[language#Rahiblər texnikaya görə yox, gözəl dilinə görə köçürürdü. ~ because of = for]]
+## Modern times
+- For his lighthouse, Smeaton found that the best limestone contained [[clay#Hamı təmiz daşın yaxşı olduğunu düşünürdü. ~ contained = had some ... in them]]
+- Monier, a gardener, wanted to make stronger flower [[pots#Dəmir məftildən tor qoydu. ~ stronger = kept breaking]]
+- Buildings with steel do not last so long because of [[rust#Pas poladdan çox yer tutur və betonu içəridən qırır.]]
+## Environment
+- Over half of the carbon dioxide comes from the [[stone#İstilikdən yox, daşın özündən ayrılır. ~ over half = more than half]], not from heating
+- A Dutch biologist adds [[bacteria#200 il yata bilirlər, su gələndə oyanırlar. ~ adds = has mixed ... into]] which close cracks
+- Many offices are knocked down early because of [[fashion#Zəif olduqlarına görə yox. ~ early = after 40 years]]

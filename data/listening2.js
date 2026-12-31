@@ -7,7 +7,7 @@ voices: { N: 'bm_daniel', W: 'bf_lily', M: 'bm_fable' },
 names: { N: 'Narrator', W: 'Student', M: 'Course adviser' },
 script: `
 N: Part one. You will hear a telephone conversation between an adviser at a language centre and a woman who wants to join a course. First, you have some time to look at questions one to six.
-[p15]
+[p30]
 N: Now listen carefully, and answer questions one to six.
 M: Good afternoon, Bridgeford Language Centre.
 W: Hello. I'm calling about your evening classes. I'd like to learn some Italian before the summer.
@@ -24,7 +24,7 @@ W: Good to know. And how long is the course?
 M: It runs for ten weeks. The next one begins on the fourteenth of April.
 W: That's perfect timing.
 N: Before you hear the rest of the conversation, you have some time to look at questions seven to ten.
-[p12]
+[p30]
 N: Now listen, and answer questions seven to ten.
 W: And what does it cost?
 M: The normal fee is a hundred and sixty pounds, but if you're a student or over sixty, it's a hundred and twenty.
@@ -67,7 +67,7 @@ voices: { N: 'bm_daniel', S: 'bm_george' },
 names: { N: 'Narrator', S: 'Presenter' },
 script: `
 N: Part two. You will hear a local radio presenter talking about a new leisure centre. First, you have some time to look at questions eleven to fifteen.
-[p18]
+[p30]
 N: Now listen, and answer questions eleven to fifteen.
 S: Welcome back to Weekend Local. Now, after nearly three years of building work, the Marsh Lane Leisure Centre finally opens its doors this Saturday, and I was lucky enough to be shown around earlier this week.
 S: You might remember that the project was due to be finished last spring. People have blamed the bad weather, and there were arguments about the budget too, but the actual cause of the delay was something quite different. When the workers were digging the foundations, they discovered the remains of a Roman house, and everything had to stop while experts examined it. Part of the old floor can now be seen under glass in the entrance hall, and it looks wonderful.
@@ -76,7 +76,7 @@ S: The part that impressed me most was the climbing wall. I expected to like the
 S: If you want to become a member, there are several types of card. The one I'd recommend for most people is the off-peak card. It's half the price of the full membership, and you can use everything, as long as you come before four in the afternoon on weekdays. Weekends are included all day, which surprised me.
 S: And a word of warning about Saturday. The opening ceremony is at ten, and the swimmer Laura Finch will be there to cut the ribbon. The organisers are expecting two thousand people, and there are only eighty parking spaces. So leave the car at home. There'll be a free bus every ten minutes from the railway station.
 N: Before you hear the rest of the talk, you have some time to look at questions sixteen to twenty.
-[p18]
+[p30]
 N: Now listen, and answer questions sixteen to twenty.
 S: Now, let me tell you about some of the classes that will be on offer, because there are some unusual ones.
 S: First, Aqua Fit. This is exercise in the water, and it's gentle on your knees and back, so it's especially good for anyone who's recovering from an injury. You do need a note from your doctor, though.
@@ -108,7 +108,7 @@ voices: { N: 'bm_daniel', A: 'bf_emma', B: 'bm_lewis' },
 names: { N: 'Narrator', A: 'Maya', B: 'Oliver' },
 script: `
 N: Part three. You will hear two students called Maya and Oliver discussing a presentation on food waste. First, you have some time to look at questions twenty-one to twenty-four.
-[p18]
+[p30]
 N: Now listen, and answer questions twenty-one to twenty-four.
 A: Hi, Oliver. Shall we go through the food waste presentation? It's only a week away.
 B: Yes, let's. I read that report you sent me. I thought it was excellent.
@@ -124,7 +124,7 @@ A: That's interesting, but it's also a bit of a problem, isn't it? If keeping a 
 B: Hmm, I hadn't thought of that. You're right. We should mention it as a limitation.
 A: Definitely. It'll show that we've thought about the method.
 N: Before you hear the rest of the discussion, you have some time to look at questions twenty-five to thirty.
-[p18]
+[p30]
 N: Now listen, and answer questions twenty-five to thirty.
 B: So, next we want to look at solutions from different countries. I've made some notes. Shall I run through them, and you tell me what you think?
 A: Go on, then.
@@ -166,7 +166,7 @@ voices: { N: 'bm_daniel', L: 'bf_isabella' },
 names: { N: 'Narrator', L: 'Lecturer' },
 script: `
 N: Part four. You will hear part of a lecture about trees in cities. First, you have some time to look at questions thirty-one to forty.
-[p25]
+[p60]
 N: Now listen, and answer questions thirty-one to forty.
 L: Good morning. Today we're going to look at trees in cities: what they do for us, why so many of them die young, and what can be done about it.
 L: Let's begin with the benefits. The best known is, of course, temperature. On a hot summer afternoon, a street with trees may be several degrees cooler than one without. Part of this is simply shade. But trees also release water through their leaves, and as that water evaporates, it takes heat out of the air. So a large tree works a little like an air conditioner, except that it doesn't need any electricity.

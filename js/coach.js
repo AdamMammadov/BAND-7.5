@@ -29,7 +29,7 @@ export const HOW = {
   map: 'Danışan hərəkət edir: haradan başladığını tap və barmağınla xəritədə onu izlə.',
   short: 'Sual sözünə bax: who şəxs, where yer, how many rəqəm istəyir.'
 };
-const how = r => HOW[r.tag] || HOW.gap;
+const HOW_L = Object.fromEntries(Object.entries(HOW).map(([k, t]) => [k, t.replace(/mətndə/g, 'səsdə')]));
 const near = (a, b) => { const m = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]); for (let j = 1; j <= b.length; j++) m[0][j] = j; for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) m[i][j] = Math.min(m[i - 1][j] + 1, m[i][j - 1] + 1, m[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); return m[a.length][b.length]; };
 
 /* why this answer was wrong, without AI: [reason, text] */
@@ -65,11 +65,12 @@ export function sentences(box) {
   });
 }
 
-/* guided review: find the place, answer again, see the evidence, name the reason */
-export async function coach(host, { T, idx, res, show, goal, close }) {
-  const read = T.skill === 'reading', wrong = Object.entries(res).filter(([, r]) => !r.ok).map(([n, r]) => ({ n: +n, r })).sort((a, b) => a.n - b.n);
+/* guided review: find the place, answer again, see the evidence, name the reason;
+   with guide the same steps lead through a part that has not been answered yet */
+export async function coach(host, { T, idx, res, show, goal, close, guide, onAnswer }) {
+  const read = T.skill === 'reading', wrong = Object.entries(res).filter(([, r]) => guide || !r.ok).map(([n, r]) => ({ n: +n, r })).sort((a, b) => a.n - b.n);
   const partOf = n => idx.find(i => T.parts[i].groups.some(g => (g.t === 'gap' ? n in g.a : g.t === 'multi' ? g.n.includes(n) : g.items.some(q => q.n === n))));
-  let k = 0, tries = 0, pl = null, part = -1, alive = true, onTap = null;
+  let k = 0, tries = 0, again = false, heardTo = 0, pl = null, part = -1, alive = true, onTap = null;
   const box = () => $('.passage');
   const stop = () => { pl?.stop(); pl = null; };
   const tap = e => { const s = e.target.closest?.('.sen'); if (s && onTap && box()?.contains(s) && !getSelection().toString().trim()) { e.stopPropagation(); onTap(s); } };
@@ -78,8 +79,9 @@ export async function coach(host, { T, idx, res, show, goal, close }) {
   async function open(i) {
     k = i;
     if (k >= wrong.length) return end();
-    const { n, r } = wrong[k], p = partOf(n);
+    const { n, r } = wrong[k], p = partOf(n), how = x => (read ? HOW : HOW_L)[x.tag] || (read ? HOW : HOW_L).gap;
     tries = 0;
+    again = false;
     onTap = null;
     if (p !== part) { stop(); part = p; host = await show(p); if (read) sentences(box()); }
     $$('.sen', document).forEach(s => s.classList.remove('hit', 'miss'));
@@ -89,10 +91,10 @@ export async function coach(host, { T, idx, res, show, goal, close }) {
     const li = read || !find ? -1 : ls.findIndex(l => l.t.toLowerCase().includes(find.toLowerCase()));
     const pi = read && find ? P.paras.findIndex(x => x.toLowerCase().includes(find.toLowerCase())) : -1;
     const g = r.g;
-    host.innerHTML = `<div class="coach"><div class="row between"><h2>Səhv ${k + 1} / ${wrong.length}</h2><button class="ghost small" id="c-x">Suallara qayıt</button></div>
+    host.innerHTML = `<div class="coach"><div class="row between"><h2>${guide ? 'Sual' : 'Səhv'} ${k + 1} / ${wrong.length}</h2><button class="ghost small" id="c-x">${guide ? 'Özüm həll edim' : 'Suallara qayıt'}</button></div>
       <div class="hops">${wrong.map((w, j) => `<button data-j="${j}" class="${w.fixed ? 'ok' : w.seen ? 'no' : ''}" ${j === k ? 'aria-current="true"' : ''} aria-label="Sual ${w.n}">${w.n}</button>`).join('')}</div>
       <div id="c-pl"></div>
-      <div class="card"><small class="mute">Sual ${n}, ${TAGS[r.tag] || r.tag}</small><p class="en big-q">${esc(r.q)}</p>${g?.map || g?.fig ? `<div class="viz">${maps[g.map || g.fig]()}</div>` : ''}${r.o && r.o.some(o => o[1] && o[1] !== o[0]) && !/ng$/.test(r.tag) ? `<ul class="plain en">${r.o.map(o => `<li><b>${o[0]}</b> ${esc(o[1])}</li>`).join('')}</ul>` : ''}<p>Sənin cavabın: ${r.your ? `<b class="en bad">${esc(r.your)}</b>` : '<b class="bad">boş</b>'}</p></div>
+      <div class="card"><small class="mute">Sual ${n}, ${TAGS[r.tag] || r.tag}</small><p class="en big-q">${esc(r.q)}</p>${g?.map || g?.fig ? `<div class="viz">${maps[g.map || g.fig]()}</div>` : ''}${r.o && r.o.some(o => o[1] && o[1] !== o[0]) && !/ng$/.test(r.tag) ? `<ul class="plain en">${r.o.map(o => `<li><b>${o[0]}</b> ${esc(o[1])}</li>`).join('')}</ul>` : ''}${guide ? (r.lim ? `<p class="mute en">${esc(r.lim)}</p>` : '') : `<p>Sənin cavabın: ${r.your ? `<b class="en bad">${esc(r.your)}</b>` : '<b class="bad">boş</b>'}</p>`}</div>
       <div id="c-1" class="step"></div><div id="c-2" class="step"></div><div id="c-3" class="step"></div></div>`;
     $('#c-x').onclick = leave;
     $$('.hops button', host).forEach(b => (b.onclick = () => open(+b.dataset.j)));
@@ -123,8 +125,8 @@ export async function coach(host, { T, idx, res, show, goal, close }) {
         $('#m1').innerHTML = `<p>${sameP ? 'Abzas düzdür, amma cavab başqa cümlədədir.' : tries === 1 ? `Bu cümlə deyil. ${hintPP ? `Sualdakı <span class="en"><b>"${esc(hintPP)}"</b></span> sözlərinin sinonimini axtar.` : 'Açar sözü seç və yenidən bax.'}` : par}</p>`;
       };
     } else if (!read && li >= 0) {
-      s1.innerHTML = `<h3>1. Yenidən eşit</h3><p>${how(r)}</p><p>Yalnız cavab olan hissə səslənəcək. Mətnə baxmadan tutmağa çalış.</p><p class="row"><button class="small" id="pl1">Hissəni dinlə</button><button class="ghost small" id="pl2">Yavaş dinlə</button></p>`;
-      const go = v => { if (pl.audio) { pl.audio.playbackRate = v; const x = $('.sp', host); if (x) x.value = v; } pl.near(li - 1, li + (r.tag === 'mcq' ? 1 : 0)); };
+      s1.innerHTML = `<h3>1. ${guide ? 'Oxu və dinlə' : 'Yenidən eşit'}</h3><p>${how(r)}</p><p>${guide ? 'Əvvəl sualı oxu və cavabın necə söz olacağını düşün. Sonra dinlə: danışan fikrini dəyişə bilər.' : 'Yalnız cavab olan hissə səslənəcək. Mətnə baxmadan tutmağa çalış.'}</p><p class="row"><button class="small" id="pl1">Hissəni dinlə</button><button class="ghost small" id="pl2">Yavaş dinlə</button></p>`;
+      const go = v => { if (pl.audio) { pl.audio.playbackRate = v; const x = $('.sp', host); if (x) x.value = v; } pl.near(guide ? Math.min(li - 1, Math.max(heardTo, li - 6)) : li - 1, li + (guide || r.tag === 'mcq' ? 1 : 0)); };
       $('#pl1').onclick = () => go(1);
       $('#pl2').onclick = () => go(0.75);
       retry();
@@ -132,25 +134,39 @@ export async function coach(host, { T, idx, res, show, goal, close }) {
 
     function retry() {
       const s2 = $('#c-2'), val = r.val ?? r.right;
-      s2.innerHTML = `<h3>2. İndi cavab ver</h3>${r.o ? `<div class="seg pickers">${r.o.map(o => `<button class="ghost small en" data-v="${o[0]}">${r.o.every(x => !x[1] || x[1].length > 24) || r.o.some(x => x[1].length > 24) ? o[0] : esc(o[1] || o[0])}</button>`).join('')}</div>` : `<form class="row"><input type="text" style="max-width:260px" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Yeni cavab"><button class="small">Yoxla</button></form>`}<p class="row"><button class="link" id="sk">Cavabı göstər</button></p>`;
-      const done = ok => { wrong[k].seen = true; if (ok) wrong[k].fixed = true; $$('button,input', s2).forEach(b => (b.disabled = true)); $('#sk')?.parentElement.remove(); s2.insertAdjacentHTML('beforeend', ok === null ? '' : `<p class="${ok ? 'yes' : 'bad'}">${ok ? 'Düzdür. Bu dəfə özün tapdın.' : 'Yenə düz deyil. Aşağıda birlikdə baxaq.'}</p>`); reveal(); };
-      $$('[data-v]', s2).forEach(b => (b.onclick = () => { const ok = r.tag === 'multi' ? r.g.a.includes(b.dataset.v) && b.dataset.v === r.right : b.dataset.v === val; b.classList.remove('ghost'); if (!ok) b.classList.add('rec'); done(ok); }));
+      s2.innerHTML = `<h3>2. ${guide ? 'Cavab ver' : 'İndi cavab ver'}</h3>${r.o ? `<div class="seg pickers">${r.o.map(o => `<button class="ghost small en" data-v="${o[0]}">${r.o.every(x => !x[1] || x[1].length > 24) || r.o.some(x => x[1].length > 24) ? o[0] : esc(o[1] || o[0])}</button>`).join('')}</div>` : `<form class="row"><input type="text" style="max-width:260px" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Yeni cavab"><button class="small">Yoxla</button></form>`}<p class="row"><button class="link" id="sk">Cavabı göstər</button></p>`;
+      const say = v => (r.o ? (/ng$/.test(r.tag) ? r.o.find(x => x[0] === v)?.[1] : `${v} ${r.o.find(x => x[0] === v)?.[1] || ''}`.trim()) : v);
+      /* a second chance with a hint before the answer is shown */
+      const miss = v => {
+        if (!guide) return false;
+        if (!r.your) { r.your = say(v); onAnswer?.(n, v); }
+        if (again) return false;
+        again = true;
+        $('.try', s2)?.remove();
+        s2.insertAdjacentHTML('beforeend', `<p class="bad try">Hələ düz deyil. ${hintPP ? `Sualdakı <span class="en"><b>"${esc(hintPP)}"</b></span> ${read ? 'mətndə' : 'səsdə'} başqa sözlərlə deyilir.` : how(r)} Bir də yoxla.</p>`);
+        return true;
+      };
+      const taken = () => (guide && r.tag === 'multi' ? wrong.filter(w => w !== wrong[k] && w.r.g === r.g).map(w => w.pick) : []);
+      const done = ok => { $('.try', s2)?.remove(); if (ok && guide && !r.your) wrong[k].first = true; wrong[k].seen = true; if (ok) wrong[k].fixed = true; $$('button,input', s2).forEach(b => (b.disabled = true)); $('#sk')?.parentElement.remove(); s2.insertAdjacentHTML('beforeend', ok === null ? '' : `<p class="${ok ? 'yes' : 'bad'}">${ok ? 'Düzdür. Bu dəfə özün tapdın.' : 'Yenə düz deyil. Aşağıda birlikdə baxaq.'}</p>`); reveal(); };
+      $$('[data-v]', s2).forEach(b => (b.onclick = () => { const v = b.dataset.v, ok = r.tag === 'multi' ? r.g.a.includes(v) && (guide ? !taken().includes(v) : v === r.right) : v === val; b.classList.remove('ghost'); if (!ok) { b.classList.add('rec'); b.disabled = true; if (miss(v)) return; } else if (guide) { if (!r.your) onAnswer?.(n, v); if (r.tag === 'multi') { wrong[k].pick = v; if (v !== r.right) { const x = r.g.a.indexOf(v); r.right = v; if (Array.isArray(r.g.loc)) r.loc = r.g.loc[x]; } } } done(ok); }));
       const f = $('form', s2);
-      if (f) f.onsubmit = e => { e.preventDefault(); const v = $('input', f).value; if (v.trim()) done(same(v, r.all || [r.right])); };
-      $('#sk').onclick = () => done(null);
+      if (f) f.onsubmit = e => { e.preventDefault(); const v = $('input', f).value; if (!v.trim()) return; const ok = same(v, r.all || [r.right]); if (!ok && miss(v)) return; if (ok && guide && !r.your) onAnswer?.(n, v); done(ok); };
+      $('#sk').onclick = () => { if (guide && !r.your) onAnswer?.(n, ''); done(null); };
     }
 
     function reveal() {
+      heardTo = li;
+      const good = wrong[k].first;
       const [why, text] = diagnose(r, src, read ? 'mətndə' : 'səsdə'), s3 = $('#c-3'), pick = wrong[k].why || why;
       const ev = read ? '' : li >= 0 ? `<div class="script">${[li - 1, li, li + 1].filter(x => ls[x]).map(x => `<p data-x="${x}" class="${x === li ? 'key' : ''}"><b>${esc(P.names?.[ls[x].who] || ls[x].who)}</b> <span class="en">${x === li ? esc(ls[x].t).replace(esc(find), `<mark>${esc(find)}</mark>`) : esc(ls[x].t)}</span></p>`).join('')}</div>` : '';
       s3.innerHTML = `<h3>3. Nə üçün belədir?</h3><p>Düzgün cavab: <b class="en ans">${esc(r.right)}</b></p>${ev}
         ${r.pp?.length ? `<table class="two pp"><tr><th>Sualda</th><th>${read ? 'Mətndə' : 'Səsdə'}</th></tr>${r.pp.map(([a, b]) => `<tr><td class="en">${esc(a)}</td><td class="en">${esc(b)}</td></tr>`).join('')}</table>` : ''}
-        ${r.ex ? `<p>${esc(r.ex)}</p>` : ''}${text ? `<div class="trap"><b>Səhvin yeri.</b> ${esc(text)}</div>` : ''}
-        <p style="margin-bottom:6px"><b>Səhvin səbəbi nə idi?</b></p><div class="tags" id="wy">${Object.entries(WHY).map(([x, t]) => `<button data-w="${x}">${t}</button>`).join('')}</div><p id="fx"></p>
-        <p class="row">${k + 1 < wrong.length ? '<button id="nx">Növbəti səhv</button>' : '<button id="nx">Yekuna bax</button>'}${r.pp?.length ? '<button class="ghost" id="pc">İfadələri kartlara at</button>' : ''}</p>
-        <div class="askbox"><b>Hələ aydın deyil?</b><div class="tags">${['Daha sadə izah et', 'Mənim cavabım niyə olmur?', 'Oxşar bir sual ver'].map(q => `<button data-ask="${q}">${q}</button>`).join('')}</div><form class="row"><input type="text" placeholder="Sualını yaz" aria-label="Köməkçiyə sual"><button class="small">Soruş</button></form><div id="aa" aria-live="polite"></div></div>`;
+        ${r.ex ? `<p>${esc(r.ex)}</p>` : ''}${text && !good && !(guide && !r.your) ? `<div class="trap"><b>Səhvin yeri.</b> ${esc(text)}</div>` : ''}
+        ${good ? '' : `<p style="margin-bottom:6px"><b>${guide ? 'Nə çətin idi?' : 'Səhvin səbəbi nə idi?'}</b></p><div class="tags" id="wy">${Object.entries(WHY).map(([x, t]) => `<button data-w="${x}">${t}</button>`).join('')}</div><p id="fx"></p>`}
+        <p class="row">${k + 1 < wrong.length ? `<button id="nx">${guide ? 'Növbəti sual' : 'Növbəti səhv'}</button>` : '<button id="nx">Yekuna bax</button>'}${r.pp?.length ? '<button class="ghost" id="pc">İfadələri kartlara at</button>' : ''}</p>
+        <div class="askbox"><b>${guide ? 'Cavabı necə tapdın? Bir cümlə ilə yaz, AI məntiqini yoxlasın' : 'Hələ aydın deyil?'}</b><div class="tags">${[...(guide ? ['Burada tələ nə idi?', r.o ? 'Digər variantlar niyə olmur?' : 'Başqa söz niyə olmaz?'] : ['Daha sadə izah et', 'Mənim cavabım niyə olmur?']), 'Oxşar bir sual ver'].map(q => `<button data-ask="${q}">${q}</button>`).join('')}</div><form class="row"><input type="text" placeholder="${guide ? 'Mən belə düşündüm: ...' : 'Sualını yaz'}" aria-label="Köməkçiyə sual"><button class="small">${guide ? 'Göndər' : 'Soruş'}</button></form><div id="aa" aria-live="polite"></div></div>`;
       const set = w => { wrong[k].why = w; $$('[data-w]', s3).forEach(b => b.setAttribute('aria-pressed', b.dataset.w === w)); $('#fx').textContent = FIX[w]; const e = S.errors.find(x => x.src === `${T.id}:${n}`); if (e) { e.why = w; e.rule = FIX[w]; save(); } };
-      set(pick);
+      if (!good) set(pick);
       $$('[data-w]', s3).forEach(b => (b.onclick = () => set(b.dataset.w)));
       $$('.script p', s3).forEach(p => (p.querySelector('b').onclick = () => pl?.near(+p.dataset.x, +p.dataset.x)));
       $('#pc')?.addEventListener('click', e => { const c = r.pp.filter(([a, b]) => addCard(b.slice(0, 60), `sinonimi: ${a}`, find || '', 'köməkçi')).length; e.target.disabled = true; e.target.textContent = c ? `${c} kart əlavə olundu` : 'Artıq kartlardadır'; });
@@ -161,7 +177,7 @@ export async function coach(host, { T, idx, res, show, goal, close }) {
         out.insertAdjacentHTML('beforeend', `<p class="mute"><b>${esc(q)}</b></p><div class="wait mute">Düşünür</div>`);
         const w = out.lastElementChild;
         try {
-          const a = await ai.tutor(q, hist, `The student reviews a mistake in IELTS ${T.skill}, question type ${TAGS[r.tag] || r.tag}.\nQuestion: ${r.q}\n${r.o ? `Options: ${r.o.map(o => o.join(' ')).join('; ')}\n` : ''}Student's answer: ${r.your || 'blank'}\nCorrect answer (this key is verified, never dispute it): ${r.right}\nEvidence: ${read ? P.paras[Math.max(0, pi)] : ls.slice(Math.max(0, li - 2), li + 3).map(l => l.t).join('\n')}`);
+          const a = await ai.tutor(q, hist, `${guide ? 'The student and you solve a test together. If the student explains how they found the answer, say honestly whether the reasoning is right, what they missed, and what to look for next time. The question is from' : 'The student reviews a mistake in'} IELTS ${T.skill}, question type ${TAGS[r.tag] || r.tag}.\nQuestion: ${r.q}\n${r.o ? `Options: ${r.o.map(o => o.join(' ')).join('; ')}\n` : ''}Student's answer: ${r.your || 'blank'}\nCorrect answer (this key is verified, never dispute it): ${r.right}\nEvidence: ${read ? P.paras[Math.max(0, pi)] : ls.slice(Math.max(0, li - 2), li + 3).map(l => l.t).join('\n')}`);
           hist.push({ role: 'user', parts: [{ text: q }] }, { role: 'model', parts: [{ text: a }] });
           w.className = 'answer';
           w.innerHTML = md(a);
@@ -178,6 +194,15 @@ export async function coach(host, { T, idx, res, show, goal, close }) {
   function end() {
     onTap = null;
     stop();
+    if (guide) {
+      const one = wrong.filter(w => w.first).length, two = wrong.filter(w => w.fixed && !w.first).length;
+      host.innerHTML = `<div class="coach"><h2>Hissə bitdi</h2><div class="bands"><div class="all"><b>${one}/${wrong.length}</b>birinci cəhddə</div><div><b>${two}</b>ipucundan sonra</div><div><b>${wrong.length - one - two}</b>birlikdə</div></div>
+        <p>${one / wrong.length >= 0.75 ? 'Üsul oturub. Növbəti hissəni köməksiz və vaxtla həll et.' : 'Bu sual növlərində bir hissə də birlikdə keç, sonra eyni növü tək yoxla.'}</p>
+        <p class="row"><button id="gf">Bala və bütün cavablara bax</button><button class="ghost" id="ag">Yenidən keç</button></p></div>`;
+      $('#gf').onclick = () => { kill(); close(true); };
+      $('#ag').onclick = () => { wrong.forEach(w => { w.r.your = ''; w.first = w.fixed = w.seen = false; w.pick = ''; }); part = -1; heardTo = 0; open(0); };
+      return;
+    }
     const fixed = wrong.filter(w => w.fixed).length, by = {};
     wrong.forEach(w => { if (w.why) { by[w.why] = (by[w.why] || 0) + 1; } });
     const top = Object.entries(by).sort((a, b) => b[1] - a[1]), key = `${T.id}:${idx.join()}`;

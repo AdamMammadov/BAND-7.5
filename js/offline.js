@@ -11,6 +11,7 @@ export async function offline(list, msg) {
       while (todo.length) {
         const u = todo.shift(), r = await fetch(u, { cache: 'reload' });
         if (!r.ok) throw new Error(u);
+        await c.delete(u, { ignoreSearch: true });
         await c.put(u, r);
         msg.textContent = `${g.t}: ${++n} / ${g.files.length}`;
       }
@@ -36,7 +37,7 @@ export async function offline(list, msg) {
       if (list.isConnected) draw();
     }));
     $$('[data-off]', list).forEach(b => (b.onclick = async () => {
-      for (const f of groups[b.dataset.off].files) await c.delete(f);
+      for (const f of groups[b.dataset.off].files) await c.delete(f, { ignoreSearch: true });
       draw();
     }));
   };

@@ -21,13 +21,14 @@ export default async function (el, [tab = 'full', arg], skill) {
 
   if (tab === 'full') {
     const last = Object.keys(S.draft).find(k => full.some(t => k === `${t.id}:exam`) && Object.keys(S.draft[k].ans || {}).length);
-    v.innerHTML = `${last ? `<p><a class="btn" href="#/test/${last.replace(':', '/')}">Yarımçıq testə davam et</a></p>` : ''}<div class="row filters"><label><input type="checkbox" id="un"> Yalnız həll olunmayanlar</label><label class="grow"><input type="search" id="q" placeholder="Mövzu axtar: dəmir yolu, sleep, art" aria-label="Mövzu axtar"></label></div><div class="tests"></div>`;
+    v.innerHTML = `${last ? `<p><a class="btn" href="#/test/${last.replace(':', '/')}">Yarımçıq testə davam et</a></p>` : ''}<div class="row filters"><label><input type="checkbox" id="un"> Yalnız həll olunmayanlar</label>${full.some(t => t.hard) ? '<label><input type="checkbox" id="hd"> Yalnız çətin testlər</label>' : ''}<label class="grow"><input type="search" id="q" placeholder="Mövzu axtar: dəmir yolu, sleep, art" aria-label="Mövzu axtar"></label></div><div class="tests"></div>`;
     const draw = () => {
-      const un = $('#un').checked, q = $('#q').value.toLowerCase().trim();
-      const list = full.filter(t => (!un || t.parts.some((_, i) => !seen(t, i))) && (!q || t.parts.some(p => p.title.toLowerCase().includes(q)) || t.title.toLowerCase().includes(q)));
-      $('.tests', el).innerHTML = list.map(t => { const ex = S.done[`${t.id}:exam`], n = t.parts.filter((_, i) => seen(t, i)).length, sc = t.parts.reduce((s, _, i) => s + (seen(t, i)?.r || 0), 0); return `<section class="tcard"><header><span class="no">${+t.id.slice(1) || t.id}</span><div class="t"><h3 class="en">${esc(t.title)}</h3><small>${n === t.parts.length ? `${sc}/40 düzgün` : n ? `${n}/${t.parts.length} hissə həll olunub` : `40 sual, ${r ? 60 : 30} dəqiqə`}</small></div><a class="btn small ${ex ? 'ghost' : ''}" href="#/test/${t.id}/exam">${ex ? 'Nəticə' : 'Tam test'}</a></header><ol>${t.parts.map((p, i) => { const b = seen(t, i); return `<li><a href="${link(t, i)}"><span class="en">${esc(p.title)}</span><b>${b ? `${b.r}/${b.n}` : ''}</b></a></li>`; }).join('')}</ol></section>`; }).join('') || '<p class="mute">Bu şərtə uyğun test yoxdur.</p>';
+      const un = $('#un').checked, hd = $('#hd')?.checked, q = $('#q').value.toLowerCase().trim();
+      const list = full.filter(t => (!hd || t.hard) && (!un || t.parts.some((_, i) => !seen(t, i))) && (!q || t.parts.some(p => p.title.toLowerCase().includes(q)) || t.title.toLowerCase().includes(q)));
+      $('.tests', el).innerHTML = list.map(t => { const ex = S.done[`${t.id}:exam`], n = t.parts.filter((_, i) => seen(t, i)).length, sc = t.parts.reduce((s, _, i) => s + (seen(t, i)?.r || 0), 0); return `<section class="tcard"><header><span class="no">${+t.id.slice(1) || t.id}</span><div class="t"><h3 class="en">${esc(t.title)}</h3><small>${t.hard ? '<b class="hard">Çətin</b>' : ''}${n === t.parts.length ? `${sc}/40 düzgün` : n ? `${n}/${t.parts.length} hissə həll olunub` : `40 sual, ${r ? 60 : t.hard ? 33 : 30} dəqiqə`}</small></div><a class="btn small ${ex ? 'ghost' : ''}" href="#/test/${t.id}/exam">${ex ? 'Nəticə' : 'Tam test'}</a></header><ol>${t.parts.map((p, i) => { const b = seen(t, i); return `<li><a href="${link(t, i)}"><span class="en">${esc(p.title)}</span><b>${b ? `${b.r}/${b.n}` : ''}</b></a></li>`; }).join('')}</ol></section>`; }).join('') || '<p class="mute">Bu şərtə uyğun test yoxdur.</p>';
     };
     $('#un').onchange = $('#q').oninput = draw;
+    if ($('#hd')) $('#hd').onchange = draw;
     draw();
   }
   if (tab === 'type') {

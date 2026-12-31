@@ -114,7 +114,7 @@ export default async function (el, [id, which = '1', mode]) {
       else {
         let t = [], hl;
         pl = player($('#pl', el), `audio/${T.id}-${i + 1}.mp3`, { onTime: s => hl?.(t.findIndex((x, k) => s >= x[0] - 0.2 && s < (t[k + 1]?.[0] ?? 1e9) - 0.2)) });
-        lineTimes(`${T.id}-${i + 1}`).then(x => (t = x)).catch(() => 0);
+        lineTimes(`${T.id}-${i + 1}`).then(x => { t = x; pl?.gaps?.(x); }).catch(() => 0);
         if (res) hl = await script($('#tx', el), p); else more(async () => (hl = await script($('#tx', el), p)));
       }
     }
@@ -169,6 +169,16 @@ export default async function (el, [id, which = '1', mode]) {
     el.classList.add('coaching');
     scrollTo(0, 0);
     leaveCoach = await coach(host, { T, idx, res, goal, show: async i => { await show(i); return $('.qs', el); }, close: async () => { leaveCoach = null; el.classList.remove('coaching'); await show(cur); } });
+  }
+  /* the part is solved together, question by question; first answers count for the score */
+  async function guide() {
+    $('#sum', el).innerHTML = '';
+    pl?.stop();
+    pl = null;
+    el.classList.add('coaching');
+    scrollTo(0, 0);
+    const r0 = grade(T.parts[cur], {});
+    leaveCoach = await coach($('.qs', el), { T, idx, res: r0, guide: true, goal: all.find(n => !(n in d.ans)), onAnswer: (n, v) => { d.ans[n] = v; save(); }, show: async i => { await show(i); return $('.qs', el); }, close: async end => { leaveCoach = null; el.classList.remove('coaching'); if (end) return finish(true); await show(cur); } });
   }
   async function finish(force) {
     const empty = all.filter(n => !d.ans[n]).length;
@@ -228,6 +238,8 @@ export default async function (el, [id, which = '1', mode]) {
     await closed();
     if (mode === 'help') help();
   } else {
+    if (!exam) $('#sum', el).innerHTML = `<div class="helper" style="margin-top:14px"><div><b>AI ilə birlikdə həll et</b><p>Sual-sual gedirik: ${read ? 'cavabın yerini mətndə tapırsan' : 'lazımi hissəni dinləyirsən'}, cavab verirsən, AI məntiqini yoxlayır və niyə belə olduğunu göstərir.</p></div><button id="wth">Başla</button></div>`;
+    $('#wth')?.addEventListener('click', () => guide());
     const paint = () => {
       const left = read && exam ? d.left : tail;
       tm.textContent = left ? mmss(left) : mmss(d.used);
@@ -242,6 +254,7 @@ export default async function (el, [id, which = '1', mode]) {
     }, 1000);
     paint();
     await show(cur);
+    if (mode === 'with' && !exam) guide();
   }
   document.addEventListener('marked', keepMarks);
   body.addEventListener('click', e => {

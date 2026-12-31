@@ -1,128 +1,1482 @@
 [
- {
-  "slug": "aesop",
-  "title": "Aesop's Fables for Children",
-  "author": "Aesop",
-  "lvl": "A2",
-  "words": 25463,
-  "ch": 138,
-  "kb": 136
- },
- {
-  "slug": "peter-rabbit",
-  "title": "The Tale of Peter Rabbit",
-  "author": "Beatrix Potter",
-  "lvl": "A2",
-  "words": 950,
-  "ch": 1,
-  "kb": 5
- },
- {
-  "slug": "happy-prince",
-  "title": "The Happy Prince and Other Tales",
-  "author": "Oscar Wilde",
-  "lvl": "B1",
-  "words": 16161,
-  "ch": 8,
-  "kb": 86
- },
- {
-  "slug": "wizard-of-oz",
-  "title": "The Wonderful Wizard of Oz",
-  "author": "L. Frank Baum",
-  "lvl": "B1",
-  "words": 39109,
-  "ch": 26,
-  "kb": 206
- },
- {
-  "slug": "alice",
-  "title": "Alice's Adventures in Wonderland",
-  "author": "Lewis Carroll",
-  "lvl": "B1",
-  "words": 26371,
-  "ch": 12,
-  "kb": 146
- },
- {
-  "slug": "railway-children",
-  "title": "The Railway Children",
-  "author": "E. Nesbit",
-  "lvl": "B1",
-  "words": 59193,
-  "ch": 28,
-  "kb": 328
- },
- {
-  "slug": "sherlock",
-  "title": "The Adventures of Sherlock Holmes",
-  "author": "Arthur Conan Doyle",
-  "lvl": "B2",
-  "words": 104340,
-  "ch": 43,
-  "kb": 565
- },
- {
-  "slug": "time-machine",
-  "title": "The Time Machine",
-  "author": "H. G. Wells",
-  "lvl": "B2",
-  "words": 32310,
-  "ch": 18,
-  "kb": 177
- },
- {
-  "slug": "helen-keller",
-  "title": "The Story of My Life",
-  "author": "Helen Keller",
-  "lvl": "B2",
-  "words": 134331,
-  "ch": 62,
-  "kb": 719
- },
- {
-  "slug": "jungle-book",
-  "title": "The Jungle Book",
-  "author": "Rudyard Kipling",
-  "lvl": "B2",
-  "words": 50770,
-  "ch": 22,
-  "kb": 271
- },
- {
-  "slug": "three-men",
-  "title": "Three Men in a Boat",
-  "author": "Jerome K. Jerome",
-  "lvl": "C1",
-  "words": 63677,
-  "ch": 33,
-  "kb": 341
- },
- {
-  "slug": "dorian-gray",
-  "title": "The Picture of Dorian Gray",
-  "author": "Oscar Wilde",
-  "lvl": "C1",
-  "words": 78504,
-  "ch": 36,
-  "kb": 426
- },
- {
-  "slug": "pride",
-  "title": "Pride and Prejudice",
-  "author": "Jane Austen",
-  "lvl": "C1",
-  "words": 121931,
-  "ch": 70,
-  "kb": 682
- },
- {
-  "slug": "walden",
-  "title": "Walden",
-  "author": "Henry David Thoreau",
-  "lvl": "C2",
-  "words": 115677,
-  "ch": 49,
-  "kb": 621
- }
+{
+"slug": "voa-paul-bunyan",
+"title": "Paul Bunyan",
+"author": "American folk tale",
+"lvl": "A2",
+"words": 1441,
+"ch": 1,
+"kb": 8,
+"kind": "story"
+},
+{
+"slug": "voa-pecos-bill",
+"title": "Pecos Bill",
+"author": "American folk tale",
+"lvl": "A2",
+"words": 1523,
+"ch": 1,
+"kb": 8,
+"kind": "story"
+},
+{
+"slug": "voa-twenty-years",
+"title": "After Twenty Years",
+"author": "O. Henry",
+"lvl": "B1",
+"words": 1117,
+"ch": 1,
+"kb": 6,
+"kind": "story"
+},
+{
+"slug": "voa-owl-creek",
+"title": "An Occurrence at Owl Creek Bridge",
+"author": "Ambrose Bierce",
+"lvl": "B1",
+"words": 1198,
+"ch": 1,
+"kb": 6,
+"kind": "story"
+},
+{
+"slug": "voa-busy-broker",
+"title": "The Romance of a Busy Broker",
+"author": "O. Henry",
+"lvl": "B1",
+"words": 1214,
+"ch": 1,
+"kb": 7,
+"kind": "story"
+},
+{
+"slug": "voa-poker-flat",
+"title": "The Outcasts of Poker Flat",
+"author": "Bret Harte",
+"lvl": "B1",
+"words": 1244,
+"ch": 1,
+"kb": 7,
+"kind": "story"
+},
+{
+"slug": "voa-guest",
+"title": "The Ambitious Guest",
+"author": "Nathaniel Hawthorne",
+"lvl": "B1",
+"words": 1347,
+"ch": 1,
+"kb": 7,
+"kind": "story"
+},
+{
+"slug": "voa-horseman",
+"title": "A Horseman in the Sky",
+"author": "Ambrose Bierce",
+"lvl": "B1",
+"words": 1363,
+"ch": 1,
+"kb": 8,
+"kind": "story"
+},
+{
+"slug": "voa-luck",
+"title": "Luck",
+"author": "Mark Twain",
+"lvl": "B1",
+"words": 1373,
+"ch": 1,
+"kb": 7,
+"kind": "story"
+},
+{
+"slug": "voa-build-fire",
+"title": "To Build a Fire",
+"author": "Jack London",
+"lvl": "B1",
+"words": 1385,
+"ch": 1,
+"kb": 7,
+"kind": "story"
+},
+{
+"slug": "voa-tom-walker",
+"title": "The Devil and Tom Walker",
+"author": "Washington Irving",
+"lvl": "B1",
+"words": 1388,
+"ch": 1,
+"kb": 8,
+"kind": "story"
+},
+{
+"slug": "voa-bartleby",
+"title": "Bartleby",
+"author": "Herman Melville",
+"lvl": "B1",
+"words": 1403,
+"ch": 1,
+"kb": 7,
+"kind": "story"
+},
+{
+"slug": "voa-sleepy-hollow",
+"title": "The Legend of Sleepy Hollow",
+"author": "Washington Irving",
+"lvl": "B1",
+"words": 1408,
+"ch": 1,
+"kb": 8,
+"kind": "story"
+},
+{
+"slug": "voa-private",
+"title": "The Return of a Private",
+"author": "Hamlin Garland",
+"lvl": "B1",
+"words": 1428,
+"ch": 1,
+"kb": 8,
+"kind": "story"
+},
+{
+"slug": "voa-white-heron",
+"title": "A White Heron",
+"author": "Sarah Orne Jewett",
+"lvl": "B1",
+"words": 1449,
+"ch": 1,
+"kb": 8,
+"kind": "story"
+},
+{
+"slug": "voa-amontillado",
+"title": "The Cask of Amontillado",
+"author": "Edgar Allan Poe",
+"lvl": "B1",
+"words": 1463,
+"ch": 1,
+"kb": 8,
+"kind": "story"
+},
+{
+"slug": "voa-matrimony",
+"title": "The Exact Science of Matrimony",
+"author": "O. Henry",
+"lvl": "B1",
+"words": 1469,
+"ch": 1,
+"kb": 8,
+"kind": "story"
+},
+{
+"slug": "voa-californian",
+"title": "The Californian's Tale",
+"author": "Mark Twain",
+"lvl": "B1",
+"words": 1470,
+"ch": 1,
+"kb": 8,
+"kind": "story"
+},
+{
+"slug": "voa-keesh",
+"title": "Keesh",
+"author": "Jack London",
+"lvl": "B1",
+"words": 1484,
+"ch": 1,
+"kb": 8,
+"kind": "story"
+},
+{
+"slug": "voa-heidegger",
+"title": "Doctor Heidegger's Experiment",
+"author": "Nathaniel Hawthorne",
+"lvl": "B1",
+"words": 1503,
+"ch": 1,
+"kb": 9,
+"kind": "story"
+},
+{
+"slug": "voa-lady-tiger",
+"title": "The Lady, or the Tiger?",
+"author": "Frank R. Stockton",
+"lvl": "B1",
+"words": 1511,
+"ch": 1,
+"kb": 8,
+"kind": "story"
+},
+{
+"slug": "voa-count-guest",
+"title": "The Count and the Wedding Guest",
+"author": "O. Henry",
+"lvl": "B1",
+"words": 1512,
+"ch": 1,
+"kb": 9,
+"kind": "story"
+},
+{
+"slug": "voa-silk-stockings",
+"title": "A Pair of Silk Stockings",
+"author": "Kate Chopin",
+"lvl": "B1",
+"words": 1519,
+"ch": 1,
+"kb": 8,
+"kind": "story"
+},
+{
+"slug": "voa-last-leaf",
+"title": "The Last Leaf",
+"author": "O. Henry",
+"lvl": "B1",
+"words": 1524,
+"ch": 1,
+"kb": 8,
+"kind": "story"
+},
+{
+"slug": "voa-athenaise",
+"title": "Athénaïse",
+"author": "Kate Chopin",
+"lvl": "B1",
+"words": 1529,
+"ch": 1,
+"kb": 9,
+"kind": "story"
+},
+{
+"slug": "voa-boarded-window",
+"title": "The Boarded Window",
+"author": "Ambrose Bierce",
+"lvl": "B1",
+"words": 1534,
+"ch": 1,
+"kb": 8,
+"kind": "story"
+},
+{
+"slug": "voa-magi",
+"title": "The Gift of the Magi",
+"author": "O. Henry",
+"lvl": "B1",
+"words": 1559,
+"ch": 1,
+"kb": 8,
+"kind": "story"
+},
+{
+"slug": "voa-red-chief",
+"title": "The Ransom of Red Chief",
+"author": "O. Henry",
+"lvl": "B1",
+"words": 1586,
+"ch": 1,
+"kb": 8,
+"kind": "story"
+},
+{
+"slug": "voa-one-thousand",
+"title": "One Thousand Dollars",
+"author": "O. Henry",
+"lvl": "B1",
+"words": 1606,
+"ch": 1,
+"kb": 9,
+"kind": "story"
+},
+{
+"slug": "voa-red-calico",
+"title": "Red Calico",
+"author": "Frank R. Stockton",
+"lvl": "B1",
+"words": 1621,
+"ch": 1,
+"kb": 9,
+"kind": "story"
+},
+{
+"slug": "voa-frog",
+"title": "The Celebrated Jumping Frog of Calaveras County",
+"author": "Mark Twain",
+"lvl": "B1",
+"words": 1631,
+"ch": 1,
+"kb": 8,
+"kind": "story"
+},
+{
+"slug": "voa-arcadia",
+"title": "Transients in Arcadia",
+"author": "O. Henry",
+"lvl": "B1",
+"words": 1636,
+"ch": 1,
+"kb": 9,
+"kind": "story"
+},
+{
+"slug": "voa-tell-tale",
+"title": "The Tell-Tale Heart",
+"author": "Edgar Allan Poe",
+"lvl": "B1",
+"words": 1636,
+"ch": 1,
+"kb": 8,
+"kind": "story"
+},
+{
+"slug": "voa-thanksgiving",
+"title": "Two Thanksgiving Day Gentlemen",
+"author": "O. Henry",
+"lvl": "B1",
+"words": 1666,
+"ch": 1,
+"kb": 9,
+"kind": "story"
+},
+{
+"slug": "voa-cabby",
+"title": "From the Cabby's Seat",
+"author": "O. Henry",
+"lvl": "B1",
+"words": 1708,
+"ch": 1,
+"kb": 9,
+"kind": "story"
+},
+{
+"slug": "voa-mammon",
+"title": "Mammon and the Archer",
+"author": "O. Henry",
+"lvl": "B1",
+"words": 1780,
+"ch": 1,
+"kb": 10,
+"kind": "story"
+},
+{
+"slug": "voa-caliph",
+"title": "The Caliph, Cupid and the Clock",
+"author": "O. Henry",
+"lvl": "B1",
+"words": 1938,
+"ch": 1,
+"kb": 10,
+"kind": "story"
+},
+{
+"slug": "voa-cop-anthem",
+"title": "The Cop and the Anthem",
+"author": "O. Henry",
+"lvl": "B1",
+"words": 2054,
+"ch": 1,
+"kb": 11,
+"kind": "story"
+},
+{
+"slug": "voa-reformation",
+"title": "A Retrieved Reformation",
+"author": "O. Henry",
+"lvl": "B1",
+"words": 2562,
+"ch": 1,
+"kb": 14,
+"kind": "story"
+},
+{
+"slug": "voa-law-of-life",
+"title": "The Law of Life",
+"author": "Jack London",
+"lvl": "B1",
+"words": 2692,
+"ch": 2,
+"kb": 18,
+"kind": "story"
+},
+{
+"slug": "voa-open-boat",
+"title": "The Open Boat",
+"author": "Stephen Crane",
+"lvl": "B1",
+"words": 2971,
+"ch": 2,
+"kb": 16,
+"kind": "story"
+},
+{
+"slug": "voa-hearts",
+"title": "Hearts and Crosses",
+"author": "O. Henry",
+"lvl": "B1",
+"words": 3124,
+"ch": 2,
+"kb": 18,
+"kind": "story"
+},
+{
+"slug": "voa-yellow-sky",
+"title": "The Bride Comes to Yellow Sky",
+"author": "Stephen Crane",
+"lvl": "B1",
+"words": 3382,
+"ch": 2,
+"kb": 19,
+"kind": "story"
+},
+{
+"slug": "voa-mars",
+"title": "A Princess of Mars",
+"author": "Edgar Rice Burroughs",
+"lvl": "B1",
+"words": 6043,
+"ch": 4,
+"kb": 32,
+"kind": "story"
+},
+{
+"slug": "voa-love-of-life",
+"title": "Love of Life",
+"author": "Jack London",
+"lvl": "B1",
+"words": 7539,
+"ch": 4,
+"kb": 42,
+"kind": "story"
+},
+{
+"slug": "voa-least-resistance",
+"title": "The Line of Least Resistance",
+"author": "Edith Wharton",
+"lvl": "B2",
+"words": 1292,
+"ch": 1,
+"kb": 7,
+"kind": "story"
+},
+{
+"slug": "voa-feathertop",
+"title": "Feathertop",
+"author": "Nathaniel Hawthorne",
+"lvl": "B2",
+"words": 1334,
+"ch": 1,
+"kb": 7,
+"kind": "story"
+},
+{
+"slug": "voa-eyewitness",
+"title": "The Story of an Eyewitness",
+"author": "Jack London",
+"lvl": "B2",
+"words": 1392,
+"ch": 1,
+"kb": 8,
+"kind": "story"
+},
+{
+"slug": "voa-birthmark",
+"title": "The Birthmark",
+"author": "Nathaniel Hawthorne",
+"lvl": "B2",
+"words": 1400,
+"ch": 1,
+"kb": 8,
+"kind": "story"
+},
+{
+"slug": "voa-red-death",
+"title": "The Masque of the Red Death",
+"author": "Edgar Allan Poe",
+"lvl": "B2",
+"words": 1466,
+"ch": 1,
+"kb": 8,
+"kind": "story"
+},
+{
+"slug": "voa-purloined",
+"title": "The Purloined Letter",
+"author": "Edgar Allan Poe",
+"lvl": "B2",
+"words": 1472,
+"ch": 1,
+"kb": 8,
+"kind": "story"
+},
+{
+"slug": "voa-municipal",
+"title": "A Municipal Report",
+"author": "O. Henry",
+"lvl": "B2",
+"words": 1483,
+"ch": 1,
+"kb": 8,
+"kind": "story"
+},
+{
+"slug": "voa-black-cat",
+"title": "The Black Cat",
+"author": "Edgar Allan Poe",
+"lvl": "B2",
+"words": 1499,
+"ch": 1,
+"kb": 8,
+"kind": "story"
+},
+{
+"slug": "voa-furnished",
+"title": "The Furnished Room",
+"author": "O. Henry",
+"lvl": "B2",
+"words": 2363,
+"ch": 1,
+"kb": 13,
+"kind": "story"
+},
+{
+"slug": "voa-rappaccini",
+"title": "Rappaccini's Daughter",
+"author": "Nathaniel Hawthorne",
+"lvl": "B2",
+"words": 2838,
+"ch": 2,
+"kb": 16,
+"kind": "story"
+},
+{
+"slug": "voa-diamond-lens",
+"title": "The Diamond Lens",
+"author": "Fitz-James O'Brien",
+"lvl": "B2",
+"words": 2860,
+"ch": 2,
+"kb": 16,
+"kind": "story"
+},
+{
+"slug": "voa-pauls-case",
+"title": "Paul's Case",
+"author": "Willa Cather",
+"lvl": "B2",
+"words": 2997,
+"ch": 2,
+"kb": 17,
+"kind": "story"
+},
+{
+"slug": "voa-benito",
+"title": "Benito Cereno",
+"author": "Herman Melville",
+"lvl": "B2",
+"words": 3979,
+"ch": 3,
+"kb": 23,
+"kind": "story"
+},
+{
+"slug": "voa-usher",
+"title": "The Fall of the House of Usher",
+"author": "Edgar Allan Poe",
+"lvl": "B2",
+"words": 4479,
+"ch": 3,
+"kb": 24,
+"kind": "story"
+},
+{
+"slug": "voa-william-wilson",
+"title": "William Wilson",
+"author": "Edgar Allan Poe",
+"lvl": "B2",
+"words": 5732,
+"ch": 4,
+"kb": 31,
+"kind": "story"
+},
+{
+"slug": "voa-rue-morgue",
+"title": "The Murders in the Rue Morgue",
+"author": "Edgar Allan Poe",
+"lvl": "B2",
+"words": 6711,
+"ch": 5,
+"kb": 40,
+"kind": "story"
+},
+{
+"slug": "voa-blue-hotel",
+"title": "The Blue Hotel",
+"author": "Stephen Crane",
+"lvl": "B2",
+"words": 6854,
+"ch": 4,
+"kb": 42,
+"kind": "story"
+},
+{
+"slug": "peter-rabbit",
+"title": "The Tale of Peter Rabbit",
+"author": "Beatrix Potter",
+"lvl": "A2",
+"words": 950,
+"ch": 1,
+"kb": 5,
+"kind": "book"
+},
+{
+"slug": "aesop",
+"title": "Aesop's Fables for Children",
+"author": "Aesop",
+"lvl": "A2",
+"words": 25463,
+"ch": 138,
+"kb": 136,
+"kind": "book"
+},
+{
+"slug": "happy-prince",
+"title": "The Happy Prince and Other Tales",
+"author": "Oscar Wilde",
+"lvl": "B1",
+"words": 16161,
+"ch": 8,
+"kb": 86,
+"kind": "book"
+},
+{
+"slug": "alice",
+"title": "Alice's Adventures in Wonderland",
+"author": "Lewis Carroll",
+"lvl": "B1",
+"words": 26371,
+"ch": 12,
+"kb": 146,
+"kind": "book"
+},
+{
+"slug": "just-so",
+"title": "Just So Stories",
+"author": "Rudyard Kipling",
+"lvl": "B1",
+"words": 28644,
+"ch": 17,
+"kb": 158,
+"kind": "book"
+},
+{
+"slug": "looking-glass",
+"title": "Through the Looking-Glass",
+"author": "Lewis Carroll",
+"lvl": "B1",
+"words": 29132,
+"ch": 16,
+"kb": 164,
+"kind": "book"
+},
+{
+"slug": "wizard-of-oz",
+"title": "The Wonderful Wizard of Oz",
+"author": "L. Frank Baum",
+"lvl": "B1",
+"words": 39109,
+"ch": 26,
+"kb": 206,
+"kind": "book"
+},
+{
+"slug": "peter-pan",
+"title": "Peter Pan",
+"author": "J. M. Barrie",
+"lvl": "B1",
+"words": 47000,
+"ch": 26,
+"kb": 257,
+"kind": "book"
+},
+{
+"slug": "english-tales",
+"title": "English Fairy Tales",
+"author": "Joseph Jacobs",
+"lvl": "B1",
+"words": 50903,
+"ch": 49,
+"kb": 264,
+"kind": "book"
+},
+{
+"slug": "five-children",
+"title": "Five Children and It",
+"author": "E. Nesbit",
+"lvl": "B1",
+"words": 53473,
+"ch": 27,
+"kb": 282,
+"kind": "book"
+},
+{
+"slug": "andersen",
+"title": "Andersen's Fairy Tales",
+"author": "Hans Christian Andersen",
+"lvl": "B1",
+"words": 55279,
+"ch": 31,
+"kb": 297,
+"kind": "book"
+},
+{
+"slug": "fauntleroy",
+"title": "Little Lord Fauntleroy",
+"author": "Frances Hodgson Burnett",
+"lvl": "B1",
+"words": 58306,
+"ch": 28,
+"kb": 314,
+"kind": "book"
+},
+{
+"slug": "railway-children",
+"title": "The Railway Children",
+"author": "E. Nesbit",
+"lvl": "B1",
+"words": 59193,
+"ch": 28,
+"kb": 328,
+"kind": "book"
+},
+{
+"slug": "black-beauty",
+"title": "Black Beauty",
+"author": "Anna Sewell",
+"lvl": "B1",
+"words": 59491,
+"ch": 49,
+"kb": 299,
+"kind": "book"
+},
+{
+"slug": "little-princess",
+"title": "A Little Princess",
+"author": "Frances Hodgson Burnett",
+"lvl": "B1",
+"words": 66184,
+"ch": 34,
+"kb": 359,
+"kind": "book"
+},
+{
+"slug": "secret-garden",
+"title": "The Secret Garden",
+"author": "Frances Hodgson Burnett",
+"lvl": "B1",
+"words": 80307,
+"ch": 39,
+"kb": 437,
+"kind": "book"
+},
+{
+"slug": "hans-brinker",
+"title": "Hans Brinker, or The Silver Skates",
+"author": "Mary Mapes Dodge",
+"lvl": "B1",
+"words": 82031,
+"ch": 51,
+"kb": 463,
+"kind": "book"
+},
+{
+"slug": "grimm",
+"title": "Grimms' Fairy Tales",
+"author": "Jacob and Wilhelm Grimm",
+"lvl": "B1",
+"words": 100615,
+"ch": 65,
+"kb": 517,
+"kind": "book"
+},
+{
+"slug": "wallpaper",
+"title": "The Yellow Wallpaper",
+"author": "Charlotte Perkins Gilman",
+"lvl": "B2",
+"words": 6085,
+"ch": 3,
+"kb": 31,
+"kind": "book"
+},
+{
+"slug": "earnest",
+"title": "The Importance of Being Earnest (play)",
+"author": "Oscar Wilde",
+"lvl": "B2",
+"words": 20565,
+"ch": 9,
+"kb": 115,
+"kind": "play"
+},
+{
+"slug": "jekyll",
+"title": "The Strange Case of Dr Jekyll and Mr Hyde",
+"author": "Robert Louis Stevenson",
+"lvl": "B2",
+"words": 25530,
+"ch": 13,
+"kb": 138,
+"kind": "book"
+},
+{
+"slug": "dolls-house",
+"title": "A Doll's House (play)",
+"author": "Henrik Ibsen",
+"lvl": "B2",
+"words": 26426,
+"ch": 10,
+"kb": 141,
+"kind": "play"
+},
+{
+"slug": "christmas-carol",
+"title": "A Christmas Carol",
+"author": "Charles Dickens",
+"lvl": "B2",
+"words": 28402,
+"ch": 13,
+"kb": 156,
+"kind": "book"
+},
+{
+"slug": "call-wild",
+"title": "The Call of the Wild",
+"author": "Jack London",
+"lvl": "B2",
+"words": 31716,
+"ch": 15,
+"kb": 173,
+"kind": "book"
+},
+{
+"slug": "time-machine",
+"title": "The Time Machine",
+"author": "H. G. Wells",
+"lvl": "B2",
+"words": 32310,
+"ch": 18,
+"kb": 177,
+"kind": "book"
+},
+{
+"slug": "pygmalion",
+"title": "Pygmalion (play)",
+"author": "Bernard Shaw",
+"lvl": "B2",
+"words": 33503,
+"ch": 15,
+"kb": 187,
+"kind": "play"
+},
+{
+"slug": "douglass",
+"title": "Narrative of the Life of Frederick Douglass",
+"author": "Frederick Douglass",
+"lvl": "B2",
+"words": 34287,
+"ch": 15,
+"kb": 183,
+"kind": "book"
+},
+{
+"slug": "steps",
+"title": "The Thirty-Nine Steps",
+"author": "John Buchan",
+"lvl": "B2",
+"words": 40707,
+"ch": 19,
+"kb": 213,
+"kind": "book"
+},
+{
+"slug": "moreau",
+"title": "The Island of Doctor Moreau",
+"author": "H. G. Wells",
+"lvl": "B2",
+"words": 42885,
+"ch": 26,
+"kb": 237,
+"kind": "book"
+},
+{
+"slug": "sign-four",
+"title": "The Sign of the Four",
+"author": "Arthur Conan Doyle",
+"lvl": "B2",
+"words": 42918,
+"ch": 22,
+"kb": 232,
+"kind": "book"
+},
+{
+"slug": "study-scarlet",
+"title": "A Study in Scarlet",
+"author": "Arthur Conan Doyle",
+"lvl": "B2",
+"words": 43190,
+"ch": 23,
+"kb": 239,
+"kind": "book"
+},
+{
+"slug": "invisible-man",
+"title": "The Invisible Man",
+"author": "H. G. Wells",
+"lvl": "B2",
+"words": 48161,
+"ch": 33,
+"kb": 274,
+"kind": "book"
+},
+{
+"slug": "jungle-book",
+"title": "The Jungle Book",
+"author": "Rudyard Kipling",
+"lvl": "B2",
+"words": 50770,
+"ch": 22,
+"kb": 271,
+"kind": "book"
+},
+{
+"slug": "herland",
+"title": "Herland",
+"author": "Charlotte Perkins Gilman",
+"lvl": "B2",
+"words": 52091,
+"ch": 24,
+"kb": 297,
+"kind": "book"
+},
+{
+"slug": "valley-fear",
+"title": "The Valley of Fear",
+"author": "Arthur Conan Doyle",
+"lvl": "B2",
+"words": 57440,
+"ch": 28,
+"kb": 315,
+"kind": "book"
+},
+{
+"slug": "willows",
+"title": "The Wind in the Willows",
+"author": "Kenneth Grahame",
+"lvl": "B2",
+"words": 58295,
+"ch": 26,
+"kb": 325,
+"kind": "book"
+},
+{
+"slug": "hound",
+"title": "The Hound of the Baskervilles",
+"author": "Arthur Conan Doyle",
+"lvl": "B2",
+"words": 59012,
+"ch": 29,
+"kb": 319,
+"kind": "book"
+},
+{
+"slug": "war-worlds",
+"title": "The War of the Worlds",
+"author": "H. G. Wells",
+"lvl": "B2",
+"words": 59749,
+"ch": 34,
+"kb": 332,
+"kind": "book"
+},
+{
+"slug": "eighty-days",
+"title": "Around the World in Eighty Days",
+"author": "Jules Verne",
+"lvl": "B2",
+"words": 62187,
+"ch": 37,
+"kb": 365,
+"kind": "book"
+},
+{
+"slug": "princess-mars",
+"title": "A Princess of Mars",
+"author": "Edgar Rice Burroughs",
+"lvl": "B2",
+"words": 65770,
+"ch": 36,
+"kb": 357,
+"kind": "book"
+},
+{
+"slug": "treasure-island",
+"title": "Treasure Island",
+"author": "Robert Louis Stevenson",
+"lvl": "B2",
+"words": 67676,
+"ch": 34,
+"kb": 361,
+"kind": "book"
+},
+{
+"slug": "tom-sawyer",
+"title": "The Adventures of Tom Sawyer",
+"author": "Mark Twain",
+"lvl": "B2",
+"words": 69738,
+"ch": 41,
+"kb": 390,
+"kind": "book"
+},
+{
+"slug": "white-fang",
+"title": "White Fang",
+"author": "Jack London",
+"lvl": "B2",
+"words": 71898,
+"ch": 40,
+"kb": 393,
+"kind": "book"
+},
+{
+"slug": "up-slavery",
+"title": "Up from Slavery",
+"author": "Booker T. Washington",
+"lvl": "B2",
+"words": 73360,
+"ch": 35,
+"kb": 396,
+"kind": "book"
+},
+{
+"slug": "earth-moon",
+"title": "From the Earth to the Moon",
+"author": "Jules Verne",
+"lvl": "B2",
+"words": 89901,
+"ch": 57,
+"kb": 535,
+"kind": "book"
+},
+{
+"slug": "memoirs-holmes",
+"title": "The Memoirs of Sherlock Holmes",
+"author": "Arthur Conan Doyle",
+"lvl": "B2",
+"words": 95367,
+"ch": 40,
+"kb": 517,
+"kind": "book"
+},
+{
+"slug": "anne",
+"title": "Anne of Green Gables",
+"author": "L. M. Montgomery",
+"lvl": "B2",
+"words": 101963,
+"ch": 53,
+"kb": 562,
+"kind": "book"
+},
+{
+"slug": "leagues",
+"title": "Twenty Thousand Leagues under the Sea",
+"author": "Jules Verne",
+"lvl": "B2",
+"words": 104061,
+"ch": 57,
+"kb": 591,
+"kind": "book"
+},
+{
+"slug": "sherlock",
+"title": "The Adventures of Sherlock Holmes",
+"author": "Arthur Conan Doyle",
+"lvl": "B2",
+"words": 104340,
+"ch": 43,
+"kb": 565,
+"kind": "book"
+},
+{
+"slug": "robin-hood",
+"title": "The Merry Adventures of Robin Hood",
+"author": "Howard Pyle",
+"lvl": "B2",
+"words": 110340,
+"ch": 48,
+"kb": 577,
+"kind": "book"
+},
+{
+"slug": "return-holmes",
+"title": "The Return of Sherlock Holmes",
+"author": "Arthur Conan Doyle",
+"lvl": "B2",
+"words": 111937,
+"ch": 45,
+"kb": 610,
+"kind": "book"
+},
+{
+"slug": "helen-keller",
+"title": "The Story of My Life",
+"author": "Helen Keller",
+"lvl": "B2",
+"words": 134331,
+"ch": 62,
+"kb": 719,
+"kind": "book"
+},
+{
+"slug": "little-women",
+"title": "Little Women",
+"author": "Louisa May Alcott",
+"lvl": "B2",
+"words": 185670,
+"ch": 89,
+"kb": 1010,
+"kind": "book"
+},
+{
+"slug": "screw",
+"title": "The Turn of the Screw",
+"author": "Henry James",
+"lvl": "C1",
+"words": 39442,
+"ch": 24,
+"kb": 214,
+"kind": "book"
+},
+{
+"slug": "gatsby",
+"title": "The Great Gatsby",
+"author": "F. Scott Fitzgerald",
+"lvl": "C1",
+"words": 48134,
+"ch": 22,
+"kb": 274,
+"kind": "book"
+},
+{
+"slug": "awakening",
+"title": "The Awakening",
+"author": "Kate Chopin",
+"lvl": "C1",
+"words": 49659,
+"ch": 39,
+"kb": 280,
+"kind": "book"
+},
+{
+"slug": "thursday",
+"title": "The Man Who Was Thursday",
+"author": "G. K. Chesterton",
+"lvl": "C1",
+"words": 57288,
+"ch": 30,
+"kb": 319,
+"kind": "book"
+},
+{
+"slug": "three-men",
+"title": "Three Men in a Boat",
+"author": "Jerome K. Jerome",
+"lvl": "C1",
+"words": 63677,
+"ch": 33,
+"kb": 341,
+"kind": "book"
+},
+{
+"slug": "franklin",
+"title": "The Autobiography of Benjamin Franklin",
+"author": "Benjamin Franklin",
+"lvl": "C1",
+"words": 64498,
+"ch": 24,
+"kb": 365,
+"kind": "book"
+},
+{
+"slug": "dubliners",
+"title": "Dubliners",
+"author": "James Joyce",
+"lvl": "C1",
+"words": 67471,
+"ch": 31,
+"kb": 370,
+"kind": "book"
+},
+{
+"slug": "frankenstein",
+"title": "Frankenstein",
+"author": "Mary Shelley",
+"lvl": "C1",
+"words": 74907,
+"ch": 41,
+"kb": 412,
+"kind": "book"
+},
+{
+"slug": "dorian-gray",
+"title": "The Picture of Dorian Gray",
+"author": "Oscar Wilde",
+"lvl": "C1",
+"words": 78504,
+"ch": 36,
+"kb": 426,
+"kind": "book"
+},
+{
+"slug": "gulliver",
+"title": "Gulliver's Travels",
+"author": "Jonathan Swift",
+"lvl": "C1",
+"words": 102821,
+"ch": 53,
+"kb": 559,
+"kind": "book"
+},
+{
+"slug": "wuthering",
+"title": "Wuthering Heights",
+"author": "Emily Brontë",
+"lvl": "C1",
+"words": 115871,
+"ch": 57,
+"kb": 648,
+"kind": "book"
+},
+{
+"slug": "odyssey",
+"title": "The Odyssey (prose)",
+"author": "Homer, tr. Samuel Butler",
+"lvl": "C1",
+"words": 117042,
+"ch": 49,
+"kb": 603,
+"kind": "book"
+},
+{
+"slug": "sense",
+"title": "Sense and Sensibility",
+"author": "Jane Austen",
+"lvl": "C1",
+"words": 118639,
+"ch": 64,
+"kb": 665,
+"kind": "book"
+},
+{
+"slug": "crusoe",
+"title": "Robinson Crusoe",
+"author": "Daniel Defoe",
+"lvl": "C1",
+"words": 120685,
+"ch": 49,
+"kb": 610,
+"kind": "book"
+},
+{
+"slug": "pride",
+"title": "Pride and Prejudice",
+"author": "Jane Austen",
+"lvl": "C1",
+"words": 121931,
+"ch": 70,
+"kb": 682,
+"kind": "book"
+},
+{
+"slug": "two-cities",
+"title": "A Tale of Two Cities",
+"author": "Charles Dickens",
+"lvl": "C1",
+"words": 135414,
+"ch": 66,
+"kb": 755,
+"kind": "book"
+},
+{
+"slug": "oliver-twist",
+"title": "Oliver Twist",
+"author": "Charles Dickens",
+"lvl": "C1",
+"words": 152104,
+"ch": 83,
+"kb": 871,
+"kind": "book"
+},
+{
+"slug": "emma",
+"title": "Emma",
+"author": "Jane Austen",
+"lvl": "C1",
+"words": 157322,
+"ch": 86,
+"kb": 878,
+"kind": "book"
+},
+{
+"slug": "dracula",
+"title": "Dracula",
+"author": "Bram Stoker",
+"lvl": "C1",
+"words": 160683,
+"ch": 65,
+"kb": 830,
+"kind": "book"
+},
+{
+"slug": "expectations",
+"title": "Great Expectations",
+"author": "Charles Dickens",
+"lvl": "C1",
+"words": 184209,
+"ch": 94,
+"kb": 997,
+"kind": "book"
+},
+{
+"slug": "jane-eyre",
+"title": "Jane Eyre",
+"author": "Charlotte Brontë",
+"lvl": "C1",
+"words": 184367,
+"ch": 86,
+"kb": 1019,
+"kind": "book"
+},
+{
+"slug": "moonstone",
+"title": "The Moonstone",
+"author": "Wilkie Collins",
+"lvl": "C1",
+"words": 194638,
+"ch": 101,
+"kb": 1072,
+"kind": "book"
+},
+{
+"slug": "musketeers",
+"title": "The Three Musketeers",
+"author": "Alexandre Dumas",
+"lvl": "C1",
+"words": 227783,
+"ch": 120,
+"kb": 1310,
+"kind": "book"
+},
+{
+"slug": "proposal",
+"title": "A Modest Proposal",
+"author": "Jonathan Swift",
+"lvl": "C2",
+"words": 3419,
+"ch": 2,
+"kb": 19,
+"kind": "book"
+},
+{
+"slug": "darkness",
+"title": "Heart of Darkness",
+"author": "Joseph Conrad",
+"lvl": "C2",
+"words": 37904,
+"ch": 14,
+"kb": 209,
+"kind": "book"
+},
+{
+"slug": "art-war",
+"title": "The Art of War",
+"author": "Sun Tzu, tr. Lionel Giles",
+"lvl": "C2",
+"words": 40554,
+"ch": 21,
+"kb": 229,
+"kind": "book"
+},
+{
+"slug": "prince",
+"title": "The Prince",
+"author": "Niccolò Machiavelli",
+"lvl": "C2",
+"words": 44842,
+"ch": 33,
+"kb": 249,
+"kind": "book"
+},
+{
+"slug": "meditations",
+"title": "Meditations",
+"author": "Marcus Aurelius",
+"lvl": "C2",
+"words": 57307,
+"ch": 26,
+"kb": 309,
+"kind": "book"
+},
+{
+"slug": "scarlet-letter",
+"title": "The Scarlet Letter",
+"author": "Nathaniel Hawthorne",
+"lvl": "C2",
+"words": 82787,
+"ch": 44,
+"kb": 475,
+"kind": "book"
+},
+{
+"slug": "portrait",
+"title": "A Portrait of the Artist as a Young Man",
+"author": "James Joyce",
+"lvl": "C2",
+"words": 84770,
+"ch": 33,
+"kb": 457,
+"kind": "book"
+},
+{
+"slug": "walden",
+"title": "Walden",
+"author": "Henry David Thoreau",
+"lvl": "C2",
+"words": 115677,
+"ch": 49,
+"kb": 621,
+"kind": "book"
+},
+{
+"slug": "origin",
+"title": "On the Origin of Species",
+"author": "Charles Darwin",
+"lvl": "C2",
+"words": 150418,
+"ch": 75,
+"kb": 883,
+"kind": "book"
+},
+{
+"slug": "moby-dick",
+"title": "Moby Dick",
+"author": "Herman Melville",
+"lvl": "C2",
+"words": 207746,
+"ch": 151,
+"kb": 1182,
+"kind": "book"
+}
 ]

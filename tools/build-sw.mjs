@@ -8,12 +8,13 @@ const sha = b => createHash('sha256').update(b).digest('hex');
 
 /* files of the "download for offline" page, by group */
 const mp3 = walk('audio').filter(f => f.endsWith('.mp3') && !f.includes('.tmp')).sort(), pick = re => mp3.filter(f => re.test(f));
-const group = (t, files) => ({ t, mb: Math.max(1, Math.round(files.reduce((s, f) => s + size(f), 0) / 1048576)), files });
+const ver = Object.fromEntries([...mp3, ...read('books/index.json').map(k => `books/${k.slug}.json`)].map(f => [f, sha(readFileSync(root + f)).slice(0, 8)]));
+const group = (t, files) => ({ t, mb: Math.max(1, Math.round(files.reduce((s, f) => s + size(f), 0) / 1048576)), files: files.map(f => `${f}?v=${ver[f]}`) });
 writeFileSync(`${root}data/offline.json`, JSON.stringify([
   group('Listening testləri', pick(/audio\/L/)),
   group('Podcast, məqalə və hekayələr', pick(/audio\/[PAS]\d/)),
   group('Tələffüz və ifadələr', pick(/audio\/(pron|ph-)/)),
-  group('Kitablar', read('books/index.json').map(k => `books/${k.slug}.json`))
+  group('Kitab və hekayə mətnləri', read('books/index.json').map(k => `books/${k.slug}.json`))
 ].filter(g => g.files.length)));
 
 /* big text files are fetched in the background, each with its own version */
@@ -24,6 +25,7 @@ const texts = Object.fromEntries(late.map(f => [f, sha(readFileSync(root + f)).s
 const v = sha(files.map(f => f + sha(readFileSync(root + f))).join() + JSON.stringify(texts)).slice(0, 10);
 const sw = readFileSync(`${root}sw.js`, 'utf8')
   .replace(/^const V = .*$/m, `const V = '${v}', FILES = ${JSON.stringify(['./', ...files])};`)
+  .replace(/^const SOUNDS = .*$/m, `const SOUNDS = ${JSON.stringify(ver)};`)
   .replace(/^const TEXTS = .*$/m, `const TEXTS = ${JSON.stringify(texts)};`);
 writeFileSync(`${root}sw.js`, sw);
 const mb = l => (l.reduce((s, f) => s + size(f), 0) / 1048576).toFixed(1);

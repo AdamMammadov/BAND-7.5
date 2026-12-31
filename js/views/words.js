@@ -8,7 +8,7 @@ import { openDock } from '../dock.js';
 import { autoNote } from '../auto.js';
 
 const pct = p => `${Math.round(p * 100)}%`;
-const say = w => { hush(); speak(w, { rate: 0.9 }); };
+const say = w => { hush(); speak(w, { rate: 1 }); };
 export const cells = p => `<div class="sets">${p.sets.map((s, i) => { const x = share(s); return `<a href="#/vocab/set/${p.id}-${i + 1}" class="${x === 1 ? 'full' : ''}" aria-label="${esc(p.t)}, dəst ${i + 1}, ${pct(x)}">${i + 1}<small>${x ? pct(x) : `${s.length} söz`}</small><i style="width:${x * 100}%"></i></a>`; }).join('')}</div>`;
 
 /* ---- one set of about twenty words ---- */

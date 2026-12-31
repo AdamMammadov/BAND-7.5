@@ -1,0 +1,212 @@
+# L36 | A stall at a craft market, a theatre that was saved, a talk about foreign plants and the psychology of queues | hard
+
+@@ A stall at a craft market
+W=sa:Organiser, M=li2:Stallholder
+You will hear a telephone conversation between the organiser of a craft market and a man who would like to sell his work there.
+W: Riverside Craft Market, Helen speaking.
+M: Hello there. My name's Tom Ashby. I make things out of wood, and a friend of mine who sells jewellery with you said that you might still have a stall for the winter season.
+W: You're just in time, I think. What sort of things do you make, exactly? We try not to have two people selling the same.
+M: I used to make bowls, mostly. But everybody makes bowls. For the last couple of years I've been making toys. Trains, animals, that sort of thing.
+W: Toys! That's wonderful, we haven't got anybody who does those. We had a lady with dolls, but she's moved away. Have they been safety-tested? I'm afraid I have to ask.
+M: Yes, I've got a certificate for all of them. I can send you a copy.
+W: Please do. I can't confirm anything until I've seen it. Now, the market's open on both days of the weekend, but the winter season starts a little earlier this year. It used to be the last weekend in November. This year it's the 14th.
+M: The 14th of November. And until when?
+W: Until the Sunday before Christmas. You don't have to come every week. We've got a lot of people who only do Saturdays.
+M: I've got a small daughter, and my wife works on Saturdays, so I'd have to stay at home with her. Could I do just the Sundays?
+W: That's better for us, actually. Sundays are harder to fill. So, the rent. For a normal stall it's £45 a day.
+M: Does it make a difference if it's only one day a week?
+W: Not the number of days, no. But for people who are with us for the first time we've got a special price, and that's £35. It's to help you to find out whether it's worth it.
+M: That's kind. How big is the stall?
+W: It's two metres by one, with a roof. We've got a few that are three metres long, but they've all gone to the food people. You'd get a table, and two chairs. What we don't provide is a tablecloth, and most people like to have one, because the tables aren't pretty.
+M: I'd rather put my own shelves up, if that's allowed. Things sell better when they're at eye level.
+W: That's fine, as long as they aren't higher than the roof. You'd be surprised what people have tried.
+--- 6
+M: Is there electricity? It gets dark so early.
+W: There's one socket for each stall, and it's included. But please, no heaters. Two years ago somebody plugged in a heater, and the whole market was dark for an hour, in the week before Christmas. You can use it for lamps, as many as you like, and for a card machine. That's all.
+M: And where can I unload? I've got a van.
+W: You can drive right up to the stall, but only until half past eight. After that, the gate's closed, and you'd have to carry everything over the bridge. We open to the public at ten.
+M: Half past eight. That's not a problem, I'm always up early. And where does the van go during the day?
+W: Not in the car park behind the church, although you'll see a sign that says that you can. That's changed. We've got an agreement with the school now, it's closed on Sundays, of course. You'll get a card to put in the window.
+M: At the school, right. What happens if the weather's awful?
+W: We've only ever closed once in nine years. Rain doesn't matter, and snow's good for business. It's the wind that we're afraid of, because of the roofs. If it's too strong, you'd get a text message by six in the morning, and you wouldn't have to pay for that day.
+M: That sounds fair.
+W: Can I give you a tip, while we're talking? The people who do best aren't the ones with the lowest prices. They're the ones who are doing something. There's a man who sells candles, and he makes them there and then, in front of everybody. He's always got a crowd.
+M: I couldn't bring a saw.
+W: No, better not. But couldn't you do the painting there? Children would love to watch that.
+M: That's a good idea. I usually do that in the evenings anyway.
+W: There you are, then. And one more thing. Everybody asks for bags, and everybody runs out of them. We don't allow plastic any more, so order some paper ones in good time.
+M: I'll do that. What do you need from me now?
+W: I'll email you the form. I need that back by the end of the month, with a copy of the certificate, and three or four photographs. Not of the stall, of your work. We put them on our website, and I can tell you that people do look. Somebody came from Holland last year because of a picture of a teapot.
+M: From Holland! I'll ask my sister, then, she's got a good camera.
+W: And have you got insurance? In case somebody's hurt by something on your stall.
+M: Only for the workshop. Do I need a different one?
+W: You do, but don't worry, it isn't expensive. Your friend with the jewellery will tell you where she got hers.
+M: I'll ask her tonight.
+W: Lovely. Then I'll look forward to seeing your trains.
+== form ONE WORD AND/OR A NUMBER | Riverside Craft Market: new stallholder
+| Name | Tom Ashby |
+| Products | wooden [[toys#Əvvəl kasa düzəldirdi, indi isə qatar və heyvan. ~ products = make]] |
+| First day of the season | [[14/14th@This year it's the 14th#"It used to be the last weekend": bu il dəyişib.]] November |
+| Day of the week | [[Sunday/Sundays@Could I do just the Sundays#Şənbə günü qızına baxmalıdır.]] |
+| Rent per day | £[[35#£45 adi qiymətdir, yeni gələnlər üçün endirim var.]] |
+| He will bring | his own [[shelves#Masa və stullar verilir. ~ bring = put my own ... up]] |
+== notes ONE WORD ONLY | Practical information
+- Electricity may be used for [[lamps#Qızdırıcı qadağandır. ~ may be used for = you can use it for]] and a card machine
+- During the day he can park at the [[school#Kilsənin arxasındakı lövhə köhnəlib.]]
+- The market may be closed because of strong [[wind#Yağış və qar problem deyil. ~ may be closed because of = that we're afraid of]]
+- Helen suggests that he does the [[painting#Mişar gətirmək olmaz, amma uşaqlar buna baxmağı sevər. ~ suggests = couldn't you]] at the market
+- He must send the form, the certificate and some [[photographs/photos@three or four photographs#Piştaxtanın yox, işlərinin şəkilləri saytda olacaq.]]
+
+@@ A theatre that was saved
+M=ge:Guide
+You will hear a guide talking to a group of visitors in a small old theatre.
+M: Good evening, and welcome to the Alma. Do come in, and please mind the step, it's older than all of us together. I'll tell you a little about the building first, for about ten minutes, and then you can go wherever you like.
+M: You'll have noticed that it doesn't look like a theatre from outside. That's no accident. When it was built, in 1868, there was a law in this town that didn't allow any theatres within a mile of the church. So the owner, a man called Septimus Cole, who'd made his money with soap, told the authorities that he was building a hall for lectures. He even held one, on the first night. It was about the moon, it lasted for ten minutes, and then the curtain went up and there was a comedy.
+M: For 60 years it was full nearly every night. People always tell me that it was the cinema that killed it, and it's true that the Alma lost a part of its audience in the 1920s. But they were still selling enough tickets. What really finished it was a new law on fire safety. They'd have needed two more staircases, and there was no money for them. So in 1931 they simply locked the door and went home. And I mean that. When it was opened again, there were still cups on the table in the dressing room.
+M: In the years after that it was used for all kinds of things. In the war there was corn in here. After that it was a furniture store, and that's what saved it, in a funny way. The company put up a wall in front of the stage, because they didn't need the space, and forgot about it. So everything behind that wall, the painted scenery, the ropes, even the thunder machine, stayed exactly as it was.
+M: It was found by accident in 1987. I'd like to say that it was a professor who discovered it, but it was a student with a holiday job. She was looking for a place to eat her lunch, and she noticed that the building was twelve metres longer on the outside than on the inside. So she counted her steps again. And then she went and borrowed a ladder.
+M: It took us 14 years to get it open. The hardest part wasn't the money, although it cost three times as much as we'd planned. Nor was it finding people who could do the work. It was agreeing on what to do! Half of us wanted it to look the way it looked on the first night, bright gold and red. The other half said that you should be able to see how old it is. There were meetings where people didn't speak to each other for weeks. In the end we cleaned it, we made it safe, and we painted nothing. I was in the other half, by the way. I was wrong.
+--- 16
+M: So, that's the history. You've now got half an hour to look round on your own, and I'd like to tell you what to look out for, and what to be careful about.
+M: The stage itself. You can walk on it. Please do, everybody wants to. But you'll notice that it isn't flat. It goes down towards the audience, so that the people at the back could see the actors' feet. It's steeper than you think. Actors who come here for the first time fall over.
+M: Under the stage, there's the machine room. There are four big wooden wheels, and with those, two men could make a ghost come up through the floor. It all still works, and we'll show you that at eight o'clock, so if you'd like to see it, be back down there by then.
+M: Up on the balcony you'll find the cheap seats. They're only benches, really. Look at the wood in front of you when you sit down. People have cut their names into it, and the oldest one's from 1871. Please don't add yours. We've got enough.
+M: The dressing rooms are behind the stage on the left. That's where we found the cups. We've put everything back where it was, and because it's all so small, only four people can be in there at once. So if there's a queue, come back later.
+M: Then there's the café, in what used to be the ticket office. I'd recommend the apple cake. The whole of the money that we make there goes towards the roof, so you'd be eating for a good cause.
+M: And lastly the workshop, across the yard. That's where volunteers make the costumes for our own productions. They're there tonight, and they'll be happy to talk to you, and you may even try something on. My wife's in there. If she offers you a hat, take it, it's quicker.
+M: So, off you go. And if you hear thunder in a minute, don't worry about your umbrella. That'll be me.
+== mcq
+Q Why did Septimus Cole say that he was building a lecture hall? >> didn't allow any theatres within a mile of the church // ~ not permitted = didn't allow
++ A theatre was not permitted there.
+- He wanted to give talks on science.
+- He needed money from the town.
+Q Why did the theatre close in 1931? >> What really finished it was a new law on fire safety // Kino tamaşaçının bir hissəsini aparmışdı, amma əsas səbəb bu deyil. ~ rules = law
++ It could not meet new safety rules.
+- People preferred the cinema.
+- There had been a fire.
+Q How did a furniture company help to save the theatre? >> The company put up a wall in front of the stage // ~ hid = put up a wall ... and forgot about it
++ It hid part of the building behind a wall.
+- It repaired the stage.
+- It collected old scenery.
+Q What made the student think that there was something behind the wall? >> twelve metres longer on the outside than on the inside // ~ measurements = twelve metres longer
++ the measurements of the building
+- an old plan
+- something that a professor had said
+Q What was the most difficult thing about the restoration? >> It was agreeing on what to do // Pul da, ustalar da əsas çətinlik deyildi. ~ different opinions = didn't speak to each other
++ People had different opinions about it.
+- It was much too expensive.
+- There were not enough skilled workers.
+== match | What does the guide say about each part of the theatre? Choose FIVE answers from the box.
+the stage = It is not level. >> you'll notice that it isn't flat // ~ level = flat
+the machine room = There will be a demonstration. >> we'll show you that at eight o'clock // ~ demonstration = show you
+the balcony = There are names in the wood. >> People have cut their names into it // ~ names = cut their names
+the dressing rooms = Only a few people can go in together. >> only four people can be in there at once // ~ together = at once
+the café = It helps to pay for repairs. >> goes towards the roof // ~ pay for repairs = goes towards the roof
+x: You may try on costumes.
+x: It is closed this evening.
+
+@@ A talk about foreign plants
+W=li:Freya, M=fa:Daniel
+You will hear two students, Freya and Daniel, planning a presentation about plants that have been brought from other countries.
+M: So, invasive plants. Do you want to start, or shall I?
+W: I'll start. I've been thinking about how we open it. My first idea was a list of the worst ones, with numbers. But then I read about the man who brought us giant hogweed, and I think that's how we should begin, with a person.
+M: Who was that?
+W: Nobody knows for sure, that's the beauty of it. In the 19th century rich people had it in their gardens, because it's five metres high and it looks like something from a dream. They gave each other the seeds as presents. And now it burns children's skin in every second park.
+M: So it wasn't an accident at all. People loved it.
+W: Exactly. And that's the point that I'd like to make. Nearly all of these plants were brought here on purpose, because someone thought that they were beautiful.
+M: I like that. Though we've got to be careful. Dr Webb said last week that students always make it sound as if every foreign plant was a criminal. Only about one in a thousand causes any trouble. Tomatoes are foreign.
+W: So are potatoes. Let's say that at the very beginning, then, or somebody will ask.
+M: What about a definition? We'll need one.
+W: I've got three, from three different organisations, and they're all different! One says that a plant's invasive if it spreads fast. One says that it's got to do harm. And the third one says that it's got to cost money.
+M: Let's not read out all three. People will be asleep. We'll take the one about harm, since that's the one that the government uses.
+W: OK. And then your part, the methods. What did you find out about getting rid of them?
+M: That it hardly ever works. I'd expected chemicals to be the answer. But for knotweed you need them for four years at least, and if you miss a piece of root as big as your fingernail, it all starts again. What did surprise me was how well animals do it. There's a town in the north which has used sheep against hogweed for six years, and it's cheaper than anything else they'd tried.
+W: Sheep! Don't they get burnt?
+M: Only the ones with white faces, apparently. So they use black ones.
+W: That's got to go in.
+--- 26
+M: We need some case studies. How about one each from four countries?
+W: I've made a start. There's the water hyacinth on Lake Victoria. It covered so much of the lake that the fishing boats couldn't get out. They brought in a small beetle that eats nothing else, and in three years most of it had gone.
+M: So that's a success story. Good, we need one of those. Did it stay that way?
+W: More or less. It comes back after heavy rain, but never so badly.
+M: Then there's kudzu in the United States. You know, the plant that covers whole houses in the photographs. What I hadn't known is that the government paid farmers to plant it, in the 1930s, eight dollars an acre, to hold the soil together.
+W: So the state itself was responsible! That fits in well with what I said about people doing it on purpose.
+M: And it turns out that it isn't as bad as everybody thinks. It grows along the roads, so it's what everybody sees from the car. But in the forests there's hardly any.
+W: That's worth a slide. Then I've got the prickly pear, in Australia. But I'm not sure about that one. Everybody uses it. It's in every textbook, and Dr Webb's written about it himself.
+M: Then he'll know more about it than we do. Let's drop it.
+W: Fine. What could we have instead?
+M: There's something from here. The rhododendron. It's in all the postcards from Wales, tourists come especially to see it, and underneath it nothing else can live. The national park wants to cut it down, and the hotels are fighting against that.
+W: So there you've got people who want to keep it. That's much better, because then we can ask the class what they'd do.
+M: A discussion. Good. That takes care of the last five minutes as well.
+W: And New Zealand? You said that you had something.
+M: Yes. Pine trees. They were planted for wood, and the wind carries the seeds over the mountains. What I like about it is who does the work. Every autumn, hundreds of ordinary people walk up into the hills with a saw, at the weekend, and cut down the small ones. Whole families. They have a picnic up there.
+W: So it depends on volunteers. That's a nice picture to end the examples with.
+M: How are we doing for time?
+W: We've got 15 minutes. If each example takes two, and you've got four for the methods, that's fine.
+M: And who does the slides?
+W: I'll do them, if you check the facts. You're better at that. And no more than ten, please. Last time we had 23, and we never got to the end.
+M: That wasn't my fault!
+W: I didn't say that it was. Shall we meet on Wednesday and go through it once, out loud?
+M: Let's do it in the real room. Then we'll know if the people at the back can read anything.
+== mcq
+Q How does Freya want to begin the talk? >> that's how we should begin, with a person // ~ story about people = with a person
++ with a story about people
+- with a list of plants
+- with some figures
+Q What does Daniel want to make clear at the beginning? >> Only about one in a thousand causes any trouble // ~ harmless = causes any trouble
++ Most foreign plants are harmless.
+- Most foreign plants came by accident.
+- Most foreign plants are food plants.
+Q Which definition will they use? >> since that's the one that the government uses // Üçündən birini seçirlər: ziyan vurmaq. ~ damage = harm
++ the one that mentions damage
+- the one that mentions speed
+- the one that mentions cost
+Q What surprised Daniel about the methods? >> What did surprise me was how well animals do it // ~ effective = how well
++ Animals are an effective solution.
+- Chemicals work quickly.
+- The roots can be sold.
+Q What do the students say about sheep? >> So they use black ones // Ağ üzlü qoyunlar yanır. ~ the colour matters = black ones
++ Their colour is important.
+- They are expensive to keep.
+- They spread the seeds.
+== match | What do the students say about each example? Choose FOUR answers from the box.
+water hyacinth on Lake Victoria = It shows that a method can work. >> So that's a success story // ~ can work = success story
+kudzu in the United States = The government once supported it. >> the government paid farmers to plant it // ~ supported = paid farmers to plant
+the rhododendron in Wales = Some people do not want it to be removed. >> the hotels are fighting against that // ~ removed = cut it down
+pine trees in New Zealand = Members of the public help to control them. >> hundreds of ordinary people walk up into the hills // ~ members of the public = ordinary people
+x: It is already too well known.
+x: It is dangerous for animals.
+== mcq
+Q Where will the students practise their talk? >> Let's do it in the real room // Yazıların arxadan oxunub-oxunmadığını yoxlamaq üçün.
++ in the place where they are going to give it
+- at Daniel's home
+- in the library
+
+@@ The psychology of queues
+M=mi:Lecturer
+You will hear part of a lecture about the psychology of waiting in a queue.
+M: Good morning. Thank you all for coming in so quickly. I was standing at the door, and I timed it: it took you four minutes. If I'd asked you, most of you would've said six or seven, and that's my subject for today. On average, people think that they've waited about a third longer than they really have. And companies have understood something important about that. It's often cheaper to change how long a wait feels than to change how long it is.
+M: The classic story comes from New York in the 1950s. People in a tall office building were complaining that the lifts were too slow. Engineers came and said that nothing could be done, the building was too old. Then somebody from the personnel department had an idea. He wasn't an engineer, he was a psychologist. He had a mirror put up next to every lift. The complaints stopped almost at once. The lifts were as slow as ever, but people had got something to look at, namely themselves.
+M: So the first rule's this: time that's filled feels shorter than time that's empty. An airport in Texas gives us a rather cheeky example of it. Passengers had been complaining for years about how long they had to wait for their luggage. The airport employed more staff, and it got the time down to eight minutes, which is very good. The complaints went on. So they looked more closely, and they found that it took people one minute to walk to the hall, and then they stood there for seven. What did the airport do? It moved the arrival gates further away. Now people had to walk for six minutes, and then their bags were nearly there. And nobody complained any more.
+M: The second rule is that not knowing is worse than waiting. If you're told that the doctor will be half an hour late, you're annoyed for a moment, and then you read a magazine. If you're told that he'll be with you soon, you'll look up every time a door opens. That's why the signs at bus stops that tell you how many minutes it'll be have been such a success. In London, when they were introduced, people were asked whether the service had got better. Most of them said that the buses were coming more often. They weren't. Nothing had changed but the sign.
+M: The theme parks have taken this one step further. If you've ever queued for a roller coaster, you'll have seen a board which says "45 minutes from here". It's nearly always wrong, and it's wrong on purpose. The real figure's more like 35. So when you get to the front, you're not angry that you've waited for 35 minutes, you're delighted that you've saved ten.
+M: Now the third rule, and it's the one that people feel most strongly about: fairness. We can stand almost anything as long as nobody goes in front of us. In one experiment, students were paid to push into queues at railway stations. In about half of all cases somebody protested. But here's what's interesting: it was nearly always the person directly behind. The people further back lost exactly as much time, and they said nothing. They seemed to feel that it wasn't their job.
+M: It's also the reason why banks and post offices have changed the way we stand. When there are several counters, each with a line of its own, you'll always feel that yours is the slowest. And you'd be right, by the way. If there are three lines, the chance that you've picked the fastest is only one in three. So now there's usually a single line for everybody, which looks frighteningly long. It isn't any quicker on average. But nobody can overtake you, and so people prefer it, even when they're told that it takes the same time.
+M: Supermarkets haven't done that, and there's a reason. The single line needs a lot of space, and space in a shop is money. What they've done instead is to put sweets next to the till. They'll say that it's to give us something to look at, and it is true that it fills the time. It also earns more per metre than any other shelf in the shop.
+M: There's one last thing that I'd like you to remember, and it's about the end. When people look back at an experience, they don't add up all the minutes. They remember how it finished. A queue which was slow at first, and then speeds up, is remembered as a good one. The other way round, it's remembered as a nightmare, even if it was shorter. So a clever manager doesn't open an extra counter at the beginning of the rush. He waits.
+M: Is all this honest? I leave that to you. When the lifts got their mirrors, nobody was lied to. With the board at the theme park, I'm not so sure. But next time you're standing in a line and you feel surprisingly cheerful, have a look around. Somebody was probably paid to make you feel that way.
+== notes ONE WORD ONLY | The psychology of queues
+## Empty time feels longer
+- In a New York building, complaints about the lifts stopped after every lift had been given a [[mirror#Liftlər əvvəlki kimi yavaş idi, amma baxmağa bir şey vardı. ~ given = put up next to]]
+- In Texas, passengers were unhappy about the time that they waited for their [[luggage/bags@wait for their luggage#Çıxış qapıları uzağa köçürüldü ki, insanlar gözləməsin, yerisin. ~ unhappy = complaining]]
+## Not knowing is worse than waiting
+- In London, people believed that the service had improved, but only the [[sign#Avtobuslar tez-tez gəlmirdi, sadəcə insanlar vaxtı bilirdi. ~ only = nothing had changed but]] was new
+- At theme parks, the time on the [[board#Bilərəkdən uzun yazılır ki, sonda sevinəsən. ~ time = 45 minutes from here]] is longer than the real one
+## Fairness
+- Most people who protested were standing directly [[behind#Daha arxadakılar da vaxt itirirdi, amma susurdu.]] the person who pushed in
+- In banks, people prefer a single line, because nobody can [[overtake#Orta hesabla daha sürətli deyil, sadəcə ədalətlidir.]] them
+- Supermarkets do not have single lines, because these need too much [[space#Mağazada hər metr puldur. ~ too much = a lot of]]
+- Instead, they sell [[sweets#Həm vaxtı doldurur, həm də ən çox gəlir gətirən rəfdir. ~ instead = what they've done instead]] near the till
+## Memory
+- People mainly remember the [[end#"They remember how it finished". ~ mainly remember = how it finished]] of a wait
+- A good manager opens another [[counter#Əvvəldə yox, sonda açır ki, növbə sürətlənsin. ~ another = an extra]] late, not at the start of the rush

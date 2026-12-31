@@ -44,7 +44,7 @@ export default async function (el, [a, b]) {
 }
 const rows = list => `<ul class="list">${list.map((e, i) => `<li class="item" style="align-items:flex-start"><span class="t"><b class="en" style="font-size:18px">${esc(e.w)}</b> ${e.ipa ? `<span class="mute">/${esc(e.ipa)}/</span> ` : ''}${e.lvl ? `<span class="lvl">${e.lvl}</span> ` : ''}${e.pos ? `<i class="mute">${posName(e.pos)}</i>` : ''} ${esc(e.az)}${e.ex ? `<small class="en" style="display:block;margin-top:3px">${esc(e.ex)}</small>` : ''}</span><button class="link" data-say="${i}" aria-label="Səsləndir">${icon('sound')}</button><button class="ghost small" data-add="${i}" ${S.cards[e.w.toLowerCase()] ? 'disabled' : ''}>${S.cards[e.w.toLowerCase()] ? 'Kartda' : 'Əlavə et'}</button></li>`).join('')}</ul>`;
 function bindRows(host, list) {
-  $$('[data-say]', host).forEach(b => (b.onclick = () => { hush(); speak(list[b.dataset.say].w, { rate: 0.9 }); }));
+  $$('[data-say]', host).forEach(b => (b.onclick = () => { hush(); speak(list[b.dataset.say].w, { rate: 1 }); }));
   $$('[data-add]', host).forEach(b => (b.onclick = () => { const e = list[b.dataset.add]; addCard(e.w, e.az, e.ex); b.disabled = true; b.textContent = 'Kartda'; }));
 }
 function level(el, l) {
@@ -98,10 +98,10 @@ function session(el) {
     if (!c) return next();
     c.box < 2 ? choose(x, c, 'az') : c.box === 2 ? choose(x, c, 'w') : type(x, c);
   };
-  const face = (w, az, ex) => { $('#f').innerHTML = `<div class="w en">${esc(w)} <button class="link" id="sp" aria-label="Səsləndir">${icon('sound')}</button></div>${az ? `<div class="az">${esc(az)}</div>` : ''}${ex ? `<div class="ex en">${esc(ex)}</div>` : ''}`; $('#sp').onclick = () => { hush(); speak(w, { rate: 0.9 }); }; };
+  const face = (w, az, ex) => { $('#f').innerHTML = `<div class="w en">${esc(w)} <button class="link" id="sp" aria-label="Səsləndir">${icon('sound')}</button></div>${az ? `<div class="az">${esc(az)}</div>` : ''}${ex ? `<div class="ex en">${esc(ex)}</div>` : ''}`; $('#sp').onclick = () => { hush(); speak(w, { rate: 1 }); }; };
   const intro = x => {
     face(x.nw.w, x.nw.az, x.nw.ex);
-    speak(x.nw.w, { rate: 0.9 });
+    speak(x.nw.w, { rate: 1 });
     $('#c').innerHTML = '<p class="mute">Yeni söz. Nümunəni oxu, sonra soruşulacaq.</p><p class="row"><button id="a">Öyrənirəm</button><button class="ghost" id="b">Bunu bilirəm</button></p>';
     const add = () => { addCard(x.nw.w, x.nw.az, x.nw.ex, 'gündəlik'); track('newc'); };
     $('#a').onclick = () => { add(); q.splice(Math.min(3, q.length), 0, { k: x.k }); next(); };
@@ -114,14 +114,14 @@ function session(el) {
     if (!good) q.splice(Math.min(4, q.length), 0, { k: x.k, re: true });
     face(c.w, c.az, c.ex);
     hush();
-    speak(c.w, { rate: 0.9 });
+    speak(c.w, { rate: 1 });
     $('#c').insertAdjacentHTML('beforeend', `<p class="row" style="margin-top:14px"><b class="${good ? '' : 'bad'}">${good ? 'Düz' : 'Səhv'}</b><button id="n">Növbəti</button></p>`);
     $('#n').onclick = next;
     keys = { Enter: '#n' };
   };
   const choose = (x, c, f) => {
     const me = f === 'az' ? first(c.az) : c.w, opts = shuffle([me, ...others(e => (f === 'az' ? first(e.az || '') : e.w), me)]);
-    if (f === 'az') { face(c.w); speak(c.w, { rate: 0.9 }); } else $('#f').innerHTML = `<div class="az" style="font-size:26px">${esc(c.az)}</div><div class="mute">İngiliscəsini seç</div>`;
+    if (f === 'az') { face(c.w); speak(c.w, { rate: 1 }); } else $('#f').innerHTML = `<div class="az" style="font-size:26px">${esc(c.az)}</div><div class="mute">İngiliscəsini seç</div>`;
     $('#c').innerHTML = `<div class="choices">${opts.map((o, i) => `<button data-o="${i}" class="${f === 'az' ? '' : 'en'}">${esc(o)}</button>`).join('')}</div>`;
     $$('[data-o]', el).forEach(b => (b.onclick = () => { const v = opts[b.dataset.o]; $$('[data-o]', el).forEach(z => { z.disabled = true; if (opts[z.dataset.o] === me) z.classList.add('ok'); else if (z === b) z.classList.add('no'); }); after(x, c, v === me); }));
     keys = Object.fromEntries(opts.map((_, i) => [i + 1, `[data-o="${i}"]`]));

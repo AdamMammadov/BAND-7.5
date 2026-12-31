@@ -86,7 +86,7 @@ async function showWord({ word, r }) {
     const a = ev.target.closest('button')?.dataset.a;
     if (!a) return;
     const more = $('#more', box);
-    if (a === 'say') speak(word, { rate: 0.9 });
+    if (a === 'say') speak(word, { rate: 1 });
     if (a === 'save') { toast(addCard(e?.w || word, az || '', ctx, 'mətn') ? `"${e?.w || word}" söz kartlarına əlavə olundu` : 'Bu söz artıq kartlardadır'); ev.target.textContent = 'Saxlanılıb'; }
     if (a === 'sent') { more.innerHTML = '<p class="mute">Tərcümə olunur</p>'; const t = await translate(ctx); more.innerHTML = `<p class="en">${esc(ctx)}</p><p>${esc(t.t)}</p><p class="mute">${esc(t.by)}</p>`; place(q); }
     if (a === 'mark') { markRange(r); hide(); }

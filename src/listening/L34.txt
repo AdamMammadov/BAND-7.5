@@ -1,0 +1,216 @@
+# L34 | A venue for an anniversary, a wildlife rescue centre, a study of city noise and what sleeping bears teach medicine | hard
+
+@@ A venue for an anniversary
+W=em:Events manager, M=da:Caller
+You will hear a telephone conversation between the events manager of a hotel and a man who is looking for a venue.
+W: Good morning, Larchfield House, events office. Imogen speaking.
+M: Oh, good morning. I'm hoping you can help me. I work for a small engineering company, and we'll be 25 years old this spring, so we'd like to do something for the staff and their families. Somebody at work had her wedding at your place and couldn't stop talking about it.
+W: That's lovely to hear. Let me take a few details, and then I can tell you what's possible. Could I have your name first?
+M: It's Peter Marsden.
+W: Is that M-A-R-S-D-O-N?
+M: With an E, actually. M-A-R-S-D-E-N. People get it wrong all the time.
+W: Got it. And the company?
+M: Halewood Pumps. You can send everything to me, though, not to the company's general address. That one's read by three different people, and things disappear.
+W: I know the problem. What sort of event did you have in mind? We do everything from formal dinners to garden parties.
+M: Well, our director wanted a dinner with speeches. But we asked the staff, and it was very clear that nobody was keen on sitting still for three hours. Half of them have got small children. So what we've agreed on is a lunch. Something relaxed, where people can walk about.
+W: A buffet, then, rather than table service?
+M: Exactly.
+W: And have you got a date?
+M: We were thinking of Saturday the 12th of May.
+W: Let me look. Oh, I'm sorry. There's a wedding on the 12th, and they've taken the whole house. I could offer you the Saturday before, the 5th, or the one after, which is the 19th.
+M: The 5th is a holiday weekend, isn't it? A lot of people will be away. No, let's say the 19th.
+W: The 19th of May it is. I'll hold that for you for ten days without any charge. And roughly how many guests?
+M: There are 46 of us in the company. With partners and children we first said 120, but then I went round and actually asked people, and it's going to be nearer 95.
+W: That's helpful, because it changes which room you'd use. The Ballroom's only worth it for more than a hundred. For your number I'd recommend the Orangery. It's got glass on three sides and it opens straight onto the lawn, so the children can run in and out.
+M: The Orangery. That sounds perfect. Is there anything for the children to do?
+W: There's a small playground behind the stables, but I'd be careful there, because the climbing frame's being replaced this spring, and I can't promise that it'll be finished. What a lot of families like is the lake. We've got four rowing boats, and there's always a member of staff there. You'd have to tell us beforehand, though, so that we can put somebody on duty.
+M: They'd love that. Put the boats down, please.
+--- 6
+W: Now, food. Our standard buffet is £32 a head, and the one with hot dishes is £39. Children under twelve are half price.
+M: I think we'd want hot food. It's May, you never know. So £39.
+W: Yes, though for groups of more than eighty we take something off, so in your case it comes down to £36.
+M: Even better. A few people don't eat meat, and we've got one colleague who can't have anything with milk in it. That's quite serious, he ended up in hospital once.
+W: Then I'll make a note of it now, and the chef will ring you himself. We don't just leave that to a form. Do you need any equipment? A microphone, a screen?
+M: The director's promised to keep his speech to five minutes, so a microphone would be good. We thought about a screen for old photographs, but one of the apprentices has had a better idea. She's going to print them and hang them up on a washing line, all round the room. So what we'd really need is a ladder.
+W: That's a new one! But of course, there's one in the workshop. I'll make sure it's there in the morning.
+M: Now, how do people get to you? We'd rather that they didn't all drive.
+W: The nearest station's Marlow Bridge. It's only two miles, but there's no pavement on the road, so please don't let anybody walk. In the summer there's a bus, but it doesn't start until June. What companies usually do is hire a minibus for a couple of hours, and it goes backwards and forwards. I can send you the number of somebody local.
+M: Please do. And for the ones who do come by car, is there plenty of parking?
+W: Yes, but not at the front of the house on that day. We're having the drive repaired. They should follow the signs to the farm, and park there. It's only a three-minute walk through the garden.
+M: The farm, right. I'll put that in the invitation. And how does payment work?
+W: We ask for a deposit of 20 percent when you sign the contract. The rest is due two weeks before the event. And that's also the date when we need the final number of guests. After that we can add people, but we can't take anybody off the bill.
+M: Two weeks. That seems fair. And if we had to cancel?
+W: If it's more than two months before, you'd get everything back except the deposit. Later than that, I'm afraid it's half. Some companies take out insurance, but to be honest, with a group like yours I wouldn't bother.
+M: Good to know. Could I come and have a look before I sign anything?
+W: I'd insist on it! Any day except Monday. How about Thursday afternoon?
+M: I'm on a building site on Thursdays. Would Friday be any good? Early, before work, if that's not a nuisance.
+W: Friday's fine. I'm here from eight o'clock.
+M: Then I'll be there at quarter past eight. Shall I go to the main entrance?
+W: Come round to the kitchen, on the left-hand side. The front door isn't unlocked until nine. Just knock, and one of the cooks will let you in, and if you're lucky, there'll be some fresh bread.
+M: Then I'll come without breakfast. Thank you very much, you've been a great help.
+== form ONE WORD AND/OR A NUMBER | Larchfield House: event enquiry
+| Contact | Peter [[Marsden#"With an E, actually": düzəlişdən sonrakı variant M-A-R-S-D-E-N.]], Halewood Pumps |
+| Type of event | an informal [[lunch@So what we've agreed on is a lunch#Direktor "dinner" istəyirdi, amma işçilər başqa cür qərar verdi. ~ informal = relaxed]] for staff and families |
+| Date | [[19/19th@No, let's say the 19th#12-si tutulub, 5-i bayramdır, qalır 19-u.]] May |
+| Expected number of guests | [[95#Əvvəl 120 demişdilər, dəqiqləşdirəndən sonra 95. ~ expected = it's going to be nearer]] |
+| Activity for children | trips in the [[boats/boat@Put the boats down#Oyun meydançası hazır olmaya bilər, ona görə qayıqlar.]] |
+== notes ONE WORD AND/OR A NUMBER | Arrangements
+- Price of the hot buffet for this group: £[[36#Əvvəl £39 deyilir, 80 nəfərdən çox olduğuna görə £36 olur.]] per person
+- One guest must avoid [[milk#"can't have anything with milk in it". ~ must avoid = can't have anything with]]
+- The hotel will provide a microphone and a [[ladder#Ekran lazım deyil: şəkillər ipdən asılacaq. ~ provide = make sure it's there]]
+- Guests who drive should leave their cars at the [[farm#Evin qabağındakı yol təmir olunur. ~ leave their cars = park]]
+- On Friday morning Peter should go to the door of the [[kitchen#Əsas qapı saat 9-dan açılır.]]
+
+@@ A wildlife rescue centre
+W=ko:Manager
+You will hear the manager of a wildlife rescue centre talking to a group of new volunteers.
+W: Welcome, everybody, and thank you for giving up your Saturday. I'm Joanne, and I've been running Fernbank for eleven years. Before I show you round, I'd like to tell you what we really do here, because it's often not what people expect.
+W: Let me start with how the place began. There's a story in the local paper every few years that a rich lady left us her house. I wish that were true. In fact it was a vet, Colin Reeve, whose surgery was in the high street. People kept bringing him injured birds and hedgehogs, and because he couldn't charge anybody for them, his partners complained. So in 1994 he put up two sheds in his own garden, and it grew from there. He's 81 now, and he still comes in on Tuesdays to tell me what I'm doing wrong.
+W: Last year we took in just over 3,000 animals. When I ask visitors what they think the main reason is, they say cars, or pollution. And of course we do see a lot of road accidents. But they're not at the top of the list, and neither is bad weather. More than a third of our patients have been caught by somebody's pet cat. It isn't the cat's fault, it's just doing what cats do. But if every owner kept the animal indoors at night, I could close one of our wards.
+W: Now, the thing I most need you to understand. We're not a zoo, and we're not a home for animals. Everything that we do has one aim, and that's to get the animal back to where it came from. So please don't talk to them. Don't give them names. Don't stroke them, however sweet they look. I know that's hard. But a young fox that's learned to like people will walk up to the first person that it meets, and that person may not be as kind as you are. The best thing you can do for a wild animal is to make sure that it's still afraid of you when it leaves.
+W: People also ask me about the public. We used to have open days, and they brought in good money. We stopped them four years ago. It wasn't that the visitors behaved badly, they were wonderful. But we measured the heart rate of some of the animals, and it stayed high for two days afterwards. So now we've got cameras instead, and anybody can watch on our website. It turns out that people give more when they can see an owl at three in the morning than when they've eaten a piece of cake in our car park.
+W: And what about you? Most volunteers imagine that they'll be feeding baby squirrels. Some of you will, one day. But for the first three months you'll be washing. Dishes, towels, cages, floors. I'd rather you heard that from me now than found out next week. A clean cage saves more lives than any medicine that we've got, and if you do that job well, then you're the most important person in the building.
+--- 16
+W: Right, let me tell you where everything is, so that you don't get lost. You'll have a plan in your folder, but plans don't tell you what really matters.
+W: When animals arrive, they come into the reception, and you'll see a row of cardboard boxes there. The rule in that room is silence. No phones, no chatting. An animal in shock can die simply from the stress of hearing voices, so we write things down on a board instead of saying them.
+W: Next to it is the treatment room. You'll have to go in there from time to time, to fetch or bring something. But never on your own. There must always be a vet or a nurse with you, because that's where the medicines are kept, and we have to be able to say who was in there and when.
+W: Then there's the nursery, where the very young ones are. It's the room that everybody wants to see. It's kept at 28 degrees, so wear something light under your uniform. And you have to change your shoes at the door, every single time, even if you've only been outside for ten seconds. We once lost a whole family of hedgehogs because of something that somebody had brought in from the garden.
+W: If you walk down the path, you'll come to the large flight cage. It's 40 metres long, and that's where birds learn to use their wings again. We don't go in more than once a day, and only at the end of the afternoon. If you go in earlier, you frighten them just when they should be practising.
+W: Behind that you'll see the pond, which looks rather pretty, and people like to have their sandwiches there. Please don't. The swans will come and beg, and the food's bad for them. There's a perfectly good staff kitchen, with a kettle and, on most days, biscuits.
+W: Last of all, there's the store. It's the ugliest building on the site and the one I'm proudest of. Everything in there has been given to us, from the towels to the freezer. So if you take something, whatever it is, write it on the list by the door. It isn't that we don't trust you. It's because every spring I have to explain to the people who support us exactly where their gifts went.
+W: So, that's enough from me. Let's get you some boots, and I'll show you. Quietly, please!
+== mcq
+Q Why was the rescue centre started? >> People kept bringing him injured birds and hedgehogs // Zəngin qadının evi haqqında əhvalat doğru deyil: "I wish that were true".
++ A vet was being brought wild animals.
+- A house was left to a charity.
+- A newspaper asked its readers for help.
+Q What is the most common reason why animals are brought in? >> caught by somebody's pet cat // Maşın və çirklənmə yayındırmadır: "not at the top of the list". ~ attacked by = caught by
++ They have been attacked by pets.
+- They have been hit by cars.
+- They have suffered in bad weather.
+Q What does the manager want volunteers to remember about the animals? >> make sure that it's still afraid of you when it leaves // Heyvan insana öyrəşməməlidir. ~ should not get used to people = still afraid of you
++ They should not get used to people.
+- They need a lot of attention.
+- They can be dangerous.
+Q Why are there no open days any more? >> it stayed high for two days afterwards // Ürək döyüntüsü iki gün yüksək qalırdı. Ziyarətçilər özlərini yaxşı aparırdı. ~ stress = heart rate stayed high
++ They caused stress to the animals.
+- Some visitors did not behave well.
+- They did not bring in enough money.
+Q What will new volunteers do in their first months? >> for the first three months you'll be washing // ~ keep things clean = washing
++ keep things clean
+- feed young animals
+- help with the website
+== match | What rule does the manager give for each place? Choose FIVE answers from the box.
+the reception = Do not speak. >> The rule in that room is silence // ~ do not speak = silence
+the treatment room = Do not go in alone. >> But never on your own // ~ alone = on your own
+the nursery = Put on different shoes. >> you have to change your shoes at the door // ~ put on different = change
+the flight cage = Go in only late in the day. >> only at the end of the afternoon // ~ late in the day = at the end of the afternoon
+the pond = Do not eat there. >> people like to have their sandwiches there. Please don't // ~ eat = have their sandwiches
+x: Write down what you take.
+x: Wear warm clothes.
+
+@@ A study of city noise
+W=al:Priya, M=fe:Owen, T=ge:Dr Hale
+You will hear two students, Priya and Owen, talking to their tutor about their research project on noise in cities.
+T: Come in, both of you. So, the noise project. I've read your first draft, and there's a lot in it that I like. Let's go through it together. Owen, remind me why you chose this topic. It wasn't on my list.
+M: No, it wasn't. I'd planned to do something on traffic, actually. But then I moved into a flat above a bakery, and I found out that the thing that wakes me isn't the lorries at all. It's one man whistling at half past four. And I thought, that's interesting, because it's not loud.
+W: And I'd been reading that cities measure noise only in decibels. So we put those two things together.
+T: And that's the strength of it. You're asking what annoys people, not what's loud. Now, your method. You asked 60 residents to keep a diary for two weeks. How did that go?
+W: Better than we expected. We were afraid that people would give up after three days. In the end 52 of them finished it. The problem was a different one. We'd told them to write down every noise that they noticed, and it turned out that once you start listening for noise, you hear more of it. A few of them wrote that they'd slept badly because of the diary!
+T: So the study changed the thing that it was trying to measure. Don't hide that. Put it right at the front of your discussion.
+M: We thought it might make the whole thing look weak.
+T: It's the opposite. A reader who finds it for himself will stop trusting you. A reader who's told about it will trust you more.
+W: OK. We'll move it.
+T: What surprised you most in the results?
+M: For me it was the birds. We'd put them down as a pleasant sound, together with fountains and church bells. But in June they were the third most frequent complaint, because they start at four in the morning.
+W: And for me it was how little the numbers explained. We had one street that was ten decibels louder than the next, and there were fewer complaints there. We asked why, and people said, well, it's the tram, and the tram takes me to work. If a noise is useful to you, then you forgive it.
+T: That's a lovely quotation. Is it in the draft?
+W: No. I thought it was too informal.
+T: Put it in. Now, may I be a little critical? Your map. It took me five minutes to understand it. You've used eleven colours.
+M: That was me. One for each type of noise.
+T: I'd rather see three or four small maps next to each other, each with one kind of noise on it. Then people can compare them.
+M: That does make sense. I'd got too close to it.
+--- 26
+T: And there's the literature. You've got plenty of sources, so I'm not worried about the amount. But let's look at a few of them. What did you make of the Danish study?
+W: We used it a lot at first, because the sample's huge, more than 20,000 people. But it's from 1987. There were no mobile phones, no delivery vans at night. So we've kept it only as a comparison with the past.
+T: Good. It's old, but it's honest. And the one by Ferreira?
+M: That's my favourite. She doesn't just ask people, she walks through the city with them and records what they say. We'd never have thought of that. If we did it again, that's the way we'd do it.
+T: So you'd copy her method. Then say so. What about the report by the city council?
+W: Hmm. It looks very professional. But when I checked, they'd only measured on weekdays, between nine and five.
+M: When everybody who complains is at work!
+W: Exactly. So their figures are correct, but they've left out the part of the day that matters.
+T: Then that's precisely what you should write. And the Swedish book, the one on sleep?
+M: I'll be honest, I found it very hard. It's written for doctors. I read the introduction and the last chapter.
+T: You're not alone. But chapter four's only twelve pages long, and it would answer the question that you ask on page nine. Have another go at it.
+M: All right.
+T: So, let's agree what happens next. The deadline's in three weeks.
+W: We've still got the interviews to put in. There are nine of them, and I've written out six.
+T: And I'd like to see a clearer ending. At the moment, you say that more research is needed. Everybody says that. What would you tell the mayor of this city if you had two minutes with her?
+M: I'd tell her to stop spending everything on new road surfaces, and to talk to the people who deliver things at night. It would cost almost nothing.
+T: Then finish with that. Recommendations, two or three, that somebody could start on tomorrow.
+W: And shall we take out the part about the history of noise laws? We're 800 words over the limit.
+T: How long is it?
+W: About 700.
+T: It's nicely written, but it doesn't help your argument. Yes, I'd let it go. And don't touch the diaries, that's the heart of it.
+M: Good. Then we know what we're doing. Thank you.
+== mcq
+Q What gave Owen the idea for the project? >> It's one man whistling at half past four // Yük maşınları yox, sakit bir fit səsi. ~ a quiet sound = it's not loud
++ He was disturbed by a quiet sound.
+- He lived on a road with heavy traffic.
+- He found it on the tutor's list.
+Q What problem did the students have with the diaries? >> once you start listening for noise, you hear more of it // 60 nəfərdən 52-si bitirdi, yəni yarımçıq qoyma problem deyildi. ~ more aware = hear more of it
++ They made people more aware of noise.
+- Too many people stopped writing them.
+- People wrote about the wrong things.
+Q What does Dr Hale say about this problem? >> Put it right at the front of your discussion // ~ mention it early = right at the front
++ The students should mention it early.
+- It makes the study less useful.
+- The students should repeat the study.
+Q What did Priya learn from the street with the tram? >> If a noise is useful to you, then you forgive it // ~ accept = forgive
++ People accept a noise that helps them.
+- People get used to noise with time.
+- People complain most about the loudest noise.
+Q What does Dr Hale suggest about the map? >> three or four small maps next to each other // ~ divide it = small maps next to each other
++ They should divide it into several maps.
+- They should use more colours.
+- They should leave it out.
+== match | What do the speakers say about each source? Choose FOUR answers from the box.
+the Danish study = It is out of date. >> it's from 1987 // Böyükdür, amma köhnədir. ~ out of date = There were no mobile phones
+the study by Ferreira = The students would like to use its method. >> that's the way we'd do it // ~ method = the way we'd do it
+the council's report = It ignores an important time of day. >> they've left out the part of the day that matters // ~ ignores = left out
+the Swedish book = Owen should read more of it. >> Have another go at it // ~ read more = have another go
+x: Its results are wrong.
+x: It is not based on enough people.
+== mcq
+Q What will the students remove from their work? >> I'd let it go // Diaries və interviews qalır. ~ remove = let it go
++ the section on laws
+- some of the interviews
+- part of the diaries
+
+@@ What sleeping bears teach medicine
+M=pu:Lecturer
+You will hear part of a lecture about animals that sleep through the winter.
+M: Good afternoon. In the last few weeks we've looked at how animals survive heat. Today I want to turn to the cold, and to one of the strangest solutions that nature has found: hibernation. And I want to show you why it's no longer just zoologists who are interested in it, but surgeons, and even the people who plan journeys into space.
+M: Let's clear up one mistake at the beginning. Hibernation isn't sleep. If you look at the brain of a hibernating ground squirrel, it's almost silent, quite unlike a sleeping brain. In fact, every two weeks or so, the animal warms itself up, at enormous cost, and one of the things that it does during those few hours is sleep. So we have the odd situation of an animal that has to wake up from hibernation in order to get some rest.
+M: Now, small animals and large ones do this very differently. The ground squirrel lets its body temperature fall until it's close to freezing. Its heart, which normally beats about 300 times a minute, slows down to five. A bear, on the other hand, is so large that it would take far too much energy to warm up again. So its temperature drops by only a few degrees. For a long time, scientists even argued that bears weren't true hibernators for this reason. But when they measured how much oxygen the animals were using, they found that it had fallen by three quarters. The body was almost warm, but the engine was hardly running.
+M: And that's what makes the bear so interesting for medicine. Think about what happens to you if you lie in bed for five months. First, your muscles. A person who doesn't get up for that long loses about half of their strength. A bear walks out of its den in spring having lost less than a quarter. How? We used to believe that it was because bears shiver from time to time, and so get a kind of exercise. That does play a part. But the main reason seems to be chemical. The bear is able to recycle the waste in its body and turn it back into protein. You and I get rid of that waste through the kidneys. The bear doesn't, it doesn't pass any water at all for months, and instead of being poisoned, it builds muscle with it.
+M: Then there are the bones. Astronauts lose bone at a frightening speed, because bones need weight on them in order to stay strong. Bears lie still for half the year and their bones are as thick in April as they were in October. Researchers have found a hormone in their blood which seems to be responsible, and a version of it has been tested on mice, with good results. Whether it'll ever help old people with weak bones is another question. We're at least ten years away from that.
+M: The third puzzle is the heart. In autumn, a bear eats up to 20,000 calories a day, and it becomes extremely fat. If you did that, your doctor would warn you about diabetes. And it's true that during the winter bears show something that looks just like the early stage of that disease. But in spring it simply disappears. They can switch it on and off. If we understood that switch, it'd change the lives of millions of people. A team in Washington State found an unusual way of studying it. They fed some hibernating bears with honey, just enough to interrupt the process, and then compared their blood before and after. They've narrowed it down to eight proteins, out of many thousands.
+M: One more example, and it's my favourite. If you sit still on a long flight, you may get a blood clot in your leg, and that can be dangerous. Bears lie still for months and don't get them. Not long ago, a group of researchers in Scandinavia went to find out why. They had to find the animals in their dens, in the snow, in February, give them an injection, take the blood, and run back to a laboratory that they'd set up in a tent, because the samples had to be examined within hours. They compared the winter blood with the summer blood of the same bears. And one protein was almost missing in winter, it was 55 times lower. The remarkable thing is what they did next. They looked at people who've been in a wheelchair for many years. You'd expect them to have a high risk, but they don't. And they too had very little of that protein. So it's not a trick of bears. It's something that mammals in general can do, if they're given enough time.
+M: So where might all this lead? Surgeons already cool patients during certain operations, because a cold brain needs less oxygen and can survive longer without blood. What they'd like is to do it without the side effects, and to do it in an ambulance, straight after an accident, in order to win time. Then there's transplant medicine. A human heart can be kept outside the body for about four hours. Everything has to happen in a terrible rush, and many organs are lost because of the distance. If we could make them hibernate, so to speak, for a day or two, they could be sent to the other side of the world.
+M: And finally, space. A journey to Mars takes about seven months. The heaviest thing on board, after the fuel, would be the food. A crew that slept most of the way would need far less of it. They'd also, and this is a point that psychologists insist on, have fewer opportunities to quarrel. The European Space Agency has been funding research on this for several years. I wouldn't buy a ticket yet. But I do think it's rather wonderful that, on the way to Mars, we might need the help of a bear.
+== notes ONE WORD ONLY | Hibernation and medicine
+## Two types of hibernation
+- Every two weeks a ground squirrel becomes warm again, partly in order to [[sleep@one of the things that it does during those few hours is sleep#Qış yuxusu əslində yuxu deyil: heyvan yatmaq üçün oyanır. ~ becomes warm again = warms itself up]]
+- A bear's temperature falls only a little, but it uses far less [[oxygen#Dörddə üç azalır. ~ far less = fallen by three quarters]]
+## Muscles, bones and diabetes
+- Bears can turn the [[waste#Biz onu böyrəklərlə atırıq, ayı ondan zülal düzəldir. ~ turn into = recycle]] in their bodies into protein
+- A [[hormone#Siçanlarda sınaqdan keçirilib. ~ keep strong = responsible]] in the blood seems to keep their bones strong
+- To study diabetes, scientists gave some bears [[honey#Prosesi bir az pozmaq üçün. ~ gave = fed]] during the winter
+## Blood clots
+- The Scandinavian researchers examined blood in a [[tent#Nümunələr bir neçə saat ərzində yoxlanmalı idi, ona görə laboratoriya yerində quruldu.]] near the dens
+- The same low level of a protein was found in people who use a [[wheelchair#Onlarda da risk aşağıdır, deməli bu yalnız ayılara aid deyil.]]
+## Possible uses
+- Accident victims could be cooled in the [[ambulance#Məqsəd vaxt qazanmaqdır. ~ victims = after an accident]]
+- Hearts for transplants could be sent over a greater [[distance#İndi ürək yalnız 4 saat saxlanılır, ona görə çoxu itirilir.]]
+- Astronauts who sleep on the way to Mars would need less [[food#Yanacaqdan sonra ən ağır yük odur. ~ need less = need far less of it]]

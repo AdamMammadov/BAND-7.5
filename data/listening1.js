@@ -7,7 +7,7 @@ voices: { N: 'bm_lewis', W: 'bf_emma', M: 'bm_george' },
 names: { N: 'Narrator', W: 'Agent', M: 'Customer' },
 script: `
 N: Part one. You will hear a telephone conversation between a customer and an employee of a removal company. First, you have some time to look at questions one to five.
-[p15]
+[p30]
 N: Now listen carefully, and answer questions one to five.
 W: Good morning, Swift Removals, Helen speaking. How can I help you?
 M: Oh, hello. I'm moving house next month, and I'd like to get a quote, please.
@@ -25,7 +25,7 @@ W: That's all right, but it does mean we'll send an extra person. How many bedro
 M: Three, officially, but one of them is really just my office, and I'm leaving that furniture behind for the next tenant. So there are only two that you'd need to empty.
 W: Right, I'll put down two then.
 N: Before you hear the rest of the conversation, you have some time to look at questions six to ten.
-[p15]
+[p30]
 N: Now listen, and answer questions six to ten.
 W: Now, is there anything particularly large or heavy? A fridge, for example, or a sofa bed?
 M: The fridge belongs to the landlord, so that's staying. But I do have a piano. It's not a full-size one, it's an upright, but it still weighs a lot.
@@ -65,7 +65,7 @@ voices: { N: 'bm_lewis', S: 'bf_isabella' },
 names: { N: 'Narrator', S: 'Park manager' },
 script: `
 N: Part two. You will hear the manager of a nature park talking to a group of new volunteers. First, you have some time to look at questions eleven to fourteen.
-[p15]
+[p30]
 N: Now listen, and answer questions eleven to fourteen.
 S: Good morning, everyone, and welcome to Fenwick Nature Park. It's great to see so many new volunteers. My name's Carol, and I've been running the park for the last five years, although I first came here as a volunteer myself, just like you, about twelve years ago.
 S: Let me tell you a little about the place. A lot of people assume this has always been countryside, but in fact, until nineteen seventy-four, it was a quarry. Stone was cut here for the railway stations in the city. When the company closed, the land was offered to a housing developer, but local residents ran a campaign, raised the money, and bought it themselves. And that's why we're still owned by the community today, and not by the council, as most visitors think.
@@ -73,7 +73,7 @@ S: Now, what will you be doing? In previous years, volunteers mainly worked on p
 S: One rule I must stress. We don't mind what you wear, although strong boots are a good idea. We used to ask people to sign in at the office, but now you do that on your phone. What you absolutely must do is work in pairs. The ground near the water can be dangerous, and nobody should be there alone, not even for five minutes.
 S: As a thank you, you'll get free parking, which everybody gets, in fact. But volunteers also receive a family ticket to our summer concert. We did think about giving discounts in the gift shop, but we found that people hardly ever used them.
 N: Before you hear the rest of the talk, you have some time to look at questions fifteen to twenty.
-[p20]
+[p35]
 N: Now listen, and answer questions fifteen to twenty.
 S: Right, let's have a look at the map, so you can find your way around. We're standing at the main entrance, at the bottom of the map. Straight ahead of you is the lake, right in the middle of the park.
 S: If you need a break, the volunteers' room is very close. As you come in through the entrance, it's the first building on your left, just before the path begins to go round the lake.
@@ -106,7 +106,7 @@ voices: { N: 'bm_lewis', T: 'bm_daniel', A: 'bf_alice', B: 'bm_fable' },
 names: { N: 'Narrator', T: 'Dr Reid', A: 'Priya', B: 'Tom' },
 script: `
 N: Part three. You will hear two students called Priya and Tom talking to their tutor about a research project on electric bicycles. First, you have some time to look at questions twenty-one to twenty-five.
-[p18]
+[p30]
 N: Now listen, and answer questions twenty-one to twenty-five.
 T: Come in, both of you. So, how's the project on electric bikes going?
 A: Pretty well, thanks, Doctor Reid. We've finished the survey, and we got a hundred and forty replies.
@@ -127,7 +127,7 @@ T: Good solution. And how did you find working with the statistics software?
 B: To be honest, I was dreading it, because I'd heard it was complicated. But there's a set of videos on the library website, and after watching those it was fairly straightforward.
 A: I'd actually used it before, but I still learned a few things from them.
 N: Before you hear the rest of the discussion, you have some time to look at questions twenty-six to thirty.
-[p18]
+[p30]
 N: Now listen, and answer questions twenty-six to thirty.
 T: So, let's talk about the report. Which parts have you written?
 A: I've done a first draft of the introduction. I think it's more or less there, but it's over nine hundred words, and the limit's five hundred.
@@ -168,7 +168,7 @@ voices: { N: 'bm_lewis', L: 'bm_george' },
 names: { N: 'Narrator', L: 'Lecturer' },
 script: `
 N: Part four. You will hear part of a lecture about the history of the international ice trade. First, you have some time to look at questions thirty-one to forty.
-[p25]
+[p60]
 N: Now listen, and answer questions thirty-one to forty.
 L: Good afternoon. In today's lecture I'd like to look at a business that was once enormous, and that has now been almost completely forgotten: the trade in natural ice.
 L: We take cold drinks and frozen food for granted, but before the invention of the refrigerator, ice was something you had to collect in winter and store. Wealthy families in Europe had done this for centuries. They cut ice from their own lakes, and kept it in special buildings underground. But nobody had thought of selling it abroad until eighteen oh six, when a young man from Boston, called Frederic Tudor, decided to send a ship full of ice to the Caribbean.

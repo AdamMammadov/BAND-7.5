@@ -14,6 +14,8 @@ function pick(lang, sex) {
   if (sex) { const x = pool.find(v => (sex === 'f' ? f : m).test(v.name) && !(sex === 'm' && /female/i.test(v.name))); if (x) return x; }
   return pool.find(v => /natural|google|enhanced|premium/i.test(v.name)) || pool[0];
 }
+/* 1x is 150 words a minute, the pace of the exam: the real pace of every voice is measured while it reads */
+const PACE = 150;
 export function speak(text, { rate = S.set.rate, sex, lang = S.set.voice } = {}) {
   if (!sy) { toast('Bu brauzer mətni səsləndirə bilmir.'); return Promise.resolve(); }
   return new Promise(res => {
@@ -21,9 +23,17 @@ export function speak(text, { rate = S.set.rate, sex, lang = S.set.voice } = {})
     const v = pick(lang, sex);
     if (v) u.voice = v;
     u.lang = v?.lang || lang;
-    u.rate = rate;
+    const all = (S.set.wpm ||= {}), id = v?.name || 'default', n = text.trim().split(/\s+/).length;
+    let t0 = 0;
+    u.rate = Math.max(0.4, Math.min(2, rate * PACE / (all[id] || 180)));
+    u.onstart = () => { t0 = performance.now(); };
     if (sex && !v) u.pitch = sex === 'f' ? 1.2 : 0.8;
-    u.onend = u.onerror = () => res();
+    u.onerror = () => res();
+    u.onend = () => {
+      const w = t0 && n >= 10 ? n / ((performance.now() - t0) / 60000) / u.rate : 0;
+      if (w > 110 && w < 300) all[id] = Math.round((all[id] || 180) * 0.6 + w * 0.4);
+      res();
+    };
     sy.speak(u);
   });
 }
