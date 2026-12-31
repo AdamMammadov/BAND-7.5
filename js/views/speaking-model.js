@@ -17,6 +17,15 @@ const REUSE = new RegExp(`\\b(${[
   'worth it', 'just in case', 'at least once', "I couldn't stand it", 'upside down', 'at the top of my voice', 'save it up', 'had enough of', 'there was nothing to it',
   'it all came together', 'worked wonderfully', 'made any difference', 'rather mixed', 'put it off', 'turned up', 'got to the point where', 'in passing', 'done up',
   'from beginning to end', 'had no idea', 'saved a lot of', 'makes you think', 'rely on', 'work out', 'dawned on me', 'in style', 'run out of',
+  "there's no other way to put it", 'dead against it', 'start(?:ed)? from scratch', 'first and foremost', 'without a doubt', 'in two minds', 'in one ear and out the other', 'on the whole', 'squeeze in',
+  'swallowed my pride', 'like the back of my hand', 'in a heartbeat', 'goose pimples', 'on top of the world', 'work up the courage', 'to start with', '(?:springs|comes) to mind', 'won me over',
+  'all of a sudden', "I can't claim that", 'put up with', 'for the sake of it', 'little by little', 'on the one hand', 'on the other hand', 'never occurred to me', 'what fascinates me',
+  'what I love about', 'what I admire most', 'what I appreciate about', "I've often asked myself", 'if I had to pick one', 'or so the story goes', 'burnt out', 'by heart', 'in the meantime',
+  'my strong point', 'make a point of', "I'm not much of a", 'takes? it terribly personally', 'if you ever', "it's a must", "it's convenient", 'got to breathe', 'I could breathe',
+  'from morning till night', "I wouldn't want to repeat it", 'with my eyes shut', "I'm prepared to put up with", 'by pure accident', 'for the time being', 'in charge of', 'by halves', 'it so happened that',
+  'takes the pressure off', 'precisely because', "I'll have to defend my choice", 'got things moving', 'a big step for me', 'give in', "I've never forgotten", 'none of us was quite sure', "it's never going to get any easier",
+  'by chance', 'all the same', 'much of an excuse', 'I pride myself on', 'jump to conclusions', 'led? you up the garden path', 'bring herself to', 'get hold of', 'as I went along',
+  'tripping over', 'there must be something in it', 'so to speak', 'deal with it',
   'out of necessity', 'next to nothing', 'without thinking twice', 'as far as I know', 'as far as I can tell'
 ].join('|')})\\b`, 'gi');
 const bright = t => t.split(REUSE).map((x, i) => (i % 2 ? `<mark>${esc(x)}</mark>` : esc(x))).join('');
@@ -27,9 +36,10 @@ export function modelTalk(el, cards, id, cue) {
   if (!c) throw new Error('Bu cavab tapılmadı.');
   const nx = l[l.indexOf(c) + 1], n = words(c.model);
   let on = false;
+  REUSE.lastIndex = 0;
   el.innerHTML = `<header class="top"><p><a href="#/speaking/model">Nümunə cavablar</a></p><h1 class="en">${esc(c.t)}</h1><p>${n} söz, təxminən ${mmss(Math.round(n / 145 * 60))} danışıq</p></header>
   <div class="work"><div>${cue(c)}<p class="row"><a class="btn" href="#/speaking/card/${c.id}">İndi özüm danışım</a><a class="btn ghost" href="#/speaking/with/${c.id}">AI ilə birlikdə qur</a></p>${nx ? `<p><a href="#/speaking/model/${nx.id}">Növbəti nümunə</a></p>` : ''}</div>
-  <div><p class="row"><button class="ghost small" id="rd">Oxut</button><span class="mute">İşarələnmiş ifadələri başqa mövzularda da işlədə bilərsən.</span></p>
+  <div><p class="row"><button class="ghost small" id="rd">Oxut</button>${REUSE.test(c.model) ? '<span class="mute">İşarələnmiş ifadələri başqa mövzularda da işlədə bilərsən.</span>' : ''}</p>
   <div class="essay en talk">${c.model.split('\n').filter(Boolean).map(p => `<p>${(p.match(/[^.!?]+[.!?]+["')]*\s*|[^.!?]+$/g) || [p]).map(x => `<span data-x>${bright(x)}</span>`).join('')}</p>`).join('')}</div></div></div>`;
   const all = $$('[data-x]', el), off = () => all.forEach(x => x.classList.remove('on'));
   $('#rd').onclick = async e => {
