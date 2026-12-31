@@ -6,7 +6,7 @@ let stopAt = 0, cur = null, done = null;
 const load = n => (idx[n] ||= fetch(`audio/t/${n}.json`).then(r => (r.ok ? r.json() : {})).catch(() => ({})));
 export async function say(name, key, text = key, rate = 1) {
   quiet();
-  const t = (await load(name))[key];
+  const all = await load(name), t = all[key];
   if (!t) return speak(text, { rate });
   if (!au[name]) {
     const a = (au[name] = new Audio(`audio/${name}.mp3`));
@@ -14,7 +14,7 @@ export async function say(name, key, text = key, rate = 1) {
     a.addEventListener('timeupdate', () => { if (stopAt && a.currentTime >= stopAt) { stopAt = 0; a.pause(); done?.(); done = null; } });
   }
   const a = (cur = au[name]);
-  a.playbackRate = rate * 0.85;
+  a.playbackRate = all._v ? rate : rate * 0.85;
   return new Promise(ok => {
     done = ok;
     const go = () => { a.currentTime = Math.max(0, t[0] - 0.08); stopAt = t[1] + 0.12; a.play().catch(() => { ok(speak(text, { rate })); }); };

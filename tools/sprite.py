@@ -1,9 +1,10 @@
 """Speaks a list of short texts into one mp3 with an index of times.
 
 usage: python tools/sprite.py MODEL_DIR LIST.json NAME [VOICE,VOICE]
-LIST is [[key, text], ...]; writes audio/NAME.mp3 and audio/t/NAME.json {key: [start, end]}
+LIST is [[key, text], ...]; writes audio/NAME.mp3 and audio/t/NAME.json {key: [start, end], _v: 2}
+Sentences are spoken at about 155 words a minute, single words a little slower.
 """
-import json, subprocess, sys
+import json, os, subprocess, sys, tempfile
 from pathlib import Path
 
 import numpy as np
@@ -23,15 +24,17 @@ gap, chunks, pos, idx = np.zeros(int(SR * 0.45), dtype=np.float32), [], 0.0, {}
 for i, (key, text) in enumerate(lst):
     word = " " not in text
     t = IPA.get(key) or (say(text) + ("." if word else ""))
-    a, _ = tts.create(t, voice=voices[i % len(voices)], speed=0.85 if word else 0.95, lang="en-gb", is_phonemes=key in IPA)
+    a, _ = tts.create(t, voice=voices[i % len(voices)], speed=0.72 if word else 0.75, lang="en-gb", is_phonemes=key in IPA)
     peak = np.abs(a).max() or 1
     a = (a / peak * 0.8).astype(np.float32)
     chunks += [gap, a, gap]; pos += 0.45
     idx[key] = [round(pos, 2), round(pos + len(a) / SR, 2)]; pos += len(a) / SR + 0.45
     if i % 50 == 0: print(name, i, len(lst), flush=True)
-wav = ROOT / "audio" / f"{name}.wav"
+tmp = Path(tempfile.mkdtemp()); wav, mp3, times = (tmp / f"{name}.{x}" for x in ("wav", "mp3", "json"))
 sf.write(wav, np.concatenate(chunks), SR)
-subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-ar", "24000", "-ac", "1", "-b:a", "40k", ROOT / "audio" / f"{name}.mp3"], check=True)
-wav.unlink()
-(ROOT / "audio" / "t" / f"{name}.json").write_text(json.dumps(idx, ensure_ascii=False, separators=(",", ":")))
+subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-ar", "24000", "-ac", "1", "-b:a", "40k", mp3], check=True)
+times.write_text(json.dumps({**idx, "_v": 2}, ensure_ascii=False, separators=(",", ":")))
+for f, to in ((mp3, ROOT / "audio"), (times, ROOT / "audio" / "t")):
+    new = to / f".{f.name}.tmp"
+    new.write_bytes(f.read_bytes()); os.replace(new, to / f.name)
 print(name, "done", round(pos), "s")
