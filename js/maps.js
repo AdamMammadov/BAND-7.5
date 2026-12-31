@@ -16,6 +16,21 @@ export const maps = {
     ${B(352, 268, 66, 46, 'Tickets')}${L('D', 392, 172, 50, 56)}${L('E', 180, 122, 52, 54)}${L('F', 180, 300, 52, 60)}
     <circle cx="285" cy="200" r="17" class="water"/>${T(285, 237, 'Well')}
     ${L('G', 470, 196)}${L('H', 96, 196)}`, 384),
+  harbour: () => svg('Map of a harbour', `
+    ${P('M0 300H520V414H0z', 'water')}${T(300, 395, 'Sea')}
+    ${P('M0 60H520', 'road')}${P('M260 60V300', 'road')}${T(410, 50, 'Main Street')}${T(281, 150, 'Rope Lane', 'start')}
+    ${P('M0 300H520', 'wall')}${T(150, 292, 'Quay')}
+    ${B(18, 8, 92, 34, 'Station')}${L('A', 60, 250)}${L('B', 212, 98)}${L('C', 308, 98)}${L('D', 200, 185, 56, 44)}
+    ${B(356, 244, 112, 46, 'Fish market')}${L('E', 412, 205, 90, 38)}${L('F', 312, 270)}
+    ${B(446, 300, 14, 70, '', 'court')}${O('G', 453, 386, 20)}
+    <ellipse cx="96" cy="362" rx="58" ry="32" class="land"/>${T(96, 336, '')}<text x="96" y="368" text-anchor="middle" class="big">H</text>`),
+  festival: () => svg('Map of a festival site', `
+    ${P('M130 414V40', 'road')}${P('M130 300H500', 'road')}${P('M455 300V100', 'path')}
+    <ellipse cx="292" cy="200" rx="98" ry="58" class="water"/>${T(240, 240, 'Lake')}
+    <ellipse cx="292" cy="200" rx="26" ry="18" class="land"/><text x="292" y="206" text-anchor="middle" class="big">E</text>
+    ${B(404, 34, 98, 56, 'Main stage')}${tree(34, 40)}${tree(64, 62)}${tree(92, 36)}${tree(40, 92)}${tree(76, 104)}${tree(100, 84)}
+    ${L('A', 84, 165)}${L('B', 180, 66)}${L('C', 292, 116)}${L('D', 418, 200)}${L('F', 176, 366)}${L('G', 84, 366)}${L('H', 486, 350)}
+    ${P('M108 402H152', 'gate')}${T(166, 408, 'Gate', 'start')}${P('M352 78V40M344 52L352 38L360 52', 'wall thin')}${T(352, 98, 'North')}`),
   museum: () => svg('Floor plan of a museum', `
     ${tree(180, 26)}${tree(214, 20)}${tree(322, 22)}${tree(356, 28)}<text x="268" y="32" text-anchor="middle" class="big">A</text>
     ${B(40, 56, 440, 318, '', 'court')}${P('M232 56V170M304 56V170M232 236V374M304 236V374M40 170H232M40 236H232M304 170H480M304 236H480', 'wall thin')}

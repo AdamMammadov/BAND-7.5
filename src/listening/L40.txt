@@ -47,7 +47,7 @@ W: The first £250. That's in your contract. It'd be 500 for floods, but this co
 M: That's something, I suppose. Thank you, you've been very clear. I haven't slept much, and I was dreading this call.
 W: You've done everything right, Mr Strachan. Put the kettle on, and look for that report.
 == form ONE WORD AND/OR A NUMBER | Castle Insurance: claim
-| Policy number | HC [[40772]] |
+| Policy number | HC [[40772#Rəqəmlər iki dəfə deyilir, ikinci dəfəni yoxlama üçün işlət.]] |
 | Name | Neil [[Strachan@S, T, R, A, C, H, A, N#Tələffüzünə yox, hərflərə qulaq as.]] |
 | Address | 9 [[Weaver@It should be 9 Weaver Street now#Orchard Rise köhnə ünvandır.]] Street |
 | Cause of damage | the [[chimney#Əvvəl ağac olduğunu düşünüblər. ~ cause = it was the]] fell through the roof during a storm |
@@ -179,9 +179,9 @@ Q Which TWO decisions do the students make about their work? >> Let's do those /
 - They will send the author all of their questions.
 - They will ask for more time.
 == short ONE WORD AND/OR A NUMBER
-On what date must the whole project be finished? = 19th/19/the 19th@It's the 19th now
-How many questions will they send to the author? = 3/three@Three, Oscar
-What subject does the person study who will read the translation? = engineering@He's studying engineering
+On what date must the whole project be finished? = 19th/19/the 19th@It's the 19th now // Əvvəlki tarix 12-si idi, müəllim konfransda olduğu üçün dəyişib.
+How many questions will they send to the author? = 3/three@Three, Oscar // Oscar-ın 50 sualı var, amma yalnız üçünü göndərəcəklər.
+What subject does the person study who will read the translation? = engineering@He's studying engineering // Tərcüməni orijinalı görməmiş ev yoldaşı Ben oxuyacaq.
 
 @@ The life of the soil
 W=al:Lecturer

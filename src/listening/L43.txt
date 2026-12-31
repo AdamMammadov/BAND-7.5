@@ -1,0 +1,207 @@
+# L43 | Moving a piano, helpers at an open-air festival, a dissertation about holiday photographs and the riddle of the eel | hard
+
+@@ Moving a piano
+M=le:Manager, W=ko:Customer
+You will hear a telephone conversation between a woman who needs to have a piano moved and the manager of a transport company.
+M: Harmony Transport, this is Frank.
+W: Hello, Frank. A music shop gave me your number. I've inherited my aunt's piano, and it has to get from her house to mine.
+M: You're in good hands. What kind of piano is it? An upright, or a grand?
+W: It's an upright. It's very old, it's got two brass candle holders on the front. My aunt always said that it was made in 1890, but the shop thinks that it's from 1912.
+M: That matters more than you'd think, because the old ones have got an iron frame that weighs a ton. Do you happen to know the make?
+W: It says Brandauer on the lid. B, R, A, N, D, A, U, E, R.
+M: Brandauer. I know those. We'd better say 280 kilos. And where's it standing now?
+W: In Whitby, in a cottage. It's on the ground floor, thank goodness, but there are four steps from the front door down to the garden.
+M: Four's nothing. How wide's the door?
+W: I measured it yesterday. 78 centimetres.
+M: And the piano's about 65 deep. That'll do, if we take the door off. What about at your end?
+W: I live in York, on the second floor.
+M: Is there a lift?
+W: There is, but it's tiny. It's for three people.
+M: Then we'll have to use the stairs. Are they straight, or do they go round?
+W: They turn once on each floor. They're quite wide, though.
+M: I'd like to see some pictures of that, if you could send me a few. If it's too tight, we'd have to bring it in through a window, with a crane, and that's another story altogether.
+W: Oh, I hope not! What would it cost without the crane?
+M: Let me see. Whitby to York's 47 miles. With three men, and the stairs, I'd say £390.
+W: The shop said about 300.
+M: They'd have been thinking of the ground floor. We charge £45 for every floor.
+--- 6
+W: I see. And is it insured?
+M: Of course, up to 10,000. But only against damage from outside, scratches and so on. If a string breaks because it's 100 years old, that's not something that we can pay for.
+W: That's reasonable. When could you do it?
+M: This month's full. The first day that I could offer you is Tuesday the 6th, or after that Friday the 9th.
+W: The house has to be empty by the 7th, because it's been sold. So it's got to be the Tuesday.
+M: Tuesday the 6th, then. We'd be in Whitby at eight in the morning, and with you at about noon. Will somebody be there to let us in?
+W: My cousin will. I'll be waiting at the other end. Is there anything that I should do to get it ready?
+M: Take everything out of it. You wouldn't believe what people keep in pianos. Letters, keys, once we even found a mouse. And lock the lid, if you've still got the key. If not, don't put any tape on it. The varnish comes off with it.
+W: No tape. OK.
+M: And have a think about where it's going to stand. We'll put it wherever you like, but you won't be able to push it round on your own afterwards. Not next to a radiator, that's the worst thing that you can do to it. The wood dries out and cracks.
+W: The only free wall's between the window and the door.
+M: As long as the sun doesn't shine on it all day. Does it?
+W: No, that side faces north.
+M: Then it couldn't be better. Now, you'll want to play it straight away, everybody does. It'll sound terrible. Don't worry, and don't ring the tuner the next day. It has to get used to the air in the new room first. Give it three weeks.
+W: Three weeks! My daughter won't like that.
+M: She can play it, it won't do any harm. It just won't be pretty. I can recommend a very good tuner, by the way, she's blind, and she's got the best ears in Yorkshire. I'll put her card in with the bill.
+W: That's very kind. And how do I pay?
+M: Half when you book, and the other half in cash on the day. Oh, and I nearly forgot. Your neighbours. We're not exactly quiet, and we'll be blocking the stairs for half an hour. It's a good idea to put up a notice a few days before.
+W: I'll do that. There's a man downstairs who complains about everything.
+M: Then invite him to the first concert.
+== form ONE WORD AND/OR A NUMBER | Harmony Transport: order
+| Date when it was made | probably [[1912#1890 xalanın dediyidir, mağaza başqa cür düşünür. ~ probably = the shop thinks]] |
+| Make of piano | [[Brandauer@B, R, A, N, D, A, U, E, R#Hərf-hərf deyilir. "AU" cütünə diqqət et.]] |
+| Collect from | Whitby: four steps, the [[door@if we take the door off#78 sm-dir, piano 65 sm. ~ removed = take ... off]] has to be removed |
+| Deliver to | York: second floor, use the [[stairs#Lift üç nəfərlikdir, piano sığmır.]] |
+| Price | £[[390#Mağazanın dediyi 300 birinci mərtəbə üçündür.]] |
+== notes ONE WORD ONLY | Advice for the customer
+- The move will take place on a [[Tuesday@So it's got to be the Tuesday#Ev ayın 7-nə qədər boşalmalıdır.]]
+- Do not use [[tape#Lakı qoparır. ~ do not use = don't put any]] to close the lid
+- Do not put the piano near a [[radiator#Taxta quruyur və çatlayır. ~ near = next to]]
+- Wait for three [[weeks#Yeni otağın havasına öyrəşməlidir. ~ wait = give it]] before the piano is tuned
+- Put up a [[notice#Pilləkən yarım saat bağlı olacaq.]] for the neighbours
+
+@@ Helpers at an open-air festival
+M=mi:Coordinator
+You will hear a coordinator speaking to volunteers who are going to help at an open-air music festival.
+M: Morning, everyone! Can you all hear me at the back? I'm Jonah, and I'm in charge of the volunteers here at Long Field. There are 140 of you this year, which is a record. Welcome to those of you who are here for the first time, and to the rest of you, I'm glad that last year's mud didn't put you off.
+M: Let me begin with the thing that's changed the most. You'll remember the queues at the gate, up to two hours on the Friday. We've looked at what caused them. It wasn't the tickets, they're checked in three seconds. It was the bags. Everybody brought a rucksack, and every rucksack had to be opened. So this year there's a rule: nothing that's bigger than a sheet of paper. People were told about it when they bought their tickets, and again last week. Some of them will still turn up with a suitcase. Be friendly, and send them to the lockers.
+M: Your shifts are six hours long, with a break of half an hour. We used to have shifts of four hours, and you'd think that people would've liked that better. But then they had to come back a second time on the same day, and they always missed the band that they'd come for. So now you work once, and then the rest of the day's yours.
+M: You'll each have a yellow shirt. Please wear it only while you're working. That isn't because we want to have it back clean. It's because people will talk to you if you've got it on, and they'll expect you to help, even if you've been on your feet since six and just want to eat your chips.
+M: Now, water. The forecast says 31 degrees. In a heat like that, people don't notice that they're in trouble, and that goes for you too. There are taps all over the field. If you see somebody who's sitting on their own and looks confused, don't ask whether they're all right. Everybody says yes to that. Ask them what day it is. If they've got to think about it, call the first-aid team.
+M: And one last thing. You'll be asked a lot of questions that you can't answer. Please don't guess. Last year a volunteer told 40 people that the last bus went at one o'clock. It had gone at midnight. Say "I don't know, but I'll find out", and use your radio.
+--- 16
+M: OK, take a look at the map. You're here, at the gate, at the bottom of the page. The road goes straight up from there, and the main stage is in the top right-hand corner. The lake's in the middle.
+M: The first-aid tent is the one place that all of you have to be able to find in the dark. It's easy. As soon as you've come in through the gate, it's the first thing on your right. The tent opposite, on the left, is only for the musicians.
+M: The lockers are a bit further away. A little way up the road, you'll come to a crossroads. You turn right there and follow the path along the bottom of the lake, all the way to the end. They're in the corner, on the other side of the path from the water.
+M: If somebody needs a bit of peace, there's a quiet area, with cushions and no phones. For that you go straight on at the crossroads, and then it's on the left-hand side of the road, just before you get to the trees. It was my idea, and I'll probably be living there by Sunday.
+M: The food's all in one place this year. It's on the north side of the lake, right down by the water, so you can sit and put your feet in while you're eating. We tried to get rid of the plastic plates, and we've managed it. You can eat your plate.
+M: And lastly the small stage, for the singers who don't need much electricity. We used to have it on the island, which was lovely until a piano fell into the lake. It's been moved to the eastern shore. So people can walk over to it from the main stage in two minutes.
+M: That's it. Collect your radios from Tess, check that they work, and have a wonderful day.
+== mcq
+Q What caused the long queues last year? >> It was the bags // Biletlər üç saniyəyə yoxlanır. ~ luggage = bags
++ checking people's luggage
+- checking people's tickets
+- the bad weather
+Q Why have the working hours been changed? >> then they had to come back a second time on the same day // ~ enjoy the festival = the band that they'd come for
++ so that the volunteers can enjoy the festival
+- because there are fewer volunteers
+- because the volunteers asked for shorter shifts
+Q Why should volunteers take off their shirts after work? >> people will talk to you if you've got it on // Səbəb təmizlik deyil. ~ not be disturbed = talk to you ... expect you to help
++ so that they are not disturbed in their free time
+- so that the shirts stay clean
+- so that other volunteers can use them
+Q What should volunteers do if somebody looks confused? >> Ask them what day it is // "Yaxşısan?" sualına hamı "hə" deyir. ~ simple question = what day it is
++ ask a simple question
+- bring some water
+- ask whether the person is all right
+Q What example does Jonah give of a mistake? >> a volunteer told 40 people that the last bus went at one o'clock // ~ wrong information = It had gone at midnight
++ Visitors were given wrong information about transport.
+- A volunteer lost a radio.
+- A bus left too early.
+== map festival | Label the map below. Choose the correct letter, A-H.
+first-aid tent = F >> it's the first thing on your right // Darvazadan girəndə sağ əl. Soldakı çadır musiqiçilərindir.
+lockers = H >> They're in the corner, on the other side of the path from the water // Aşağı yolun sonunda, künc.
+quiet area = A >> it's on the left-hand side of the road, just before you get to the trees // Yolayrıcını düz keç, ağaclardan əvvəl solda.
+food = C >> It's on the north side of the lake, right down by the water // Şimal = gölün yuxarı tərəfi.
+small stage = D >> It's been moved to the eastern shore // Ada köhnə yeridir, şərq = sağ sahil.
+x: E
+
+@@ A dissertation about holiday photographs
+W=em:Dr Shaw, M=fa:Ruben
+You will hear a student called Ruben talking to his tutor, Dr Shaw, about his dissertation on tourism.
+W: Come in, Ruben. I've read your outline. "Why do we photograph our holidays?" It's a lovely title. What made you choose it?
+M: My grandmother, in a way. When she died, we found a box with 31 photographs in it. That was her whole life. And then I looked at my phone, and I'd taken 600 in one week in Rome. I couldn't remember half of them.
+W: That's a good way to begin. Put it into your introduction, if you like, but keep it short. So what exactly do you want to find out?
+M: Whether people remember more or less of a place when they take pictures of it. I'd assumed that the answer would be less. There's an experiment in a museum that says so. People who'd photographed the objects remembered fewer details the next day than people who'd only looked at them.
+W: I know that one. But there's a "but" coming, isn't there?
+M: There is. If they zoomed in on a detail, the effect disappeared. They remembered it just as well, and other details too. So perhaps it isn't the camera. It's whether you're paying attention.
+W: That's more interesting than your first idea. I'd follow that. How are you going to test it?
+M: I'd planned to send a questionnaire to 200 tourists.
+W: Hm. What would you ask them? Whether they remember their holiday? They'll all say yes. If I were you, I'd take fewer people, and go with them.
+M: Go with them?
+W: There's a guided tour of the old town every day at eleven. Ask the company whether you may join it. One group's allowed to take as many photographs as they like, one group only three, and one group none at all. A week later you ring them up and ask them what they've seen.
+M: That'd be far better. How many people would I need?
+W: If you can get 20 in each group, that's plenty for a dissertation. Don't tell them that it's about memory, though. If they know, they'll try to remember everything.
+M: What do I tell them, then? I can't lie to them.
+W: No, you mustn't. Say that it's about how people experience a tour. That's true. And afterwards you explain the whole thing. You'll have to have it approved by the ethics committee, and they only meet once a month, so do that before anything else.
+--- 26
+M: And the theory? I've got a whole chapter on that in the outline.
+W: Yes, I wanted to talk to you about that. It's too long. You begin with the invention of photography. I enjoyed it, but nobody's going to give you a mark for it.
+M: I could cut that down to one paragraph.
+W: Do. The part about Sontag is good, though. "To collect photographs is to collect the world." Have you read the whole book, or just that sentence?
+M: Just the sentence. I'm sorry.
+W: At least you're honest! Read it, it's short. She wrote it in 1977, and you'd think that she'd had a phone in her pocket. What I miss is something newer. Everything in your list is more than ten years old. In those days people took pictures to keep them. Now they take them to send them.
+M: That's true. My sister's sent hers before she's even looked at the thing herself.
+W: There you are. That's a different purpose, and it might well have a different effect on the memory. There's a study from New York about that, by Barasch, I think. I'll send you the link.
+M: Thank you. Could I put that into the experiment as well? A fourth group, who send their pictures to a friend?
+W: You could, but I wouldn't. You've got four months. Mention it at the end as a question for somebody else. It's never a weakness to say what you haven't done.
+M: OK. What about the analysis? Statistics isn't my strong point.
+W: You'll only need something very simple, to compare three averages. There's a workshop on it in the library, on Thursday afternoons. Go to that before you've collected your data, not after. Most people do it the wrong way round, and then they find out that they should've asked something else.
+M: I'll sign up today.
+W: Good. So what are you going to do, and in what order?
+M: First, I'll fill in the form for the committee. Then I'll talk to the tour company.
+W: I'd do it the other way round. The committee will want to see a letter from the company.
+M: Right. Company, committee, workshop. And while I'm waiting, I'll read Sontag. All of it.
+W: And try the whole thing out once, with a few friends, before you do it with strangers. You'll be surprised at what goes wrong.
+M: I'll do that. I've got friends who'll do anything for a free tour.
+W: Send me a new outline in two weeks, then. And Ruben, 600 photographs of Rome?
+M: I've deleted most of them. I kept 31.
+== mcq
+Q What was Ruben surprised by in the museum experiment? >> If they zoomed in on a detail, the effect disappeared // ~ did not always have = the effect disappeared
++ The camera did not always have a bad effect.
+- People had forgotten all the objects.
+- People took more pictures than expected.
+Q What does Dr Shaw think of the questionnaire? >> They'll all say yes // ~ would not tell him anything = Whether they remember ... all say yes
++ The answers would not be useful.
+- It would take too much time.
+- It should be sent to more people.
+Q How many people does Ruben need altogether? >> If you can get 20 in each group // Üç qrup x 20 = 60. 200 anketin sayı idi.
++ 60
+- 200
+- 20
+Q What should the people on the tour be told at the beginning? >> Say that it's about how people experience a tour // Yalan demək olmaz, amma "yaddaş" sözünü demir. ~ something general = how people experience a tour
++ something true but general
+- the exact purpose of the study
+- nothing at all
+Q What does Dr Shaw say about the ethics committee? >> they only meet once a month // ~ early = before anything else
++ Ruben must apply to it early.
+- It rarely approves such projects.
+- It will help him with the plan.
+== multi
+Q Which TWO criticisms does Dr Shaw make of the theory chapter? >> It's too long // Fotoqrafiyanın tarixi bir abzasa düşməlidir, mənbələr isə köhnədir.
++ It contains too much history. >> You begin with the invention of photography
++ The sources are not recent enough. >> Everything in your list is more than ten years old
+- It does not mention any famous writers.
+- It contains mistakes.
+- It should have been written in a different style.
+== flow ONE WORD ONLY | Ruben's next steps
+- Ask the tour company for a [[letter#Komitə bunu görmək istəyəcək, ona görə şirkət birincidir.]]
+- Apply to the committee, and go to the [[workshop@Company, committee, workshop#Statistika üçün. Məlumatı yığmazdan əvvəl getmək lazımdır.]] on statistics
+- Try out the experiment with some [[friends#Yad adamlardan əvvəl. ~ try out = try the whole thing out]]
+
+@@ The riddle of the eel
+W=is:Lecturer
+You will hear part of a lecture about the life of the eel.
+W: Good afternoon. If I asked you to name one of the great mysteries of science, you might say black holes, or consciousness. I'd say the eel. It's in our rivers, it's been on our plates for thousands of years, and to this day nobody has ever seen one lay an egg.
+W: The question's a very old one. Aristotle cut open a large number of eels, and he found neither eggs nor milk in any of them. So he came to the conclusion that they grew out of mud. That sounds foolish to us, but he'd done exactly what a scientist should do. He'd looked, and there was nothing there. More than 2,000 years later, in 1876, a student was sent to Trieste to solve the problem. He cut up 400 eels in a few weeks, and he wrote to a friend that his hands were stained with the blood of sea creatures. He didn't find what he was looking for, gave up fish, and turned to the human mind. His name was Sigmund Freud.
+W: The first real step was a surprise. For a long time, sailors had known a tiny animal that lives in the open sea. It's flat, and it's as transparent as glass, and it looks like the leaf of a willow tree. It had a Latin name of its own. In 1896 two Italians kept some of them in a tank, and one morning they found that one of them had turned into an eel. It hadn't been a different species at all. It was the child.
+W: So the eel was born in the sea. But where? A Danish biologist called Johannes Schmidt decided to find out, and his method was as simple as it was mad. He'd catch as many of these little leaves as he could, and he'd measure them. Wherever they were smallest, that's where they had to come from. He thought that it'd take him a few months. It took him 18 years. He lost a ship, there was a world war in between, and in 1922 he could finally put his finger on the map. It was the Sargasso Sea, south of Bermuda, 6,000 kilometres from home.
+W: Let me go through what we know of its life. The larvae drift across the Atlantic with the current, and that takes them two or three years. When they get near the coast of Europe, they change for the first time. They become round, though they're still transparent, and we call them glass eels. They swim up the rivers. They can even crawl over wet grass for a short distance to get past a dam. And then they stay, in a river or a pond, for ten years, or 20, or even longer. There was a well in Sweden, in a place called Brantevik, where a boy is said to have thrown in an eel in 1859. It was found dead in 2014. That'd make it 155 years old.
+W: Then, one autumn, something tells it that it's time. Nobody knows what. Its eyes grow to twice their size, its back turns black and its belly silver, and its stomach disappears. It'll never eat again. All that it needs for the journey is the fat that it's stored. On a dark and stormy night, it sets off for the sea.
+W: And that's where we lose it. Scientists have fitted hundreds of them with small transmitters. In 2022, for the first time, a team managed to follow a few of them all the way into the Sargasso Sea. But even they never saw what happened there. No eggs, and no adult eels, alive or dead.
+W: I'm telling you all this because we may be running out of time. Since the 1980s, the number of young eels that arrive in Europe has fallen by more than 90 per cent. There isn't one single reason. There are the dams, and there's a parasite that came from Asia. And there's crime. A kilo of glass eels is worth as much as 6,000 euros in Asia, where they're raised on farms. They're smuggled out of Europe in suitcases, in plastic bags filled with water, and the police say that it's the biggest crime against wild animals on the continent, measured by value.
+W: Why don't we simply breed them ourselves? The Japanese have been trying since the 1960s. In 2010 they managed it for the first time. But the larvae have to be fed five times a day, and for years nobody knew what they ate. In the end it turned out to be the eggs of sharks. You can imagine what that costs. So every eel on every plate in the world was once caught in the wild.
+W: I find it rather comforting, I must say. We've photographed the back of the moon. And in the pond behind this building, there's an animal which knows something that we don't. I'd be sorry if it took its secret with it.
+== notes ONE WORD ONLY | The life of the eel
+## Early research
+- Aristotle believed that eels came from [[mud#Yumurta tapmamışdı. Metod düz idi, nəticə yox. ~ came from = grew out of]]
+- In 1896 it was discovered that a small sea animal, similar to a [[leaf#Şəffaf və yastı. Ayrı növ sayılırdı. ~ similar to = looks like]], was a young eel
+- Schmidt looked for the place where the young animals were the [[smallest#Məntiq: ən kiçikləri doğulduqları yerə ən yaxındır.]]
+## Life
+- The larvae are carried to Europe by the [[current#İki-üç il çəkir. ~ are carried = drift]]
+- Eels can cross wet [[grass#Bəndi keçmək üçün. ~ cross = crawl over]] in order to get past a dam
+- Before the long journey, the eel's eyes grow and its [[stomach#Daha heç vaxt yemir.]] disappears
+- During the journey it lives on its own [[fat#Əvvəldən yığıb saxlayıb. ~ lives on = all that it needs]]
+## Dangers
+- Numbers have fallen because of dams, a [[parasite#Asiyadan gəlib.]] and crime
+- Young eels are taken out of Europe illegally in [[suitcases#Su ilə dolu paketlərdə. ~ taken out illegally = smuggled]]
+## Breeding
+- In Japan, the larvae were finally given the [[eggs@it turned out to be the eggs of sharks#Çox bahadır, ona görə hələ də hamısı təbiətdən tutulur.]] of sharks
