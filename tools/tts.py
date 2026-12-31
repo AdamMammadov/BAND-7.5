@@ -67,9 +67,11 @@ def build(tts, part, pace, out):
     return times
 
 
-def fresh(k):
+def fresh(k, part):
     t = ROOT / "audio" / "t" / f"{k}.json"
-    return (ROOT / "audio" / f"{k}.mp3").exists() and t.exists() and json.loads(t.read_text()).get("v") == VERSION
+    if not (t.exists() and (ROOT / "audio" / f"{k}.mp3").exists()): return False
+    j = json.loads(t.read_text())
+    return j.get("v") == VERSION and j.get("h") == zlib.crc32(part["script"].encode())
 
 
 def main():
@@ -78,7 +80,7 @@ def main():
     tts = Kokoro.from_session(ort.InferenceSession(str(d / "model.onnx"), opt, providers=["CPUExecutionProvider"]), str(d / "voices.bin"))
     (ROOT / "audio" / "t").mkdir(exist_ok=True)
     while True:
-        todo = [x for n, x in enumerate(items()) if n % total == me and not fresh(x[0])]
+        todo = [x for n, x in enumerate(items()) if n % total == me and not fresh(x[0], x[1])]
         if not todo:
             if "--watch" not in sys.argv: break
             time.sleep(20); continue

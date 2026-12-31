@@ -1,0 +1,204 @@
+# L44 | Choosing a language course, a lighthouse open to visitors, a study of school lunches and the history of the lift | hard
+
+@@ Choosing a language course
+W=al:Receptionist, M=pu:Tom
+You will hear a telephone conversation between a man who wants to learn Italian and an employee of a language school.
+W: Bridge Language School, good afternoon. Annabel speaking.
+M: Hello. I'd like to learn Italian, and I've had a look at your website, but I got a bit lost. There seem to be about ten different courses.
+W: There are, I'm afraid, and we keep adding new ones. Let's see if we can narrow it down. Have you done any Italian before?
+M: I did two years of it at school, but that was 15 years ago. I can order a pizza, and that's about it.
+W: Then you'd be better off in the second level than with the complete beginners. Can I ask why you want to learn it? People who need it for work usually choose something different.
+M: No, it isn't for work. My wife's family comes from Bologna, and we're spending the whole of August there. I'd like to understand what her father's saying about me.
+W: That's a very good reason! Let me go through what we've got, then. There's the evening course. That's twice a week, Mondays and Thursdays, and it runs for 12 weeks. It costs £280. The groups are quite big, though, up to 14 people.
+M: And you'd have to be there twice a week. I travel quite a lot.
+W: Then have a look at the Saturday course. It's three hours in the morning, for ten weeks, and there are never more than eight in a group. That's 310. The coursebook's included in that one, by the way. With the evening course you have to buy it yourself.
+M: That's worth knowing. What does the book cost?
+W: About £30, so in the end there's nothing in it. And then there's what we call the intensive week. You come every day from nine to four, and at lunch you eat with the teacher and speak nothing but Italian. That's 450. People say that it's the hardest week of their lives, and nearly all of them come back.
+M: When's the next one?
+W: In July, from the 13th to the 17th. The evening course and the Saturday course both start in April.
+M: July would be just before we go. But I'd have to take a week off, and I've already used up most of my holiday. I think I'd rather do it on Saturdays.
+--- 5
+W: Fine. Before I put you down for it, there's a short test. It doesn't cost anything, it's just so that you end up in the right group. You can do the written part online, but for the speaking part we'd like you to come in.
+M: How long does it take?
+W: Only ten minutes. You'll have a chat with one of the teachers about your family and your job, nothing frightening. I could offer you Wednesday at half past five, or Friday at one.
+M: Friday, in my lunch break. That's perfect. Do I need to bring anything?
+W: Just some identification. A passport, or a driving licence.
+M: I've got my licence with me all the time. And where exactly are you? I know it's in the old town somewhere.
+W: We're in Fenner Street, above the bookshop. People always walk past us, because our sign's tiny. The entrance isn't in the street itself, it's round the back, through the yard. There's a green door, and you ring twice.
+M: Green door, ring twice. It sounds like a secret society.
+W: Doesn't it? Can I take your name?
+M: It's Tom Whitlock. W, H, I, T, L, O, C, K.
+W: Thank you, Mr Whitlock. And how did you hear about us? I'm supposed to ask everybody that.
+M: From my dentist, actually. He did a Greek course with you, and he talks about it while he's drilling.
+W: Ha! That'll be Dr Moore. That means that you both get something. If one of our students recommends us, you get a discount of 15 per cent, and he gets a free workshop.
+M: Oh, that's nice. And what if I have to miss a class? As I said, I'm away quite often.
+W: That's no problem. All the lessons are recorded. You can listen to them at home, for two weeks. And I'd really recommend our conversation evening. It's on the last Tuesday of every month, in the café next door, and it's open to anybody who's learning a language with us. Somebody always brings a cake.
+M: Even if my Italian's terrible?
+W: Especially then. Nobody corrects you there. Just one more thing. There's a certificate at the end, if you want one, but only if you've been to at least eight of the ten classes. Most people don't need it.
+M: I'll frame it and give it to my father-in-law.
+W: Then we'll make sure that you get it. I'll send you the link for the written test this afternoon. Please do it before you come on Friday, so that the teacher can have a look at it.
+M: I will. Thanks very much for your help.
+W: You're welcome. Or should I say "prego"?
+== table ONE WORD AND/OR A NUMBER | Bridge Language School: Italian courses
+| Course | When | Price | Details |
+| Evening | Mondays and Thursdays, 12 weeks | £280 | up to [[14#Böyük qrupdur, şənbə kursunda isə 8 nəfərdən çox olmur. ~ up to = quite big]] students |
+| Saturday | mornings, ten weeks | £310 | price includes the [[coursebook/book#Axşam kursunda özün alırsan. ~ price includes = included in that one]] |
+| Intensive week | 13-17 July | £[[450#Üç qiymət deyilir: 280, 310, 450.]] | students have [[lunch#Yemək vaxtı da yalnız italyanca danışılır. ~ have lunch = at lunch you eat]] with the teacher |
+== notes ONE WORD AND/OR A NUMBER | Tom's next steps
+- Do the written test online, then come for the speaking test on [[Friday@Friday, in my lunch break#Çərşənbə də təklif olunur, amma nahar fasiləsini seçir.]] at one o'clock
+- Bring some identification, for example a driving [[licence/license#Pasport da olar, amma onun yanında həmişə sürücülük vəsiqəsi var.]]
+- The school is above a [[bookshop#Girişi arxa tərəfdəndir, yaşıl qapı.]] in Fenner Street
+- Discount of [[15@a discount of 15 per cent#Diş həkimi məsləhət görüb.]] per cent, because a student recommended the school
+- The conversation evening takes place in the [[café/cafe#Hər ayın son çərşənbə axşamı. ~ takes place = it's on]] next door
+- For a certificate, he must go to at least [[eight/8@at least eight of the ten classes#Ümumi sayı 10-dur, onu yazma.]] classes
+
+@@ A lighthouse open to visitors
+W=li:Guide
+You will hear a guide welcoming a group of visitors to a lighthouse.
+W: Good morning, and mind your heads, the door was made for shorter people. My name's Bridget Lowe, and my grandfather was the last keeper of this lighthouse. I was born in the room above us. So if I say "our kitchen", please don't be surprised.
+W: I'll tell you a bit about the place first, and then you can go up on your own. There've been three lighthouses on this rock. The first was made of wood, and it burned down after only four years, which isn't what you want from a building with a fire on top. The second was built of brick, and the sea took it in a single night, in the great storm of 1782. This one's made of granite, and it's been standing since 1789. The blocks fit into each other like the pieces of a puzzle. There's hardly any mortar between them. The engineer who designed it had got the idea from a tree. He'd noticed that an oak's wide at the bottom and gets narrower towards the top, and that it's still there after the storm.
+W: Now, people always imagine that a lighthouse keeper's life was lonely. My grandfather used to laugh about that. There were three of them on duty here, day and night, in a space that's no bigger than a bus. What he longed for was to be alone for an hour. They quarrelled about the washing-up, mostly. There's one case that's quite well known, where two keepers didn't speak to each other for six months. They wrote notes, and the third one had to carry them from one floor to the other.
+W: What nobody tells you is how much cleaning there was. The lamp burned oil, and oil makes soot. Every morning the glass had to be polished, and that took four hours. If an inspector found a fingerprint on it, you lost a day's pay. When electricity came, in 1936, my grandfather said that it was the happiest day of his life, and that included his wedding. My grandmother never forgave him for that.
+W: And then, in 1988, the light was made automatic, and the last three keepers went ashore. It's now controlled by a computer in an office 300 kilometres away. For 20 years the building was empty. We bought it from the state for one pound. That sounds like a bargain, until you see what the roof cost us. That was 90,000. It's all been done with donations, and most of them were small ones, from people who'd seen the light from a boat at some time in their lives and never forgotten it.
+--- 16
+W: So, there are 136 steps, and there's something to see on every floor. Let me tell you what's waiting for you.
+W: Right above us is the store room. That's where they kept the oil, and food for three months, because in winter the boat often couldn't land. We've put everything back as it was. You can pick up all the things there, and we'd like you to. Try to lift one of the oil cans, and then imagine carrying it up to the top.
+W: Then comes the kitchen. The table's round, like the wall, and all the cupboards are curved. They were made by a boat builder. It looks charming, but it's very small, so please, no more than six people at a time. Wait on the stairs until somebody comes out.
+W: The bedroom's on the floor above that. The beds are curved too, and only a metre and a half long, so everybody slept like a banana. There you'll hear my grandfather. We recorded him in 1994, when he was 91. You just pick up the old telephone next to the window, and he'll tell you about the night when a whale knocked at the door.
+W: The service room's my favourite. It's where the keeper on duty used to sit. You'll find the log books there, in which they had to write down the weather every three hours. They're very old, so we've had to put them behind glass. But we've copied one of the years, and you can turn the pages on a screen and look for your birthday.
+W: And at the very top there's the lamp itself. It's as tall as I am, and it's made of 700 pieces of glass, all cut by hand in Paris. You can go right up to it. But if it's windy, we have to close the balcony outside, and today it looks as if we may have to do that at about noon. So if you want to have the view, go up there first, and have a look at everything else on the way down.
+W: One last request. Please don't run on the stairs. They turn to the right all the way up, and people get dizzy. And if you hear a deep noise that goes right through your stomach, don't worry. That's the fog horn. We test it at eleven. It can be heard 20 kilometres away, and you'll be standing next to it.
+== mcq
+Q What does Bridget say about the present lighthouse? >> The engineer who designed it had got the idea from a tree // Aşağısı enli, yuxarısı dar: palıd ağacı kimi. ~ copies something in nature = got the idea from a tree
++ Its shape copies something in nature.
+- It stands on a different rock from the older ones.
+- It was built of brick.
+Q What was the main difficulty for the keepers? >> What he longed for was to be alone for an hour // Hamı tənhalıq gözləyir, əslində əksi idi. ~ live too close = no bigger than a bus
++ They had to live too close together.
+- They felt lonely.
+- They were not paid enough.
+Q What happened if the glass was not clean? >> If an inspector found a fingerprint on it, you lost a day's pay // ~ received less money = lost a day's pay
++ The keepers received less money.
+- The lamp could start a fire.
+- The keepers had to work at night.
+Q What did Bridget's grandfather like about electricity? >> it was the happiest day of his life // Neft his verirdi, şüşəni hər səhər dörd saat silirdilər. ~ less work = that took four hours
++ It meant much less work.
+- It made the rooms warmer.
+- It could be seen from further away.
+Q Who paid for most of the repairs? >> most of them were small ones, from people who'd seen the light from a boat // ~ private people = people who'd seen the light
++ a large number of private people
+- the state
+- a shipping company
+== match | What does Bridget say about each room? Choose FIVE answers from the box.
+the store room = Visitors may touch everything. >> You can pick up all the things there // ~ touch = pick up
+the kitchen = Only a few people can be inside at once. >> no more than six people at a time // ~ a few = six
+the bedroom = Visitors can listen to somebody's memories. >> he'll tell you about the night when a whale knocked at the door // ~ listen to memories = We recorded him
+the service room = There is a copy of an old document. >> we've copied one of the years // Orijinallar şüşə arxasındadır, ekranda surəti var.
+the lamp room = It is best to go there first. >> go up there first // Külək olsa, günorta balkon bağlanacaq.
+x: Taking photographs is not allowed.
+x: It is closed to children.
+
+@@ A study of school lunches
+W=ae:Hannah, M=da:Joel
+You will hear two students, Hannah and Joel, talking about a study of what children eat at school.
+W: Right, Joel, the lunch study. We've got the first results from both schools. Have you looked at them?
+M: I have, and I don't know whether to laugh or cry. School A spent a whole year on its new menu. They had a nutrition expert, they had tastings, they even got a prize for it. And 41 per cent of the vegetables went into the bin.
+W: And at School B?
+M: 23 per cent. And they've got the same old menu as ever. Peas, carrots, something brown.
+W: That's odd. When I read our proposal again, I saw that we'd been quite sure that it'd be the other way round.
+M: We'd assumed that it was about the food. It's obvious, isn't it? If it tastes better, they'll eat more of it.
+W: So what's the difference between the two schools? It isn't the parents, we made sure that they were from similar areas.
+M: I went back to my notes from the visits, and there's one thing that I'd written down without thinking much about it. At School B they've got their break before lunch. They run around for half an hour, and then they eat. At School A it's the other way round.
+W: So at School A they want to get out as fast as possible.
+M: Exactly. I watched them. They were sitting there with one leg already outside the bench. Seven minutes, on average. At the other school it was 16.
+W: That's fascinating. Has anybody else ever noticed that?
+M: There's an American study from 2014, and it says the same. The children ate 54 per cent more fruit and vegetables when they'd had their break first. And it doesn't cost a penny.
+W: Then why doesn't every school do it?
+M: I asked the head teacher at School A. She said that they'd have to wash 400 pairs of dirty hands before lunch. And there are only 12 sinks.
+W: Ha! It's always something like that. You'd never find that in a journal.
+--- 25
+M: How do we go on, then? Dr Pell wants a plan by Monday.
+W: I think that we should ask School A to change it for a month. Just one year group, so that it isn't too much trouble. Then we've got a before and an after.
+M: And we weigh the bins again.
+W: Yes, but let's do it better than last time. We only weighed the whole lot together. I'd like to know what's been thrown away. Bread's heavy, lettuce weighs nothing. The figures don't tell us much like this.
+M: So we'd need separate bins. One for vegetables, one for the rest. The children could sort it themselves.
+W: Would they do that?
+M: They'd love it, if you make a game of it. But hang on, that might change the result. If they know that somebody's looking at the vegetables, they'll eat them. Or hide them.
+W: That's true. My brother used to put his peas in his socks. Then we'll have to do the sorting ourselves, after lunch, when they've gone.
+M: With gloves, please. I'll do the weighing, you do the peas.
+W: Thanks a lot. And I'd like to talk to the children, too. We've got so many numbers, and not a single sentence from anybody who's actually eating the stuff.
+M: Do you think that they'd tell you the truth? They'll say what they think you want to hear. "I like broccoli, miss."
+W: Not if you ask them in the right way. I wouldn't use a questionnaire. I'd give them a camera, and ask them to take a picture of the best and the worst thing about lunch. And then they explain it to me.
+M: That's clever. I read something about that, there was a project with nurses. We'd need permission from the parents, though, if there are faces in the pictures.
+W: I'll write the letter tonight. What about the people in the kitchen? Nobody's asked them.
+M: The cook at School B, Mrs Abbott, is wonderful. She's been there for 26 years. She walks round between the tables, and she knows all their names. "Come on, Leo, two more carrots." I'm sure that that's part of it.
+W: That's hard to measure.
+M: It is. But we could mention it. I don't want to pretend that it's only the timetable.
+W: No, you're right. We'll put it into the discussion. How are we going to call the whole thing?
+M: "Run first, eat later"?
+W: I like that. Dr Pell'll want something with a colon in it.
+M: "Run first, eat later: The effect of break times on food waste in two primary schools."
+W: Perfect. She'll be happy, and so will we.
+== mcq
+Q What surprised the students about the results? >> And they've got the same old menu as ever // ~ better food = new menu; wasted = went into the bin
++ The school with the better food wasted more of it.
+- Both schools wasted the same amount.
+- The children at School B did not like the menu.
+Q How are the two schools different? >> At School B they've got their break before lunch // Valideynlər oxşardır, fərq cədvəldədir. ~ order = before, the other way round
++ in the order of break and lunch
+- in the kind of families that the children come from
+- in the number of pupils
+Q What did Joel observe at School A? >> They were sitting there with one leg already outside the bench // ~ in a hurry = as fast as possible
++ The children were in a hurry to leave.
+- The children talked too much.
+- The children were given too little time.
+Q What practical problem did the head teacher mention? >> there are only 12 sinks // 400 cüt əl, 12 əlüzyuyan.
++ There are not enough places to wash.
+- There are not enough teachers.
+- The dining room is too small.
+Q Why does Hannah want to use separate bins? >> Bread's heavy, lettuce weighs nothing // Ümumi çəki nəyin atıldığını demir. ~ more exact = don't tell us much like this
++ to get more exact information
+- to teach the children about recycling
+- to make the work easier for the kitchen
+Q Why will the children not sort the waste themselves? >> If they know that somebody's looking at the vegetables, they'll eat them // ~ behave differently = eat them. Or hide them
++ They might behave differently.
+- It would take too long.
+- It would not be clean enough.
+== multi
+Q Which TWO things do the students say about talking to people? >> I wouldn't use a questionnaire // Kamera verəcək, sonra uşaqlar şəkli izah edəcək.
++ Pictures will help the children to explain what they think. >> take a picture of the best and the worst thing about lunch
++ The parents have to agree. >> We'd need permission from the parents
+- A questionnaire would be the fastest way.
+- The nurses at the schools should be asked.
+- The head teachers want to read the answers.
+== notes ONE WORD ONLY | The report
+- Discussion: mention the [[cook#Uşaqların hamısını adı ilə tanıyır. ~ encourages = Come on, two more carrots]] who encourages the children at School B
+- The title should make clear that the topic is food [[waste#Başlıqda iki nöqtədən sonrakı hissə.]] in two schools
+
+@@ The history of the lift
+M=ge:Lecturer
+You will hear part of a lecture about the history of the lift.
+M: Good afternoon. When people talk about the inventions that made the modern city, they mention steel, electricity, perhaps the car. Very few would name a small room that goes up and down. And yet, without it, no city on earth would look the way it does.
+M: Lifts as such are ancient. The Romans had them. Under the floor of the Colosseum there were at least 24, which were moved by slaves, and they brought lions and scenery up into the arena. In the monasteries of Greece, the monks were pulled up the cliffs in a net. There's a story that a nervous visitor asked how often they changed the rope. "When it breaks," said the monk.
+M: And that was the problem. For moving goods it was good enough. But nobody in his right mind would've got into one of those things. The man who changed that was Elisha Otis, a mechanic in a factory that made beds. In 1854, at an exhibition in New York, he had himself pulled up on an open platform, high above the crowd. Then he ordered his assistant to cut the rope with an axe. People screamed. The platform dropped a few centimetres, and stopped. He took off his hat and said, "All safe, gentlemen, all safe." What he'd invented wasn't the lift. It was the brake.
+M: Three years later the first passenger lift was installed, in a shop on Broadway that sold fine china. It had five floors, and it wasn't needed, to be honest. It was an attraction. People came to ride on it, and then they bought a plate.
+M: But now something happened that nobody had planned. It turned the house upside down. Before the lift, the best rooms were always on the first floor, one flight of stairs above the noise and the smell of the street. The higher you went, the cheaper it got. Under the roof lived the servants, and poor poets. With the lift, the top floor was suddenly the best. There was light, there was air, and there was a view. And within a single generation, the attic had become the penthouse. The word itself used to mean a shed, by the way.
+M: Architects were slow to believe it. When the Equitable building was put up in New York in 1870, its owner rented out the lower floors for a high price and could hardly give the upper ones away. Ten years later, it was the other way round.
+M: Of course, there were side effects that had to be dealt with. Doctors described an illness that they called elevator sickness. They believed that when the lift stopped, the inner organs carried on. There was also the question of manners. Should a gentleman take off his hat, as in a room, or keep it on, as in the street? The newspapers discussed that for years. And what do you do with your eyes? We've all solved that in the same way, without ever having been told. We look at the numbers.
+M: The mirror's another case of that kind. In the skyscrapers after the Second World War, there were constant complaints that the lifts were too slow. Engineers worked out what faster motors would cost, and it was a fortune. Then somebody had the idea of putting mirrors next to the doors. The complaints stopped almost overnight. The lifts were exactly as slow as before. People simply had something to look at, namely themselves.
+M: Today, the limit isn't the motor any more. It's the rope. If a steel cable's longer than about 500 metres, it can hardly carry its own weight. That's why you have to change lifts on the way up in very tall towers. A Finnish company's now made one from carbon fibre, which is seven times lighter. With that, a kilometre's possible, in one go. And in Germany, there's a test tower where the cabins have got no rope at all. They're moved by magnets, and they can travel sideways as well.
+M: Let me finish with a figure. Every three days, lifts carry as many people as there are on the whole planet. Statistically, they're the safest means of transport that we have, far safer than stairs. The most dangerous thing about them is that we don't use the stairs any more. A study of 2,000 office workers found that those who walked up took fewer days off sick. So Otis saved us from the rope, but not from the chair. For that we'll have to do something ourselves. Thank you. The stairs, by the way, are on the left.
+== notes ONE WORD ONLY | The history of the lift
+## Early lifts
+- In Rome, lifts were used to bring animals into the arena; in Greece, monks travelled up the cliffs in a [[net#Kəndir yalnız qırılanda dəyişdirilirdi.]]
+- Otis worked in a factory that produced [[beds#O, lifti yox, əyləci icad edib. ~ produced = made]]
+- In 1854 he showed the public a lift with a [[brake#Kəndiri baltayla kəsdirdi, platforma dayandı.]]
+- The first lift for passengers was installed in a [[shop#Broadway-də çini qablar satılırdı. ~ installed = first passenger lift]]
+## Effects
+- Before the lift, only [[servants#Çardaqda yaşayırdılar. Lifdən sonra yuxarı mərtəbə ən bahalı oldu.]] and poor artists lived at the top of a building
+- People were unsure whether a man should take off his [[hat#Küçədəki kimi, yoxsa otaqdakı kimi? Qəzetlər illərlə müzakirə edib. ~ were unsure = the question of manners]] in a lift
+- Complaints about slow lifts ended when [[mirrors/mirror#Liftin sürəti dəyişməmişdi. ~ ended = stopped almost overnight]] were put up
+## Today
+- Very long cables cannot carry their own [[weight#500 metrdən uzun polad kəndir.]]
+- In a tower in Germany, lifts are moved by [[magnets#Yana da gedə bilir.]] and need no rope
+- Office workers who use the [[stairs@those who walked up#Az xəstələnirlər. ~ were ill less often = took fewer days off sick]] were ill less often
