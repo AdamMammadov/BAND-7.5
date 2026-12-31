@@ -1,188 +1,198 @@
-# L10 | A birthday party, a recycling scheme, ancient shoes and the science of memory
-@@ Planning a party on a boat
-W=he:Booking agent, M=fe:Customer
-You will hear a telephone conversation between a man and a woman who works for a company that hires out boats.
-W: Thames Boats, Lisa speaking.
-M: Hello. I'd like some information about hiring a boat for a party. It's my mother's birthday. She'll be 70.
-W: How lovely. When is it?
-M: Her birthday's on a Wednesday, but we'd like to have the party on the Sunday after that. So that's the 22nd of July.
-W: The 22nd. Yes, we've still got two boats free on that day. How many guests will you have?
-M: We've invited 50, but some of them can't travel. I'd say about 45.
-W: OK. Then the Swan would be too small. That one only takes 35. The one for you is the Duchess. It takes up to 60 people, and it has a covered deck in case it rains.
-M: That's a good idea in England! And how long can we have it for?
-W: The minimum is 3 hours, and that's what most people choose. You can add more if you like.
-M: No, three's enough. A lot of the guests are quite old.
-W: What time would you like to start? The afternoon's very nice.
-M: Not too early, because people will be coming from a long way away. Let's say 2:30.
-W: 2:30. And we usually leave from Tower Pier, but at the weekend it's very crowded. I'd suggest Richmond. It's much easier for parking.
-M: Richmond's fine. We know it well.
+# L10 | A party on a boat, a town that reuses its waste, a project on ancient shoes and the science of forgetting | rev2
+
+@@ A party on a boat
+W=ko:Caller, M=er:Boat owner
+You will hear a telephone conversation between a woman who wants to organise a birthday party and a man who hires out boats.
+M: Willowmere Boats, hello?
+W: Hello. I'd like to book something for my mother's birthday. She's turning 70, and she's told us that if anybody organises a party in a function room, she isn't coming.
+M: I like her already. How many of you would there be?
+W: That's still changing. My brother's just announced that he's bringing his in-laws. It was 24, and now it's 29.
+M: The small boat only takes 20, so that'd have to be the big one. That's the Kingfisher, and she takes 45. When's the birthday?
+W: The actual day's Wednesday the 14th of June, but nobody can come then. So we'd like to do it on the Saturday after.
+M: The 17th. Let me see. I've got a school group in the morning, but from four o'clock, she's yours. Were you thinking of the afternoon or the evening?
+W: The evening would be nicer. She loves a sunset.
+M: Then I'd leave at half past six, if I were you. The sun goes down at about twenty past nine, and by then we'd be back at the lock, with the hills behind it. The trip takes three hours.
+W: Half past six it is. And how much is it?
+M: It's £390 for the boat, with me and one crew member. That's got nothing to do with how many you are. But there's a cleaning charge on top, that's 45.
+W: That's reasonable, between all of us. Can we bring our own food?
+M: You can, or there's a caterer I work with. She does a cold buffet, and people are very happy with it. It's £18 a head.
+W: I think we'll do the food ourselves. My sister's a baker, and she'd be offended. What about drinks?
+M: That's the one thing I've got to insist on, they have to come from our bar. It's because of the licence. But they're not at airport prices, I promise.
+W: No problem. Shall I give you my name? It's Bridget Fairweather.
+M: What a name for a boat trip! As in "fair" and "weather"?
+W: Yes, all one word. And don't, please. I've heard them all.
 --- 6
-W: Now, what about food? We can do a full meal at tables, or an afternoon tea.
-M: I think afternoon tea. That's sandwiches and so on?
-W: Yes, sandwiches, small cakes, and tea and coffee. It's £24 a head.
-M: OK. And we'd like to bring our own birthday cake. My sister's making one.
-W: That's no problem at all. We'll keep it in the fridge for you.
-M: Great. And can we have music?
-W: You can bring your own on a phone and connect it to our speakers, or we can find you a musician. There's a very good pianist who often works with us. He charges £150.
-M: Is there room for a piano on a boat?
-W: There's one on the Duchess already.
-M: Really? My mother would love that. She used to play herself. Let's have the pianist, then.
-W: I'll put that down. And decorations?
-M: Could you do some flowers? Not balloons, she hates balloons.
-W: Of course. Does she have a favourite colour?
-M: Yellow.
-W: Yellow flowers. They'll look beautiful. We can also arrange a photographer, if you're interested.
-M: No, my nephew will do that. How do I book?
-W: We ask for a deposit of £200, and you pay the rest two weeks before the party.
-M: That's fine. And what happens if we have to cancel?
-W: Up to one month before, you get everything back. After that, I'm afraid you lose the deposit.
-M: I understand. Is the boat easy to get on to? My uncle uses a wheelchair.
-W: Yes, there's a ramp. Just tell the captain when you arrive, and he'll help you.
-M: Wonderful. My name's Robert Ames, by the way. A-M-E-S.
-W: Thank you, Mr Ames. I'll send you the contract today.
-== form ONE WORD AND/OR A NUMBER | Thames Boats: party booking
-| Date | 22 [[July]] |
-| Occasion | mother's birthday |
-| Number of guests | about [[45/forty-five]] |
-| Name of boat | the [[Duchess]] |
-| Length of hire | [[3/three]] hours |
-| Leaves from | [[Richmond]] at 2:30 pm |
-== notes ONE WORD AND/OR A NUMBER | Details of the party
-- Food: afternoon tea with sandwiches, at £[[24]] per person
-- The customer will bring a birthday [[cake@our own birthday cake]]
-- Music: a [[pianist]] will play
-- Decorations: yellow [[flowers]]
-- For the guest in a wheelchair there is a [[ramp]]
+M: I won't say a thing. Now, is there anybody who has trouble walking?
+W: My aunt's got a wheelchair. She can manage a few steps if someone gives her an arm.
+M: There's a ramp, so she can come straight on board. The toilet's down four steps, that's the only snag. But we stop at Hatherley after an hour, and there's a proper one there at the inn.
+W: That's good to know, I'll tell her. And could we have some music? My nephew plays the accordion.
+M: Then I'm looking forward to it. Until nine o'clock, you can make as much noise as you like. After that, there are houseboats along the bank, and I've got to live with these people. Is there going to be a surprise? There usually is.
+W: How did you guess? We've found her best friend from school. They haven't seen each other for 41 years. She's coming over from Canada. I'd like her to get on somewhere along the way, so that my mother doesn't see her beforehand.
+M: Oh, that's marvellous. Then she could wait at Hatherley. She could sit in the garden of the inn, behind the hedge. I know the landlady, I'll have a word with her.
+W: You're a genius. Could we decorate the boat as well?
+M: By all means, you can get in from five. Flowers, ribbons, anything you like. Only no balloons, please. They always end up in the water, and the swans try to eat them.
+W: I hadn't thought of that. No balloons. What if the weather's awful?
+M: There's a roof over the back half, and there are blankets on board. We only stay in the harbour if the river's too high, and in June that's happened once in 15 years. In that case, you'd get your money back, or another date.
+W: And do you need a deposit?
+M: A hundred, and the rest on the day. You can transfer it, I'll send you the bank details. And I'll need a list with everybody's names a week before, that's a safety rule. It doesn't have to be typed, but I must be able to read it.
+W: I'll make sure that my brother doesn't write it, then. And where can people park?
+M: Not at the jetty, it's tiny. Use the car park at the cricket club. It's five minutes along the towpath, and it's free after five. For your aunt, I'd make an exception, you can drive her right up to the boat.
+W: You've thought of everything.
+M: I've had some practice. I had a bride who fell in last year. So tell your mother to wear flat shoes.
+== form ONE WORD AND/OR A NUMBER | Willowmere Boats: booking
+| Occasion | mother's 70th birthday |
+| Number of guests | [[29@now it's 29#Əvvəl 24 idi, qardaşı qohumlarını da gətirir.]] |
+| Date | Saturday, [[17th/17/the 17th@The 17th. Let me see#Ad günü 14-də, çərşənbə günüdür.]] June |
+| Departure | [[6.30/6:30/half past six/18.30/18:30@Half past six it is#Qayıdanda gün batımını görəcəklər.]] p.m. |
+| Must be bought on board | the [[drinks#Lisenziyaya görə. Yeməyi özləri gətirir.]] |
+| Name | Bridget [[Fairweather@Bridget Fairweather#Fair + weather, bir söz.]] |
+== notes ONE WORD AND/OR A NUMBER | Arrangements for the evening
+- Loud music is allowed until [[9/nine@Until nine o'clock#Sahildə ev-qayıqlar var.]] o'clock
+- The mother's old friend will get on the boat at the [[inn#Hatherley-də, bağdakı kolun arxasında gözləyəcək.]] in Hatherley
+- Decorations are allowed, but not [[balloons#Qu quşları yeməyə çalışır.]]
+- A week before the trip, the owner needs a list of all the [[names/name@a list with everybody's names#Təhlükəsizlik qaydasıdır.]]
+- Guests should park at the [[cricket@the car park at the cricket club#Beş dəqiqəlik yol, beşdən sonra pulsuz.]] club
 
-@@ A new recycling scheme
-S=da:Council officer
-You will hear a council officer talking to residents about changes to the recycling system.
-S: Good evening, and thanks for coming. I'm Neil Barton from the city council. From next month, the way we collect your rubbish and recycling is going to change, and I'd like to explain how and why.
-S: Let me start with why. At the moment we recycle 38 per cent of our waste. The national average is 44, so we're not doing very well. You might think that people here don't care. But when we opened a few hundred bins to have a look, we found the opposite. People were trying hard, but they were putting the wrong things in, because our instructions were so confusing. One greasy pizza box can spoil a whole load of clean paper. So the change is really our mistake being put right.
-S: What will be different? Until now you've had one large bin for all your recycling. That will go. In its place you'll have three smaller boxes. I know that nobody wants more things standing in front of their house, but these ones fit on top of each other, so together they take up less space than the old bin.
-S: Your ordinary rubbish will be collected every two weeks and not every week. That's the part that people have been writing to me about. They're worried about smells. But most of the smell comes from food, and food waste will now be collected separately, every week.
-S: What happens to it? In some cities it's turned into compost for parks. Ours will go to a new plant outside the city, which will turn it into gas. By the end of next year, it should provide enough gas to heat 3,000 homes.
-S: And what will it cost you? Nothing. Your council tax won't go up. In fact we expect to save about £400,000 a year, because it's cheaper for us to sell clean paper and metal than to bury dirty rubbish in the ground. The council has already decided what to do with that money. It'll be spent on the city's playgrounds, which I think we'd all agree have been neglected.
---- 15
-S: So, which things go where? You'll all get a leaflet, but let me go through the ones that people always ask about.
-S: Glass bottles go in the blue box. Please take the lids off, because they're made of metal or plastic. You don't have to remove the labels.
-S: Newspapers and cardboard go in the green box. If it's been raining, don't worry, they can be wet. But they mustn't have any food on them.
-S: Then plastic. Bottles, pots and trays all go in the yellow box. What we can't take is thin plastic, like the film on a packet of meat. That has to go in the ordinary rubbish. But several supermarkets have a collection point for it.
-S: Batteries. Please, never put these in any of the boxes. Last year they caused six fires in our lorries. Put them in a small clear bag, and leave it on top of your bin. The driver will take it.
-S: Old clothes. We won't be collecting those from your home. There are containers in the car parks of all the big schools. They need to be clean and dry, but it doesn't matter if they've got holes in them, because they can be used to make other things.
-S: And electrical goods, a broken toaster for example. You can take them to the recycling centre in Dock Road. But before you do, have a look at the repair café. It's in the library on the first Saturday of every month, and there are volunteers there who'll try to mend it for nothing.
-S: Right, who'd like to ask the first question?
+@@ A town that reuses its waste
+W=le:Councillor
+You will hear a town councillor talking to visitors from other towns about the way her town deals with waste.
+W: Good afternoon, and welcome to Aldermoor. I'm Judith Strang, I'm on the town council, and I've got the honour of being responsible for rubbish. When I took the job, my husband said that things could only pick up from there.
+W: You've come because you've read that we throw away less than any other town in the country. That's true, and I'm proud of it. But I'd like to start by telling you how it began, because it wasn't out of love for the planet. In 2011, our landfill site was full. The nearest one that'd take us was 60 miles away, and they wanted £2.3 million a year. The town's whole budget for parks and libraries was two. So we had to choose between bins and books. I'd like to be able to say that we had a vision. We had a bill.
+W: The first thing we did was a mistake. We gave every household seven different bins. Seven! People had them in the bedroom. After three months, half of the stuff was in the wrong one, and everybody hated us. So we went out and stood in kitchens and watched. And what we found out was that people don't mind sorting. What they mind's having to think about it. Is a yoghurt pot with a paper label plastic or paper? So now there are three, and on each lid there's a picture of what's allowed in there. Not one word. That did more than all the leaflets put together.
+W: The second thing was the money. In most towns, you pay the same whether you've got one bag or ten. Here, you pay by weight. The lorry's got a scale, and the bin's got a chip. I got letters that I won't read out to you. People were convinced that everyone'd throw their rubbish into the woods. So we put up cameras in the woods. And do you know what we filmed? Deer. In two years, there were 11 cases. The fact is that the average family now pays £60 a year less than they did before.
+W: But if you ask me what's really changed the town, it's something that we hadn't planned at all. There's a big hall next to the recycling centre where you can leave things that are still good. Furniture, toys, wedding dresses. Anybody can take what they like, it doesn't cost anything. We thought that it'd be for people who are hard up. And then the doctor's wife got her sofa there, and told everybody about it, and since then it's been the place to be seen on a Saturday.
+W: One question that's bound to come up is whether you could do the same thing in a big city. I honestly don't know. We've got 19,000 people here, and I've met about half of them. If somebody leaves a mattress on the corner, I've usually got a pretty good idea whose it is. In a city, you'd have to find something that takes the place of that. I can't tell you what it is, but I'd be glad if you'd write to me when you've found it.
+--- 16
+W: Now, in a moment, we'll walk round the site. There are five places I'd like to show you, and I'll tell you briefly what to look out for, because it's going to be noisy.
+W: First, the sorting hall. You'll see a long belt with people standing on either side of it. We were offered a machine that'd do the same thing with cameras. It'd have cost less in the long run. But 14 people work there, and most of them had been without a job for years. So we said no, and I'd say no again.
+W: Next to it's the workshop. That's where things are taken apart and put back together, washing machines above all. Whatever leaves the place comes with a year's guarantee. The apprentices are supervised by Mr Lund, who's 74. He retired three times, and he's always come back.
+W: Then the compost area. You'll smell it before you see it. All the food waste goes in there, and what comes out's sold to farmers and gardeners. It's the only part of the whole enterprise that makes a profit, and it pays for the hall.
+W: After that, there's the glass yard. We don't smash bottles any more. We've persuaded the brewery, the dairy and the two jam factories to agree on the same three sizes. So the bottles get washed and go straight back to them. It took four years of meetings. I've got grey hair from it.
+W: And finally, the classroom. Every child in the town spends one day here, when they're eight years old. That was my idea, and I'll admit that I had an ulterior motive. If you tell a grown man that he's put his battery into the wrong bin, he'll be offended. If his daughter tells him, he goes and gets it out.
+W: So, have you all got a yellow jacket and a helmet? You may keep the helmet, by the way. It's made of yoghurt pots.
 == mcq
-Q According to the speaker, the city recycles too little because >> our instructions were so confusing
-+ residents did not understand the system.
-- residents were not interested in recycling.
-- there were not enough bins.
-Q What does he say about the three new boxes? >> together they take up less space than the old bin
-+ They need less room than the present bin.
-- They will be collected once a month.
-- They must be kept inside the house.
-Q What will food waste be used for? >> which will turn it into gas
-+ to produce energy
-- to feed animals
-- to improve the soil in parks
-Q The money that is saved will be used for >> It'll be spent on the city's playgrounds
-+ places where children play.
-- lower taxes.
-- a new recycling plant.
-== match | What should people do with each of the following? Choose SIX answers from the box.
-glass bottles = remove part of it >> Please take the lids off
-newspapers and cardboard = keep it free of food >> they mustn't have any food on them
-thin plastic = return it to a shop >> several supermarkets have a collection point for it
-batteries = put it in a separate bag >> Put them in a small clear bag
-old clothes = take it to a school >> There are containers in the car parks of all the big schools
-electrical goods = try to get it repaired first >> have a look at the repair café
-x: wash it in hot water
-x: cut it into small pieces
+Q Why did Aldermoor start to reduce its waste? >> So we had to choose between bins and books // "We had a bill": ideya yox, hesab. ~ financial = bill
++ for financial reasons
+- because of new laws
+- because the residents demanded it
+Q What did the council learn from its first attempt? >> What they mind's having to think about it // Yeddi zibil qutusu səhv idi. ~ simple = three, with a picture
++ The system had to be made simpler.
+- People were not willing to sort their waste.
+- More information in writing was needed.
+Q What was the result of paying by weight? >> the average family now pays £60 a year less // Meşədə cəmi 11 hal olub. ~ save money = pays less
++ Most families save money.
+- A lot of rubbish was left in the woods.
+- Many people refused to pay.
+Q What surprised the council about the hall for used goods? >> it's been the place to be seen on a Saturday // Kasıblar üçün nəzərdə tutulmuşdu. ~ all social groups = doctor's wife
++ It is popular with people from all social groups.
+- It has made a large profit.
+- Hardly any furniture is brought there.
+Q What does Judith say about big cities? >> I honestly don't know // ~ cannot say = don't know
++ She cannot say whether the system would work there.
+- She thinks that they need stricter rules.
+- She knows of several that have copied the system.
+== match | What does Judith say about each place? Choose FIVE answers from the box.
+the sorting hall = The council preferred human workers to machines. >> So we said no, and I'd say no again // ~ human workers = 14 people work there
+the workshop = Repaired goods from there are guaranteed. >> Whatever leaves the place comes with a year's guarantee // ~ repaired = put back together
+the compost area = It earns money for another part of the project. >> It's the only part of the whole enterprise that makes a profit // ~ another part = pays for the hall
+the glass yard = Several companies had to agree on a common standard. >> to agree on the same three sizes // ~ common standard = same three sizes
+the classroom = Children there indirectly influence their parents. >> If his daughter tells him, he goes and gets it out // ~ indirectly influence = daughter tells him
+x: It is only open to visitors in summer.
+x: It was paid for by a local firm.
 
-@@ An archaeology assignment about shoes
-A=al:Beth, B=pu:Ryan
-You will hear two students called Beth and Ryan discussing an archaeology assignment about ancient shoes.
-A: Ryan, have you got a minute? I'd like to talk about the shoe assignment.
-B: Sure. I'll be honest, when Professor Hale said we'd be writing about old shoes, I thought it was a joke.
-A: So did I! But once I'd started reading I couldn't stop. You can tell so much about a person from a shoe. How they walked, what work they did, whether they had money.
-B: That's what I'd like to use for the opening. Not dates and places, but the idea that a shoe is a kind of biography.
-A: Oh, I like that. Yes, let's open with that.
-B: So which finds are we going to include? We can't leave out the leather one from Armenia. It's 5,500 years old, and it still had the laces in it.
-A: And it was stuffed with grass. The newspapers all said that was to keep the foot warm. But the archaeologists aren't sure. It could have been to hold the shape of the shoe, when nobody was wearing it.
-B: Right. We should give both explanations. Then there are the sandals from Oregon. Those are about 10,000 years old.
-A: The thing that struck me about those was the number. They found dozens of pairs in one cave, all made in the same way. So somebody was teaching other people how to do it.
-B: Good point. It's evidence of a tradition, not just one clever person.
-A: What about the Roman ones from Vindolanda, by Hadrian's Wall? There are more than 5,000 of them.
-B: They survived because the ground's so wet, and there was no oxygen. What I found interesting is that a lot of them belonged to women and children. Before that, people believed that only soldiers had lived in the fort.
-A: So the shoes changed the whole picture of life there. That's our strongest example, I think.
-B: Agreed. Let's give it the most space.
+@@ A project on ancient shoes
+W=da:Freya, M=ge:Matteo
+You will hear two archaeology students, Freya and Matteo, talking about their project on ancient shoes.
+M: Freya, there's something I need to confess. I tried to make one.
+W: One what?
+M: A shoe. Like the one from Armenia. Out of a single piece of cowhide, with a leather lace. I've been walking round the park in it, and people looked at me as if I'd escaped from somewhere.
+W: You're mad! And how was it?
+M: Surprisingly comfortable, for about an hour. Then it began to rain, and it was like wearing a fish. But I understand something now that I hadn't got from the articles. The original was stuffed with grass. They all argue about whether that was to keep its shape or to keep the foot warm. If you've ever worn one without it, you know. It's to stop your foot from sliding about.
+W: That's really good. Nobody mentions that. We've got to put it in, even if it's not terribly scientific.
+M: That's what I was going to ask you. Can we?
+W: As an experiment, why not? You'd have to describe exactly what you did. Which leather, which grass, how far you walked.
+M: OK. Now, you wanted to talk about the ones from Vindolanda.
+W: Yes, the Roman fort by Hadrian's Wall. They've found more than 5,000 shoes there, because the ground's so wet that there's no air in it. And what I'd never have expected is how many of them belonged to children. For a hundred years, people had written that it was a camp full of men.
+M: And nobody had looked at the sizes?
+W: Someone had, in the 1980s. She'd put it in a footnote! It's as if they hadn't known what to do with it. It was only when somebody laid them all out in a row that one could see it. Women, children, babies.
+M: So shoes tell you who was there. With pots, you never know that.
+W: Exactly. A pot's got no size. That's the main argument for our whole talk, isn't it? Shoes are the only thing that somebody's personally worn down. You can see whether a person limped.
+M: And they tell you about money. That baby's boot with the pattern of holes in it. It couldn't even walk yet!
+W: That was the commander's. It cost more than a soldier's pair. Some things don't change.
+M: What I'm still not sure about's the medieval part. The long pointed ones. Everyone puts them in, because they're funny.
+W: And because of the law. In 1463, ordinary people in England were forbidden to wear points of more than two inches. I'd use that, but not the story that they had to be fastened to the knee with chains. I've looked everywhere, and there isn't a single real source for it.
+M: What a pity. That was my favourite.
+W: I know. It was everybody's favourite. That's how it's managed to survive.
 --- 26
-A: Now, Professor Hale wants us to say something about how shoes are preserved and studied. I've made some notes on the process.
-B: Go on then.
-A: Well, when a wet leather shoe comes out of the ground, the worst thing you can do is let it dry. It shrinks, and it cracks. So the first step is to put it straight into water.
-B: Just ordinary water?
-A: Yes, cold water, in a box with a lid. Then it's cleaned, very gently, with a soft brush. And at that stage they make a drawing of it.
-B: Not a photograph?
-A: They do both. But a drawing shows things that a camera misses, like the holes where the thread was.
-B: OK. And then?
-A: Then they put it in a kind of wax. It's a chemical, really, but it works like wax. It slowly takes the place of the water inside the leather. That can last for weeks.
-B: And after that it can be dried.
-A: Yes, but not in the air. They freeze it first, and the ice turns directly into gas. Freeze-drying, like instant coffee.
-B: That's a nice comparison. We should use it. And then it goes to a museum?
-A: Most of them go into a store. There are far too many to put on show. They're kept in the dark, and the humidity's controlled.
-B: Good. I'd say we've got everything. If you write that part, I'll do the introduction and the finds.
+M: So, the talk's in 13 days. I'd suggest that we work out the order now, or else we'll be talking about it until the last evening.
+W: Good idea. How do we begin? I'd like something that makes them look up from their phones.
+M: I'd come in wearing my shoe. Just the one. And say nothing about it.
+W: Ha! They'll think that you've lost the other one. All right, it opens with the shoe. And then?
+M: Then I'd pass something round. Not a real one, obviously. But the museum's lent us three casts, in plaster. Of footprints inside the shoes. You can feel the toes.
+W: That's lovely. Only don't start speaking while they're going round, or nobody'll listen. Give it two minutes. And after that, we'd have a map.
+M: With all the places? I counted 40.
+W: Five. The five we're going to talk about. If there are more on it, people start looking for the town they were born in.
+M: OK, five. Then come Armenia, Vindolanda, the Middle Ages, and then we compare. What are we going to do about the table with the measurements?
+W: That goes on the handout. Nobody can read 300 figures off a screen. But they should have it, for the questions.
+M: And who's doing the questions?
+W: You take the ones about leather, and I'll take the ones about dates. And how are we going to finish? I don't want one of those slides with "Thank you for your attention" and a sunset.
+M: I had an idea about that. We ask everybody to look at the sole of their own shoe. Just that. And to think about what somebody'd say about them in 2,000 years.
+W: Oh, that's good. That gives me goose bumps. They'd say that we all had the same shoe.
+M: And that it hadn't rotted. That's the really creepy part. Mine are made of plastic, they'll still be there.
+W: Then that's our last sentence. Matteo, I think that's going to be rather good. Is there anything that we've forgotten?
+M: The room. It's got a carpet, and my shoe's still wet.
 == mcq
-Q How do the students want to begin their assignment? >> the idea that a shoe is a kind of biography
-+ by explaining what shoes can reveal about people
-- by describing their first reaction to the topic
-- by listing the most important discoveries
-Q What do the students say about the grass in the Armenian shoe? >> We should give both explanations
-+ Its purpose is not certain.
-- It proves that the climate was cold.
-- It was added at a later date.
-Q What do the Oregon sandals show, according to Beth? >> somebody was teaching other people how to do it
-+ Skills were passed on from person to person.
-- One person made all of them.
-- People in the area traded with each other.
-Q Why were the shoes at Vindolanda so important? >> people believed that only soldiers had lived in the fort
-+ They changed ideas about who had lived there.
-- They were older than the fort itself.
-- They were better made than other Roman shoes.
-Q The shoes at Vindolanda will >> Let's give it the most space
-+ be the main example in the assignment.
-- be mentioned only briefly.
-- be compared with modern shoes.
-== flow ONE WORD ONLY | How a wet leather shoe is preserved
-- The shoe is placed in cold [[water@put it straight into water]]
-- It is cleaned with a soft [[brush]]
-- A [[drawing]] is made, which shows details such as holes for thread
-- A substance similar to [[wax]] replaces the water in the leather
-- It is frozen and dried, in the same way as instant [[coffee]]
-- It is kept in a dark store
+Q What did Matteo learn from making a shoe? >> It's to stop your foot from sliding about // Ot forma və ya istilik üçün deyil. ~ hold in place = stop from sliding
++ The grass inside helped to hold the foot in place.
+- The leather lasted longer than expected.
+- The shoes were warm even in the rain.
+Q What surprised Freya about the shoes from Vindolanda? >> how many of them belonged to children // Yüz il "kişilər düşərgəsi" yazılıb. ~ not only soldiers = women, children, babies
++ They show that not only soldiers lived there.
+- They had been preserved so well.
+- They were all of the same size.
+Q According to Freya, what is special about shoes? >> Shoes are the only thing that somebody's personally worn down // ~ individual person = personally
++ They carry information about an individual person.
+- They are easier to date than pots.
+- They are found more often than other objects.
+Q Why do the students mention the baby's boot? >> It cost more than a soldier's pair // ~ wealth = money
++ to show that shoes were a sign of wealth
+- to show how early children learnt to walk
+- to show that patterns were in fashion
+Q What do they decide about the story of the chains? >> there isn't a single real source for it // ~ not reliable = no real source
++ They will leave it out because it is not reliable.
+- They will use it because it is amusing.
+- They will ask an expert about it.
+== flow ONE WORD ONLY | Order of the talk
+- Matteo comes in wearing one [[shoe#Heç nə demədən.]]
+- The audience passes round three casts from the [[museum#İçindəki ayaq izlərinin gips surəti.]]
+- The students show a [[map#40 yox, cəmi beş yer olacaq.]] with only five places
+- The measurements are given to the audience on a [[handout#Ekranda 300 rəqəm oxunmur.]]
+- At the end, everybody looks at the [[sole#Öz ayaqqabısının altı.]] of their own shoe
 
-@@ Lecture: how memory works
-L=mi:Lecturer
-You will hear part of a psychology lecture about memory.
-L: Good morning, everybody. I'm going to begin with a question. Where were you, and what were you doing, when you heard about some important piece of news? Most people can answer that in detail, and they're very sure of themselves. Unfortunately, as we'll see, they're often wrong.
-L: For a long time, people thought of memory as a kind of library. You put a book on a shelf, and later you take it down again, and it hasn't changed. Today, psychologists prefer to compare it to a play. Each time you remember something, you put on a new performance, using a few notes, and you make up the rest.
-L: The first person to show this was Frederic Bartlett, at Cambridge, in 1932. He asked people to read a Native American story, and then to tell it again, after a day, a week, and even after years. What happened was that the story became shorter, and it became more English. A canoe turned into a boat. Strange details vanished, and people added reasons where the original had none. They weren't lying. They were making sense of it.
-L: Forty years later, Elizabeth Loftus showed that memory can be changed by a single word. She showed people a film of a car accident, and then asked them how fast the cars were going. For some of them, the question was, how fast were they going when they hit each other? For others it was, when they smashed into each other? The second group gave a higher speed. And a week later, they were more likely to say that they'd seen broken glass, although there wasn't any in the film.
-L: So what about the news that you remember so well? In 1986 the space shuttle Challenger exploded. The next morning, a psychologist called Ulric Neisser asked his students to write down where they'd been when they heard. Nearly three years later, he asked them again. A quarter of them were wrong about everything, and hardly any were completely right. But the strangest thing was their confidence. When one student was shown her own handwriting, she said, "That's my handwriting, but that's not what happened".
-L: Now, all this sounds rather depressing. But there's a good side to it. The system in the brain that we use for the past is the same one that we use to imagine the future. Patients who've lost their memory often can't imagine what they'll be doing next week either. If memories were fixed, like photographs, we couldn't take them apart and use the pieces to make a plan. So perhaps that's what memory is really for.
-L: Let me end with something practical, since you've got exams coming up. Most students revise by reading their notes again and again. It feels good, because the text becomes familiar. But being familiar isn't the same as being remembered. In a study in 2006, students who read a passage once and then tested themselves remembered 50 per cent more after a week than those who'd read it four times. So close the book, and try to write down what was in it.
-L: The second thing is to leave gaps. An hour on each of four days is worth far more than four hours in one evening. And the third is sleep. That's when the brain moves what you've learned from a temporary store to a permanent one. If you stay up all night before an exam, you're cutting off that process. So go to bed.
-== notes ONE WORD ONLY | How memory works
-## Models of memory
-- People used to compare memory to a [[library]]
-- Now it is compared to a [[play]], which is different each time
-## Studies
-- Bartlett (1932): when people repeated a [[story]], they changed it to make sense of it
-- Loftus: one word in a question changed people's memory of the [[speed@gave a higher speed]] of cars
-- Some people even remembered broken [[glass]]
-- Neisser (1986): people had great [[confidence]] in memories that were wrong
-## A positive side
-- The same system lets us imagine the [[future]]
-## Advice to students
-- [[Reading]] notes many times is not effective; it is better to test yourself
-- Leave [[gaps]] between study sessions
-- During [[sleep@the third is sleep]], information moves into a permanent store
+@@ The science of forgetting
+M=mi:Lecturer
+You will hear part of a lecture about why people forget things.
+M: Good morning. I'd like to begin with an apology to all of you who had to learn poems by heart at school and felt stupid because they'd gone a week later. You weren't stupid. Your brain was doing what it's designed to do. Today I'm going to try to convince you that forgetting isn't a fault in the system. It's one of its functions.
+M: The first person who studied it properly was a German by the name of Hermann Ebbinghaus, and he only had one experimental subject, namely himself. Around 1880, he made up 2,300 meaningless syllables, learnt them in lists and then tested himself at different intervals, for years. What came out was a curve that you'll find in every textbook. Within an hour, he'd lost more than half, and after a day, two thirds. But then the curve flattens out. What's still there after a month will probably stay. And he discovered something that I'd write on the wall of every school, if they let me. If you spread your learning over several days, you need far less time than if you do it all at once.
+M: For a long time, it was thought that memories simply fade, like ink in the sun. We now know that it's more active than that. In the brains of flies, researchers have found particular cells that release a chemical, dopamine, and break down memories as soon as they've been made. If you block those cells, the flies remember more. You might think that's a good thing. But they can't adapt any longer. If the food's moved to another place, they keep going back to the old one. In other words, to learn something new, you've got to be able to let go of something old.
+M: There are a few people who don't forget. We know of about 60 worldwide who can tell you, for every single day since their childhood, what the weather was like and what they had for lunch. The first one to be studied, an American called Jill Price, wrote to a scientist in the year 2000, and it wasn't to show off. She was asking for help. She said that it was like a film that never stops. Every quarrel, every embarrassment was as fresh as on the first day. We say that time heals all wounds. It doesn't, forgetting does.
+M: What decides whether something stays? Emotion plays a part. You'll remember your first kiss better than your first tax return, unless something's gone badly wrong. Sleep matters, because that's when the brain goes through the day's events and sorts them. And there's something that surprises most students. Reading a text four times is a remarkably poor method. It feels good, because it all looks so familiar. But if you read it once, close the book and try to write down what was in it, you'll remember about 50 per cent more a week later. It's the effort of getting it out that fixes it, not the putting in.
+M: Now, there's one more thing, and it's rather unsettling. Whenever you call up a memory, it becomes soft for a while, like wax, and then it's stored again, and it may be slightly different. So the memories that you tell most often are the least reliable ones. In one famous study, people were asked the day after the space shuttle exploded in 1986 where they'd been when they heard the news. Two and a half years later, they were asked again. A quarter of them got everything wrong, and when they were shown their own handwriting, one student said, "That's my writing, but that isn't what happened." In court, by the way, that's a matter of life and death. Of the people who've been proved innocent in the USA by means of a genetic test, about seven out of ten had been convicted because a witness was mistaken. Not lying. Mistaken.
+M: And what about our phones? We no longer know any telephone numbers, that's true. Socrates was worried about something similar. He thought that writing would ruin people's memory, and we only know that because Plato wrote it down. I'd be fairly relaxed about it. There's a study in which people who were allowed to photograph the exhibits in a museum remembered fewer of them than those who'd only looked. But if they'd zoomed in on a detail, they remembered the whole object just as well. So it isn't the camera. It's the attention.
+M: For next week, I'd like you to try something. Close your notes, all of you, now. And write down three things that I said. Don't cheat. You'll thank me in the exam.
+== notes ONE WORD ONLY | The science of forgetting
+## Ebbinghaus
+- He tested only one person: himself
+- He learnt lists of syllables without any [[meaning@meaningless syllables#Mətnin mənası yox idi. ~ without meaning = meaningless]]
+- It is more efficient to learn over several [[days@over several days#Hamısını bir dəfəyə yox. ~ more efficient = need far less time]]
+## Why forgetting is useful
+- Research on [[flies#Dopamin buraxan hüceyrələr yaddaşı silir.]] showed that memories are removed by an active process
+- For Jill Price, her perfect memory was like a [[film#Heç vaxt dayanmayan.]] which goes on for ever
+## What helps us to remember
+- During [[sleep#Beyin günün hadisələrini çeşidləyir.]], the brain sorts what has happened
+- Remembering a text from memory works better than [[reading@Reading a text four times#Tanış görünür, amma yadda qalmır.]] it several times
+## Unreliable memories
+- When we use a memory, it becomes soft like [[wax#Sonra bir az fərqli şəkildə saxlanır.]]
+- Many innocent people were convicted because of a mistake by a [[witness#Yalan yox, yanılma.]]
+- Socrates believed that [[writing#Bunu da Platon yazdığı üçün bilirik.]] would harm the memory
+- In a museum, what matters is not the camera but the visitor's [[attention#Detala yaxınlaşdıranlar yaxşı xatırlayır.]]

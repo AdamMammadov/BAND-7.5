@@ -1,191 +1,202 @@
-# L09 | A cleaning job, a coastal walk, a psychology experiment and the history of tea
-@@ Asking about a part-time job
-W=ae:Manager, M=da:Applicant
-You will hear a telephone conversation between a student and the manager of a cinema about a part-time job.
-W: Regal Cinema, Diane speaking.
-M: Hello. I'm ringing about the job that's advertised in your window. I walked past this morning.
-W: Oh yes. Which one? We've got two at the moment, one in the café and one for an usher.
-M: The usher, I think. What does that involve, exactly?
-W: Well, you check people's tickets and show them to their seats, and when the film's over you clean the hall. It isn't difficult, but you're on your feet the whole time.
-M: That's OK. And how many hours is it?
-W: It's 16 hours a week. That's usually four evenings, and one of them has to be a Saturday.
-M: That's fine with me. What time would I finish?
-W: The last film ends at about 11, so by the time everything's clean it's 11:30.
-M: Right. And could I ask about the pay?
-W: It's £11.80 an hour. On public holidays you get double.
-M: That sounds good. Are there any other advantages? Free films?
-W: Yes, you can watch as many films as you like, and you can bring one friend each time. There's also a discount on food in the café. And we pay for a taxi home if you finish after midnight.
-M: Oh, that's useful, because the last bus is at midnight.
+# L09 | A job in a hotel, a walk along a changing coast, a psychology experiment about helping and the long journey of tea | rev2
+
+@@ A job in a hotel
+M=da:Manager, W=fe:Applicant
+You will hear a telephone conversation between the manager of a hotel and a student who is interested in a job there.
+M: Hotel Belvoir, housekeeping, Patrick speaking.
+W: Oh, hello. My name's Sofia, and I'm ringing about the job on your website. The one with the cleaning. Is it still available?
+M: It is, but I ought to tell you that it's changed a little since we put it up. What we're really looking for now is somebody for the laundry. It's the same money, and it's warmer.
+W: I wouldn't mind that at all. What would I have to do?
+M: You'd be sorting, washing and folding. Sheets and towels, mostly. We've got 84 rooms. The heavy work's done by the machines, but you're on your feet the whole time. Have you done anything like that before?
+W: Not in a laundry. I worked in a bakery last summer, so I'm used to getting up early, and I'm used to the heat.
+M: That's a better preparation than you think. What are you doing at the moment? Are you a student?
+W: Yes, I'm in my second year, I'm doing chemistry.
+M: Chemistry! Then you can explain to me why everything goes grey. Which days could you work?
+W: I've got lectures from Monday to Wednesday. So Thursdays, and at the weekend.
+M: I've got enough people for the Thursday. It's Friday to Sunday where we've got holes. Could you do Fridays?
+W: Until two o'clock, yes.
+M: That'd work. The shift's from six until half past one, with half an hour for breakfast, which you get from the kitchen.
+W: Six in the morning? Well, it's no worse than the bakery. And how much do you pay?
+M: It's £12.40 an hour to begin with. After three months, it goes up to 13.10. And on Sundays you get a third more.
+W: That's better than what I got before. And could you tell me how to apply?
+M: You're doing it. Let me take down your name properly. Sofia what?
+W: Marchetti. M, A, R, C, H, E, double T, I.
+M: And your telephone number?
+W: It's 07700 900 614.
 --- 6
-W: Shall I take some details from you now?
-M: Yes, please.
-W: What's your name?
-M: Adam Whitlock. That's W-H-I-T-L-O-C-K.
-W: And are you a student?
-M: Yes, I'm in my second year. I'm studying engineering.
-W: Have you had a job like this before?
-M: Not in a cinema, but I worked in a sports shop last summer. And before that I helped in my uncle's restaurant, but that wasn't paid.
-W: That's all useful. We're really looking for someone who's good with people. Do you speak any other languages? We get a lot of tourists.
-M: I speak Spanish quite well. And a bit of German, but it's not very good.
-W: Spanish is great. Now, when could you start?
-M: My exams finish on the 9th of June, so any time after that. The 12th, for example, that's a Monday.
-W: Monday the 12th would be perfect, because that's when we do the training.
-M: How long does the training take?
-W: It's just one afternoon. We'll show you the fire exits, and how the ticket scanner works. You'll get a uniform as well. It's a black shirt with our name on it. You need to bring your own trousers, black ones, and comfortable shoes.
-M: No problem.
-W: Before that, I'd like you to come in for a chat. Could you manage this Thursday at 4?
-M: I've got a lecture until 4. Would half past be all right?
-W: 4:30, yes. Ask for me at the ticket desk. And could you bring your passport? We have to make a copy for our records.
-M: Sure. My passport. I'll bring that.
-W: Great. I look forward to meeting you, Adam.
-== notes ONE WORD AND/OR A NUMBER | Job at the Regal Cinema
-- Position: usher (checking tickets, cleaning the hall)
-- Hours per week: [[16/sixteen]]
-- Must work on [[Saturday/Saturdays@one of them has to be a Saturday]] evenings
-- Pay: £[[11.80/11.8]] an hour
-- Can take one [[friend]] to see films for free
-- After midnight, the cinema pays for a [[taxi]]
-== form ONE WORD AND/OR A NUMBER | Applicant's details
-| Name | Adam [[Whitlock]] |
-| Studying | [[engineering]] |
-| Languages | good [[Spanish]], a little German |
-| Can start on | 12 [[June]] |
-| Bring to the interview | a [[passport@could you bring your passport]] |
+M: 614. Good. Now, there are a few things I always tell people straight away, because then nobody's disappointed later. You get a uniform from us, two sets, and we wash them for you, naturally. What you've got to buy yourself is shoes. They must be closed, and they mustn't have a smooth sole, since the floor's nearly always wet. They cost about £30, and if you're still with us at Christmas, we'll refund that.
+W: That's fair. And is there anywhere to leave my things?
+M: Everybody's got a locker. Bring your own padlock, though, because the keys have all disappeared over the years. And there's a rule about phones. They stay in the locker. It isn't that I'm old-fashioned. We had one go through the big machine in March, and it took the engineer two days to get the pieces out.
+W: I'd be too scared to bring mine anywhere near it. How many people would I be working with?
+M: There are four of you in a shift. The one you'd be reporting to's Mrs Okafor. She's been here for 26 years. She's strict, and she's got a heart of gold, and she sings. You'll get used to it.
+W: What does she sing?
+M: Opera. All the parts. Now, how would you be getting here? The first bus doesn't come until ten past six.
+W: I'd cycle. I live near the old brewery, so it's only about ten minutes.
+M: Ideal. There's a shed in the yard at the back. Don't come to the front entrance, whatever you do. Go past the bins, there's a green door, and you ring twice. Then we know that it's one of us.
+W: Green door, ring twice. It sounds like a spy film.
+M: It smells rather different. So I'd suggest that you come in for a trial shift. It's paid, of course. Then you can see whether you like us, and we can see whether you can fold a sheet. Would next Saturday suit you?
+W: This Saturday, the 5th? Or the 12th?
+M: The 12th. This weekend we've got a football team staying, I wouldn't do that to you.
+W: The 12th's fine. What should I bring?
+M: Your passport or identity card, and your bank details. And as you'll be handling the guests' things, I'd need a reference. The bakery would do.
+W: I'm sure they'd write me one. The owner cried when I left. It might've been the flour.
+M: Then we'll see you on the 12th. If anything comes up, ring me, not the reception. They never pass anything on.
+== form ONE WORD AND/OR A NUMBER | Hotel Belvoir: application by telephone
+| Department | [[laundry#Elan təmizlik üçün idi, amma vəziyyət dəyişib.]] |
+| Previous experience | worked in a [[bakery#Tezdən durmağa və istiyə öyrəşib.]] |
+| Present situation | student of [[chemistry#İkinci kurs.]] |
+| Working days | Friday to Sunday, start: [[6/six@from six until half past one#İlk avtobus 6:10-dadır.]] a.m. |
+| Surname | [[Marchetti#İki T ilə: M, A, R, C, H, E, T, T, I.]] |
+== notes ONE WORD AND/OR A NUMBER | Information for Sofia
+- She has to buy suitable [[shoes#Döşəmə həmişə yaşdır. Uniformanı otel verir.]] herself
+- She needs her own [[padlock/lock#Açarlar illərlə itib.]] for the locker
+- She should use the green [[door@there's a green door#Zibil qutularının yanından, iki dəfə zəng.]] at the back and ring twice
+- The trial shift is on the [[12th/12/twelfth@The 12th. This weekend#Ayın 5-də futbol komandası qalır.]]
+- She must bring a [[reference#Çörəkxanadan ala bilər.]] from a former employer
 
-@@ A guided walk along the coast
-S=ge:Guide
-You will hear a guide talking to a group of people at the beginning of a walk.
-S: Morning, all. My name's Philip, and I'll be leading today's walk along the cliffs from Porthallow to Seaton Bay. Before we set off, let me tell you what to expect.
-S: It's about 9 kilometres, which should take us four hours, including stops. We offered a longer version last year, and people were too tired to enjoy the last part. It's not flat, but there's only one really steep section, just before lunch. If you managed to get up the hill from the car park this morning, you'll be fine.
-S: I see that most of you have proper walking boots. Good. I checked the forecast an hour ago. It'll be dry until the middle of the afternoon, but there's a strong wind up there, stronger than it looks from here. So keep a jacket at the top of your bag, and hold on to your hats. I lose a couple of hats every season.
-S: This path wasn't made for walkers. A lot of people think that it was fishermen who made it, so they could watch the sea for fish. In fact it was made by the government, around 1820. There was so much smuggling on this coast, tobacco and brandy and so on, that officers had to be able to walk along the whole length of it at night. So the path follows every little bay. That's hard work for us, but it's why the views are so good.
-S: You may see some seals below the cliffs. Please keep quiet if you do. If they're frightened, they rush into the water, and at this time of year the young ones can get hurt on the rocks. Taking photos is no problem.
-S: And if anybody feels unwell or simply has had enough, tell me before we reach the lighthouse. There's a road there, and I can ask a driver to pick you up. After that, the only way out is on foot.
+@@ A walk along a changing coast
+M=he:Ranger
+You will hear a ranger speaking to a group of people who are about to go on a guided walk along the coast.
+M: Morning, all. Gather round, if you would, so that I don't have to shout against this wind. I'm Tom Ridley, I'm a ranger here at Fallow Head, and we've got about three hours ahead of us and, by the look of that sky, two different seasons.
+M: The first question I get from everyone's how old these cliffs are. The rock's around 90 million years old. But the cliff as you see it, the line where it meets the sea, is from last February. That's when 40 metres of it came down in one night. On average, we lose about a metre a year here. So the footpath on your map, if your map's more than ten years old, is somewhere out there, where that seagull is.
+M: People ask why nobody does anything about it. Well, they did. In the 1930s, they built a wall further along, at Easton. It held for 60 years. But the sand that ends up on the beaches comes from the cliffs. When you stop the one, you starve the other. So Easton kept its houses and lost its beach, and the villages to the south lost theirs as well, and they hadn't been asked. When the wall began to crack, there was a long and rather unpleasant debate. In the end, they voted to leave it as it is.
+M: What does that mean for those who live here? You'll see a row of white cottages in a minute. In 1950, there were 11 of them. There are six left. Mrs Pargeter in number six has a tape measure by her back door, and every New Year's Day she measures the distance to the edge. It was 14 metres this year. The council's offered her a bungalow inland, and I've offered to carry the furniture. She says that she's 81, and that it's going to be a close race.
+M: I'm telling you that so that you don't think that it's all scenery. But it's a wonderful walk, too. We've got a good chance of seeing seals. In fact, the thing I'm most excited about at the moment isn't the seals at all. It's that the last big fall uncovered something. There are footprints down there. Not of dinosaurs, I'm afraid. They're human, about 6,000 years old, from the time when this was all mud. An adult, and a child who's going round and round in circles. You'd know that behaviour anywhere. They'll be gone within the year, so take a good look.
+M: So what do I need you to do? Stay at least five metres from the edge, please. It may look solid, but it's often hollow underneath. If you hear anything like a crack, don't stop to film it. And when we're down on the beach, keep an eye on the time with me. We've got to be off it by noon, because the tide comes in round the corner behind you, and it's quicker than you are.
 --- 16
-S: Now, we'll be passing several interesting places on the way, and I'd like you to know what you're looking at.
-S: The first is Gull Rock. It's the big black rock out at sea. In 1891 a ship called the Marianne hit it in thick fog. All 60 people were saved by the men of this village, in three small rowing boats. There's a small service on the beach every year to remember it.
-S: Then we come to Tinner's Cottage. It's a ruin now, but it was the home of a painter, Laura Finch, for 20 years. If you've been to the gallery in town, you'll recognise the view from the window.
-S: Next, there's Harbour House. That's a hotel these days, and a very expensive one. But during the war it was a school for radio operators, and nobody in the village was allowed to talk about it.
-S: After lunch, we walk through Penrose Farm. The people there have stopped using chemicals, and the fields are full of wild flowers again. In June people come from all over the country to see them. We're a bit late for the best of them, but there'll still be plenty.
-S: And finally, the Old Mill, at Seaton Bay. For years it stood empty. Now a group of volunteers have repaired it, and it's producing flour again. You can buy a bag of it, and there's a café, where I think we'll all be ready for a cup of tea.
-S: Right, has everybody got water? Then let's go.
-== multi
-Q Which TWO things does the guide say about today's walk? >> We offered a longer version last year
-+ It is shorter than last year's walk. >> We offered a longer version last year
-+ It will be windy on the cliffs. >> there's a strong wind up there
-- It is flat from beginning to end.
-- It will start to rain before lunch.
-- It will be done without any stops.
+M: I'd like to tell you a bit about where we'll be stopping. There are five places, and at some of them you've got the chance to give up without losing face, because the bus stops there.
+M: The first's the lighthouse. It isn't in use any longer, and as you can see, it's rather a long way from the sea. That's because it was moved. In 1999, they put it on rails and pushed it 60 metres inland, all 850 tons of it, and a man inside had put a glass of water on the table, and not a drop was spilt.
+M: Then we'll go down the steps to Smugglers' Cove. Yes, it's really called that, and no, there weren't any. The name was thought up by a hotel owner in 1902 because he wanted more guests. What's worth seeing's the colour of the stones, they're red and green when they're wet. Please put them back. You'd think that one pebble wouldn't matter, but 300,000 people come here every year.
+M: Next's the old boathouse, where the footprints are. That's where Dr Lowe's team will be working, and she's agreed to say a few words. They're making plaster casts, and they've got about four hours a day in which the water lets them. So please don't be offended if she keeps looking at her watch.
+M: After that, we climb up to the chapel. It's a stiff climb, 160 steps, and there isn't a handrail. Once you're up there, you can see three counties, and there's a bench. If your knees say no, there's a path along the bottom of the field, and you'll meet us on the other side.
+M: And we end up at the Anchor. It's been a pub since 1740, and the landlord's put photographs of the village all along the wall, one for every ten years. You can watch the streets disappear, one after another. I always find that it says more than I can in three hours. And his soup's not bad, either.
+M: Right, are we all here? 16, 17, and a dog. Hoods up, then, and follow me.
 == mcq
-Q The path was originally made for >> officers had to be able to walk along the whole length of it at night
-+ officials who were trying to stop crime.
-- fishermen who were looking for fish.
-- people who were walking for pleasure.
-Q When people see seals, they should >> Please keep quiet if you do
-+ avoid making a noise.
-- avoid taking pictures.
-- move away from them quickly.
-Q People who want to stop early should >> tell me before we reach the lighthouse
-+ inform the guide before a certain point.
-- walk back the same way.
-- telephone for a taxi themselves.
-== match | What is each place known for? Choose FIVE answers from the box.
-Gull Rock = a rescue >> All 60 people were saved
-Tinner's Cottage = an artist >> it was the home of a painter
-Harbour House = secret work >> nobody in the village was allowed to talk about it
-Penrose Farm = plants >> the fields are full of wild flowers again
-Old Mill = food production >> it's producing flour again
-x: a famous film
-x: a robbery
+Q What happened at Fallow Head last February? >> That's when 40 metres of it came down in one night // Qaya 90 milyon yaşındadır, xətt isə keçən fevraldan. ~ large part = 40 metres
++ A large part of the cliff fell down.
+- A new footpath was opened.
+- A wall was damaged in a storm.
+Q What was the effect of the wall at Easton? >> When you stop the one, you starve the other // ~ other places suffered = the villages to the south lost theirs as well
++ It caused damage in other places.
+- It made the cliffs collapse sooner.
+- It attracted more visitors.
+Q Why does Tom mention Mrs Pargeter? >> She says that she's 81, and that it's going to be a close race // ~ refuses to leave = close race
++ to give an example of someone who does not want to leave
+- to show how badly the council treats people
+- to warn people against buying a house there
+Q What is Tom most enthusiastic about at present? >> There are footprints down there // Suitilər də var, amma o izlərə sevinir. ~ traces of early people = human footprints
++ traces of people from long ago
+- the bones of dinosaurs
+- the young seals
+Q Why does the group have to leave the beach by noon? >> the tide comes in round the corner behind you // ~ way back = behind you
++ The water could cut off their way back.
+- The scientists need to work there.
+- The bus leaves at that time.
+== match | What does Tom say about each place? Choose FIVE answers from the box.
+the lighthouse = It used to stand somewhere else. >> they put it on rails and pushed it 60 metres inland // ~ somewhere else = moved
+Smugglers' Cove = Its name was invented to attract tourists. >> The name was thought up by a hotel owner // ~ invented = thought up
+the boathouse = Visitors will meet an expert there. >> she's agreed to say a few words // Dr Lowe-un komandası. ~ expert = Dr Lowe
+the chapel = It can be avoided by those who find it too tiring. >> If your knees say no, there's a path along the bottom // ~ avoided = path along the bottom
+the Anchor = Pictures there show how the area has changed. >> You can watch the streets disappear, one after another // ~ pictures = photographs
+x: It is closed at this time of year.
+x: It is privately owned.
 
-@@ Planning a psychology experiment
-A=li:Zoe, B=fe:Nathan, T=fa:Dr Kemp
-You will hear two students called Zoe and Nathan talking to their tutor about a psychology experiment.
-T: Zoe, Nathan, have a seat. You wanted to talk about your experiment on waiting.
-A: Yes. We want to find out what makes waiting feel longer or shorter.
-T: It's a nice topic. Where did the idea come from?
-B: From an airport, actually. We read about Houston airport, where passengers kept complaining that they had to wait too long for their bags. The airport took on more staff, and the waiting time went down to eight minutes. But people went on complaining.
-A: So they did something clever. They moved the arrival gates further away, so that passengers had to walk for six minutes before they got to their bags. And the complaints stopped.
-T: Even though the total time was the same. Lovely. So it's not the time that counts, it's whether you're doing something. How will you test that?
-B: We'd like to have three groups, and each person waits for exactly ten minutes. The first group has nothing to do. The second has a magazine. And the third is given a simple job, like sorting cards.
-T: And then you ask them how long it was?
-A: Yes, they estimate the time. At first we were going to ask how bored they were as well, but it's difficult to compare people's answers to that.
-T: I agree. Numbers are easier. But I see a problem. What will you tell them when they arrive?
-B: That they're taking part in an experiment about waiting.
-T: But then they'll start counting the minutes.
-A: Oh! Of course. They'd be thinking about time from the beginning, and that would spoil it.
-T: So you need a story. Tell them that the real experiment is about memory, say, and that the room isn't ready.
-B: Isn't that dishonest?
-T: It's allowed, as long as you explain everything afterwards. But you will need permission from the ethics committee. The form's not long, but they only meet once a month, so do it soon.
-A: OK. That's more urgent than I thought.
+@@ A psychology experiment about helping
+W=mi:Leonie, M=ko:Sam
+You will hear two psychology students, Leonie and Sam, planning and discussing an experiment about helping strangers.
+W: OK, Sam, I've got the video here. Are you ready to watch yourself dropping a bag of oranges 60 times?
+M: I still can't look at an orange. So what did you get? I counted 34.
+W: 34 times that somebody helped, yes. That's more than half. And before we started, we'd asked people how many out of 60 they'd expect, and they said 15.
+M: So people think that others are worse than they are. I find that quite cheering.
+W: It is, isn't it? But what I can't get over is the street. We'd assumed that it'd depend on the person. Whether they were old or young, or whether they looked kind.
+M: And in the end, it made far more difference where we did it. In the shopping street, it was hardly anyone, and round the corner, by the church, nearly everybody. The same people, 50 metres further on!
+W: Because it's quieter there. If you've got music and buses and lights coming at you from all sides, you just switch off. You simply don't see the oranges.
+M: That's what I'd like to put at the centre. It isn't that people don't care, it's that they don't notice.
+W: Agreed. Now, what about the smile? You were supposed to smile at them in half the cases.
+M: I was supposed to. By number 40, I'd lost the will to live. If you look at the video, I look like someone with toothache.
+W: So can we use that part at all?
+M: I don't think that we can. It wasn't the same smile. I'd leave it out, and say why.
+W: Fine. One variable less. And the ones who walked past, did you manage to talk to them?
+M: To 11 of them. And that was the best bit, honestly. I'd expected excuses. But most of them had a proper reason. One woman said that she'd been afraid of embarrassing me. And another one had a bad back.
+W: So from the outside, we'd have put them down as unhelpful.
+M: And they'd been thinking about me the whole time. We ought to give that a whole paragraph.
+W: Yes. And there's something else, something a bit unpleasant. A lady complained to the university. She said that we'd made a fool of her. She got down on her knees for those oranges.
+M: Oh no. What did Dr Pryce say?
+W: He wasn't angry. But he said that we should've told everybody afterwards what it was about, straight away, and offered them the chance to be taken out of the results. We only told the ones who asked.
+M: He's right. I'd have been cross as well.
 --- 26
-T: Now, let's think about the details. How are you going to find your participants?
-A: We were going to ask our friends.
-T: I wouldn't. Friends try to give you the answer that you want. Put up a notice in the library. You'll get strangers, and a better mix of ages.
-B: OK. And there's the question of phones. Everyone looks at their phone as soon as they have to wait.
-T: Ah, yes. You'll have to collect the phones at the door. Tell people that they'd disturb the equipment.
-A: And watches too, I suppose.
-T: Yes, and I'd take the clock off the wall. What about the room itself?
-B: We've booked the seminar room on the third floor.
-T: That's next to the music department. You'll hear a trumpet every five minutes. Try room 12, downstairs. It's got no windows, and it's completely silent.
-A: Good, we'll change that. How many people do we need, do you think?
-T: With three groups, 60 would be good. But first try it out with five or six people. There's always something that goes wrong.
-B: And do we have to pay them?
-T: The department has a small budget, but it's nearly empty. Offer them a coffee and a cake. That usually works.
-A: Great. And then the results. We've got to present them in week 10.
-T: Then don't leave the statistics to the last minute. I'll be away in week 9, so come and see me in week 8.
+W: So for the second round, he wants us to change a few things. I wrote them down. First, we have to put up a notice.
+M: What, "Beware of falling oranges"? Then nobody'll behave normally.
+W: No, no, afterwards. We give everybody a card, with what it's about, and an address they can write to.
+M: OK, that's easy. And the place?
+W: I'd stay with the two streets, since that's what made the difference. But he'd like us to go at different times of day. We were only ever there at lunchtime. Perhaps the people in the shopping street were just hungry.
+M: Ha! And in a hurry. Good point. So morning, noon and evening. That's a lot of oranges.
+W: That's the next thing. No more oranges. He thinks that they're too funny. People laughed, and then they help because they're in a good mood. He suggested papers. A folder that comes open.
+M: On a windy day, that'd be a nightmare. But he's got a point, it's more serious. And I could use the same folder every time.
+W: And you're not going to be the one who drops it.
+M: Oh, thank goodness. Why not?
+W: Because you're a tall young man with a beard, and it might be different for somebody else. We need four people, at least. My grandmother's volunteered.
+M: Your grandmother? Is she reliable?
+W: She was an actress for 30 years. She'll cry, if you want her to.
+M: I'm looking forward to that. And what are we going to measure? Just yes or no again?
+W: That's too crude, he says. We should time it. How many seconds until somebody bends down. Then you can see a difference even where everybody helps.
+M: That makes sense. So I'd be standing on the other side of the road with a stopwatch.
+W: And with a camera, so that we can check it. You'd have to ask the council, though, for the filming. It's a public place.
+M: I'll write to them today. And when do we want to have it finished?
+W: The poster's due on the 9th of March. So I'd say that we collect the data in the first two weeks of February, before the half-term holiday, when the streets are full of children.
+M: Children would be brilliant, though. They always help.
+W: That's just what I mean. We'd get lovely results, and they wouldn't mean a thing.
 == mcq
-Q What happened at Houston airport? >> They moved the arrival gates further away
-+ Passengers had to walk further.
-- Passengers got their bags sooner.
-- Passengers were given something to read.
-Q In the experiment, the third group of people will >> the third is given a simple job, like sorting cards
-+ carry out a task.
-- read a magazine.
-- do nothing.
-Q Why did the students decide not to ask people how bored they were? >> it's difficult to compare people's answers to that
-+ It would be hard to compare the results.
-- People might not answer honestly.
-- It would take too much time.
-Q What problem does the tutor notice? >> they'll start counting the minutes
-+ People will be aware of time from the start.
-- Ten minutes is too short.
-- The groups are too different.
-Q What should the students do soon? >> they only meet once a month, so do it soon
-+ apply for permission
-- write a story about memory
-- arrange a meeting with the staff of the airport
-== match | What does the tutor advise the students to do about each of the following? Choose FIVE answers from the box.
-participants = look for people they do not know >> You'll get strangers, and a better mix of ages
-phones = take them away from people >> You'll have to collect the phones at the door
-room = choose a quieter one >> it's completely silent
-first test = use a small number of people >> first try it out with five or six people
-payment = give people food and drink >> Offer them a coffee and a cake
-x: ask the department for more
-x: put a clock in it
+Q What did people think before the experiment? >> they said 15 // Əslində 34 nəfər kömək edib. ~ fewer = 15
++ that fewer people would help
+- that nearly everybody would help
+- that older people would help more
+Q What had the greatest influence on the results? >> it made far more difference where we did it // ~ location = where we did it
++ the location
+- the age of the passers-by
+- the time of day
+Q Why will the results about smiling not be used? >> It wasn't the same smile // ~ consistently = the same
++ Sam did not do it consistently.
+- Most people did not see it.
+- The video was of poor quality.
+Q What did Sam learn from people who had not helped? >> most of them had a proper reason // Bəhanə gözləyirdi. ~ understandable = proper
++ Many had understandable reasons.
+- Most of them had not noticed anything.
+- They felt guilty about it.
+Q What did Dr Pryce criticise? >> he said that we should've told everybody afterwards what it was about // ~ not informed = should've told
++ Not all of the participants were informed afterwards.
+- The students had asked too many people.
+- The students had not asked for permission.
+== notes ONE WORD ONLY | Changes for the second round
+- After the experiment, everybody is given a [[card#Üstündə məqsəd və ünvan yazılıb.]] with information
+- Instead of oranges, somebody will drop a [[folder#Portağal gülməlidir, nəticəyə təsir edir.]] with papers
+- One of the actors will be Leonie's [[grandmother#30 il aktrisa olub.]]
+- The new results will be measured in [[seconds#Sadəcə "hə/yox" çox kobuddur. ~ measured = time it]]
+- Sam has to ask the [[council#İctimai yerdə çəkiliş üçün.]] for permission to film
 
-@@ Lecture: how tea conquered Britain
-L=em:Lecturer
-You will hear part of a lecture about the history of tea in Britain.
-L: Hello, everyone. If you ask people to name something typically British, many of them will say tea. But for most of its history, Britain had never heard of it. So how did a leaf from the other side of the world become a national habit? That's my subject today.
-L: Tea had been drunk in China for well over a thousand years before the first cup was sold in London, in the 1650s. It was sold in coffee houses, and it was advertised as a medicine, which was supposed to cure headaches, among other things. It was extremely expensive. In rich homes it was kept in a wooden box with a lock, and the lady of the house carried the key.
-L: What made it fashionable was a marriage. In 1662 King Charles II married Catherine of Braganza, a princess from Portugal, where tea was already popular at court. She brought a chest of it with her, and soon all the ladies of the court were drinking it.
-L: For the next hundred years, tea was heavily taxed, sometimes at more than 100 per cent. And as you'd expect, that led to smuggling. By the 1770s, more tea was coming into the country secretly than legally. Whole villages were involved, and tea was even hidden in churches. It was also mixed with other things to make it go further, such as dried leaves from hedges, or even sheep's droppings. In 1784, the government at last gave up, and cut the tax from 119 to 12.5 per cent. Smuggling stopped almost overnight.
-L: So by 1800 tea was cheap enough for ordinary people. And here we come to an interesting argument. Some historians believe that tea made the Industrial Revolution possible. Cities were growing fast, and the water in them was dangerous to drink. Tea has to be made with boiling water, which kills germs. And before tea, the usual drink for workers had been beer, even at breakfast. If you're looking after a dangerous machine, tea is obviously a better idea. With milk and sugar in it, it also provided energy for a long day. It's a neat theory, although it's very hard to prove.
-L: All this tea still came from China, and China didn't want to buy anything from Britain in return, except silver. The British found a terrible solution. They sold opium, grown in India, to Chinese smugglers, and that led to two wars. At the same time, they looked for a way to grow tea themselves. In 1848 the East India Company sent a Scottish plant collector, Robert Fortune, to China. He shaved his head, and wore Chinese clothes. He managed to send 20,000 young plants to India, together with some experienced workers. In the end, most of those plants died. But the workers' knowledge was what counted, and with a local variety from Assam, India became the biggest producer in the world.
-L: Let me finish with two inventions, both of which happened by accident, or so the story goes. In 1904, at a fair in the United States, it was so hot that nobody wanted a hot drink, so a tea merchant put ice into it. And a few years later a New York merchant, Thomas Sullivan, sent out samples of tea in small bags made of silk. He meant his customers to open them. But they put the whole thing in the pot. Today, about 96 per cent of the tea drunk in Britain is made with a bag.
-== notes ONE WORD ONLY | Tea in Britain
-## The first hundred years
-- 1650s: tea was sold in coffee houses as a [[medicine]]
-- In rich houses it was kept in a box with a [[lock]]
-- It became popular through a queen who came from [[Portugal]]
-- High taxes led to smuggling; tea was sometimes hidden in [[churches]]
-## Tea and industry
-- Tea was safer than water in cities, because boiling destroys [[germs]]
-- It replaced [[beer]] as the usual drink of workers
-## Tea and trade
-- China would only accept [[silver]] as payment
-- 1848: Robert Fortune sent plants to India, but the [[knowledge]] of the workers was more important
-## Two inventions
-- 1904: tea was served with [[ice]] for the first time at an American fair
-- The first tea bags were made of [[silk]]
+@@ The long journey of tea
+M=is:Lecturer
+You will hear part of a lecture about the history of tea.
+M: Good afternoon. I see that several of you've brought a cup with you, so I needn't apologise for the subject. After water, it's the most widely drunk liquid in the world, around three billion cups a day. And all of it, whether it's green, black or white, comes from the leaves of one and the same bush. What makes the difference is only what's done to them afterwards.
+M: According to the legend, it was discovered in 2737 BC by the Chinese emperor Shen Nong, when some leaves blew into his pot of boiling water. It's a pretty story, and suspiciously exact. What we do know is that in the south-west of China, people were at first eating it, as a vegetable, with salt and ginger. As a drink, it was initially regarded as a medicine. It was Buddhist monks who spread it, since it helped them to stay awake while they were meditating, and it was they who brought it to Japan.
+M: For centuries, it was traded not in little bags but in bricks. The leaves were steamed, pressed and dried, and you broke off a piece when you needed it. Those bricks were so hard-wearing that in Mongolia and Siberia they were used as money until well into the 20th century. In times of famine, you could eat your savings.
+M: How did it get to Europe? The Dutch were the first to bring it, in 1610, and in the beginning, it was wildly expensive. In English country houses, it was kept in a locked box, and the lady of the house wore the key round her neck. But the English took to it like no one else, and by 1750 it had become the national drink. That had practical consequences. To make tea, you've got to boil the water, and boiling kills germs, though nobody knew that at the time. Some historians think that tea was one of the reasons why London could grow as fast as it did without being wiped out by disease.
+M: The government loved it, too, because it could be taxed. At one point, the tax was 119 per cent. The result was that more tea was smuggled into the country than was brought in legally, and respectable people, including clergymen, had it delivered at night. Some of what they got was mixed with sawdust, or with leaves from the hedge, dyed green with copper. And in Boston, in 1773, a tax on tea caused people to throw 342 chests of it into the harbour, and that led to a war, and to a country that's been drinking coffee ever since.
+M: There was one great problem. China had what the British wanted, but the Chinese didn't want anything that the British had, except silver. By 1800, the silver was running out. So British merchants started to sell opium in China, against the law of that country, and they went to war twice to defend that trade. It isn't something that's printed on the packet.
+M: At the same time, the British were looking for a way of growing tea themselves. In 1848, they sent a Scottish gardener by the name of Robert Fortune to China. He shaved his head, put on Chinese dress and travelled to regions that no foreigner was allowed to enter. He came back with 20,000 plants and, what was even more valuable, with eight experienced workers. The plants travelled in glass cases, like miniature greenhouses. Within a couple of generations, India was producing more than China. Forests were cleared for it, and hundreds of thousands of labourers were brought in, who often lived in conditions that weren't far removed from slavery.
+M: The tea bag, by the way, was an accident. In 1908, a New York merchant called Thomas Sullivan sent his customers samples in little silk bags. They were supposed to open them. Instead, they dropped the whole thing into the pot and then wrote to complain, not about the bag, but that the silk was too fine. These days, many of them contain plastic, and one single bag can release billions of tiny particles into your cup.
+M: I don't want to spoil it for you. But I think that a cup of tea's a rather good way of studying history. You've got China in it, and India, and Holland and Boston, a few wars and a locked box. All I'm asking of you is that you should taste it. We'll do the same with sugar on Thursday, and I'm afraid that it'll be a good deal more bitter.
+== notes ONE WORD ONLY | The long journey of tea
+## In Asia
+- At first, the leaves were eaten as a [[vegetable#Duz və zəncəfillə.]]
+- Tea was spread by [[monks#Yuxusuz qalmağa kömək edirdi. ~ spread = brought it to Japan]], who wanted to stay awake
+- In Mongolia and Siberia, bricks of tea were used as [[money#Aclıqda "əmanətini" yemək olurdu.]]
+## In England
+- Because of its price, tea was kept in a locked [[box#Açarı evin xanımı boynunda gəzdirirdi.]]
+- Tea may have protected people in London from [[disease#Su qaynadılırdı, mikroblar ölürdü. ~ protected = without being wiped out]]
+- Because of the high [[tax#119 faiz. Nəticədə qaçaqmalçılıq çoxalıb.]], a lot of tea was smuggled
+## Trade and production
+- The Chinese only accepted [[silver#Sonra ingilislər tiryək satmağa başlayıb. ~ only accepted = didn't want anything except]] as payment
+- Robert Fortune, who was a [[gardener#Şotlandiyalı, çinli paltarı geyinib.]], brought plants and workers to India
+- He transported the plants in cases made of [[glass#Kiçik istixana kimi.]]
+- The first tea bags were made of [[silk#Əslində nümunə idi, açmaq lazım idi.]]

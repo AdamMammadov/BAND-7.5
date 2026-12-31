@@ -1,189 +1,207 @@
-# L08 | A dental appointment, a museum map, urban gardens and early photography
+# L08 | Registering with a dentist, the plan of a science museum, a study of gardens on city roofs and the birth of photography | rev2
+
 @@ Registering with a dentist
-W=is:Receptionist, M=pu:Patient
-You will hear a telephone conversation between a man and a receptionist at a dental clinic.
-W: Good morning, Parkside Dental Clinic. How can I help?
-M: Hi. I've just moved to the area, and I need to find a dentist. Are you taking new patients?
-W: We are, yes. I can register you over the phone, if you've got five minutes.
-M: Great.
-W: What's your full name, please?
-M: Ryan Copeland. C-O-P-E-L-A-N-D.
+W=ae:Receptionist, M=ge:Patient
+You will hear a telephone conversation between a receptionist at a dental practice and a man who would like to register as a patient.
+W: Park Row Dental Practice, good morning.
+M: Good morning. I've just moved here, and I'm looking for a dentist. A lady at my new office said that you might be taking people on.
+W: We are at the moment, yes. We've got a new dentist who joined us last month, so there's a bit of space. Is there anything urgent, or is it just for a check-up?
+M: I've lost a filling. It was a popcorn accident. It doesn't exactly hurt, but I can't drink anything cold, and I'm chewing on the other side.
+W: Then I wouldn't want to leave that for too long. Let me take down your details, and then we'll see what we can find. What's your surname?
+M: It's Lindqvist. My grandfather was Swedish. L, I, N, D, Q, V, I, S, T. There's no U after the Q, whatever your computer tells you.
+W: It's underlined it in red already. And your first name?
+M: Edmund.
 W: And your date of birth?
-M: The 3rd of August, 1994.
-W: Thank you. What's your address, Ryan?
-M: It's Flat 5, 62 Weaver Street.
-W: And the postcode?
-M: Oh, I'm still learning that. It's LN4 7QT.
-W: Lovely. And what do you do?
-M: I'm a chef. I've just started at the new hotel by the river.
-W: Oh, I've heard it's very good. How did you hear about us, by the way? Was it the website?
-M: No, a neighbour recommended you, actually. She said you were very gentle.
-W: That's nice to know. Now, when did you last see a dentist?
-M: It must be about 2 years ago. I know I should go more often.
-W: Don't worry, you're not the only one. And are you having any problems at the moment?
-M: I'm not in pain, but one of my back teeth is sensitive when I drink something cold.
-W: OK, I'll note that down. Sensitive to cold. The dentist will take a look at it.
---- 7
-W: Do you have any medical conditions that we should know about? Asthma, diabetes, anything like that?
-M: No, I'm pretty healthy. I'm allergic to penicillin, though.
-W: That's important. Is that penicillin only, or other medicines as well?
-M: Only penicillin.
-W: Fine. Now let's find you an appointment. The first one is a check-up, and it takes about 40 minutes. How about next Tuesday at 11?
-M: I start work at 10, I'm afraid. Do you have anything earlier in the day?
-W: We open at 8. I've got Thursday at 8:20. Would that suit you?
-M: Yes, 8:20's perfect.
-W: You'll be seeing Doctor Novak. She's been with us for years.
-M: Good. And how much will it cost?
-W: The check-up is £55, and that includes an X-ray. If you need a filling or anything else, she'll tell you the price first.
-M: OK. Do I pay on the day?
-W: Yes, by card, please. We don't accept cash any more. And if you have to cancel, let us know at least 24 hours before. Otherwise we have to charge you £20.
-M: That's fair. Do I need to bring anything?
-W: Could you write down the name of any medicine you're taking? And arrive ten minutes early, because there's a form to sign.
-M: Sure. And where exactly are you? My phone says Mill Lane, but I couldn't see you when I walked past.
-W: Everybody says that. We're on the first floor, above the bookshop. The door's on the left-hand side.
-M: Above the bookshop. Got it. Thanks a lot.
-W: You're welcome. See you on Thursday.
-== form ONE WORD AND/OR A NUMBER | Parkside Dental Clinic: new patient
-| Name | Ryan [[Copeland]] |
-| Date of birth | 3 [[August]] 1994 |
-| Address | Flat 5, 62 [[Weaver]] Street |
-| Job | [[chef]] |
-| How patient heard about us | recommended by a [[neighbour/neighbor]] |
-| Last visit to a dentist | [[2/two]] years ago |
-== notes ONE WORD AND/OR A NUMBER | Appointment
-- Allergic to [[penicillin]]
-- Thursday at [[8:20/8.20]] am with Dr Novak
-- Cost: £[[55]], including an X-ray
-- The clinic is above a [[bookshop]] in Mill Lane
+M: The 17th of April, 1986.
+W: Thank you. Your address?
+M: It's flat 9, Weaver's Court, Mill Lane.
+W: Oh, that's just round the corner. Are you taking any medicine at present?
+M: Only something for my hay fever. Tablets. I used to be on something for my blood pressure, but I gave up a stressful job, and that was the end of that.
+W: I'm glad to hear it. And have you ever had a bad reaction to anything? An injection, for instance?
+M: Now that you mention it, yes. Penicillin. I came out in a rash when I was about 12. They told me never to take it again.
+W: I'll put that at the top in capital letters. And when did you last see a dentist? Be honest.
+M: Ah. It'd be three years ago. Possibly four. No, it was before my sister's wedding, so it's four.
+W: You'd be surprised how many people I get who say "last summer" and then can't tell me which one. And is there anything that we should know about you as a patient? Some people get very anxious.
+M: I'm not wild about it. It's the noise, more than anything. If I could listen to music, I'd be all right.
+W: That's no trouble at all. Just bring your headphones.
+--- 6
+W: Now, let me have a look. For the filling, I could offer you tomorrow at ten to nine, with Dr Osei, or Thursday at quarter past four with Dr Marsh.
+M: Tomorrow I've got to be in Leeds all day. Could I take the Thursday?
+W: Thursday at 4.15, then. Allow about 40 minutes. He'll want to take an X-ray as well, since we haven't got anything on you.
+M: That's fine. Should I ask my old dentist for my records? He was in Norwich.
+W: That'd be very helpful. They won't send them to us directly without your signature, so you'd have to write to them yourself. An email will do.
+M: I'll do it this evening. And what's it going to cost me?
+W: As a new patient, you pay £48 for the first examination, and that includes the X-ray. The filling depends on the size. It's between 90 and 160 for a white one. He'll give you the exact price before he starts, so you won't be in for a shock.
+M: Apart from the shock of the price.
+W: Well, yes. If you're planning to stay with us, have a think about our membership. It's £14 a month. For that, you get two check-ups a year and two visits to the hygienist, and there's 20 per cent off everything else, starting with this filling, if you join on the day.
+M: That does sound worth it. Is there a minimum period?
+W: One year, and after that you can leave whenever you like. I'll put a leaflet in the envelope with the form.
+M: Is there a form? I thought I'd just given you everything.
+W: I wish. There's a medical questionnaire, it's four pages. You can do it online, or come ten minutes early and do it here. But I'd warn you that the pen's on a chain, and the chain's very short.
+M: I'll do it at home, then. And how do I get in? I walked past yesterday, and I only saw a hairdresser's.
+W: That's us, or rather, we're above it. You go through the blue door to the left of the shop. There's a lift, but it's been temperamental lately, so if you can manage the stairs, I'd take those.
+M: And what if I have to cancel?
+W: Just give us 24 hours' notice. Otherwise there's a charge of £25. We send you a text two days before, so that you don't forget.
+M: Very good. And in the meantime, is there anything I can do about the tooth?
+W: Keep it clean, and don't eat anything sticky. They sell a sort of temporary filling at the chemist's. It isn't beautiful, but it'll keep the cold out until Thursday. And I'd stay away from the cinema.
+M: I've learnt my lesson. Thank you very much.
+== form ONE WORD AND/OR A NUMBER | Park Row Dental Practice: new patient
+| Reason for calling | has lost a [[filling#Popkorn yeyəndə düşüb.]] |
+| Surname | [[Lindqvist#Q-dan sonra U yoxdur: L, I, N, D, Q, V, I, S, T.]] |
+| Date of birth | 17th [[April#1986-cı il.]] 1986 |
+| Allergy | [[penicillin#12 yaşında səpgi verib. ~ allergy = bad reaction]] |
+| Last visit to a dentist | [[4/four@so it's four#Əvvəl üç deyir, sonra bacısının toyunu xatırlayıb düzəldir.]] years ago |
+== notes ONE WORD AND/OR A NUMBER | Information for the patient
+- Appointment with Dr Marsh on [[Thursday#Sabah Leeds-də olacaq.]] at 4.15 p.m.
+- The first examination costs £[[48@you pay £48 for the first examination#X-ray də daxildir. 90-160 plombun qiymətidir.]]
+- Members pay £14 a month for at least one [[year@One year, and after that you can leave whenever you like#~ at least = minimum period]]
+- The entrance is a [[blue@You go through the blue door#Bərbərin solunda.]] door next to the hairdresser's
+- Until the appointment, a temporary solution can be bought at the [[chemist's/chemist/chemists/pharmacy@at the chemist's#~ temporary solution = temporary filling]]
 
-@@ A tour of a science museum
-S=he:Guide
-You will hear a guide welcoming visitors to a science museum.
-S: Hello, everybody, and welcome to the Newbridge Science Museum. I'm Amy, and I'm one of the guides. I'd like to tell you a few things about the museum, and then we'll look at the map together so that nobody gets lost.
-S: The museum's been here since 1932. It was started by a doctor called Henry Vance, who'd spent his life collecting medical instruments. At first it was open only to students of medicine. When he died he left everything to the city, on one condition, that nobody should ever have to pay to see it. And that's why there's still no entrance fee today.
-S: A lot of people think of us as a children's museum. It's true that we get about 300 school groups a year, but what you may not know is that adults without children now make up more than half of our visitors. That's mainly because of our late evenings. On the last Thursday of the month we stay open until ten, with talks, music and a bar.
-S: This year's big exhibition is about sleep. It'll be here until the end of October. You can lie down in a bed from ancient Egypt, well, a copy of one, and there's a machine that shows you what your brain is doing when you relax. There's a small charge for this one, £6, because we have to pay for the objects that we've borrowed.
-S: Now, some advice. If you've only got a couple of hours, don't try to see everything. Pick two galleries and enjoy them. The mistake that most people make is to start on the ground floor and work their way up, and by the time they reach the really good things at the top, they're exhausted. So start at the top.
---- 15
-S: OK, let's look at the map. This shows the ground floor. We're standing in the entrance hall, at the bottom of the map. There's a wide corridor which runs from here straight up to the back of the building, and another one that crosses it in the middle. So the floor is divided into four parts.
-S: Some of you asked about the lockers. You can't take large bags into the galleries. From the entrance hall, the lockers are immediately on your left, the small room in the bottom left-hand corner.
-S: The space gallery is everyone's favourite. Go up the main corridor to the place where the two corridors cross, and turn right. It's the round room at the end of that corridor, on the right-hand edge of the map.
-S: The sleep exhibition is in the biggest room on this floor. Go past the crossing and carry on. It fills the whole of the top left-hand part of the building.
-S: Then, the workshop, where you can try some experiments yourself. That's in the bottom right-hand part. There are two rooms there. The one nearest to the entrance is the shop, and the workshop is behind it, next to the crossing.
-S: If you want to have a picnic, please don't do it in the galleries. There's a picnic area outside. Go right to the end of the main corridor and through the glass doors, and you'll find tables in the garden at the back.
-S: And lastly, the first-aid room. I hope you won't need it. It's in the top right-hand part of the building. From the crossing, go up the main corridor, and it's the first door on your right, before you get to the lifts.
-S: Any questions? No? Then have a wonderful time.
+@@ The plan of a science museum
+W=no:Guide
+You will hear a guide at a science museum speaking to a group of visitors before they go round on their own.
+W: Good morning, and welcome to Discovery House. My name's Priyanka, and I'm going to talk to you for about five minutes, and then I'll let you loose. We used to give people a tour that lasted two hours, and then we watched the faces of the children, and we stopped.
+W: Let me tell you what's different here. In most museums, there's a sign that says "Please do not touch". We've only got one of those, and it's on the door of my office. Everything else you can push, pull, climb into and, now and again, break. We've got a workshop with four people in it who do nothing but mend things. When we opened in 1998, the experts gave us six months. They said that children would wreck the place. What they hadn't reckoned with was the grandparents, who are considerably worse.
+W: The building itself was a telephone exchange, by the way, which is why the walls are so thick. If your phone doesn't work in here, that's not a fault, and we've decided to regard it as an advantage. If you get separated from your family, the meeting point's the big clock in the entrance hall.
+W: There's one thing I'd particularly recommend today. Usually at half past 11 we do the show with the lightning machine, but I'm sorry to say that it's had one flash too many, and it's waiting for a part from Germany. Instead, Dr Yilmaz from the university's going to freeze various objects with liquid nitrogen, including, she's promised me, a banana that you can use as a hammer. It's in the lecture theatre in the basement, and there are only 80 seats, so I'd get there early. You don't need to pay extra.
+W: And if you've got under-fives with you, a word of advice. Please don't start with the space gallery. I know that they'll all want to. But it's dark, and it's loud, and we have tears in there every single day. Go in the afternoon, when it's quieter, and we turn the sound down at three o'clock especially for them.
+W: You'll have been given a wristband at the desk. Do hang on to it. It isn't just your ticket, it also stores the results of your experiments, how fast you can run, how loud you can shout and so on, and when you get home, you can look them up on our website and compare yourself with a cheetah.
+--- 16
+W: Now, if you look at the plan I've handed out, I'll explain where everything is. We're standing in the entrance hall, at the bottom, in the middle. The shop's on your right as you come in, and I'm sure you'll find that without any help.
+W: You'll want to get rid of your coats and bags first. The cloakroom's on the left, and it's the room directly opposite the shop, so right down in the corner. The lockers take a pound coin, which you get back.
+W: Then go straight up the hall until you come to the big crossing in the middle. If you turn right there and follow the corridor to the end, you'll come to a round room. That's the space gallery that I was talking about. There's no other round room in the building, so you can't miss it.
+W: If you turn left at the crossing instead, and go right to the end, there's a small room built into the outer wall. That used to be the operator's cabin, and now it's our mirror room. It's only got space for six people at a time, and you may have to queue. It's worth it, though. I've seen a judge pulling faces in there.
+W: The biggest room in the building's in the top left-hand part, and it's got our exhibition on the human body. You can walk through a heart in there, and it beats. A lot of people think it's in the room below that, on the other side of the corridor, because that's what it says in the old guidebook. That one's closed at the moment, we're building a new exhibition about bridges in there.
+W: And where can you eat? The café's shut on Mondays, I'm afraid. But if you've brought something with you, go straight up through the crossing and out by the glass doors at the back. There are tables under the trees out there, and the ducks are very well trained. If it's raining, we'll open one of the classrooms for you.
+W: And one last thing, just in case. If anybody bumps their head, and somebody will, the first-aid room's at the top, to the right of the glass doors as you face them. It's the one next to the lifts. There's always somebody in there, and they've got excellent stickers.
+W: So, that's it. Off you go, and please, do touch.
 == mcq
-Q Why is there no entrance fee? >> on one condition, that nobody should ever have to pay to see it
-+ The museum's founder did not want people to pay.
-- The city wants to attract more students.
-- The museum earns enough from its exhibitions.
-Q What does the guide say about the visitors? >> adults without children now make up more than half of our visitors
-+ Most of them are adults who come without children.
-- Most of them come with a school group.
-- Most of them come in the evening.
-Q What is true of the exhibition about sleep? >> There's a small charge for this one
-+ Visitors have to pay to see it.
-- It contains a real Egyptian bed.
-- It will stay in the museum permanently.
-Q What does the guide advise people to do? >> So start at the top
-+ begin on the highest floor
-- visit every gallery quickly
-- buy a guidebook
-== map museum | Label the map below. Choose the correct letter, A-H.
-lockers = G >> the small room in the bottom left-hand corner
-space gallery = E >> It's the round room at the end of that corridor
-sleep exhibition = B >> It fills the whole of the top left-hand part
-workshop = F >> the workshop is behind it, next to the crossing
-picnic area = A >> tables in the garden at the back
-first-aid room = D >> it's the first door on your right, before you get to the lifts
+Q What did the experts expect when the museum opened? >> They said that children would wreck the place // ~ damaged = wreck
++ The objects would soon be damaged.
+- Hardly anybody would come.
+- Adults would not enjoy it.
+Q Why do mobile phones often not work in the building? >> which is why the walls are so thick // Bina keçmiş telefon stansiyasıdır. ~ construction = thick walls
++ because of the way it was constructed
+- because the museum blocks the signal
+- because of the experiments
+Q What will happen at half past 11 today? >> freeze various objects with liquid nitrogen // İldırım maşını xarabdır. ~ very low temperatures = freeze
++ a demonstration with very low temperatures
+- a show with electric flashes
+- a talk about the history of the building
+Q What does Priyanka advise parents of small children to do? >> Go in the afternoon, when it's quieter // Saat üçdə səsi azaldırlar. ~ later in the day = in the afternoon
++ visit one of the galleries later in the day
+- leave the children with the staff
+- begin with the space gallery
+Q What can visitors do with their wristbands? >> when you get home, you can look them up on our website // ~ see their results = look them up
++ see their results on the internet
+- pay in the shop
+- open the lockers
+== map museum | Label the plan below. Choose the correct letter, A-H.
+cloakroom = G >> it's the room directly opposite the shop // Shop sağ aşağıdadır, deməli sol aşağı künc: G.
+mirror room = C >> there's a small room built into the outer wall // Kəsişmədən sola, dəhlizin sonu: C. Sağdakı dəyirmi otaq kosmos zalıdır.
+exhibition on the human body = B >> The biggest room in the building's in the top left-hand part // Yuxarı solda ən böyük otaq: B. Aşağısındakı (H) hazırda bağlıdır.
+picnic area = A >> out by the glass doors at the back // Şüşə qapıdan çöldə, ağacların altında: A.
+first-aid room = D >> It's the one next to the lifts // Liftlərin yanında: D.
+x: F
 
-@@ Students discuss urban gardens
-A=sa:Olivia, B=da:Sam
-You will hear two students called Olivia and Sam talking about a field trip to community gardens in a city.
-A: So, Sam, what did you think of the field trip? I thought four gardens in one day was a lot.
-B: It was, but I'm glad we did it. You can read about urban gardening for weeks, and you still don't understand it until you see it.
-A: True. Which one did you like best?
-B: I know everybody loved the one on the roof of the car park, because of the view. But for me it was the one beside the railway. It's not pretty at all, but I've never seen so many different people working together.
-A: Yes, there must have been ten languages being spoken there. For me that was the real surprise of the day. I thought community gardens were about vegetables. But when you ask people why they come, hardly anyone mentions food. They come because they're lonely.
-B: Mmm. That woman who'd lost her husband. She said it had saved her life.
-A: I know. Now, we need to connect this with the reading. Do you remember the article by Lindqvist?
-B: The one that says gardens push up house prices? I thought it was very convincing. As soon as an area gets greener, rents rise, and the people who made the garden can't afford to live there any more.
-A: I wasn't so sure. Her data's all from New York. I don't think you can just assume that it's the same here.
-B: Fair enough. But it's certainly something we should ask about. Did anyone at the gardens mention it?
-A: The man at the school garden did. He said the council had offered them the land for only three years, and after that it could be sold. That's what he worries about, not the soil or the weather.
-B: Right, so they never know if they'll still be there. No wonder nobody plants fruit trees.
-A: Exactly. That's a great detail. Let's put that in.
+@@ A study of gardens on city roofs
+W=li:Dr Amari, M=fa:Callum
+You will hear a student called Callum discussing a study about gardens on roofs with his tutor, Dr Amari.
+W: Callum, come in. I've just been reading your piece about the roof gardens. I hadn't realised that you'd actually worked on one.
+M: Every Saturday since March. It's on top of a car park behind the station. I've got the muscles to prove it, you've got to carry the soil up six floors.
+W: So you're not exactly a neutral observer.
+M: No. I did wonder whether that was a problem.
+W: It's only a problem if you hide it. Put it in the first paragraph. There's something that you can see from the inside that nobody with a clipboard would ever notice. But it does mean that you've got to be twice as strict with yourself when it comes to the results.
+M: That's just it. I went in thinking that they're wonderful for the climate. They hold back the rainwater, they cool the building down, there are bees.
+W: And they don't do that?
+M: They do. But I did the sums. All the roof gardens in the city together make up less than one per cent of the roofs. As far as the temperature of the city's concerned, you'd never notice the difference.
+W: That must have been a blow.
+M: It was, at first. And then I looked at the interviews again. I'd asked everybody the same question, "What would you miss if it closed tomorrow?" I thought that they'd say the tomatoes. Hardly anybody said the tomatoes. They said "Tuesday". They said "Mr Kowalski". There's an old man who lost his wife, and he hadn't spoken to a soul for five months. Now he's in charge of the compost.
+W: So the subject of your study isn't the climate at all.
+M: I think it's loneliness. But can I just change it? I've already handed in the outline.
+W: You wouldn't be the first. An outline's a promise to think, not a promise to be right. Write me half a page to explain what's changed, and I'll sign it.
+M: That's a relief. And what about the literature? I've read 30 articles on insulation.
+W: Well, you'll know what to talk about at parties. I'd keep two of them. There's a very good book by a sociologist called Oldenburg, about places that are neither home nor work. Cafés, barber shops. Have a look at that.
+M: I'll get it from the library. Is there anything else you weren't happy with?
+W: There's one gap that struck me. You talked to the people who come. You've got 24 of them. But that building's surrounded by blocks of flats. There must be hundreds of people who look down on that garden every day and have never set foot in it. Why not?
+M: I've never asked myself that. I assumed they weren't interested.
+W: You might be right. Or they may think that it's a private club. Is there a sign at the bottom?
+M: There's a door with a code. Oh dear.
 --- 26
-B: OK, so for the assignment we have to compare the four gardens. Let's quickly agree on the main point for each.
-A: The roof garden first. It's beautiful, but I looked at their accounts. They sell salad to expensive restaurants, and they've got three paid gardeners.
-B: So it's basically a business.
-A: Yes. I'd describe it like that. A business, and a good one.
-B: Then the railway garden. For me the key thing is how it's run. There's no manager. Everyone meets on the first Sunday of the month, and they vote on everything.
-A: Right. It's the most democratic of the four. And the school garden?
-B: Well, the children learn a lot, but did you notice what happened to the food? In August, when it's all ready, the school's closed. Most of it had rotted.
-A: Yes, what a waste. That's the weak point there. Then the last one, next to the hospital.
-B: That's the only one where they're doing proper research. A doctor from the hospital measures the patients' blood pressure before and after they've worked there.
-A: And it's been going on for five years, so there's real evidence.
-B: I think we've got enough. How shall we begin? With some history?
-A: I'd rather start with the woman we met. A real person, and then the bigger picture.
-B: Good. I like that.
+W: So, let's work out how you're going to go about it. When do you have to hand it in?
+M: On the 30th of April. That's nine weeks.
+W: That's enough, if you're sensible. What comes first?
+M: I suppose I ought to talk to the neighbours. The ones who only look down.
+W: How would you get hold of them? You can't very well shout.
+M: I could put a card through every letterbox. "What do you think of when you see the garden?" With a stamp on it.
+W: Oh, that's a nice open question. But who writes cards these days? I'd ring the doorbells. Two evenings, and you'll have 20 answers. And take a tomato with you, people are friendlier when they've got something in their hands.
+M: It's February, Dr Amari.
+W: Then honey. You've got bees, haven't you?
+M: We do have honey! OK. So first the neighbours. Then I'd want to go back to three of the gardeners and talk to them for longer. Mr Kowalski, if he's willing.
+W: Ask him, but let him choose whether his name appears. And don't use a recorder straight away. Let him show you the compost first.
+M: And after that, I'd do the drawing. I'd like to show who knows whom. A kind of map, with a dot for every person, and lines between them. How it was in March, and how it is now.
+W: That's excellent. You'd see the whole argument at a glance. Be careful with it, though. If there's a dot without any lines, everyone who's in the garden will know who that is.
+M: I hadn't thought of that. I could leave out the ages, and use letters.
+W: Even letters won't help with only 24 people. Show it to them before you print it. If they don't object, you're on the safe side.
+M: Right, so I'd invite them all to have a look. On a Saturday, on the roof.
+W: Perfect. And only then do you write it up. How long is it supposed to be?
+M: 8,000 words. I've already got 9,000, but most of them are about insulation.
+W: Then you know where to begin with the scissors. And Callum, that code on the door. Who decides about that?
+M: The committee. I'm on it, actually.
+W: Well then. It isn't every day that a dissertation opens a door. Literally, I mean.
 == mcq
-Q Which garden did Sam like best? >> for me it was the one beside the railway
-+ the one near the railway
-- the one on a roof
-- the one at a school
-Q What surprised Olivia about the people in the gardens? >> They come because they're lonely
-+ Their main reason for coming was social.
-- They were mostly retired.
-- They knew very little about plants.
-Q What is Olivia's opinion of Lindqvist's article? >> I don't think you can just assume that it's the same here
-+ Its conclusions may not apply to other places.
-- Its data is too old.
-- Its argument is completely convincing.
-Q What is the man at the school garden worried about? >> after that it could be sold
-+ losing the land
-- the quality of the soil
-- the cost of the plants
-Q Why does nobody plant fruit trees in the school garden? >> they never know if they'll still be there
-+ The future of the garden is uncertain.
-- There is not enough space.
-- The council does not allow it.
-== match | What do the students say about each garden? Choose FOUR answers from the box.
-roof garden = It is run in order to make a profit. >> So it's basically a business
-railway garden = Decisions are made by everyone. >> they vote on everything
-school garden = Its produce is not used well. >> Most of it had rotted
-hospital garden = Its effects are being studied. >> That's the only one where they're doing proper research
-x: It is too small.
-x: It is about to close.
-== short NO MORE THAN TWO WORDS
-What will the students describe at the start of their assignment? = a woman/woman/the woman/one woman@I'd rather start with the woman we met
+Q What does Dr Amari say about Callum's work in the garden? >> Put it in the first paragraph // ~ mention openly = not hide it
++ He should mention it openly.
+- He should give it up for the time of the study.
+- It makes his results worthless.
+Q What did Callum find out about the effect on the climate? >> you'd never notice the difference // Bütün damların 1 faizindən azı. ~ too small = never notice
++ It is too small to matter for the city.
+- It is greater than expected.
+- It has never been measured.
+Q What did the interviews show? >> Hardly anybody said the tomatoes // "Tuesday", "Mr Kowalski" deyiblər. ~ contact with others = Tuesday, Mr Kowalski
++ The gardeners value the contact with others most.
+- The gardeners are proud of what they grow.
+- The gardeners are worried about the future.
+Q What does Dr Amari say about changing the topic? >> An outline's a promise to think, not a promise to be right // Yarım səhifə izah kifayətdir. ~ possible = I'll sign it
++ It is possible if he explains the reasons.
+- It is too late for that.
+- He needs the permission of the department.
+Q What is missing from Callum's study so far? >> There must be hundreds of people who look down on that garden every day // ~ do not use = never set foot in it
++ the opinion of people who do not use the garden
+- interviews with older gardeners
+- a comparison with another garden
+== flow ONE WORD ONLY | Callum's plan
+- Speak to the neighbours and give them some [[honey#Fevralda pomidor yoxdur, amma arılar var.]]
+- Talk to three gardeners again, at first without a [[recorder#Əvvəlcə kompostu göstərsin.]]
+- Make a [[drawing/map@I'd do the drawing#Hər adam nöqtə, tanışlıqlar xətt.]] that shows who knows whom
+- Invite the gardeners to look at it on the [[roof@On a Saturday, on the roof#Çapdan əvvəl göstərmək lazımdır.]]
+- Write the final text and cut the part about [[insulation#Artıq sözlərin çoxu bu haqdadır.]]
 
-@@ Lecture: the early years of photography
-L=le:Lecturer
-You will hear part of a lecture about the history of photography.
-L: Good morning. I'd like to talk today about the first 50 years of photography, and in particular about how people reacted to it.
-L: The oldest photograph that still exists was taken in France in the 1820s by Joseph Niépce. It shows the view from a window of his house, and you can hardly tell what it is. He had to leave his camera open for many hours, so the sun has lit up both sides of the buildings. Niépce never became famous. He died in 1833, and it was his partner, Louis Daguerre, who made the process practical.
-L: Daguerre's method was announced in Paris in 1839. The picture was made on a sheet of copper which was covered with silver. It was wonderfully sharp, but there was only one of it. You couldn't make a copy. In England, at about the same time, Henry Fox Talbot was working with paper. His pictures were less clear, but from one negative he could print as many as he wanted, and that's the idea on which photography was based until the digital age.
-L: The French government bought Daguerre's invention and gave it to the world, free of charge. Well, nearly free. In England you had to pay, and that slowed things down there.
-L: Within ten years, there were portrait studios in every large city. Before that, only the rich could afford to have their portrait painted. Now a shopkeeper could have one too. Sitting for a photograph wasn't comfortable, however. You had to keep still for up to a minute, and studios used a metal stand to hold your head in place. That's one reason why nobody smiles in old photographs. Another is that a big smile was thought to make you look foolish.
-L: How did artists respond? Some were terrified. One French painter is supposed to have said, "From today, painting is dead". But many of them quietly began to use photographs instead of paying a model. And in the long run, photography may have set painters free. If a machine could copy the world perfectly, there was no longer any point in doing that by hand, and so artists began to look for something else, such as light, or feeling.
-L: Scientists were enthusiastic from the start. By 1840 there was a photograph of the moon. In the 1870s, Eadweard Muybridge used a row of 12 cameras to answer an old question. When a horse runs, do all four of its feet ever leave the ground at once? They do, and for centuries painters had shown it wrongly.
-L: Photography also changed the way people saw war. Roger Fenton went to the Crimea in 1855, with a wagon that he'd turned into a darkroom. His pictures look strangely peaceful. There are no bodies in them, partly because his equipment was too slow for action, and partly because the people who'd sent him didn't want to upset the public. So from the very beginning, a photograph could hide the truth as well as show it.
-L: The last step in our story came in 1888, when George Eastman began to sell a small camera called the Kodak. You took 100 pictures, posted the whole camera back to the factory, and it was returned to you with your prints and a new film. His slogan was "You press the button, we do the rest". For the first time, you didn't need any knowledge of chemistry. And what did people photograph? Not kings or battles, but holidays, babies and pets. In other words, exactly what we do today.
-== notes ONE WORD ONLY | The first 50 years of photography
-## The inventors
-- Niépce: his oldest picture shows the view from a [[window]]
-- Daguerre: pictures were made on copper and [[silver]]; they could not be copied
-- Talbot: used [[paper]], and could make many prints
-## Portraits
-- People had to stay still; a [[stand]] was used to support the head
-- A wide smile was considered [[foolish]]
-## Effects on art and science
-- Some painters used photographs instead of a [[model]]
-- Muybridge's cameras showed how a [[horse]] really runs
-## War
-- Fenton's pictures seem [[peaceful]] and do not show the truth
-## Photography for everyone
-- With the Kodak, no understanding of [[chemistry]] was needed
-- Most people took pictures of [[holidays]], babies and pets
+@@ The birth of photography
+W=sa:Lecturer
+You will hear part of a lecture about the early history of photography.
+W: Good morning. By the time I've finished this sentence, people around the world will have taken something like 300,000 photographs. Most of them will never be looked at again. So I'd like to go back to a time when a single picture took eight hours and was considered a miracle.
+W: The camera itself is much older than photography. If you make a small hole in the wall of a dark room, an image of what's outside will appear on the wall opposite, upside down. The Chinese knew that in the fourth century BC, and in the Renaissance, painters used it as a drawing aid. So the picture was there. The problem was how to hold on to it. It vanished as soon as you drew the curtains.
+W: The first person who managed that was a French inventor by the name of Nicéphore Niépce. He was interested in printing, and he couldn't draw. His son, who'd done it for him, had been called up for the army. So he looked for a way of letting the light do the work. In 1826 or 27, he coated a metal plate with a kind of tar that hardens in the sun, and put it in a camera at an upstairs window. After at least eight hours, he washed off what was still soft. What you see is roofs, a barn and a pear tree. And because it took so long, the sun appears to be shining on both sides of the yard at once.
+W: He went into partnership with a man called Louis Daguerre, who ran a theatre in Paris that was famous for its enormous paintings and lighting effects. After Niépce's death, Daguerre found a much faster method, using silver and mercury vapour. There's a charming story that he'd put a plate away in a cupboard and found a picture on it the next morning, because a thermometer had broken in there. It's probably not true, but he told it very well. In 1839, the French government bought his invention, gave him a pension for life and made it a present to the whole world. With the exception of England, where he'd taken out a patent five days earlier.
+W: The result was called a daguerreotype, and there's something eerie about it. It's as sharp as a knife, on a surface like a mirror, and every one of them was unique. You couldn't make copies. The first one that shows a human being is a view of a boulevard in Paris. It looks deserted. In fact, it was full of traffic, but everything that moved was too quick to leave a trace. The only person you can see is a man who'd stopped to have his shoes cleaned. He never knew that he was the first person in history to be photographed.
+W: For portraits, you had to sit still for up to a minute, often with your head held in an iron clamp from behind. That's why nobody ever smiles in them. It isn't that people were gloomier than we are. Just try holding a smile for 60 seconds. You'll find that it turns into something quite different.
+W: Meanwhile, in England, a landowner called William Henry Fox Talbot had been working on something else. He used paper, and what he got was a picture in which light and dark were reversed. That sounds like a drawback. But from this negative, as it came to be called, you could make as many prints as you wanted. The quality was poorer, and at the time, most people thought that Daguerre had won. In the long run, it was Talbot's idea that all photography was based on for the next 150 years.
+W: How did the world react? The painters were alarmed. One of them's supposed to have exclaimed, "From today, painting is dead." It wasn't, of course. But those who'd made a living from small portraits lost it within ten years, and most of them simply changed sides and opened studios. And painting, now that it no longer had to show what things look like, was free to do something else. I don't think that we'd have had the Impressionists without the camera.
+W: Finally, it became something for everybody. In 1888, an American called George Eastman brought out a small box with a roll of film in it that was enough for 100 pictures. When you'd used it up, you sent the entire camera back to the factory, and it was returned to you with your photographs and a new film. The slogan was "You press the button, we do the rest." I've always thought that it's the most successful sentence in the history of advertising, and that it describes our own time rather better than his.
+W: For next week, I'd like you to take one photograph. Just the one. You've got seven days to think about it.
+== notes ONE WORD ONLY | The birth of photography
+## Beginnings
+- Renaissance artists used a dark room as a help for [[drawing#~ help = aid]]
+- Niépce's first picture was taken through a [[window#Yuxarı mərtəbədən, 8 saat çəkib.]] and shows roofs and a tree
+- Before he worked with Niépce, Daguerre was known for his [[theatre/theater#Böyük rəsmlər və işıq effektləri ilə məşhur idi. ~ known = famous]] in Paris
+- Daguerre is said to have discovered his method by accident, because of a broken [[thermometer#Çox güman, uydurma hekayədir.]]
+## Daguerreotypes
+- It was impossible to make [[copies#Hər biri tək nüsxə idi. ~ impossible = couldn't]] of them
+- The first person in a photograph was having his [[shoes#Hərəkət edən hər şey şəkildə görünmür.]] cleaned
+- In portraits, people did not [[smile@That's why nobody ever smiles in them#Bir dəqiqə tərpənməmək lazım idi.]], because they had to keep still for so long
+## Later developments
+- Talbot's pictures were made on [[paper#Neqativ üsulu.]] and could be printed many times
+- Many [[painters#Portretdən qazananlar on ilə işini itirib. ~ changed profession = changed sides]] changed their profession and became photographers
+- Eastman's customers sent the whole camera back to the [[factory#"Düyməni bas, qalanını biz edirik."]]

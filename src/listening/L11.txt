@@ -1,185 +1,200 @@
-# L11 | A guitar for sale, a city farm, a film studies project and the Arctic
-@@ Buying a second-hand guitar
-W=ko:Seller, M=ge:Buyer
-You will hear a telephone conversation between a man and a woman who is selling a guitar.
+# L11 | A guitar for sale, a farm in the middle of the city, a project on a silent film and life in the Arctic | rev2
+
+@@ A guitar for sale
+W=sa:Seller, M=da:Caller
+You will hear a telephone conversation between a woman who is selling a guitar and a man who is interested in buying it.
 W: Hello?
-M: Oh, hello. I saw your advertisement for a guitar on the noticeboard at the sports centre. Is it still for sale?
-W: Yes, it is. Someone's coming to see it tomorrow, but if you're interested you could come first.
-M: Great. Could you tell me something about it? Is it an electric one?
-W: No, it's acoustic. It's a Yamaha, and it was made in Japan.
-M: And how old is it?
-W: I bought it new 6 years ago. But to be honest, it hasn't been played much. I started a new job, and I never had time to practise. My daughter tried for a bit, but she prefers the drums.
-M: So it must be in good condition.
-W: It is, apart from a small scratch on the back. You can't see it when you're playing.
-M: That doesn't bother me. What about the strings? Will I need new ones?
-W: No, I put new strings on it last month.
-M: OK. And how much do you want for it?
-W: I'm asking £140. It was £320 in the shop.
-M: Is that your best price?
-W: Well, if you can take it this week, I'd accept £125.
-M: £125. That sounds fair.
+M: Hi. Is that the person who's selling the guitar? I saw it on the noticeboard in the music school.
+W: That's me. Well, it's my husband's, or rather, it was. He's switched to the drums. Don't say anything.
+M: I'm so sorry for your loss. Is it still for sale?
+W: It is. Somebody came to look at it on Sunday, but they were after an electric one.
+M: No, an acoustic one's just what I want. It's for my daughter. What make is it?
+W: Let me look, it's written on the inside. It's a Calloway. That's C, A, double L, O, W, A, Y. He said that they don't exist any more, they closed down about ten years ago.
+M: I've heard of them. And how old is it?
+W: He bought it in 2009, and it was second-hand then. The man in the shop thought that it was from about 1998.
+M: That's no bad thing, they get better with age. What sort of condition's it in?
+W: It's very good, on the whole. There's a scratch on the back, from a belt buckle, but you can't see that when you're playing. And I ought to tell you that one of the pegs is loose. It holds, but you've got to tune it more often than you should.
+M: That's easily mended. Has it got a case?
+W: Yes, a hard one, a black one. It's covered in stickers, I'm afraid. And there's a stand that goes with it.
+M: She'll love the stickers. And how much are you asking? There wasn't a price on the card.
+W: No, somebody's torn that bit off. We were thinking of £180.
+M: Hmm. I'd set myself a limit of 150. With the peg and everything.
+W: I'd have to ask him. He's quite attached to it. Could we say 165, and I'll throw in his old music books?
+M: 165. That sounds fair. If she likes it when she sees it.
+W: Of course. And how old is she?
+M: She's 13. She's been having lessons for two years on one that she's borrowed from the school, and now they need it back at the end of the month.
 --- 6
-W: There are a few other things that go with it, by the way. There's a hard case. It's a bit heavy, but it's really strong. I used to take it on trains.
-M: That's great. A case would cost me a lot on its own.
-W: Yes. And I've got a stand as well, so you don't have to lean it against the wall. You can have that for nothing. There's also a book for beginners, if that's any use to you.
-M: Oh, yes please. I had lessons at school, but I've forgotten nearly everything. Do you know a teacher, by any chance?
-W: I do, actually. Mine was excellent. His name's Mr Lowry. He teaches at the music shop in Bridge Street.
-M: How do you spell that?
-W: L-O-W-R-Y. He charges about £20 for half an hour. Tell him that Karen sent you.
-M: I will. So, when could I come and have a look at it?
-W: I'm at work until 5 every day. Would this evening be any good? About 7?
-M: Yes, 7's perfect. Where do you live?
-W: 48 Canal Street. Do you know the old fire station? It's right opposite that. The bell doesn't work, so you'll have to knock.
-M: 48 Canal Street, opposite the fire station. Fine. Can I park there?
-W: Not in the street, only residents can. There's a car park behind the church, and it's free after six.
-M: Good to know. And how would you like me to pay?
-W: Cash, if possible.
-M: No problem. I'll stop at the bank on the way. I'm David, by the way.
-W: Nice to talk to you, David. See you at seven.
-== notes ONE WORD AND/OR A NUMBER | Guitar for sale
-- Type: acoustic, made in [[Japan]]
-- Age: [[6/six]] years
-- Condition: good, but with a [[scratch]] on the back
-- It has new [[strings@I put new strings on it]]
-- Price if bought this week: £[[125]]
-== notes ONE WORD AND/OR A NUMBER | Other information
-- Also included: a hard case, a [[stand]] and a book
-- Teacher: Mr [[Lowry@His name's Mr Lowry]], at the music shop
-- Seller's address: 48 [[Canal]] Street, opposite the old fire station
-- Park behind the [[church]]
-- Pay in [[cash]]
+W: When would you like to come and have a look at it?
+M: Could we do it this week? I finish work at five.
+W: Tomorrow's no good, I've got my evening class. What about Wednesday?
+M: On Wednesday, she's got swimming until seven. Friday?
+W: Friday's fine, any time after six. My husband'll be at home as well, so he can play something on it for her. Try to stop him.
+M: That'd be great. And where do you live?
+W: In Netherby. It's 16 Tanyard Lane. If you come from the main road, you go past the garage and take the second on the right. There's a red telephone box outside our house. It hasn't got a telephone in it, it's full of books.
+M: I know the one! I got a crime novel out of there once, and the last page was missing.
+W: Ah. That'd be our dog. The bell's on the left, and do shut the gate behind you, because of him. He's friendly, but he's got no sense of direction. Is your daughter all right with dogs?
+M: She adores them. But she's got asthma, so I have to be a bit careful. Does he live inside?
+W: He does, I'm afraid. I could put him in the garden while you're here. And I'll hoover the sofa.
+M: Oh, that's kind of you. We won't stay for long. How would you like the money? In cash?
+W: Cash would be easiest. Or you could transfer it, but then I'd want to see that it's arrived before you take it away. You read such awful things.
+M: No, that's perfectly all right. I'll go to the bank on the way. And would you give me something in writing? Just a line to say that I've bought it. My wife's an accountant.
+W: I'll write you a receipt with a stamp on it, if that makes her happy. There's one more thing, though. My husband would like to ask you something, and please don't laugh.
+M: Go on.
+W: If you ever want to sell it, he'd like you to ring him first. He's convinced that the thing with the drums is only a phase.
+M: I'd be delighted to. I'll put it in writing, too. And could I take your number again, in case we get lost?
+W: You've just rung it. But if I don't answer, try the landline, it's Netherby 4417. I never hear my mobile when he's practising.
+M: 4417. Thanks a lot. See you on Friday, then. And my sympathies to the neighbours.
+== form ONE WORD AND/OR A NUMBER | Guitar for sale
+| Make | [[Calloway#Hərf-hərf: C, A, L, L, O, W, A, Y.]] |
+| Made in about | [[1998@it was from about 1998#2009 alındığı ildir, onda da işlənmiş idi.]] |
+| Damage | [[scratch#Kəmər toqqasından, arxa tərəfdə.]] on the back, one loose peg |
+| Price agreed | £[[165@Could we say 165#180 istəyirdi, 150 təklif olunub.]], including music books |
+| For | caller's daughter, aged [[13/thirteen@She's 13#İki ildir dərs alır.]] |
+== notes ONE WORD AND/OR A NUMBER | Visit
+- Day: [[Friday@Friday's fine#Sabah dərsi, çərşənbə qızın üzgüçülüyü var.]], after six o'clock
+- 16 Tanyard Lane, with an old [[telephone@There's a red telephone box#İçi kitabla doludur.]] box in front of the house
+- The seller's [[dog#Qızının astması var.]] will be kept outside during the visit
+- The caller will pay in [[cash#Köçürmə də olar, amma pulun gəldiyini görmək istəyir.]]
+- The caller would like to be given a [[receipt#Həyat yoldaşı mühasibdir. ~ would like = something in writing]]
 
-@@ A city farm
-S=li:Farm manager
-You will hear the manager of a city farm talking to a group of parents.
-S: Good morning. It's lovely to see so many families here. My name's Joanne, and I run Meadow Lane City Farm. I'd like to tell you a little about what we do here, and then about the activities for children this summer.
-S: You may be wondering what a farm is doing between a railway line and a supermarket. In the 1970s this was a piece of waste ground, full of old cars. A group of mothers from the flats over there got tired of having nowhere to take their children. They cleared it themselves, in one summer, and the first animal to arrive was a goat called Biscuit. The council wanted to turn it into a car park, but after a photograph of Biscuit appeared in the newspaper they changed their minds.
-S: We've now got about 80 animals. Visitors usually expect the lambs to be the most popular, and in spring perhaps they are. But if you watch the children, they go straight to the pigs. I think it's because the pigs look back at you.
-S: The farm is open every day except Monday. It isn't that we're closed because of the staff. It's the animals who need a day of rest. On other days they might be touched by 200 children, and that's tiring.
-S: One thing I have to say to every group. After you've touched the animals, wash your hands with soap and warm water. We used to have bottles of gel, but gel doesn't kill the germs that animals carry, so we've taken them away. You'll find basins next to every gate.
-S: And please don't bring food for the animals. I know that people mean well. But last month one of the sheep became very ill from eating bread. If you'd like to feed them, you can buy a bag of the right food at the entrance for 50 pence.
+@@ A farm in the middle of the city
+W=al:Manager
+You will hear the manager of a city farm welcoming a group of new helpers.
+W: Good morning, everyone, and welcome to Tanner's Yard. I'm Bethany, I run the farm, and the noise that you can hear behind me is a goat called Margaret. She does that whenever I start speaking. You'll get used to it. I'm told that you can hear her in the bank across the road.
+W: People tend to be surprised when they find us, between the railway line and a multi-storey car park. So let me tell you how that came about. In the 70s, there was a factory here where they made paint. When it closed, the ground was so full of lead that nobody was allowed to build on it. The council put up a fence and forgot about it. And then some mothers from the flats cut a hole in the fence, because there was nowhere else for the children to go. They brought in clean soil, by the bucket, and somebody had two rabbits. By the time the council noticed, there were 40 animals. That was in 1979. So strictly speaking, the farm began as a crime.
+W: What's it for? I get asked that a lot, mostly by people with a calculator. We don't produce much. I worked it out once, and one of our eggs costs about £4. If you want eggs, go to the supermarket. But we've got children here who thought that milk was made in a factory. And we've got a boy of 14, I won't tell you his name, who's been thrown out of three schools. He's here every morning at seven, because the pigs can't wait. Nobody's ever told him that he had to. I can't put that into a calculator.
+W: So what's expected of you? You've signed up for four hours a week. I don't mind how you divide them up. What I do mind is people who only want to stroke the lambs. For every ten minutes of stroking, there's an hour of shovelling. I say that to everyone at the start, and about a third don't come back after the first week, and that's fine. I'd rather know then than in January.
+W: As for safety, wash your hands. That sounds childish, but it's the only rule we've ever had an accident with. Before you eat, after you've touched an animal, and before you go home. And please don't give them anything out of your own lunch. Last summer, somebody meant well and gave the ponies a bag of grass cuttings from his lawn. It ferments in the stomach. We had the vet here all night, and we nearly lost both of them.
+W: One more thing before we go round. You may have seen the banner at the entrance. There's a plan to widen the railway, and it'd cost us a third of the land. There's going to be a public meeting on the 6th of March. I won't tell you what to think. But if you'd like to come and say something, it'd help if you said what you've seen here and not that the company's evil. The last time, someone threw an egg. I've told you what they cost.
 --- 16
-S: Now, the summer activities. We've got five this year. Let me tell you briefly about each of them.
-S: Farm Hands is for children from 8 to 11. They arrive at 7 in the morning, and they do what the staff do. They clean out the stables and collect the eggs. They go home dirty and very happy. They need to bring boots.
-S: Wool Week is new. The children start with a sheep, and they follow the wool all the way to a finished hat. They wash it, dye it and spin it. An artist from the college is running it, and at the end the children keep what they've made.
-S: Then there's Little Diggers. That's in the vegetable garden. It's for the under-fives, and one of you has to stay with your child the whole time. So bring a chair and enjoy the sun.
-S: Night Watch is for the older ones, 12 and over. They sleep here, in tents, and go out with a torch to look for bats and foxes. It's only on two nights in August, and there are just ten places for each, so if you're interested I'd book today.
-S: And the last one is Pony Days. I have to be honest with you. It's £45, much more than the others, because we have to pay for a riding teacher and for insurance. But we do have a few free places for families who can't afford it. Just have a quiet word with me.
-S: OK, let's go and meet the pigs.
+W: Right, let me introduce the teams, because I'd like each of you to pick one for the first month. After that, you can change.
+W: There's the stable team, that's ponies, cows and pigs. It's the heaviest work, and it starts at seven, on Christmas Day too. You should be somebody who doesn't mind getting out of bed. The rewards are that you'll be there when something's born, and that usually happens at three in the morning.
+W: The garden team grows vegetables, and as I told you, we can't use the ground because of the lead. So everything's in raised beds, at waist height. That means that you can do it sitting down. If you've got a bad hip, or if you use a wheelchair, that's the team I'd recommend.
+W: Then there's the kitchen. They cook lunch for about 30 people every day out of whatever there is. On Wednesday, there were 11 kilos of beetroot. If you need a recipe, you'll be miserable. If you're the kind of person who opens the fridge and has an idea, they'll love you.
+W: The schools team looks after the visits. We have two classes a day. You don't have to be a teacher, but you'd need the patience of a saint, and I'd have to do a police check on you, which takes about a month. So if that's what you'd like to do, take the form home with you today, and start somewhere else in the meantime.
+W: And finally, there's the fence. We call it that, but it's really everything that's broken. Roofs, gates, the tractor. At the moment, that's just Len. Len's 77, and he's told me that he's got two good years left in him. I'd very much like somebody to learn from him what he knows before those two years are up. He doesn't talk much. If he grunts, that means that you've done well.
+W: That's everybody. There are boots in all sizes by the door. Take two left ones if you have to, we've got plenty of those. And if anybody'd like to say hello to Margaret, now's the time.
 == mcq
-Q Who created the farm? >> They cleared it themselves, in one summer
-+ local parents
-- the council
-- a newspaper
-Q Which animals do children like best, according to Joanne? >> they go straight to the pigs
-+ the pigs
-- the lambs
-- the goats
-Q Why is the farm closed on Mondays? >> It's the animals who need a day of rest
-+ to give the animals a break
-- because the staff are on holiday
-- so that it can be cleaned
-== multi
-Q Which TWO things does Joanne ask visitors to do? >> wash your hands with soap and warm water
-+ wash their hands after touching the animals >> wash your hands with soap and warm water
-+ give the animals only food that is sold at the farm >> you can buy a bag of the right food at the entrance
-- use the bottles of gel next to the gates
-- keep away from the pigs
-- bring some bread for the sheep
-== match | What information is given about each activity? Choose FIVE answers from the box.
-Farm Hands = It begins early in the day. >> They arrive at 7 in the morning
-Wool Week = Children can take something home. >> the children keep what they've made
-Little Diggers = An adult must take part. >> one of you has to stay with your child the whole time
-Night Watch = There are few places. >> there are just ten places for each
-Pony Days = Some families do not have to pay. >> we do have a few free places
-x: It takes place in the winter.
-x: It is taught by older children.
+Q Why could no houses be built on the land in the 1970s? >> the ground was so full of lead // Boya fabrikindən qalıb. ~ poisoned = full of lead
++ The ground was poisoned.
+- The owner did not want to sell it.
+- It was too close to the railway.
+Q Why does Bethany mention the price of the eggs? >> If you want eggs, go to the supermarket // Məqsəd istehsal deyil, uşaqlardır. ~ not to produce food = we don't produce much
++ to make clear that the farm's purpose is not to produce food
+- to ask the helpers to buy more
+- to complain about the cost of animal food
+Q What does Bethany say about many new helpers? >> about a third don't come back after the first week // ~ give up = don't come back
++ They give up after a short time.
+- They work more hours than agreed.
+- They are afraid of the animals.
+Q What caused the ponies' illness? >> gave the ponies a bag of grass cuttings from his lawn // ~ unsuitable = ferments in the stomach
++ unsuitable food
+- dirty water
+- an infection from another animal
+Q What advice does Bethany give about the public meeting? >> it'd help if you said what you've seen here // ~ own experience = what you've seen
++ People should speak about their own experience.
+- People should bring something from the farm.
+- People should criticise the railway company.
+== match | Who is each team suitable for? Choose FIVE answers from the box.
+the stable team = people who do not mind getting up early >> You should be somebody who doesn't mind getting out of bed // ~ early = starts at seven
+the garden team = people who cannot stand for long >> you can do it sitting down // ~ cannot stand = bad hip, wheelchair
+the kitchen team = people who like to improvise >> the kind of person who opens the fridge and has an idea // ~ improvise = without a recipe
+the schools team = people who are willing to wait before they start >> start somewhere else in the meantime // Polis yoxlaması bir ay çəkir. ~ wait = takes about a month
+the fence team = people who want to learn practical skills from an expert >> somebody to learn from him what he knows // ~ practical skills = roofs, gates, the tractor
+x: people who have a driving licence
+x: people who speak several languages
 
-@@ A film studies project
-A=no:Isla, B=mi:Tyler
-You will hear two students called Isla and Tyler talking about a project on sound in films.
-A: So, Tyler, sound in films. I'm glad we got this one and not lighting.
-B: Me too. Although I have to admit I'd never really thought about it before the lecture.
-A: That's the point, isn't it? If the sound's good, you don't notice it. That's what Professor Reyes said.
-B: Yes. The example that amazed me was the one with the footsteps. I'd always assumed that they just recorded the actors walking.
-A: No, nearly all of it's added later, in a studio. There's somebody in there with 50 pairs of shoes, watching the screen, and walking on the spot.
-B: And they break celery to make the sound of a broken bone. I love that. We have to do a demonstration of it.
-A: Definitely. Now, we need to choose a film to analyse. I was going to suggest a horror film, because the sound's so important in those.
-B: The trouble is that everybody knows how they work. A door creaks, and then there's a scream. What about a quiet film, one with almost no music?
-A: Hmm. Such as?
-B: No Country for Old Men. There's hardly any music in the whole film, and it's one of the most frightening things I've ever seen.
-A: Oh, that's a clever choice. So we'd be arguing that silence is a kind of sound, too.
-B: Exactly. Then there's the question of how much history we need. Do we go back to silent films?
-A: I'd mention them, but only briefly. What surprised me in the reading was that silent films were never silent. There was a pianist in the cinema, or even a whole orchestra.
-B: And when sound arrived, thousands of musicians lost their jobs. I didn't know that. All you ever hear about is the actors who had terrible voices.
-A: Let's put that in. It's a side of the story that people don't know.
+@@ A project on a silent film
+W=ae:Dr Moreau, M=le:Tobias
+You will hear a film student called Tobias discussing a project on a silent film with his tutor, Dr Moreau.
+W: Come in, Tobias. I've cleared a chair for you. So you've chosen "The Lighthouse Keeper's Daughter". I must say, I was astonished. I didn't think that anyone under 50 had heard of it.
+M: I hadn't, until October. I was working in the archive, putting film cans in order, and one of them had the wrong label on it. It said "Fishing methods, 1924".
+W: And you opened it.
+M: I wasn't supposed to. But I held it up to the window, and there was a woman on a cliff, and she certainly wasn't fishing.
+W: That's how the best projects start. So what's your question? In your outline, you say that you want to "rediscover a masterpiece". I've put a big question mark next to that.
+M: Because it isn't one?
+W: I don't know, and nor do you yet. If you start out by calling it a masterpiece, you'll only see what suits you. Who directed it?
+M: That's just the thing. It says "E. Harcourt" at the beginning, and for years, everybody's assumed that it was Edwin Harcourt, who made all those war films. But I've been through the letters, and he was in hospital that whole summer.
+W: So who was it?
+M: I think it was his wife, Edith. It's the same initial. And she'd been an editor for ten years.
+W: Now that's a question. Can you prove it?
+M: Not quite. I've got a bill from a hotel on the island, in her name, for seven weeks. And there's a photograph, with a woman standing beside the camera, but you can only see her from behind.
+W: That's stronger than you think. But be careful. You'd love it to be true, and so would I. Write down everything that speaks against it as well.
+M: Well, she never claimed it herself. She was interviewed in 1961, and she said that she'd "helped out a little".
+W: What would you expect her to say? In 1961, with her husband sitting next to her?
+M: You mean it's not evidence against it.
+W: I mean that you have to think about who's in the room when somebody says something. That applies to all sources, by the way, not just to wives.
 --- 26
-B: OK. Let's plan the practical part. We're going to take a scene without sound, and make all the sounds ourselves. Which scene?
-A: I thought about a car chase, but we'd never manage it. What about somebody having breakfast alone? It's simple, but there are a lot of small sounds.
-B: Perfect. So first we watch the scene without sound, and we make a list of every sound that we'd expect to hear.
-A: Yes. A chair, a spoon, a tap. And then we need to find objects. My kitchen's got most of it.
-B: Then we record. But where? The media room's got air conditioning, and you can hear it on every recording.
-A: What about the cupboard in the drama department? It's full of costumes. The clothes absorb all the echo.
-B: You're a genius. So, we record in the cupboard. Each sound on its own, not everything together.
-A: Right. Then we put the sounds and the pictures together on the computer. We have to be careful there. If a sound's only a tenth of a second late, people feel that something's wrong.
-B: I'll do that part, I've used the software before. And when it's finished?
-A: We show both versions to the class. First the original and then ours, but we don't tell them which is which. And they vote.
-B: I like that. They vote on which one's real. And I bet they'll choose ours.
-A: Well, let's hope so. Shall we start on Thursday?
-B: Thursday's good.
+W: So how far have you got with the film itself? What state's it in?
+M: Rather a sad one. There were six reels originally, and I've only found four. Reel three's missing, and the last one. So nobody knows how it ends.
+W: And there's nothing in writing? A script?
+M: There's a review from a local paper. It says that the end "caused several ladies to leave the hall". That's all.
+W: How infuriating! You'll have to live with that. Don't make up an ending.
+M: I won't. But I'd like to describe what the music might tell us. There's a list for the pianist, and it goes on after reel five. For the last scene, it says "very fast, then nothing".
+W: "Then nothing." That's marvellous. That's worth a page all on its own. So how are you going to proceed?
+M: I've got until the middle of May. I thought that I'd have the film scanned first. It's falling apart, and every time I run it, a bit more's lost.
+W: Quite right. Who's doing that?
+M: The national archive. They're doing it for nothing, in return for a copy. After that, I'd like to go through it shot by shot, with a stopwatch, and compare it with two of his films. How long the shots are, where the camera's standing.
+W: Good. You'd have something measurable. People have a rhythm in the way they cut, it's like a signature.
+M: That's what I'm hoping. And then I'd like to go to the island. The hotel's still there. There's a woman of 96 who was in it as a baby.
+W: As a baby? What's she going to remember?
+M: Nothing. But her mother talked about it all her life.
+W: Then what are you waiting for? Go there first! The film can wait for a fortnight. A lady of 96 can't.
+M: You're right. I'll ring her tonight.
+W: And take a recorder with you. And cake. And when you've got all that, write the chapter about Edith, and leave the introduction till the end. How long's it supposed to be?
+M: 12,000 words. Do you think that I might be able to show the film somewhere? When it's all finished?
+W: I'd be very disappointed if you didn't. I know someone who plays the piano. We'll put on a performance here, in the big lecture hall, with the four reels that there are. And when we get to the end, he'll do exactly what it says on the list.
+M: Very fast, then nothing.
+W: And then we'll see how many ladies leave the hall.
 == mcq
-Q What was Tyler surprised to learn about the sound of footsteps in films? >> nearly all of it's added later, in a studio
-+ It is not recorded during filming.
-- It is made by the actors themselves.
-- It is produced by a computer.
-Q Why does Tyler not want to analyse a horror film? >> The trouble is that everybody knows how they work
-+ The use of sound in them is too familiar.
-- He does not enjoy watching them.
-- The sound in them is not very good.
-Q What will the students argue with the film that they choose? >> silence is a kind of sound, too
-+ The absence of sound can have a strong effect.
-- Music is the most important sound in a film.
-- Old films used sound better than modern ones.
-Q What did Isla learn about silent films? >> There was a pianist in the cinema
-+ They were accompanied by live music.
-- They were shown in complete silence.
-- They were cheaper than films with sound.
-Q Which effect of the arrival of sound do they decide to include? >> thousands of musicians lost their jobs
-+ Many musicians became unemployed.
-- Some actors had unattractive voices.
-- Cinema tickets became more expensive.
-== flow ONE WORD ONLY | The practical project
-- Watch a scene in which someone has [[breakfast]] alone, without sound
-- Make a [[list@make a list of every sound]] of the sounds that are needed
-- Find suitable objects in a kitchen
-- Record each sound separately in a cupboard full of [[costumes]]
-- Put sounds and pictures together with the help of [[computer/software]]
-- Show both versions to the class, and ask them to [[vote]] for the real one
+Q How did Tobias find the film? >> one of them had the wrong label on it // ~ by chance = opened the wrongly labelled can
++ by chance, because it had been labelled incorrectly
+- through a newspaper article
+- with the help of Dr Moreau
+Q What does Dr Moreau criticise about his outline? >> you'll only see what suits you // ~ judgement too early = calling it a masterpiece at the start
++ He has already made a judgement about the film.
+- He has chosen a film that is too well known.
+- He has not described the plot.
+Q What evidence suggests that Edith Harcourt made the film? >> I've got a bill from a hotel on the island, in her name // ~ stayed = hotel bill
++ She stayed in the place where it was shot.
+- She appears in it herself.
+- She wrote about it in her letters.
+Q What does Dr Moreau say about the interview of 1961? >> you have to think about who's in the room when somebody says something // Əri yanında oturmuşdu. ~ situation = who's in the room
++ The situation in which it was held must be considered.
+- It proves that Tobias is wrong.
+- It should not be used at all.
+Q What is known about the end of the film? >> very fast, then nothing // Son çarx itib, ssenari də yoxdur. ~ instructions for the music = list for the pianist
++ There are instructions for the music.
+- There is a description in the script.
+- It was changed after the first showing.
+== flow ONE WORD ONLY | Next steps for Tobias
+- Have the film [[scanned#Hər baxışda bir az da dağılır.]] by the national archive
+- Compare the length of the [[shots#Saniyəölçənlə. İnsanın kəsmə ritmi imza kimidir.]] with other films
+- But before that: visit an old lady on the [[island#96 yaşı var, film isə gözləyə bilər.]]
+- Write the chapter about Edith and finally the [[introduction#Ən axırda yazılmalıdır.]]
+- Show the film at the university, with live music on the [[piano#Dr Moreau bir pianoçu tanıyır.]]
 
-@@ Lecture: the ice of the Arctic
-L=da:Lecturer
-You will hear part of a lecture about the Arctic Ocean.
-L: Good afternoon. In this course we've looked at oceans that are warm and full of life. Today we're going north, to the smallest and the shallowest of the world's oceans, the Arctic.
-L: The first thing to understand is that the Arctic isn't land. The Antarctic is a continent covered with ice, but at the North Pole you'd be standing on a frozen sea, only two or three metres thick, with 4,000 metres of water below you. And that ice is always moving. In 1893 the Norwegian explorer Fridtjof Nansen used this to do something that everybody else thought was mad. He built a ship with a rounded bottom, so that the ice would lift it up and not crush it. Then he let it freeze into the ice on purpose, and waited. It drifted for three years. He didn't reach the Pole, but he proved that there was a current across the whole ocean.
-L: How does sea ice form? When salt water gets very cold, below about minus 1.8 degrees, small crystals appear on the surface, and the sea begins to look like grease. In calm weather these crystals join to make a thin sheet. If there are waves, they form round plates with raised edges, and these are known as pancakes. As the ice grows, most of the salt is pushed out. So if you find ice that's more than a year old, you can melt it and drink it. The local people have always known that.
-L: That salt matters to the whole planet. The water under the ice becomes saltier, and so it becomes heavier, and it sinks. It then flows along the bottom of the sea towards the south, and warm water moves north to replace it. You can think of it as an engine that moves heat around the world.
-L: Under the ice there's more life than you'd expect. In spring, tiny plants called algae grow on the lower side of the ice, and turn it brown. They're eaten by small animals, those are eaten by fish, the fish by seals, and the seals by polar bears. So a polar bear depends on a plant that it never sees.
-L: Now, as you'll know, the ice is shrinking. Satellites have been measuring it since 1979, and in September, when it's at its smallest, the area has fallen by about 40 per cent. And the change feeds itself. Ice is white, and it reflects most of the sunlight. Open water is dark, and it takes in the heat. So the less ice there is, the faster the rest of it melts.
-L: What does that mean for people? For shipping companies, it looks like an opportunity. The route from China to Europe along the coast of Russia is about 40 per cent shorter than the one through the Suez Canal. But it isn't as simple as it sounds. The weather's unpredictable, the maps are poor, and if there's an accident, the nearest harbour could be a thousand kilometres away. For that reason insurance is very expensive.
-L: For the communities who live there, such as the Inuit, the ice isn't an obstacle but a road. They use it to hunt, and to visit other villages. Older hunters used to be able to judge whether it was safe by its colour and its sound. Now they say that they can't trust what they know any more. In some villages, people have begun to combine that traditional knowledge with modern sensors, which are pulled behind a sledge and measure the thickness of the ice. The information's sent to everyone's phone.
-L: I think that's a good example to end on, because it shows that science doesn't have to replace local knowledge. It can work together with it.
-== notes ONE WORD ONLY | The Arctic Ocean
-## Exploration
-- Nansen's ship was built so that the ice would lift it, and it proved that there was a [[current]]
-## How sea ice forms
-- At first the surface of the sea looks like [[grease]]
-- In rough water, round shapes called [[pancakes]] appear
-- Old ice contains very little [[salt]]
-- Heavy water sinks and moves south, like an [[engine]] that carries heat
-## Life
-- Tiny plants under the ice change its colour to [[brown]]
+@@ Life in the Arctic
+W=be:Lecturer
+You will hear part of a lecture about the Arctic and the people who live there.
+W: Good afternoon. If I ask people to draw the Arctic, I get a white sheet of paper with a polar bear on it. Sometimes there's a penguin as well, and then I know what I'm up against, because penguins live at the other end of the world. What's almost always missing is people. And yet there are around four million of them. So I'd like to speak about the Arctic as a place where somebody's trying to get the children to school.
+W: Let's begin with the ground. In most of the region, it's frozen all the year round, in some places to a depth of more than a kilometre. Only the top half-metre thaws in summer. If you put up a house on it in the ordinary way, the warmth of the house melts the ice below, and it sinks. That's why the buildings stand on legs, so that the cold wind can blow through underneath. Water pipes can't be buried either. They run above the ground, wrapped up in thick insulation, and over the roads they go up in a kind of arch.
+W: What do people live on? For thousands of years, it was the sea, seals and whales above all. Europeans who came there in the 19th century were amazed that the Inuit, who hardly ever saw a vegetable, didn't suffer from scurvy, while their own sailors were losing their teeth. The answer's that there's vitamin C in raw whale skin, about as much as in an orange. If you cook it, it's gone. The Europeans thought that eating it raw was barbaric, and so they went on dying.
+W: It's a hard country to find your way in. There are no trees, and in a snowstorm, the sky and the ground are the same white. The hunters used to look at the snow itself. The wind blows it into ridges, and those always point in the same direction, so you could feel your way with your feet, even in the dark. These days, everyone's got a satellite device. That's saved many lives. But there have also been cases in which young hunters followed it straight out on to thin ice. The machine knows where you are. It doesn't know what you're standing on. So in some villages, the old people have started giving lessons again.
+W: And then there's the light. In the north of Norway, the sun disappears for about two months. You'd expect everybody to be depressed. A psychologist from the United States went there to find out how they coped, and she had to change her question, because most of them didn't see it as something that you've got to cope with. They were looking forward to it. They talked about candles and skiing under the northern lights, about the blue colour at noon. She found that the way you think about the winter makes a measurable difference to how you feel. I'm not saying that it's all in the mind. But it's worth trying in November.
+W: What's changing? The Arctic's warming up almost four times as fast as the rest of the planet. The reason's partly the ice itself. Ice is like a mirror, it throws back the sunlight. Open water's dark, and it takes up the heat. So the less ice there is, the faster it melts. For the people, it means that the ground's softening. Runways are cracking, graves are opening up, and whole villages in Alaska are having to move. One of them, Newtok, took more than 20 years over it, mainly because nobody could agree on who should pay.
+W: At the same time, others are rubbing their hands. A ship that goes from Japan to Holland through the north saves about ten days compared with the route through the Suez Canal. There's gas under the sea bed, and there are metals in Greenland that you need for electric cars. It's a strange thought that we should be digging up the Arctic to save the climate.
+W: I'd like to leave you with the words of an Inuit woman, Sheila Watt-Cloutier, who speaks of "the right to be cold". When I first heard that, I thought it was a joke. But if your roads, your cellar, your food and your language all depend on ice, then warmth isn't a comfort. It's a kind of burglar. For next week, please read the first chapter of her book. And no penguins in the essays.
+== notes ONE WORD ONLY | Life in the Arctic
+## Living conditions
+- Houses stand on [[legs#Altından soyuq külək keçsin deyə.]], because their warmth would melt the ground
+- The Inuit got vitamin C from the raw [[skin#Balinanın dərisi, portağal qədər.]] of whales
+- Hunters found their way with the help of ridges in the [[snow#Külək onları həmişə eyni istiqamətdə yaradır.]]
+- Satellite devices are useful, but do not show how [[thin@straight out on to thin ice#~ do not show = doesn't know what you're standing on]] the ice is
+- In Norway, a psychologist found that many people enjoy the [[winter#İki ay günəş yoxdur, amma səbirsizliklə gözləyirlər.]]
 ## Changes
-- Open water is [[dark]] and absorbs more heat than ice
-- The northern sea route is shorter, but [[insurance]] costs a lot
-- The Inuit use the ice as a [[road]]
-- Traditional knowledge is now combined with [[sensors]], which are pulled behind a sledge
+- Ice reflects sunlight like a [[mirror#~ reflects = throws back]]
+- Softer ground damages [[runways/runway#Uçuş zolaqları çatlayır.]] and forces villages to move
+- The northern sea route from Japan to Holland saves ten [[days#Süveyş kanalı ilə müqayisədə.]]
+- Greenland has [[metals/metal#Elektrik avtomobilləri üçün lazımdır.]] that are used in electric cars
+- Sheila Watt-Cloutier demands the right to be [[cold#Yolları, zirzəmisi, yeməyi buzdan asılıdır.]]
