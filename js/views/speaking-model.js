@@ -30,18 +30,13 @@ const REUSE = new RegExp(`\\b(${[
 ].join('|')})\\b`, 'gi');
 const bright = t => t.split(REUSE).map((x, i) => (i % 2 ? `<mark>${esc(x)}</mark>` : esc(x))).join('');
 
-/* a finished two-minute answer to read, hear sentence by sentence and take phrases from */
-export function modelTalk(el, cards, id, cue) {
-  const l = cards.filter(c => c.model), c = l.find(x => x.id === id);
-  if (!c) throw new Error('Bu cavab tapılmadı.');
-  const nx = l[l.indexOf(c) + 1], n = words(c.model);
-  let on = false;
-  REUSE.lastIndex = 0;
-  el.innerHTML = `<header class="top"><p><a href="#/speaking/model">Nümunə cavablar</a></p><h1 class="en">${esc(c.t)}</h1><p>${n} söz, təxminən ${mmss(Math.round(n / 145 * 60))} danışıq</p></header>
-  <div class="work"><div>${cue(c)}<p class="row"><a class="btn" href="#/speaking/card/${c.id}">İndi özüm danışım</a><a class="btn ghost" href="#/speaking/with/${c.id}">AI ilə birlikdə qur</a></p>${nx ? `<p><a href="#/speaking/model/${nx.id}">Növbəti nümunə</a></p>` : ''}</div>
-  <div><p class="row"><button class="ghost small" id="rd">Oxut</button>${REUSE.test(c.model) ? '<span class="mute">İşarələnmiş ifadələri başqa mövzularda da işlədə bilərsən.</span>' : ''}</p>
-  <div class="essay en talk">${c.model.split('\n').filter(Boolean).map(p => `<p>${(p.match(/[^.!?]+[.!?]+["')]*\s*|[^.!?]+$/g) || [p]).map(x => `<span data-x>${bright(x)}</span>`).join('')}</p>`).join('')}</div></div></div>`;
+const lines = p => (p.match(/[^.!?]+[.!?]+["')]*\s*|[^.!?]+$/g) || [p]).map(x => `<span data-x>${bright(x)}</span>`).join('');
+const TOP = '<p class="row"><button class="ghost small" id="rd">Oxut</button><span class="mute">İşarələnmiş ifadələri başqa mövzularda da işlədə bilərsən.</span></p>';
+
+/* reads the page aloud sentence by sentence and shows where it is */
+function aloud(el) {
   const all = $$('[data-x]', el), off = () => all.forEach(x => x.classList.remove('on'));
+  let on = false;
   $('#rd').onclick = async e => {
     const b = e.target;
     if (on) { on = false; hush(); off(); b.textContent = 'Oxut'; return; }
@@ -58,4 +53,25 @@ export function modelTalk(el, cards, id, cue) {
     if (b.isConnected) b.textContent = 'Oxut';
   };
   return () => { on = false; hush(); };
+}
+
+/* a finished two-minute answer to read, hear and take phrases from */
+export function modelTalk(el, cards, id, cue) {
+  const c = cards.find(x => x.id === id && x.model);
+  if (!c) throw new Error('Bu cavab tapılmadı.');
+  const nx = cards[cards.indexOf(c) + 1], n = words(c.model);
+  el.innerHTML = `<header class="top"><p><a href="#/speaking/model">Nümunə cavablar</a></p><h1 class="en">${esc(c.t)}</h1><p>${n} söz, təxminən ${mmss(Math.round(n / 145 * 60))} danışıq</p></header>
+  <div class="work"><div>${cue(c)}<p class="row"><a class="btn" href="#/speaking/card/${c.id}">İndi özüm danışım</a><a class="btn ghost" href="#/speaking/with/${c.id}">AI ilə birlikdə qur</a></p>${nx?.model ? `<p><a href="#/speaking/model/${nx.id}">Növbəti nümunə</a></p>` : ''}</div>
+  <div>${TOP}<div class="essay en talk">${c.model.split('\n').filter(Boolean).map(p => `<p>${lines(p)}</p>`).join('')}</div></div></div>`;
+  return aloud(el);
+}
+
+/* short answers for one Part 1 topic */
+export function modelShort(el, part1, answers, i) {
+  const [t, q] = part1[i] || [], a = answers[t]?.split('\n');
+  if (!a) throw new Error('Bu mövzu tapılmadı.');
+  el.innerHTML = `<header class="top"><p><a href="#/speaking/model">Nümunə cavablar</a></p><h1 class="en">${esc(t)}</h1><p>Part 1 cavabı qısadır: birbaşa cavab, sonra bir səbəb və ya nümunə. Hər biri 10-15 saniyə.</p></header>
+  ${TOP}<div class="essay en talk">${q.map((x, k) => `<h2 class="ask">${esc(x)}</h2><p>${lines(a[k])}</p>`).join('')}</div>
+  <p class="row"><a class="btn" href="#/speaking/p1/${i}">İndi özüm danışım</a><a class="btn ghost" href="#/speaking/with/p${i}">AI ilə birlikdə qur</a>${part1[i + 1] ? `<a href="#/speaking/model/p${i + 1}">Növbəti mövzu</a>` : ''}</p>`;
+  return aloud(el);
 }

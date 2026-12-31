@@ -259,7 +259,7 @@ main.testing{padding-top:12px;padding-bottom:76px}
 .bands div{border-top:3px solid var(--blue);padding-top:8px;font-size:14px;line-height:1.3}.bands b{display:block;font:600 30px/1.1 Literata,serif}
 .bands .all{border-color:var(--red)}
 .essay{font:17px/1.7 Literata,serif;white-space:pre-wrap;max-width:68ch}
-.talk p{margin:0 0 16px}.talk .on{background:var(--blue-soft);border-radius:3px;box-shadow:0 0 0 3px var(--blue-soft)}
+.talk p{margin:0 0 16px}.talk .ask{font-size:18px;margin:22px 0 4px}.talk .on{background:var(--blue-soft);border-radius:3px;box-shadow:0 0 0 3px var(--blue-soft)}
 .cue{border:2px solid var(--ink);border-radius:6px;padding:22px 24px;max-width:560px;font-size:18px;margin-bottom:18px}
 .cue h3{margin-bottom:10px}
 .rec{color:#fff;background:var(--red);border-color:var(--red)}

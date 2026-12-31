@@ -4,7 +4,8 @@ import { part1 as base1, cards as cards1, phrases } from '../../data/speaking.js
 import { part1 as more1, cards as cards2 } from '../../data/speaking2.js';
 import { part1 as last1, cards as cards3, discuss } from '../../data/speaking3.js';
 import models from '../../data/speaking-models.js';
-import { modelTalk } from './speaking-model.js';
+import short from '../../data/speaking-part1.js';
+import { modelTalk, modelShort } from './speaking-model.js';
 import { more3 } from '../../data/speaking-part3.js';
 import { speak, hush, record, wav, base64, dictate } from '../speech.js';
 import { gradeHtml, learn } from '../check.js';
@@ -27,7 +28,7 @@ export default function (el, [a = '', b]) {
   if (a === 'p1') return run(el, part1[+b] && { title: `Part 1: ${trio(+b).map(i => part1[i][0]).join(', ')}`, steps: first(trio(+b)) });
   if (a === 'card') { const c = cards.find(x => x.id === b); return run(el, c && { title: 'Part 2 və Part 3', card: c, steps: long(c, 10) }); }
   if (a === 'with' && b) return pair(el, b);
-  if (a === 'model' && b) return modelTalk(el, cards, b, cue);
+  if (a === 'model' && b) return /^p\d+$/.test(b) ? modelShort(el, part1, short, +b.slice(1)) : modelTalk(el, cards, b, cue);
   if (a === 'exam') return exam(el, b);
   if (a === 'talk') return talk(el, b);
   if (a === 'live' && b) return live(el, b);
@@ -46,7 +47,7 @@ export default function (el, [a = '', b]) {
   }
   if (a === 'p1s') v.innerHTML = `<p style="max-width:70ch">İmtahandakı kimi: 3 mövzu, 12 sual, 4-5 dəqiqə. Hər suala 2-3 cümlə ilə cavab ver: cavab, səbəb, nümunə.</p><ul class="list" ${W}>${part1.map(([t], i) => row(`p1/${i}`, t, `12 sual: ${trio(i).map(x => part1[x][0]).join(', ')}`)).join('')}</ul>`;
   if (a === 'with') v.innerHTML = `<p style="max-width:70ch">Cavabı AI ilə addım-addım qurursan: bir fikir deyirsən, AI dinləyir, səhvini və balını deyir, 7.5+ variantını göstərir, sonra növbəti addıma keçirsiniz. Sonda hazır cavabı 2 dəqiqə ərzində özün danışırsan.</p><div class="grid2"><section class="blk"><h2>Cue card və Part 3</h2><ul class="list">${cards.map(c => `<li><a class="item" href="#/speaking/with/${c.id}"><span class="t"><b class="en">${esc(c.t)}</b></span></a></li>`).join('')}</ul></section><section class="blk"><h2>Part 1</h2><ul class="list">${part1.map(([t], i) => `<li><a class="item" href="#/speaking/with/p${i}"><span class="t"><b class="en">${esc(t)}</b></span></a></li>`).join('')}</ul></section></div>`;
-  if (a === 'model') v.innerHTML = `<p style="max-width:70ch">Band 8 səviyyəsində 2 dəqiqəlik cavablar. Əzbərləmə: examiner əzbər cavabı tanıyır və bal düşür. Quruluşa və işarələnmiş ifadələrə bax, sonra eyni kartı öz hekayənlə danış.</p><ul class="list" ${W}>${cards.filter(c => c.model).map(c => `<li><a class="item" href="#/speaking/model/${c.id}"><span class="t"><b class="en">${esc(c.t)}</b></span></a></li>`).join('')}</ul>`;
+  if (a === 'model') v.innerHTML = `<p style="max-width:70ch">Band 8 səviyyəsində cavablar. Əzbərləmə: examiner əzbər cavabı tanıyır və bal düşür. Quruluşa və işarələnmiş ifadələrə bax, sonra eyni sualı öz hekayənlə danış.</p><section class="blk"><h2>Part 1: qısa cavablar</h2><div class="tags">${part1.map(([t], i) => `<a class="btn ghost small en" href="#/speaking/model/p${i}">${esc(t)}</a>`).join('')}</div></section><section class="blk"><h2>Part 2: 2 dəqiqəlik danışıq</h2><ul class="list" ${W}>${cards.filter(c => c.model).map(c => `<li><a class="item" href="#/speaking/model/${c.id}"><span class="t"><b class="en">${esc(c.t)}</b></span></a></li>`).join('')}</ul></section>`;
   if (a === 'live') v.innerHTML = `<p style="max-width:70ch">Examiner səninlə danışır: cavabını dinləyir, ona uyğun növbəti sualı verir. Sən susanda özü başa düşür. Hər cavabdan sonra bir düzəliş görürsən, sonda ümumi bal alırsan. İnternet və Gemini açarı lazımdır.</p><div class="grid2"><section class="blk"><h2>Part 1 üslubu: şəxsi suallar</h2><div class="tags">${part1.map(([t], i) => `<a class="btn ghost small en" href="#/speaking/live/1-${i}">${esc(t)}</a>`).join('')}</div></section><section class="blk"><h2>Part 3 üslubu: müzakirə</h2><div class="tags">${DISCUSS.map(([t], i) => `<a class="btn ghost small en" href="#/speaking/live/3-${i}">${esc(t)}</a>`).join('')}</div></section></div>`;
   if (a === 'phrases') v.innerHTML = `<div ${W}>${phrases.map(([t, l]) => `<details open><summary>${esc(t)}</summary><ul class="en">${l.map(x => `<li>${esc(x)} <button class="link" data-say="${esc(x)}" aria-label="Səsləndir">${icon('sound')}</button></li>`).join('')}</ul></details>`).join('')}<p><a class="btn ghost" href="#/phrases">İdiom və söz birləşmələri</a></p></div>`;
   if (a === 'mine') v.innerHTML = S.talks.length ? `<ul class="list" ${W}>${S.talks.map(t => `<li><a class="item" href="#/speaking/talk/${t.id}"><span class="t"><b class="en">${esc(t.title)}</b><small>${t.date}</small></span><span class="score">${t.grade ? Number(t.grade.overall).toFixed(1) : ''}</span></a></li>`).join('')}</ul>` : '<p>Hələ yazı yoxdur. Bir cue card seç və danış.</p>';
