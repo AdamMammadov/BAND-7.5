@@ -86,12 +86,18 @@ export function together(el, cfg) {
     try {
       let j;
       if (blob || ai.ready()) {
-        const parts = blob ? [{ inlineData: { mimeType: 'audio/wav', data: await base64(await wav(blob, 16000)) } }] : [];
-        try { j = await ai.coach(cfg.about, s, join(d.s), text, parts, { voice, next: cfg.steps[d.more ? d.k : d.k + 1], tries }); } catch (x) { if (blob || !text) throw x; j = { ...await offline(text, { voice }), note: x.message }; }
+        if (blob) {
+          text = await ai.transcribe(await base64(await wav(blob, 16000)));
+          if (dead) return;
+          if (!text) { fb.innerHTML = '<p class="bad">Səs aydın eşidilmədi. Mikrofona yaxın danış və yenidən yoxla.</p>'; return; }
+          $('#one').value = text;
+          fb.innerHTML = `<p class="en">"${esc(text)}"</p><p class="mute">Oxunur</p>`;
+        }
+        try { j = await ai.coach(cfg.about, s, join(d.s), text, { voice, next: cfg.steps[d.more ? d.k : d.k + 1], tries }); } catch (x) { j = { ...await offline(text, { voice }), note: x.message }; }
       } else j = await offline(text, { voice });
       if (dead) return;
-      const t = (text || j.heard || '').trim();
-      if (!t) { fb.innerHTML = '<p class="bad">Səs aydın eşidilmədi. Mikrofona yaxın danış və yenidən yoxla.</p>'; return; }
+      const t = text.trim();
+      if (blob) j.heard = t;
       $('#one').value = t;
       cur = { t, j };
       show();

@@ -93,21 +93,28 @@ async function live(el, id) {
       if (!dead) answer(blob, Math.round((Date.now() - t0) / 1000));
     }
   };
-  const answer = async (blob, s) => {
+  const answer = async (blob, s, heard = '') => {
     if (busy) return;
     busy = true;
     st('Examiner düşünür');
     $('#ctl').innerHTML = '';
     const me = bubble('me', 'Səsin göndərilir');
     try {
-      const data = await base64(await wav(blob, 16000)), j = await ai.converse([{ text: `Examiner asked: "${q}"` }, { inlineData: { mimeType: 'audio/wav', data } }], hist, { topic: sets ? sets[Math.floor(takes.length / 4)][0] : T[0], part, left: N - takes.length, change: sets && takes.length % 4 === 3 && sets[(takes.length + 1) / 4] });
+      heard ||= await ai.transcribe(await base64(await wav(blob, 16000)));
+      if (dead) return;
+      if (!heard) {
+        me.innerHTML = '<span class="mute">Səs aydın eşidilmədi</span>';
+        busy = false;
+        await ask(`Sorry, I didn't catch that. ${q}`);
+        return dead ? undefined : listen();
+      }
+      me.innerHTML = `<p class="en">${esc(heard)}</p>`;
+      const j = await ai.converse(q, heard, hist, { topic: sets ? sets[Math.floor(takes.length / 4)][0] : T[0], part, left: N - takes.length, change: sets && takes.length % 4 === 3 && sets[(takes.length + 1) / 4] });
       if (dead) return;
       if (!j?.say) throw new SyntaxError('say');
-      if (j.heard) {
-        me.innerHTML = `<p class="en">${esc(j.heard)}</p>${j.wrong && j.right ? `<p class="fixline"><del class="en">${esc(j.wrong)}</del> <ins class="en">${esc(j.right)}</ins><br><small>${esc(j.why || '')}</small></p>` : ''}${j.better ? `<p class="fixline"><small>Daha təbii: <b class="en">${esc(j.better)}</b></small></p>` : ''}`;
-        takes.push({ q, part, blob, s });
-        hist.push({ role: 'user', parts: [{ text: `Question: ${q}\nStudent: ${j.heard}` }] }, { role: 'model', parts: [{ text: JSON.stringify({ heard: j.heard, say: j.say }) }] });
-      } else me.innerHTML = '<span class="mute">Səs aydın eşidilmədi</span>';
+      me.innerHTML = `<p class="en">${esc(heard)}</p>${j.wrong && j.right ? `<p class="fixline"><del class="en">${esc(j.wrong)}</del> <ins class="en">${esc(j.right)}</ins><br><small>${esc(j.why || '')}</small></p>` : ''}${j.better ? `<p class="fixline"><small>Daha təbii: <b class="en">${esc(j.better)}</b></small></p>` : ''}`;
+      takes.push({ q, part, blob, s });
+      hist.push({ role: 'user', parts: [{ text: `Question: ${q}\nStudent: ${heard}` }] }, { role: 'model', parts: [{ text: JSON.stringify({ say: j.say }) }] });
       busy = false;
       q = j.say;
       await ask(q);
@@ -117,7 +124,7 @@ async function live(el, id) {
       busy = false;
       me.innerHTML = `<span class="bad">${esc(x instanceof SyntaxError ? 'Cavab natamam gəldi.' : x.message)}</span>`;
       $('#ctl').innerHTML = `<button id="re">Bu cavabı yenidən göndər</button>${takes.length ? '<button class="ghost" id="fin">Söhbəti bitir</button>' : ''}`;
-      $('#re').onclick = () => { me.remove(); answer(blob, s); };
+      $('#re').onclick = () => { me.remove(); answer(blob, s, heard); };
       $('#fin')?.addEventListener('click', end);
     }
   };
