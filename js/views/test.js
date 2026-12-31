@@ -142,11 +142,11 @@ export default async function (el, [id, which = '1', mode]) {
   function chain(i) {
     const host = $('#pl', el), first = i === idx[0], ns = nums[idx.indexOf(i)];
     pl = player(host, `audio/${T.id}-${i + 1}.mp3`, { exam: true, onEnd: () => {
-      if (i + 1 < T.parts.length) pause(20, 'Now check your answers.', async () => { pl = null; $('#pl', el).innerHTML = ''; await show(i + 1); }, 'Yoxlama vaxtı');
+      if (i + 1 < T.parts.length) pause(30, 'Now check your answers.', async () => { pl = null; $('#pl', el).innerHTML = ''; await show(i + 1); }, 'Yoxlama vaxtı');
       else { tail = 120; toast('Səs bitdi. Yoxlama üçün 2 dəqiqən var.'); }
     } });
     const b = $('.pp', host), start = () => { b.textContent = 'Səslənir'; pl.audio.play().catch(() => { b.disabled = false; b.textContent = 'Davam et'; b.onclick = () => pl.audio.play(); }); };
-    const read_ = () => { b.disabled = true; pause(first ? 30 : 25, `You now have some time to look at questions ${ns[0]}-${ns.at(-1)}.`, start, 'Oxu vaxtı'); };
+    const read_ = () => { b.disabled = true; pause(first ? 45 : 40, `You now have some time to look at questions ${ns[0]}-${ns.at(-1)}.`, start, 'Oxu vaxtı'); };
     if (first) b.onclick = () => { pl.audio.muted = true; pl.audio.play().then(() => { pl.audio.pause(); pl.audio.currentTime = 0; pl.audio.muted = false; }).catch(() => { pl.audio.muted = false; }); read_(); };
     else read_();
   }

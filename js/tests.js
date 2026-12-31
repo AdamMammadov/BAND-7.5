@@ -1,4 +1,4 @@
-import { S } from './store.js';
+import { S, save } from './store.js';
 
 const get = u => fetch(u).then(r => { if (!r.ok) throw new Error('Test yüklənmədi. İnterneti yoxla və ya Ayarlardan offline üçün yüklə.'); return r.json(); });
 const once = f => { let p; return () => (p ||= f().catch(e => { p = null; throw e; })); };
@@ -7,12 +7,25 @@ const old = once(async () => {
   const [r1, r2, l1, l2, rl, ll] = await Promise.all(['reading1', 'reading2', 'listening1', 'listening2', 'reading-levels', 'listening-levels'].map(f => import(`../data/${f}.js`).then(m => m.default)));
   return [r1, r2, ...rl].map(t => ({ ...t, skill: 'reading' })).concat([l1, l2, ...ll].map(t => ({ ...t, skill: 'listening' })));
 });
-const bank = once(() => get('data/bank.json'));
+const bank = once(() => get('data/bank.json').then(renew));
+/* answers saved for the earlier questions of a rewritten test no longer fit; the score stays in the history */
+function renew(list) {
+  const rev = (S.rev ||= {}), news = list.filter(t => t.rev && rev[t.id] !== t.rev);
+  for (const t of news) {
+    const own = [t.id, t.id.replace('L0', 'L')];
+    for (const box of [S.done, S.draft, S.seen]) for (const k of Object.keys(box)) if (own.includes(k.split(':')[0])) delete box[k];
+    rev[t.id] = t.rev;
+  }
+  if (news.length) save();
+  return list;
+}
 const light = t => ({ ...t, parts: t.parts.map(p => ({ title: p.title, tags: [...new Set(p.groups.map(g => g.tag || g.t))], n: p.groups.reduce((s, g) => s + count(g), 0) })) });
 
 /* list of every test without the texts; byId loads one test in full */
 export const tests = async () => [...(await old()).map(light), ...await bank(), ...S.gen.filter(g => g.parts).map(light)];
 export async function byId(id) {
+  if (/^L[12]$/.test(id)) id = id.replace('L', 'L0');
+  await bank().catch(() => 0);
   const t = [...await old(), ...S.gen].find(x => x.id === id);
   if (t || !/^[LR]\d\d$/.test(id)) return t;
   return get(`data/${id[0].toLowerCase()}/${id}.json`);

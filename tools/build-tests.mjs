@@ -139,7 +139,7 @@ export function reading(txt) {
 }
 
 export function listening(txt) {
-  const [head, ...parts] = txt.trim().split(/\n@@ /), [id, title, hard] = head.replace(/^# /, '').split('|').map(s => s.trim());
+  const [head, ...parts] = txt.trim().split(/\n@@ /), [id, title, kind] = head.replace(/^# /, '').split('|').map(s => s.trim()), hard = kind === 'hard', rev = +(kind || '').replace('rev', '') || 0;
   let n = 1; seed = hash(id);
   const ps = parts.map((p, i) => {
     const [body, ...blocks] = p.split(/\n== /), [t, who, intro, ...lines] = body.split('\n').map(l => l.trim()).filter(Boolean);
@@ -154,14 +154,14 @@ export function listening(txt) {
     }
     s.push(`N: That is the end of part ${WORD[i + 1]}. You now have half a minute to check your answers.`, '[p30]');
     const script = s.join('\n'), src = s.filter(l => !/^\[p/.test(l)).map(l => l.slice(3)), w = src.join(' ').split(/\s+/).length;
-    if (w < 480 || w > (hard ? 1130 : 1050)) bad(`${id}-${i + 1} has ${w} words`);
+    if (w < 480 || w > (hard || rev ? 1130 : 1050) || (rev && w < 780)) bad(`${id}-${i + 1} has ${w} words`);
     const [gs, next] = groups(blocks, n, src, `${id}-${i + 1}`, true);
     if (next - 1 !== last) bad(`${id}-${i + 1} ends at question ${next - 1}`);
     n = next;
     return { title: t, voices, names, words: w, script, groups: notes(`${id}-${i + 1}`, gs) };
   });
   if (ps.length !== 4) bad(`${id} has ${ps.length} parts`);
-  return { id, title, kind: 'full', skill: 'listening', level: hard ? 'C1' : 'B2-C1', ...(hard ? { hard: true } : {}), parts: ps };
+  return { id, title, kind: 'full', skill: 'listening', level: hard ? 'C1' : 'B2-C1', ...(hard ? { hard: true } : {}), ...(rev ? { rev } : {}), parts: ps };
 }
 
 const only = process.argv.slice(2);
@@ -176,7 +176,8 @@ for (const [dir, out, fn] of [['listening', 'l', listening], ['reading', 'r', re
   /* a listening test is listed once all its recordings exist */
   if (dir === 'listening' && !t.parts.every((p, i) => fs.existsSync(`${root}audio/${t.id}-${i + 1}.mp3`))) { wait.push(t.id); continue; }
   const tags = p => [...new Set(p.groups.map(g => g.tag))];
-  index.push({ id: t.id, title: t.title, skill: t.skill, kind: 'full', level: t.level, ...(t.hard ? { hard: true } : {}), parts: t.parts.map(p => ({ title: p.title, words: p.words, tags: tags(p), n: p.groups.reduce((s, g) => s + (g.t === 'gap' ? Object.keys(g.a).length : g.t === 'multi' ? 2 : g.items.length), 0) })) });
+  const min = t.skill === 'listening' && Math.round((t.parts.reduce((s, p, i) => { const { v = 1, t: x } = JSON.parse(fs.readFileSync(`${root}audio/t/${t.id}-${i + 1}.json`)); return s + (x.at(-1)[1] + 31) / [0.9, 1.12, 1][v - 1]; }, 0) + 45 + 3 * 70 + 120) / 60);
+  index.push({ id: t.id, title: t.title, skill: t.skill, kind: 'full', level: t.level, ...(t.hard ? { hard: true } : {}), ...(t.rev ? { rev: t.rev } : {}), ...(min ? { min } : {}), parts: t.parts.map(p => ({ title: p.title, words: p.words, tags: tags(p), n: p.groups.reduce((s, g) => s + (g.t === 'gap' ? Object.keys(g.a).length : g.t === 'multi' ? 2 : g.items.length), 0) })) });
 }
 fs.writeFileSync(`${root}data/bank.json`, JSON.stringify(index));
 if (wait.length) console.log('no audio yet:', wait.join(' '));

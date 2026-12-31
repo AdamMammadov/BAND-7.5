@@ -3,14 +3,15 @@ import { speak, hush } from './speech.js';
 import { S } from './store.js';
 import OLD from './old-audio.js';
 
-/* recordings of the first version are too fast: they play slower until a new one takes their place */
+/* recordings were made at different speeds: this brings all of them to the pace of the exam */
 const rate = Object.getOwnPropertyDescriptor(HTMLMediaElement.prototype, 'playbackRate');
 export function sound(src) {
   const a = new Audio(src);
-  if (!OLD.includes(src.slice(6, -4))) return a;
+  const k = OLD[src.slice(6, -4)];
+  if (!k) return a;
   let v = 1;
-  Object.defineProperty(a, 'playbackRate', { get: () => v, set: x => { v = x; rate.set.call(a, x * 0.78); } });
-  a.defaultPlaybackRate = 0.78;
+  Object.defineProperty(a, 'playbackRate', { get: () => v, set: x => { v = x; rate.set.call(a, x * k); } });
+  a.defaultPlaybackRate = k;
   a.playbackRate = 1;
   return a;
 }
