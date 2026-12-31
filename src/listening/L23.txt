@@ -1,189 +1,204 @@
-# L23 | A music festival, a new airport terminal, studying in libraries and the colour blue
-@@ Volunteering at a festival
-W=no:Organiser, M=mi:Caller
-You will hear a telephone conversation between a man and the organiser of a music festival.
-W: Riverbank Festival, volunteer team. This is Jo.
-M: Hi, Jo. I'd like to work as a volunteer at the festival this summer. Am I too late?
-W: Not at all. We still need about 40 people. Have you been to the festival before?
-M: Yes, twice, but only as a visitor.
-W: Great, so you know what it's like. The way it works is that you do three shifts of 6 hours each. In return you get a free ticket for the whole weekend.
-M: That's a good deal. And can I choose what I do?
-W: You can tell us what you'd like, and we'll do our best. At the moment we need people in the car park, in the first-aid tent, and at the recycling points.
-M: I've got a first-aid certificate, actually. I did a course last winter.
-W: Oh, that's exactly what we're looking for. You'd be helping the nurses. Is it still valid?
-M: It is. It runs out in November.
-W: Perfect. Then I'll put you down for that.
-M: And how old do you have to be? I might bring my cousin. He's 17.
-W: I'm sorry, it's 18 and over.
-M: OK. I'll come by myself, then.
+# L23 | Working at a music festival, a new airport terminal, a study of a university library and the colour blue | rev2
+
+@@ Working at a music festival
+W=al:Organiser, M=le:Applicant
+You will hear a telephone conversation between a student who would like to help at a music festival and one of the organisers.
+W: Hollow Hill Festival, crew office, this is Dee.
+M: Hi. I'd like to work at the festival this summer, and I was wondering whether you've still got anything.
+W: We have, but you'll have to be quick. Have you done it before?
+M: Not as a helper. I was there last year, in the audience.
+W: Then you know about the mud. What's your name?
+M: Tariq Rahmani. The surname's R, A, H, M, A, N, I.
+W: And you're over 18, I take it.
+M: I'm 20.
+W: Great. The festival's from the 18th to the 21st of July, but the crew's got to be here the day before, for the briefing. So you'd arrive on the 17th. Is that possible?
+M: That's fine. My exams are over by the 10th.
+W: What I've still got's the bar, the car park and the welcome tent. In the bar, you need experience.
+M: I've never pulled a pint in my life. What do you do in the welcome tent?
+W: You scan the tickets and put on the wristbands. It's the nicest job of them all, because everybody's still clean and in a good mood. But there's an early shift, from six in the morning.
+M: I'll take that one. I'm up early anyway, I row.
+W: Tent it is. You'd do three shifts of eight hours each, and in between you're free, and you can listen to whatever you like.
+M: And is it paid?
+W: Not in money. You get your ticket free, that's worth £230, and two meals a day. And there's a separate campsite for the crew, with hot showers. People have been known to volunteer just for the showers.
+M: I can believe that. I didn't wash for four days last year.
+W: There's a deposit, though. It's £150, and you get it back after your last shift. I'm sorry about that, but there are always some who pick up their ticket and are never seen again.
+M: No, I understand. How do I pay that?
+W: You'll get a link. And I'd need the name of somebody that we can ring if anything happens to you.
+M: My sister. She's called Leila, and she's a nurse, so she's hard to shock.
 --- 6
-W: Let me take your details. What's your name?
-M: Leon Barclay. B-A-R-C-L-A-Y.
-W: And a phone number?
-M: It's 07700 961 443.
-W: 961 443. Now, do you want to camp?
-M: Yes, if I can. Is there a special area for volunteers?
-W: There is. It's behind the main stage, but don't worry, there's a hill in between, so it's fairly quiet. And you've got your own showers. Hot ones!
-M: That's worth a lot. When should I arrive?
-W: The festival starts on Friday the 20th of June, but we need you there on the Thursday. There's a meeting at 4 in the afternoon.
-M: Thursday the 19th, at 4. OK. I'll have to ask for a day off work. What do I need to bring?
-W: A tent, obviously. Strong boots. It was like a swimming pool last year. And a torch. We'll give you a T-shirt and a radio.
-M: A radio?
-W: Yes, so that you can call for help if you need it. And please don't lose it, because we have to pay £90 for each one.
-M: I'll be careful. What about food?
-W: You get two meals for every shift, and you can have as much tea and coffee as you like. The volunteers' kitchen is vegetarian, by the way. I hope that's all right.
-M: That's fine. Is there a deposit?
-W: Yes, we ask for £50. It's because in the past some people picked up their free ticket and we never saw them again. You get it back at the end of June.
-M: That makes sense. And how do I get there without a car?
-W: There's a special bus from the station, every 20 minutes. Volunteers travel free. Just show them the email that I'm going to send you.
-M: Brilliant. Thanks, Jo.
-== notes ONE WORD AND/OR A NUMBER | Riverbank Festival: volunteers
-- Each volunteer works three shifts of [[6/six]] hours
-- Volunteers receive a free [[ticket]]
-- The caller will help the [[nurses]] in the first-aid tent
-- His certificate is valid until [[November]]
-- Minimum age: [[18/eighteen@it's 18 and over]]
-== form ONE WORD AND/OR A NUMBER | Volunteer's details
-| Name | Leon [[Barclay]] |
-| Camping | in the area behind the main [[stage]] |
-| Arrive | Thursday 19 June, for a [[meeting]] at 4 pm |
-| Bring | tent, boots and a [[torch]] |
-| Deposit | £[[50]] |
-| Travel | free bus from the station |
+W: Perfect. Now, how will you be getting here?
+M: I was going to come by car with a friend.
+W: If I were you, I'd leave the car at home. It took some people five hours to get off the field last year. There's a crew bus from the station in Marlow, at two o'clock on the Wednesday. It's free, but you've got to put your name down.
+M: Then please put me down for that. What should I bring? A tent, I suppose.
+W: A tent and a sleeping bag. And a torch, a proper one, not your phone. You'll need that for finding the socket. Boots, naturally. And ear plugs, that's what everybody forgets. The campsite's 300 metres from the main stage.
+M: I'll write that down. Boots, ear plugs. And is there anything that I'm not allowed to bring?
+W: No glass. And no gas cookers in the tents, we had a fire two years ago. You can get tea round the clock in the crew kitchen. What else? You'll be given a T-shirt, and you've got to have it on when you're working. It's orange. I didn't choose it.
+M: As long as people can find me. What do I do if there's a problem? If somebody hasn't got a valid ticket, for example?
+W: Don't argue, ever. You smile, and you call the supervisor. You'll have a radio. There'll be a short training session for that, on the evening when you arrive, at seven, in the big barn. If you miss that, you can't work.
+M: I'll be there. And is there a chance of seeing some of the bands close up?
+W: Funny that you should ask. On the last evening, there's a party for the crew, behind the stage. Most of the musicians have gone by then. But two years ago, one of them stayed and washed up for three hours. I'm not allowed to say who.
+M: You can't leave it at that!
+W: I can. You'll have to come and ask the cook. So I'll send you the form this afternoon. I need it back by Friday, with a photo for your pass. A normal one, please. Not with sunglasses, and not with a cocktail.
+M: I'll have to have one taken, then.
+W: You'd be amazed how many people say that.
+== form ONE WORD AND/OR A NUMBER | Hollow Hill Festival: crew
+| Name | Tariq [[Rahmani#Hərf-hərf: R, A, H, M, A, N, I.]] |
+| Arrival | [[17th/17/the 17th@So you'd arrive on the 17th#Festival 18-də başlayır, amma komanda bir gün əvvəl gəlir.]] July |
+| Place of work | [[welcome@What do you do in the welcome tent#Bar üçün təcrübə lazımdır.]] tent |
+| Payment | free ticket, two [[meals/meal#Gündə iki dəfə. Pul ödənilmir.]] a day |
+| Deposit | £[[150@It's £150#230 biletin qiymətidir.]] |
+== notes ONE WORD AND/OR A NUMBER | Before and during the festival
+- Travel: free [[bus#Avtomobillə çıxmaq beş saat çəkmişdi.]] from Marlow station at two o'clock
+- Bring a tent, a sleeping bag, a [[torch/flashlight#Telefon işığı yox.]], boots and ear plugs
+- Do not bring anything made of [[glass#Qaz plitəsi də olmaz.]]
+- Wear the orange [[T-shirt/tshirt/shirt@You'll be given a T-shirt#İşləyəndə mütləqdir.]] at work
+- If there are difficulties, contact the [[supervisor#Heç vaxt mübahisə etmə, gülümsə və çağır.]] by radio
 
 @@ A new airport terminal
-S=fa:Airport manager
-You will hear the manager of an airport talking to journalists about a new terminal.
-S: Good morning, ladies and gentlemen, and welcome to our new terminal. I'm Stephen Marsh. It opens to passengers on Monday, and you're the first people from outside who've seen it.
-S: Everyone wants to know why we needed it. It's true that the number of passengers has doubled in 15 years. But the old terminal could have been extended. What we couldn't change was the height of the ceilings. The new machines that check your bags are so big that they didn't fit. So it was security, in the end, that decided it.
-S: The building was designed by a team of young architects from Denmark. The first thing they did was to spend a week in the old terminal, just watching. They noticed that people were most nervous when they couldn't see where they had to go next. So here you can see the planes from the moment you walk in. There's glass from one end to the other. You'll find that we need fewer signs than any other airport of this size.
-S: And did we finish on time? We did not. We should have opened last October. I've read that it was because of strikes, and there was one, but it only lasted for three days. What really held us up was the floor. It came from a factory in Italy, and when it arrived it was the wrong kind of stone. It was so smooth that people would have slipped on it. We had to order all of it again.
-S: The cost was £310 million. That's a lot of money, but it's what we'd planned. And nobody will pay a higher airport tax, whatever you may have heard. We'll earn it back from the shops and the restaurants over the next 20 years.
-S: Is it green? As green as an airport can be. I won't insult you by pretending that planes are good for the planet. But the building itself uses half as much energy as the old one, and we use rainwater to flush the toilets.
+W=em:Manager
+You will hear an airport manager speaking to a group of journalists before the opening of a new terminal.
+W: Good morning, ladies and gentlemen. I'm Caroline Ashby, and I'm in charge of Terminal Two. You'll have noticed that it's extremely quiet. Enjoy it. In nine days' time, there'll be 40,000 people a day in here, and I shall look back on this morning with tears in my eyes.
+W: Let me begin with the question that you've all got written down. Yes, it's opening 14 months late, and yes, it's cost 80 million more than planned. In the papers, I've read that it was the baggage system. It wasn't. The baggage system was finished on time. It was the fire doors. There are 1,200 of them, and they'd been put in the wrong way round. If there'd been a fire, they would've kept people in very reliably. We could've opened anyway, there were voices that suggested that. I said that I'd rather explain a delay to you than something else.
+W: So what's special about it? When we were planning it, we didn't start with the aeroplanes. We started with my father. He's 79, and he told me that he'd given up flying. It wasn't because of the flying itself. It was because he could never find a chair, and never hear what was being said. So we've got 4,000 seats, that's twice as many as usual, and there aren't any loudspeaker announcements at all, except in an emergency. Instead, there are screens every 30 metres. The architects thought that I was mad. Then we did a test with 500 people, and their pulse was measurably lower than in the old building.
+W: You'll also find that there's no carpet. In the old terminal, there was one everywhere, and nobody knew why. We asked the cleaners. Nobody had ever asked them anything. They said, "Get rid of the carpet. It smells, and a suitcase makes no noise on it, so people run into each other." There are about 60 things in this building that come from the people who clean it, drive the buses and work at the tills. I've had a plaque put up with their names. It's bigger than the one with the minister's.
+W: Now, a word on the environment, since I know that I'll be asked. I'm not going to stand here and tell you that an airport's green. We've got solar panels on the roof, and they provide about a third of the electricity, and the heating comes from the ground. That's good, and it's a drop in the ocean compared with what comes out of the engines. If somebody tells you that their airport's good for the climate, they'd like to sell you something. What I can say is that the railway station's directly underneath us, and that from the autumn, there'll be a train to the capital every 20 minutes. If more people take that instead of a plane, I shan't be sorry.
+W: And finally, what am I proudest of? You'd have to go down to the lower level for that. There's a room there, with no windows and very thick walls, for people who can't stand all of this, the lights, the crowds. Children with autism, for example, but anyone can use it. A mother cried when I showed it to her. She'd told me that they hadn't seen the child's grandmother for six years.
 --- 16
-S: Let me tell you about some of the things that passengers will find here.
-S: First, the check-in hall. There are no desks in it. You do it all by yourself on a screen, and it takes about a minute. But we know that not everyone's happy with machines, so there'll always be 20 members of staff walking around in green jackets, ready to help.
-S: Then there's what we call the Quiet Zone. It's a room with no announcements, no music, and soft light. It was suggested by the parents of children with autism, and we built it together with them. But anyone who needs a bit of peace can use it.
-S: The food hall. You won't find any of the big international chains there. All 12 restaurants belong to people from this region. We've also got a rule, that nobody can charge more than they do in town.
-S: There's a children's area, with a slide that comes down from an old aeroplane. It's the real front end of a plane that flew from here in the 1970s. I've been on it myself, and I'm told that there are photographs.
-S: And finally, the roof garden. You don't need to have a ticket to go there. It's open to anyone. When I was a boy, my father used to bring me here on Sundays to watch the planes, and I've always been sad that airports stopped allowing that.
-S: Right. Now I'd be glad to answer your questions.
+W: We'll be walking through it in a moment. Let me tell you what you're going to see, so that you know where to have your cameras ready.
+W: We'll begin at the check-in. There are 60 machines, and there are 20 desks with people at them. That was a battle. I was told that no one needed people any longer. But if your mother's died and you've got to change your flight, you don't want to be talking to a machine.
+W: At security, you'll no longer have to take anything out of your bag, no liquids, no computers. The new scanners look at everything in three dimensions. It takes about half as long. That hasn't got through to everybody yet, so for the first few weeks, there'll be somebody standing there and saying, "Please leave it in."
+W: Then you come into the garden. It's a real one, with 300 trees, right in the middle of the building. It was the first thing that was going to be cut when the money ran short. I said that they could have my office instead. So I haven't got an office. I've got a desk in the corridor, and I hear a great deal more there.
+W: The shops are on the left-hand side, and only on the left. In most airports, you're made to walk through them, whether you like it or not. Here, you can go straight to your gate. It's costing us about 5 million a year. The accountants have stopped greeting me.
+W: And at the far end, there's the viewing terrace. It was closed in the old building in 2001, and we've opened it again. You don't need a ticket for that, anyone can come up. I came here every Sunday when I was a child, with a flask of tea, and we'd never flown anywhere. I'd like to think that there'll be somebody standing up there who'll have my job in 40 years' time.
+W: Right. Follow me, please. And if you see a door that opens the wrong way, don't write about it. Tell me.
 == mcq
-Q Why was a new terminal necessary? >> The new machines that check your bags are so big that they didn't fit
-+ There was no room for modern equipment in the old one.
-- There was no space to extend the old one.
-- The old one was unpopular with passengers.
-Q What did the architects want passengers to be able to do? >> people were most nervous when they couldn't see where they had to go next
-+ see clearly where they have to go
-- find a sign in every room
-- spend less time in the terminal
-Q What was the main cause of the delay? >> What really held us up was the floor
-+ a problem with a building material
-- a strike
-- a change in the design
-Q How will the airport pay for the terminal? >> We'll earn it back from the shops and the restaurants
-+ with money from businesses in the building
-- with a higher tax for passengers
-- with the help of the government
-Q What does Stephen Marsh say about the environment? >> I won't insult you by pretending that planes are good for the planet
-+ He admits that flying is harmful.
-- He says that the old building used less energy.
-- He promises that there will be fewer flights.
-== match | What does the speaker say about each part of the terminal? Choose FIVE answers from the box.
-check-in hall = Staff are there to give help. >> ready to help
-Quiet Zone = It was the idea of a group of parents. >> It was suggested by the parents of children with autism
-food hall = Prices are controlled. >> nobody can charge more than they do in town
-children's area = It contains part of an old plane. >> It's the real front end of a plane
-roof garden = People who are not travelling can use it. >> You don't need to have a ticket to go there
-x: It is not finished yet.
-x: Passengers have to pay to use it.
+Q What caused the delay? >> It was the fire doors // Qəzetlər baqaj sistemini yazırdı. ~ safety = fire doors
++ a safety problem
+- the baggage system
+- a lack of money
+Q Who gave Caroline the idea for the seats? >> We started with my father // Uçuşa görə yox, stul tapmadığına görə uçmurdu.
++ a member of her family
+- the architects
+- a group of passengers
+Q What does Caroline say about the cleaners? >> Nobody had ever asked them anything // Təxminən 60 fikir işçilərdən gəlib. ~ valuable suggestions = things that come from
++ They made valuable suggestions.
+- They complained about their pay.
+- They were against the new floor.
+Q What does Caroline admit about the environment? >> it's a drop in the ocean compared with what comes out of the engines // ~ little effect = drop in the ocean
++ The measures have little effect compared with the damage.
+- The solar panels do not work yet.
+- The airport could have done more.
+Q What is Caroline proudest of? >> There's a room there, with no windows and very thick walls // ~ quiet = can't stand the lights, the crowds
++ a quiet room for people who find the airport stressful
+- the railway station under the terminal
+- the number of passengers
+== match | What does Caroline say about each part of the terminal? Choose FIVE answers from the box.
+the check-in = Passengers can still speak to staff there. >> there are 20 desks with people at them // ~ staff = people at desks
+security = Passengers will need time to get used to it. >> That hasn't got through to everybody yet // ~ get used to = not got through yet
+the garden = It was saved because Caroline gave something up. >> I said that they could have my office instead // ~ gave up = haven't got an office
+the shops = They are not on the direct way to the plane. >> Here, you can go straight to your gate // Ancaq sol tərəfdədir. ~ not on the way = only on the left
+the viewing terrace = It is open to people who are not travelling. >> You don't need a ticket for that, anyone can come up // ~ not travelling = no ticket
+x: It will be finished next year.
+x: It is larger than originally planned.
 
-@@ A project on how students use the library
-A=is:Amelia, B=le:Rohan
-You will hear two students called Amelia and Rohan discussing a project on how students use the university library.
-A: So, Rohan, we're supposed to find out how students really use the library. Where do we begin?
-B: I started by asking for the library's own figures. The number of visitors has gone up by 30 per cent in ten years, but the number of books that are borrowed has gone down by half.
-A: So people come, but not for the books. Then what are they doing there?
-B: That's our question. I think they simply need a desk. Student rooms are tiny.
-A: I'm not sure that's all. I've got a big desk at home, and I never use it. I work better when other people around me are working.
-B: Hmm. Like in a gym.
-A: Exactly. It's a sort of pressure, but a friendly one. I'd like to test that. We could ask people where else they study, and why they don't.
-B: Good. How should we collect the data? I don't want to do another online survey. Everyone's sick of them.
-A: What about photographs? We ask 15 students to take a picture every time they sit down to study, for one week. And they write one sentence about why they chose that place.
-B: Oh, I like that. It's quick for them, and we'll see things that we'd never have thought of asking about.
-A: We'll have to be careful about privacy. There mustn't be any faces in the pictures.
-B: Right. We'll put that in the instructions. And when shall we do it? The library's always packed in the weeks before the exams.
-A: That's why I'd avoid them. We want a normal week. How about the middle of next month?
-B: Fine. Professor Lind said that we should keep a record of the noise, too. Is that really worth it?
-A: I don't think so. There was a study on that two years ago, and we can just quote it. We've got enough to do.
+@@ A study of a university library
+W=sa:Esme, M=da:Oliver
+You will hear two students, Esme and Oliver, discussing their study of how people use the university library.
+M: Esme, I've got something to show you. It's a map of who sits where. I've been counting for three weeks.
+W: Oliver, that's beautiful. It looks like the weather forecast. What's that red patch?
+M: That's the third floor, by the lifts. It's the noisiest spot in the whole building. And it's always full.
+W: That can't be right. And the silent room?
+M: Half empty. I couldn't believe it either. So I asked them, "Why are you sitting here?" And they said, "Because everyone else is working."
+W: It's like in the gym. If the person next to you's sweating, you can't just stand about.
+M: Exactly. It isn't silence that they're looking for, it's company. But company that doesn't talk to them.
+W: Oh, that's nicely put. And do they learn better there?
+M: That's another matter. I gave a small test to 40 of them, the same text, in both places. In the silent room, they got 20 per cent more right.
+W: So they feel that they're working better, but they aren't.
+M: And when I told them that, they went back to the third floor all the same.
+W: I love it. OK, my part was the books. I had a look at the lending figures. In 2005, it was 31 books per student and year. Last year, it was four.
+M: Four! So they don't read any more?
+W: That's what the professors say. But the downloads have gone up from practically nothing to 210 a year for each student. I'm not saying that they read them. I've got 80 on my computer, and I've opened six.
+M: So what do we conclude from that?
+W: That we don't know. We know what they fetch, and not what they read. I'd like to say that quite clearly. Everybody's always so sure that it's getting worse.
+M: Fine. And what are you going to do about the lady on the ground floor? Mrs Ackroyd?
+W: That's what's keeping me awake. She's been at the information desk for 30 years. The university wants to replace her with a chatbot. And I sat next to her for two days and wrote down what people asked. Do you know what the commonest question was? "Where's the toilet?" That's a third of them.
+M: Well, a chatbot can manage that.
+W: Yes. But a good number of the others began like this: "I'm sorry, this is probably a stupid question." And then she'd say, "I like those best." And ten minutes later, somebody'd found his topic for his thesis. Or he'd told her that he was thinking of giving up.
+M: And you wouldn't tell a chatbot that.
+W: You might. But it wouldn't get you a cup of tea.
 --- 26
-B: Good. Now, I had a look round the library this morning, to see which areas we should include. There are five of them.
-A: Go on. I'll write it down.
-B: The ground floor, near the café. It's noisy, and everyone's talking, but that's what people like about it. They were all working in groups.
-A: So it's the place for working together. And the first floor?
-B: Rows of computers. Hardly anyone was using them. They'd pushed the keyboards to one side, and put their own laptops there.
-A: So the equipment isn't needed any more. That's a useful thing to tell the library.
-B: The second floor's the silent area. I felt that I couldn't even breathe. But there wasn't a single free seat.
-A: Interesting. So it's popular even though it's strict.
-B: Or because it is. Then the third floor's got those big armchairs by the window. I counted 11 people, and 6 of them were asleep.
-A: Ha! Well, that's a way of using a library too. What about the basement? That's where the old journals are.
-B: It's freezing, and there's no phone signal. There was one woman there, who told me that she's written her whole dissertation in it. She begged me not to tell anyone.
-A: Because of the signal! Nobody can reach her. I can see the attraction.
-B: So can I. I might go there myself.
+M: So, what's going to be in our recommendations? The library's really going to read it. The director's asked for five points.
+W: Then number one's Mrs Ackroyd. She stays. But she shouldn't have to tell people where the toilets are. They need better signs. And that's cheap.
+M: Good, that solves both problems. Number two, the silent room. It's half empty because it looks like an operating theatre. White walls, that awful light. If you had lamps on the tables and some plants, people would go there.
+W: They could make it a bit smaller, too. Then it'd look fuller.
+M: That's clever. If it's company that they're after. Number three, the opening hours. It closes at midnight at the moment, and I counted. After ten, there are 12 people, and three of them are asleep.
+W: But at seven in the morning, there's a queue outside. In the rain. So open earlier and close earlier. It doesn't cost anything.
+M: Number four. There are 200 metres of shelves in the basement with old telephone directories. I checked. Nobody's asked for one since 2009.
+W: Oh, but don't let them throw them away! There's a woman in the history department who'd give her right arm for those. She can work out from them who was living next door to whom.
+M: Then let's give them to her. And use the room for something that people have been asking for. I had one question about that in my survey. What do you think was at the top?
+W: Coffee.
+M: That was second. First was somewhere to sleep.
+W: To sleep? In the library?
+M: Twenty minutes, on a couch. With an alarm clock. They do it at the university in Nottingham.
+W: Well, three of them are doing it anyway. All right. And number five?
+M: I'd ask people. Once a year, sit somebody down next to them, for two days. We've found out more in that way than in all the statistics put together.
+W: And who's going to do that?
+M: Two students, every year. As a project. They'd get marks for it.
+W: And we'd be the first. I like it. When have we got to hand it in?
+M: On the 2nd of February. I'd suggest that we write it together. On the third floor, by the lifts.
+W: In the silent room, Oliver. 20 per cent.
 == mcq
-Q What do the library's figures show? >> the number of books that are borrowed has gone down by half
-+ More people visit, but they borrow fewer books.
-- Fewer people visit than ten years ago.
-- Most visitors come to borrow books.
-Q Why does Amelia study in the library? >> I work better when other people around me are working
-+ It helps her to see others working.
-- She has no desk at home.
-- She needs to use the books.
-Q What will the 15 students have to do? >> take a picture every time they sit down to study
-+ record the places where they study
-- answer an online survey
-- draw a map of the library
-Q When will the students collect their data? >> We want a normal week
-+ at a time when there are no exams
-- just before the exams
-- during the holidays
-Q Why will they not measure the noise? >> There was a study on that two years ago
-+ The information already exists.
-- They do not have the equipment.
-- Professor Lind advised them not to.
-== match | What do the students say about each area of the library? Choose FIVE answers from the box.
-ground floor = It is good for teamwork. >> They were all working in groups
-first floor = It contains things that people do not use. >> Hardly anyone was using them
-second floor = It was completely full. >> there wasn't a single free seat
-third floor = People go there to rest. >> 6 of them were asleep
-basement = Nobody can disturb you there. >> Nobody can reach her
-x: It is going to be closed.
-x: It is the warmest place.
+Q Why do many students sit near the lifts? >> Because everyone else is working // Sakitlik yox, yanında işləyən adam axtarırlar. ~ motivated = like in the gym
++ Other people who are working motivate them.
+- It is the quietest place in the library.
+- The seats there are more comfortable.
+Q What was the result of Oliver's test? >> In the silent room, they got 20 per cent more right // ~ better results = more right
++ The students had better results in the quiet room.
+- There was no difference between the two places.
+- The students had better results near the lifts.
+Q What does Esme say about reading habits? >> We know what they fetch, and not what they read // ~ do not show = don't know
++ The figures do not show how much is really read.
+- Students read much less than in the past.
+- Students prefer printed books.
+Q What does Esme think about the chatbot? >> somebody'd found his topic for his thesis // ~ personal = thinking of giving up
++ It cannot replace the personal conversations.
+- It would answer most questions wrongly.
+- It should be tested for a year.
+Q Why is the silent room half empty according to Oliver? >> it looks like an operating theatre // ~ unpleasant atmosphere = white walls, awful light
++ It has an unpleasant atmosphere.
+- It is difficult to find.
+- It is too small.
+== notes ONE WORD ONLY | Recommendations for the library
+- Put up better [[signs/sign#Tualetin yerini soruşmasınlar deyə.]], so that Mrs Ackroyd has time for difficult questions
+- Improve the silent room with [[lamps/lamp#Masaların üstünə, bitkilərlə birlikdə.]] and plants
+- Open earlier in the [[morning#Saat yeddidə yağışda növbə olur.]] and close earlier at night
+- Give the old telephone directories to the department of [[history#Kimin kiminlə qonşu olduğunu öyrənirlər.]]
+- Use the room in the basement as a place where students can [[sleep#Kofe ikinci yerdə idi. 20 dəqiqə, zəngli saatla.]]
 
-@@ Lecture: the colour blue
-L=em:Lecturer
-You will hear part of a lecture about the history of the colour blue.
-L: Good morning. I'd like you to look around the room for a moment. I can see at least fifteen people who are wearing blue. In most surveys it's the world's favourite colour. And yet for most of human history, people hardly had a word for it.
-L: In the nineteenth century a British politician, William Gladstone, who was also a scholar of Greek, noticed something odd about Homer. In all of the Iliad and the Odyssey the colour blue is never mentioned. Homer compares the sea to dark wine. Gladstone thought that the ancient Greeks might have been colour-blind. They weren't. It's simply that blue is rare in nature. There's the sky, of course, but we don't usually think of the sky as an object that needs a colour. Languages seem to get their words for colours in a similar order. Black and white come first, then red, and blue nearly always comes last. The one ancient people who did have a word for it were the Egyptians, and they were also the only ones who could make it.
-L: Egyptian blue was made of sand, copper and lime, which were heated together. It was the first artificial colour in history. When Egyptian civilisation came to an end, the recipe was lost.
-L: In the Middle Ages, the finest blue came from a stone, lapis lazuli. It was found in one valley in the mountains of Afghanistan, and it was carried to Europe by donkey and ship. In Venice they called it ultramarine, which means "from beyond the sea". It cost more than gold. And so painters kept it for the most important person in the picture, and that was usually Mary, the mother of Jesus. When a rich man ordered a painting, the contract said exactly how much of it the artist had to use.
-L: There's a story that Michelangelo left one of his paintings unfinished because he couldn't get any. We can't be certain that it's true, but it's certainly possible.
-L: For clothes, people used plants. In Europe it was woad, and in India indigo, which gave a much stronger colour. When indigo began to arrive in Europe, the woad farmers were furious. In parts of Germany it was called "the devil's dye", and you could be put to death for using it.
-L: The first modern blue was an accident. In Berlin, in about 1706, a man called Diesbach was trying to make red. One of his chemicals was dirty, and what he got was a deep blue. It was cheap, and it didn't fade. It travelled as far as Japan, where Hokusai used it for his famous picture of a great wave.
-L: And in 1826, a French society offered a prize of 6,000 francs to anyone who could make artificial ultramarine. Two years later, somebody did. Suddenly the colour of the Virgin Mary was available to everyone, and it was used to make washing look whiter.
-L: You'd think that by now there was nothing left to discover. But in 2009, in Oregon, a chemistry student was looking for a material for computers. He took something out of the oven, and it was bright blue. It's called YInMn blue. It never fades, and it reflects heat, so if you painted a roof with it, the house would stay cooler.
-L: So the story of blue isn't really about art. It's about trade, and chemistry, and above all about luck.
-== notes ONE WORD ONLY | The history of blue
+@@ The colour blue
+M=ge:Lecturer
+You will hear part of a lecture about the colour blue.
+M: Good morning. If you ask people all over the world what their favourite colour is, the answer's nearly always the same, whether they're in Germany, Indonesia or Brazil. It's blue. So I'd like to begin with a puzzle. In the Iliad and the Odyssey, Homer describes the sea more than a hundred times. He calls it grey, he calls it dark, he calls it the colour of wine. He never calls it blue.
+M: In the 19th century, there were people who seriously believed that the Greeks had been colour-blind. That's nonsense, of course. But a German scholar, Lazarus Geiger, then looked at other old texts, Indian, Hebrew and Icelandic ones, and he found the same thing. And more than that. In nearly all languages, the words for colours appear in the same order. First come black and white, then red, then yellow and green. And blue always comes last.
+M: Why's that? One explanation's that it's so rare. Think about it. How many blue things are there that you can hold in your hand? There are hardly any blue animals, and even those cheat. If you grind up the wing of a blue butterfly, the powder's brown. The colour comes from the structure of the surface, which plays a trick with the light. The same goes for blue eyes, by the way. There's no blue in them. So as long as you couldn't make it, there was no reason to have a word for it. The sky's not a thing, it's just what's there when there's nothing there.
+M: The first people who had the word also had the dye. That was the Egyptians. They produced the first artificial colour in history, more than 4,000 years ago, out of sand, copper and lime. And they put it everywhere, on crowns, on coffins, on hippos.
+M: In Europe, blue had a poor reputation for a long time. To the Romans, it was the colour of the barbarians, who painted themselves with it before a battle. A man with blue eyes was thought to be slightly ridiculous. That changed in the 12th century, and one can say almost to the decade when. Painters began to dress the Virgin Mary in blue. The pigment came from a stone, lapis lazuli, which was found in one single valley in Afghanistan. It was carried by donkeys and ships to Venice, and it was more expensive than gold. The name tells you that, "ultramarine", from beyond the sea. If you ordered a painting, it was written into the contract how much of it was to be used. Vermeer got his family into debt over it.
+M: Then came the chemists. Around 1706, a paint maker in Berlin wanted to make red, and he'd bought some cheap potash that had been polluted with animal blood. It came out blue. That's Prussian blue, and without it we wouldn't have had Hokusai's Great Wave, because it was imported to Japan from Europe. It was all the rage there.
+M: And for clothes, there was indigo. It's a plant, and it's got a dark history, since it was grown by slaves in the Caribbean and in South Carolina, and by farmers in Bengal who were forced to grow it instead of rice. The most successful garment of all times was dyed with it. In 1873, a tailor in Nevada, Jacob Davis, was asked by a woman to make some trousers for her husband that wouldn't fall apart. He used rivets, the kind that he otherwise used for horse blankets. He didn't have the money for a patent, so he wrote to the man who sold him the cloth, whose name was Levi Strauss. Indigo's got a curious property. It doesn't get right into the thread, it only sticks to the outside. That's why jeans fade, and why each pair looks like the person who wears it.
+M: Finally, in 2009, some chemists at a university in Oregon were looking for a new material for computers. They heated a black mixture to 1,200 degrees, and when a student opened the oven, it was blue, a blue that nobody had ever seen before. It doesn't fade, and it isn't poisonous. It's the first new blue for 200 years, and it was, once again, an accident.
+M: For Thursday, I'd like you to do something that Homer didn't. Go outside, look up and describe the sky, without using the word.
+== notes ONE WORD ONLY | The colour blue
 ## Blue in language
-- Homer describes the sea as similar to [[wine]]
-- In many languages, the word for blue is the [[last]] colour word to appear
-## Early blues
-- Egyptian blue was made from copper, lime and [[sand@made of sand, copper and lime]]
-- Ultramarine was made from a stone, and was more expensive than [[gold]]
-- The amount that a painter had to use was written in the [[contract]]
-- In Germany, people who used indigo could be punished by [[death]]
-## Modern blues
-- 1706: Diesbach was trying to produce [[red@trying to make red]]
-- Artificial ultramarine was used in [[washing]]
-- 2009: a new blue was found by a [[student@a chemistry student]]
-- It could be used on a [[roof]] to keep a house cool
+- Homer compared the colour of the sea with [[wine#Heç vaxt "mavi" demir.]]
+- In most languages, the word for blue appeared [[last@blue always comes last#Əvvəl qara və ağ, sonra qırmızı.]]
+- The wing of a blue butterfly has a colour that is really [[brown#Toz halında. Mavilik səthin quruluşundandır.]]
+## History
+- The Egyptians were the first to make an artificial blue, using sand, lime and [[copper#4000 ildən çox əvvəl.]]
+- The Romans connected the colour with [[barbarians/barbarian@it was the colour of the barbarians#Döyüşdən əvvəl özlərini boyayırdılar.]]
+- Ultramarine was made from a [[stone#Əfqanıstanda bir vadidən.]] and cost more than gold
+- Prussian blue was an accident caused by animal [[blood#Ucuz potaşa qarışmışdı, əslində qırmızı istəyirdi.]]
+## Indigo
+- Farmers in Bengal had to grow it instead of [[rice#~ had to = were forced to]]
+- Jeans lose their colour, because the dye stays on the outside of the [[thread/threads#İçinə keçmir.]]
+## A new blue
+- It was found by chemists who wanted to develop a material for [[computers/computer#2009, Oreqon.]]

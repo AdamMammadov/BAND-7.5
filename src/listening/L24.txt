@@ -1,199 +1,201 @@
-# L24 | A coach tour, a village cinema, a forest survey and the history of the weekend
-@@ Changing a hotel reservation
-W=sa:Receptionist, M=ge:Guest
-You will hear a telephone conversation between a man and a hotel receptionist.
-W: Belmont Hotel, reception. How may I help you?
-M: Good morning. I've got a reservation for next month, and I'd like to make some changes to it.
-W: Certainly, sir. Do you have the booking number?
-M: Yes, it's 5093.
-W: 5093. That's Mr Arthur Fielding, for three nights from the 11th of October?
-M: That's me. Well, the first thing is that we'd like to stay a bit longer. Could we make it 5 nights?
-W: Let me see. Yes, that's possible. So you'd be leaving on the 16th.
-M: That's right. And the second thing is the room. I booked an ordinary double, but it's our wedding anniversary, so I'd like something a little special.
-W: How nice. How many years?
-M: 25.
-W: Congratulations! We've got a room with a balcony, and it's got a view of the lake. That's £30 a night more. Or there's a suite, with its own sitting room.
-M: The one with the balcony sounds lovely.
-W: Good. It's on the third floor. Shall I put some flowers in the room for you?
-M: My wife's allergic to most flowers, I'm afraid. But perhaps some fruit?
-W: Of course. A bowl of fruit. I'll arrange that.
---- 6
-M: Now, on the 14th, that's our actual anniversary, I'd like to take her out for dinner. Can you recommend somewhere?
-W: Our own restaurant's very good, but if you'd like to go out, there's a place called Marino's. It's Italian, and it's right on the water.
-M: Marino's. Can you spell that for me?
-W: M-A-R-I-N-O. You'll need to book, though. I could do that for you.
-M: Would you? A table for two, at 7:30.
-W: 7:30 on the 14th. I'll do that now. And how will you be travelling to us?
-M: By train. We arrive at ten past three.
-W: Then we can pick you up from the station. It's free for guests. The driver will wait in front of the ticket office, and he'll have a sign.
-M: Wonderful. My wife's had an operation on her foot, so she can't walk very far.
-W: Oh, I'm sorry. Would you like a wheelchair?
-M: No, no, she's got a stick. But is there a lift?
-W: Yes, there is, and it goes to every floor. I'll make sure that you get a room close to it.
-M: That's very thoughtful of you. Is there much to do in the area if you can't walk a lot?
-W: There are boat trips on the lake, every day until the end of October. And there's a concert in the cathedral on the Sunday evening.
-M: What sort of music?
-W: It's a choir from Wales. They come every year, and it's always full.
-M: She'd love that. How much are the tickets?
-W: They're £16 each. Shall I get you two?
-M: Yes, please. Put them on my bill.
-W: Certainly. So the total for the room is now £695. The rest you can pay when you leave.
-M: Perfect. Thank you for all your help.
-== form ONE WORD AND/OR A NUMBER | Belmont Hotel: changes to a booking
-| Booking number | [[5093]] |
-| Name | Arthur Fielding |
-| Number of nights | [[5/five]] |
-| Reason for visit | wedding [[anniversary]] |
-| Room | with a [[balcony]] and a view of the lake |
-| Put in the room | some [[fruit]] |
-== notes ONE WORD AND/OR A NUMBER | Arrangements for the guest
-- 14 October: book a table at [[Marino's/Marinos/Marino]] for 7:30 pm
-- Meet the guests at the station, in front of the ticket [[office]]
-- They need a room near the [[lift]]
-- Buy two tickets for a concert by a [[choir]]
-- Total cost of the room: £[[695]]
+# L24 | A coach tour to the mountains, a village that saved its cinema, a survey of a forest and the history of the weekend | rev2
 
-@@ A village cinema
-S=da:Chairman
-You will hear the chairman of a village cinema talking to local people.
-S: Good evening, everybody. For those who don't know me, I'm Keith Lomax. I'm the chairman of the Hatherley Cinema, which is a grand title for a man who sweeps the floor.
-S: As you know, this cinema was going to be knocked down. The owner had retired, and a company wanted to build a petrol station here. Eight of us met in my kitchen, and we worked out that we needed £90,000 to buy it. We thought about asking the bank, or finding one rich person. In the end, we sold shares, at £25 each. 1,400 people bought them. Some live in Australia, but their grandparents had met in the back row. So the cinema belongs to all of them now.
-S: We opened again in 2018, and to be honest, the first year was a disaster. We showed the same films as the big cinema in town, only three weeks later. Nobody came. What saved us was a mistake. One night the wrong film was sent to us, a black-and-white Japanese one, from the 1950s. We showed it, because we had nothing else. And people stayed behind until midnight to talk about it. So now we show things that you can't see anywhere else for 50 kilometres.
-S: The seats are original, from 1936. They're beautiful, but I know what you say about them. Last month a man told me that he'd enjoyed the film but not the furniture. So we're going to replace them. The new ones will look exactly the same, but there'll be 40 fewer of them, so you'll have somewhere to put your legs.
-S: We've got two members of staff, and everyone else is a volunteer. We need more of you. We've got enough people to sell tickets. The job that's hard to fill is the projectionist, the person who shows the film. You don't need any experience. We'll train you, and it takes about five evenings.
-S: And here's one thing I'm proud of. We've never raised our prices. It's £6, and it's been £6 since the day we opened. Popcorn is what pays the heating bill.
+@@ A coach tour to the mountains
+W=fe:Travel agent, M=er:Customer
+You will hear a telephone conversation between a man who would like to book a coach tour and a travel agent.
+W: Swallow Coaches, Rosie speaking.
+M: Good afternoon. I've got your brochure in front of me, and I'm interested in one of your tours for my father and me. The one to the Dolomites.
+W: Ah, that's a lovely one. That's on page 14, isn't it? There are three dates for that. June, July and September.
+M: What would you recommend? My father's 82, he can't stand the heat.
+W: Then I'd go for September. It leaves on the 12th, and you're back on the 19th. In July, it was 34 degrees up there last year.
+M: The 12th of September, then. That's a Saturday. When does it leave?
+W: At a quarter past seven, from the bus station. But we also pick people up at Hanford services at ten to eight, if that's easier.
+M: That'd be much easier, we live out that way. Is there somewhere that I could leave the car for a week?
+W: There is, but it's £11 a day. I'd get somebody to drop you off. Now, two single rooms, or one double?
+M: Two singles, please. He snores. He'd say the same about me.
+W: There's a supplement for single rooms, I'm afraid, it's £140 each. The tour itself's £865 per person, with breakfast and dinner.
+M: That's all right, we've been saving up for it. And where would we be sitting in the coach?
+W: Where would you like to?
+M: At the front, if possible. He gets sick if he can't see the road.
+W: The front row's gone. I can give you row three, on the right-hand side. That's got the most legroom, because it's behind the door. And there's a big window.
+M: That sounds perfect. He used to be a bus driver, you know. He'll be keeping an eye on yours.
+W: Ha! I'll warn him. He's called Gianni, and he's got 26 years and not a scratch to his name. What name shall I put it under?
+M: Hallworth. That's H, A, double L, W, O, R, T, H.
+W: And your father's first name? I need that for the list.
+M: It's Cedric. And I'm Neil.
+--- 6
+W: Now, a few things that you should know. There's a trip every day, but you don't have to go on all of them. If your father'd rather sit on the terrace with a newspaper, nobody'll mind.
+M: That's good to know. How much walking's involved?
+W: On most days, not more than a mile. The Tuesday's different. That's the day with the cable car, and at the top, there's a path of about three miles, with a lot of stones. I'd leave that out, if I were him. There's a museum in the village about the history of ice cream.
+M: He'll be waiting outside when it opens.
+W: You'll need your passports, and they've got to be valid for at least three months after you get back. Would you check that? We had to leave a gentleman behind in Dover last year.
+M: Mine's fine. I'll have a look at his this evening. And what about insurance?
+W: I'd strongly advise you to take it. For someone over 80, it's £58, and that includes being flown home. The normal kind doesn't cover the mountains, people don't realise that.
+M: We'll take that, then. He's got a pacemaker.
+W: Then please tell me what tablets he takes, or rather, write it down and give it to Gianni in an envelope. Nobody opens it unless it's necessary. He's got a first-aid certificate, and he's needed it.
+M: That's very reassuring. And what should we bring with us? Apart from the obvious.
+W: A warm jacket, even in September. The evenings are cold up there, and the hotel's proud of its fresh air. And a small cushion for the coach. Everybody laughs at that, and on the second day, they all want to borrow mine.
+M: Two cushions. And do you have to pay it all at once?
+W: 20 per cent now, and the rest six weeks before you leave. If you've got to cancel after that, it gets expensive. Up to then, you get everything back except for a fee of £30.
+M: That's fair enough. My father'd like to know something, he's sitting next to me and waving at me. Is there a piano in the hotel?
+W: A piano? There is, as a matter of fact. In the bar. It hasn't been tuned since the war, though.
+M: He says that neither has he.
+W: Then I'm looking forward to meeting him. I'm coming along on that one, as the guide. I'll see to it that somebody tunes it.
+M: You're coming with us? That's wonderful. I'll bring you a cushion.
+== form ONE WORD AND/OR A NUMBER | Swallow Coaches: booking
+| Tour | Dolomites, leaving on 12th [[September#İyunda və iyulda çox isti olur.]] |
+| Getting on | at Hanford services, at [[7.50/7:50/ten to eight/07.50/07:50@Hanford services at ten to eight#7:15 avtovağzaldan çıxış vaxtıdır.]] a.m. |
+| Rooms | two single rooms, supplement £[[140@it's £140 each#865 turun qiymətidir.]] per person |
+| Seats | row [[3/three@I can give you row three#Birinci sıra tutulub.]], right-hand side |
+| Name | Neil and Cedric [[Hallworth#İki L ilə: H, A, L, L, W, O, R, T, H.]] |
+== notes ONE WORD AND/OR A NUMBER | Advice
+- On [[Tuesday@The Tuesday's different#Kanat yolu və üç millik daşlı cığır.]], the walk may be too difficult; there is a museum about [[ice@the history of ice cream#Açılanda qapıda gözləyəcək.]] cream in the village
+- Insurance: the customer's father has a [[pacemaker#Xərci 58 funt.]]
+- List of medicines: give it to the driver in an [[envelope#Lazım olmasa, heç kim açmır.]]
+- Bring a warm jacket and a [[cushion#İkinci gün hamı borc istəyir.]]
+
+@@ A village that saved its cinema
+W=no:Speaker
+You will hear a woman telling visitors how a village saved its cinema.
+W: Good evening. Is everyone sitting comfortably? If your seat squeaks, that's intentional, or at least, that's what we tell people. My name's Winifred Sharpe, I sell the tickets here at the Plaza, and I'd like to tell you how it is that a village of 1,400 people has got a cinema, when the town down the road, with 60,000, hasn't got one any more.
+W: It was built in 1936 by a pig farmer. He'd fallen in love with an actress on the screen. He'd never met her. He wrote to her in America, and told her that he was building a cinema so that she could be seen here, and she wrote back. We've got the letter in the foyer. She says that she's never been to a village, but that she hopes that the pigs are well. He was very happy with that.
+W: In 2008, it was going to be closed. The last owner was 83, and the machine had given up, and the distributors were changing over to digital. A new projector cost £50,000. Someone wanted to turn the place into flats. I was a school secretary in those days, and I'd been here twice in ten years, I must confess. But when I saw the notice on the door, I had to sit down on the steps. It's funny, isn't it? You can miss something that you've hardly ever used.
+W: So we called a meeting, and 300 people came. They talked for three hours about whom we could ask for the money, the lottery, the county, some rich person or other. And then old Mr Tibbs got up. He'd never said a word at a meeting. He said, "There are 300 of us in here. I make that £167 each." And he put his cheque on the table. It was completely silent. And then there was a queue.
+W: That's how it's worked ever since. There are 412 owners. There's nobody here who's employed. I sell the tickets, the vet does the projector, and the popcorn's made by the priest. He says that it's the only thing that makes people come to him of their own accord. We show one film on Fridays, one on Saturdays, and on Sunday afternoon, something for the children. And who chooses them? That used to lead to terrible arguments. Now it's done by lot. Each month, one name's drawn, and that person can show whatever they like. We've had nuns on motorcycles, and we've had four hours of a Hungarian horse. I've seen things here that I'd never have gone to of my own free will. A few of them changed my life.
+W: And does it pay? It does, just about. But I'd like to tell you what we didn't expect. The pub's open again. The bus runs until 11 on Fridays, because we were able to show them how many people were waiting. And two families have moved here, and they said that it was because of the cinema. Not that they come very often. They like the idea that it's there.
 --- 16
-S: Now, I'd like to tell you about our special events, because there's something for everyone.
-S: On Monday mornings we've got Baby Cinema. The lights stay on, the sound's low, and nobody minds if somebody cries. It isn't for the babies, of course. It's so that parents can see a film for adults.
-S: Then there's Silver Screen, on Wednesday afternoons. It's for people over 60, and you get a cup of tea and a biscuit with your ticket. We choose old musicals mostly. I should warn you that people sing.
-S: Film School is on Saturdays. It's for children between 10 and 15. They learn to make a short film, from writing the story to cutting it on a computer, and in July we show them all on the big screen, with a red carpet.
-S: Language Night is the last Thursday of the month. We show a film in a foreign language, and there's a teacher here, who gives you a list of useful words before it starts. Next month it's Spanish.
-S: And in August we go outside. We put up a screen in the park, and you bring a blanket. It's free, because the council pays for it. There's only one rule. If it rains, we carry on.
-S: Right. The film starts in ten minutes. Enjoy it.
+W: Now, before the film, you're welcome to look round. I'll tell you quickly what there is, and then you can go and explore.
+W: The foyer you've seen. Do have a look at the floor. It's a mosaic, and if you stand on the stairs, you can see that it's meant to be a pig. The architect was against it. It was hidden under a carpet for 40 years, and we only came across it when a pipe burst.
+W: The projection room's up the ladder, one at a time, please. The old projector from 1936 is still there, next to the new one. The vet's got it going again. Once a year, on the founder's birthday, we show a film on it, a real one, on a reel, and it breaks at least twice. That's the evening when we're always sold out.
+W: Then there's the balcony. You can look at it from below, but you can't go up there tonight. There's a beam that needs replacing. We've collected 11,000 so far, and it's going to cost 19. There's a bucket at the exit, in case anyone was wondering what to do with their change.
+W: On the left of the screen, there's a small door, and behind that's what we call the crying room. It's got a big window and its own loudspeaker. It was built for mothers with babies, so that they could see the film without disturbing anyone. In 1936! These days, it's used by a young man who can't be in a crowd. He hasn't missed a film for six years. So if the light's on in there, please don't knock.
+W: And finally, there's the garden at the back. In August, we hang up a sheet between the two apple trees, and everybody brings a chair. The sound comes over the radio, you've got to bring one of those as well. Last year, there was a cow in the middle of a love scene. She walked right through it. It was better than the film.
+W: That's the gong. You've got ten minutes. And if you're wondering what's on tonight, it was the postman's turn. So it's got a dog in it.
 == mcq
-Q Where did the money to buy the cinema come from? >> In the end, we sold shares
-+ from a large number of people
-- from a bank
-- from one rich person
-Q What made the cinema successful? >> So now we show things that you can't see anywhere else
-+ showing unusual films
-- showing the newest films
-- showing films late at night
-Q What will be different about the new seats? >> there'll be 40 fewer of them, so you'll have somewhere to put your legs
-+ There will be more space between them.
-- They will have a modern design.
-- There will be more of them.
-== multi
-Q Which TWO things does Keith say about the cinema today? >> The job that's hard to fill is the projectionist
-+ It needs a person who can learn to show the films. >> The job that's hard to fill is the projectionist
-+ Its tickets cost the same as in 2018. >> it's been £6 since the day we opened
-- It employs a large number of staff.
-- It is looking for people to sell tickets.
-- It earns nothing from selling food.
-== match | What does the speaker say about each event? Choose FIVE answers from the box.
-Baby Cinema = It is really intended for parents. >> It's so that parents can see a film for adults
-Silver Screen = The price includes something to drink. >> you get a cup of tea and a biscuit with your ticket
-Film School = Participants create something. >> They learn to make a short film
-Language Night = An expert helps the audience. >> there's a teacher here
-Summer screen = It does not depend on the weather. >> If it rains, we carry on
-x: Tickets must be bought a month before.
-x: It takes place twice a week.
+Q Why was the cinema built? >> He'd fallen in love with an actress on the screen // ~ admiration = fallen in love
++ out of admiration for a film star
+- to earn more than with pigs
+- because the nearest town had none
+Q How did Winifred react to the news in 2008? >> You can miss something that you've hardly ever used // On ildə cəmi iki dəfə gəlmişdi. ~ although = hardly ever used
++ She was shocked, although she had seldom been there.
+- She was glad that there would be new flats.
+- She immediately asked the owner for an explanation.
+Q How was the money for the projector found? >> I make that £167 each // Lotereya və ya varlı adam yox. ~ equally = each
++ The people at the meeting paid it themselves.
+- An unknown person gave it.
+- The county paid half of it.
+Q How are the films selected? >> Each month, one name's drawn // ~ chance = by lot
++ by chance, by a different person every month
+- by the people who work there
+- by a vote of all the owners
+Q What unexpected effect did the cinema have? >> The bus runs until 11 on Fridays // ~ services = pub, bus
++ Other services in the village improved.
+- Houses became more expensive.
+- The town opened a cinema, too.
+== match | What does Winifred say about each part of the building? Choose FIVE answers from the box.
+the foyer = Something was discovered there by accident. >> we only came across it when a pipe burst // ~ by accident = came across
+the projection room = Old equipment is still used there on a special occasion. >> Once a year, on the founder's birthday // ~ special occasion = birthday
+the balcony = It cannot be entered because of a technical problem. >> There's a beam that needs replacing // ~ cannot be entered = can't go up there
+the crying room = It is now used in a different way. >> it's used by a young man who can't be in a crowd // Əvvəl körpəli analar üçün idi. ~ different way = these days
+the garden = Visitors have to bring some things themselves. >> everybody brings a chair // Radio da lazımdır. ~ some things = chair, radio
+x: It is rented out for weddings.
+x: It was added after the war.
 
 @@ A survey of a forest
-A=he:Kayla, B=pu:Finn, T=al:Dr Rowe
-You will hear two students called Kayla and Finn talking to their tutor about a survey of a forest.
-T: Come in. So you've been up in Ashdale Forest for a week. You both look very healthy!
-A: We loved it. Apart from the insects.
-T: Let's go through what you did. The aim was to find out how the forest has recovered since the fire in 2015. How did you choose your sites?
-B: We'd planned to choose them with a computer, completely at random. But when we got there, half of them were impossible to reach. There were cliffs, and fallen trees.
-A: So we chose places that were within 200 metres of a path.
-T: That's understandable. But you see the problem?
-A: That places near paths may be different? People walk there, and dogs.
-T: Exactly. It doesn't make your work useless, but say it openly.
-B: OK. We'll put it in the method section.
-T: And what did you find?
-B: The big surprise was the birch trees. Before the fire it was nearly all pine. Now there are four birches for every pine.
-A: And people think that a fire's the end of a forest. But there were more kinds of plants in the burnt part than in the part that hadn't burnt.
-T: Why's that, do you think?
-B: It's the light. The tall trees are gone, so the sun reaches the ground.
-T: Good. And what did the forest manager say to that? I know that you talked to her.
-A: She wasn't as happy as we were. The birch is no good for timber. She'd like to take them out, and plant pines again.
-B: But if she does that, the next fire will be just as bad. Pines burn like matches, and birches hardly burn at all.
-T: So there's a conflict between money and safety. That's the most interesting part of your project, if you ask me. I'd build the whole report around it.
-A: Really? We were going to concentrate on the plants.
-T: The plants are your evidence. But the question's what people should do.
+W=ae:Dr Nyman, M=is:Rowan
+You will hear a student called Rowan talking to his tutor, Dr Nyman, about a survey of a forest.
+W: Rowan! You've got a leaf in your hair.
+M: Oh. That's from this morning. I haven't been home yet.
+W: Then you're doing it properly. So, tell me about Ravenscar Wood. What was the question again?
+M: Whether you should clear away dead trees or leave them lying there. The forestry people have cleared one half since 1990, and they've left the other half alone. So I've got both, side by side, with the same soil and the same weather.
+W: That's a gift. And what did you count?
+M: Beetles, mushrooms and birds. In the half that's been left, there were nearly three times as many kinds of beetle. I'd expected something like that. What I hadn't expected was the birds. There was hardly any difference.
+W: Have you got an explanation?
+M: I thought about it for a week. And then I drew it on a map. Birds can fly.
+W: Ha! They sleep on one side and eat on the other.
+M: Yes. The one half's living off the other. So it looks as if the tidy half was in quite good shape, but only because the untidy one's next to it.
+W: That's an extremely important point. If you'd only looked at the tidy half, you'd have come to the conclusion that it does no harm. Did you put that in?
+M: It's in the middle of page 19.
+W: Then it belongs on page one! That's the best thing that you've got.
+M: OK. What I'm worried about is something else. I had a storm in February. It knocked down about 60 trees, and it did so in both halves. It's ruined my figures.
+W: Has it? Or has it given you a second study?
+M: How do you mean?
+W: What did they do in the tidy half, after the storm?
+M: They came with the machines, within a week.
+W: And in the other one, everything's still lying where it fell. You've got a starting point, with a date on it. You could go back every year.
+M: I've only got until June.
+W: You have. But the next student could carry on from there. Mark the trees. Somebody'll thank you for it in 20 years' time.
 --- 26
-T: Now, let me see your plan for the report. Have you got pictures?
-B: Lots. There's an old photograph of the forest, from before the fire, and we stood in exactly the same place and took another one.
-T: Excellent. Put the two next to each other, right at the beginning. It'll do more than a page of text.
-A: And we've got a map with all our sites on it.
-T: You showed it to me. The colours are hard to tell apart. I've got red-green colour blindness, and so has one man in twelve. Use different shapes instead.
-A: Oh, I'm sorry. I'll change that.
-T: And your table with the names of all the plants?
-B: It's three pages long.
-T: That goes at the end. Nobody wants to turn three pages before they find out what happened.
-A: Right. And our conversation with the manager? We recorded it. It's 40 minutes.
-T: Did she agree to be quoted?
-B: She agreed to be recorded. I'm not sure whether that's the same.
-T: It isn't. Write to her, and ask. If she says no, you can still describe her opinion in your own words.
-A: I'll do that today. And the last thing's the title. We've got "Changes in the vegetation of Ashdale Forest, 2015 to 2025".
-T: It's accurate. It's also a very good way to send somebody to sleep. Try to make it a question.
-B: "Should we let the birches stay?"
-T: There you are. I'd read that.
+M: I hadn't looked at it like that. OK, I'll put numbers on them. What with? Paint?
+W: Little metal plates. Paint's gone after three winters. The workshop's got some. And note down the position of each one by satellite.
+M: Right. And then there's the talk with the forestry people, on the 11th. I'm a bit scared of that. Mr Bracewell's been clearing that half for 30 years. I can't very well stand there and tell him that he's been doing it wrong.
+W: Has he?
+M: He had his reasons. He told me about them. There's a path there, and in 1987, a branch came down on a walker. Since then, he's hated dead wood.
+W: Then start with that. With the walker. If he notices that you've listened to him, he'll listen to you. And don't give him a lecture, give him a suggestion.
+M: I had thought of one. You keep a strip clear on both sides of the path, as wide as a tree's tall. That's about 25 metres. And you leave the rest alone.
+W: That's sensible, he can live with that. Has it got any advantages for him?
+M: He'd save about £9,000 a year. And he wouldn't have to do it at weekends.
+W: Say that early on. What are you going to take with you? Graphs?
+M: I thought of a piece of wood. A rotten one. I'd break it open on the table, and then he can see what lives in it.
+W: Oh, I like that. But put down a newspaper first. And count the animals together with him. Let him count, not you. If people have counted something themselves, they believe it.
+M: That's clever. And what if he says no?
+W: Then you thank him, and ask him if you can come back in the autumn. Mushrooms take time, and so do foresters. There's one last thing. I'd like you to send him your text before you hand it in. Not for his approval. He may simply know something that you don't.
+M: He did say something odd. That the owls had gone since the 90s, and that he missed them.
+W: And what do owls nest in?
+M: In hollow trees. Dead ones. Oh!
+W: There you are. Don't tell him the answer. Just ask him the question.
 == mcq
-Q Why did the students change their plan for choosing sites? >> half of them were impossible to reach
-+ Some of the sites were not accessible.
-- The computer did not work.
-- They wanted to avoid other people.
-Q How has the forest changed since the fire? >> there were more kinds of plants in the burnt part
-+ It has a greater variety of plants.
-- It consists mainly of pine trees.
-- It has fewer birch trees.
-Q What does the forest manager think about the birch trees? >> The birch is no good for timber
-+ They have no commercial value.
-- They are more dangerous in a fire.
-- They grow too slowly.
-Q What does Finn say about birch trees? >> birches hardly burn at all
-+ They could make future fires less serious.
-- They need a lot of light.
-- They should be sold.
-Q What does Dr Rowe advise the students to do? >> I'd build the whole report around it
-+ focus on a disagreement about the forest
-- concentrate on the plants
-- collect more evidence
-== match | What does Dr Rowe say about each part of the report? Choose FIVE answers from the box.
-photographs = put them at the start >> Put the two next to each other, right at the beginning
-map = make it easier to understand for everyone >> Use different shapes instead
-table of plants = put it at the end >> That goes at the end
-conversation with the manager = ask for permission >> Write to her, and ask
-title = make it more interesting >> Try to make it a question
-x: remove it from the report
-x: make it more accurate
+Q What surprised Rowan about the results? >> There was hardly any difference // Quşlar uçur: bir tərəfdə yatır, o biri tərəfdə yeyir. ~ similar = hardly any difference
++ The number of birds was similar in both halves.
+- There were more beetles in the untidy half.
+- There were no mushrooms in the tidy half.
+Q What does Dr Nyman criticise about Rowan's text? >> Then it belongs on page one // Səhifə 19-un ortasında idi. ~ hidden = in the middle of page 19
++ An important result is hidden in the middle.
+- The conclusion is wrong.
+- The maps are not clear.
+Q How does Dr Nyman see the storm? >> Or has it given you a second study // ~ opportunity = second study
++ as an opportunity
+- as a disaster for the project
+- as a reason to finish later
+Q Why does Mr Bracewell remove dead trees? >> a branch came down on a walker // ~ safety = accident in 1987
++ for safety reasons
+- to earn money
+- because he likes tidy forests
+Q What does Dr Nyman advise Rowan to do during the talk? >> Let him count, not you // ~ active part = count himself
++ to let Mr Bracewell take an active part
+- to show as many figures as possible
+- to criticise the present method openly
+== notes ONE WORD ONLY | Next steps
+- Mark the fallen trees with numbers on plates made of [[metal#Boya üç qışa silinir.]]
+- Suggest that only a strip next to the [[path#Hər tərəfdə 25 metr. ~ next to = on both sides]] should be cleared
+- Take a piece of rotten [[wood@a piece of wood. A rotten one#İçində yaşayanları göstərmək üçün.]] to the meeting
+- If the answer is no: ask for permission to return in the [[autumn/fall#Göbələklərə vaxt lazımdır.]]
+- Ask Mr Bracewell why the [[owls/owl#Quru ağacların koğuşunda yuva qururlar.]] have disappeared
 
-@@ Lecture: the invention of the weekend
-L=ge:Lecturer
+@@ The history of the weekend
+W=mi:Lecturer
 You will hear part of a lecture about the history of the weekend.
-L: Good afternoon. It's Friday, and I imagine that some of you are already thinking about tomorrow. So I'd like to talk about something that most of us never question: the weekend. A year, a month and a day all come from nature, from the movement of the earth and the moon. But the week doesn't. Seven days is a human invention, and two free days at the end of it are a very recent one.
-L: The seven-day week probably began in Babylon, and it spread through the Jewish religion, in which one day was kept for rest. The Romans had a week of eight days, and it was built around the market. Several governments have tried to change it. After the French Revolution there was a week of ten days, and it lasted for about 12 years. Workers hated it, for the obvious reason that they had to wait longer for their day off. In 1929 the Soviet Union introduced a week of five days. Everyone was given a colour, and each colour had a different free day, so that the factories never had to stop. You can imagine the result. Husbands and wives never saw each other. One worker wrote to a newspaper: "What is there for us to do at home if our wives are in the factory?" After 11 years it was given up.
-L: So where does the weekend come from? In eighteenth-century England, Sunday was for church. Many skilled workers, who were paid on Saturday, spent their wages on drinking, and on Monday they were in no condition to work. So they simply didn't come. This was so common that it had a name, Saint Monday. Theatres and gardens advertised special events for that day.
-L: Factory owners, as you can guess, were not amused. They couldn't stop it with punishments. So from the 1840s they offered an exchange. Saturday afternoon free, if everybody would be at work on Monday, and sober. Some religious groups supported this, because they hoped that people would then come to church on Sunday. And so did the owners of theatres and railway companies, who saw that there was money to be made.
-L: The word "weekend" itself first appeared in print in 1879, in a magazine. The writer had to explain what it meant.
-L: The free Saturday came from America. In 1908, a cotton mill in New England gave its workers two days, so that Jewish employees could keep Saturday and Christians could keep Sunday. But the man who made it famous was Henry Ford. In 1926 he closed his factories for two days a week, without cutting wages. He wasn't being generous. He'd understood that people who have no free time don't need a car.
-L: What about the future? In 1930 the economist John Maynard Keynes predicted that his grandchildren would work for 15 hours a week. He was right that we'd be rich enough, but he was wrong about what we'd do with it. We chose to buy more things instead of having more time.
-L: But something is happening now. In 2022, 61 British companies tried out a week of four days, without reducing anybody's pay. A year later, most of them had kept it. Their income had stayed about the same, and far fewer people had left their jobs. The critics say that it's easy in an office, but not in a hospital. They may be right. On the other hand, that's exactly what the mill owners said about Saturday afternoon.
+W: Good morning. It's Monday, and I can see it on your faces. I'd like to use that. Why do you feel like this on a Monday, and not on a Thursday? The sun doesn't know that it's Monday. A day comes about because the earth turns, a month has got something to do with the moon, and a year with the sun. But the week isn't to be found anywhere in nature. Somebody made it up.
+W: It was probably the Babylonians, about 4,000 years ago. They could see seven objects moving in the sky, and to them the number was holy. Not everybody followed them. The Romans had a week of eight days for a long time, with a market on the last one. And during the French Revolution, they tried ten, because it was so logical. It lasted 12 years. The reason that it failed was very human. You had to work for nine days before you got one off.
+W: For a long time, there was one day of rest, and it was given over to the church. In Britain in the 18th century, however, the workers had a day of their own, that nobody'd given them. They called it "Saint Monday". They'd been paid on the Saturday, they'd been drinking on the Sunday, and on the Monday, they simply didn't turn up. It was so widespread that theatres and football grounds planned for it. Benjamin Franklin is said to have been promoted because he was the only one who came to work.
+W: Then came the factories, and with them, machines that cost money if they were standing still. An owner can live with one lazy craftsman. He can't live with an empty hall. So in the 1840s, a deal was suggested. We'll give you Saturday afternoon off, if you come in on Monday, sober. It was supported by an odd alliance. There were the unions. There were the churches, that were hoping that people would do their drinking on the Saturday and be fit for the sermon. And there were the railway companies, who'd discovered that you could sell tickets to the seaside.
+W: And football owes everything to it. The reason that matches were traditionally played at three o'clock on a Saturday's that the factories closed at one. That gave you an hour to wash and an hour to walk to the ground.
+W: The word "weekend" first appeared in a magazine in 1879. The whole Saturday was a later achievement, and it started in the United States, in a cotton mill in New England in 1908. There were many Jewish workers there, who couldn't work on the Saturday, and who made up for it on the Sunday, and that offended the Christians. So the mill closed on both days. In 1926, Henry Ford did the same in all his factories, and he paid the same wages. He was no saint. He'd worked out that somebody who's never free doesn't need a car.
+W: In the 1930s, the famous economist John Maynard Keynes made a prediction. By 2030, he said, we'd only be working for 15 hours a week, and our greatest problem would be boredom. So we've got a few years left. He was right about how much richer we'd get. What he didn't foresee was that we'd rather have more things than more time. Though I'd add that for many people, it isn't a choice.
+W: Now there are experiments with four days. In Iceland, 2,500 people took part, and in Britain, there were 61 companies. They got the same wages for less time. In most cases, they got through just as much work, and what they left out was mainly meetings. Of those 61 companies, 56 kept it up. People also reported that they were sleeping better and that they were seeing more of their children. Before you all jump for joy, I should say that these were companies that had volunteered for it. A hospital's got to look after its patients on Fridays, too.
+W: And there's one more threat to the weekend, and you're carrying it around with you. The factory gate used to be shut at one o'clock on a Saturday. Your phone hasn't got a gate. In France, there's been a law since 2017 which says that you've got the right not to answer. I think that's rather wonderful. So please don't email me before Monday.
 == notes ONE WORD ONLY | The history of the weekend
 ## The week
-- The Roman week was based on the [[market]]
-- In the Soviet Union each worker was given a [[colour/color@Everyone was given a colour]] and a different free day
-- This system was bad for family life
+- Unlike the month and the year, the week does not come from [[nature#Onu insanlar uydurub.]]
+- The Roman week had eight days and ended with a [[market#Fransada isə on günlük həftəni sınayıblar.]]
 ## "Saint Monday"
-- Many workers did not work on Monday because of [[drinking]]
-- Factory owners offered a free Saturday [[afternoon]]
-- [[Railway]] companies supported the change, because they could earn money from it
-- 1879: the word "weekend" was used in a [[magazine]]
+- In the 18th century, many workers stayed away on Mondays after they had been [[drinking#Şənbə maaş alıb, bazar içirdilər.]]
+- Factory owners wanted to prevent their [[machines/machine#Dayananda pul itirirdilər.]] from standing still
+## Saturday afternoon
+- It was supported by unions, churches and [[railway@there were the railway companies#Dənizə bilet satmaq üçün.]] companies
+- Because of the time when factories closed, [[football#Saat üçdə başlayırdı.]] matches began at three
 ## Two free days
-- 1908: a cotton [[mill]] gave its workers two free days
-- Henry Ford wanted people to have time to use a [[car]]
-## The future
-- Keynes was wrong: people wanted more [[things]], not more time
-- 2022: in a test of a four-day week, the [[income]] of companies did not fall
+- The first firm to close on both days was a [[cotton@in a cotton mill in New England#1908.]] mill in New England
+- Henry Ford thought that people with free time would buy a [[car#Müqəddəs deyildi, hesablamışdı.]]
+- Keynes expected that people in the future would suffer from [[boredom#Həftədə 15 saat iş olacağını düşünürdü.]]
+- Companies that tried a four-day week often saved time by having fewer [[meetings/meeting#61 şirkətdən 56-sı davam edib. ~ fewer = left out]]
