@@ -118,7 +118,7 @@ function notes(id, gs) {
 const NEED_R = [13, 26, 40], NEED_L = [10, 20, 30, 40];
 
 export function reading(txt) {
-  const [head, ...parts] = txt.trim().split(/\n@@ /), [id, title] = head.replace(/^# /, '').split('|').map(s => s.trim());
+  const [head, ...parts] = txt.trim().split(/\n@@ /), [id, title, hard] = head.replace(/^# /, '').split('|').map(s => s.trim());
   let n = 1; seed = hash(id);
   const ps = parts.map((p, i) => {
     const [body, ...blocks] = p.split(/\n== /), [t, ...paras] = body.split('\n').map(l => l.trim()).filter(Boolean);
@@ -134,7 +134,7 @@ export function reading(txt) {
   });
   const w = ps.reduce((s, p) => s + p.words, 0);
   if (ps.length !== 3 || w < 2100 || w > 2800) bad(`${id} total ${w} words, ${ps.length} passages`);
-  return { id, title, kind: 'full', skill: 'reading', level: 'B2-C1', parts: ps };
+  return { id, title, kind: 'full', skill: 'reading', level: hard ? 'C1' : 'B2-C1', ...(hard ? { hard: true } : {}), parts: ps };
 }
 
 export function listening(txt) {
