@@ -1,0 +1,219 @@
+# L46 | Repairing a violin, a visit to a cave, a project on unfinished online courses and the story of the metre | hard
+
+@@ Repairing a violin
+W=ae:Customer, M=ge:Violin maker
+You will hear a telephone conversation between a violin maker and a woman whose violin has been damaged.
+M: Halloran's workshop, good morning.
+W: Good morning. I hope that you can help me. I've got a violin here that's had a bit of an accident.
+M: Oh dear. What's happened to it?
+W: It fell off a chair. Well, my nephew sat on the chair, and the violin was on it, so I suppose they both fell off. He's fine.
+M: I'm glad to hear it. Let me write this down. What's your name, please?
+W: Judith Penhale. That's P, E, N, H, A, L, E.
+M: Thank you. And a telephone number?
+W: The best one's my number at work. 0117, 496, 0352.
+M: 0352. Good. Now tell me about the violin. Do you know how old it is, or who made it?
+W: It was my grandfather's. There's a label inside that says Stradivarius, 1721.
+M: I'm afraid there's one like that in about half of all the violins in the world. They were glued in by the thousand in German factories.
+W: That's what my teacher said. She thinks that it's from about 1890. It isn't worth a fortune, then, but I'm very fond of it.
+M: That's the only reason for repairing anything. What can you see? Is there a crack?
+W: There is one, on the front. It's about as long as my finger. And the neck's come loose. When I pick it up, it moves.
+M: That sounds worse than it is. The glue in a violin's meant to give way before the wood does. It's the crack that I'd want to look at. Which side is it on? The side where you put your chin?
+W: No, the other one, on the right, if I hold it in front of me.
+M: Good. If it were on the left, there'd be a small post underneath that carries all the pressure, and that'd be expensive. And the bow? Did that survive?
+W: The bow was hanging on the wall. But it does need new hair, now that you mention it. I haven't had that done for about six years.
+M: Six years! Then you must've been playing with nothing but hope. I'd do that for £55 while it's here.
+W: Please do.
+--- 6
+W: And the violin itself? Could you give me a rough idea of what it'll cost?
+M: Not on the telephone, I'd be making it up. I'd have to open it first, and then I'll ring you before I do anything. For a crack of that size and the neck, it's usually somewhere between two and three hundred.
+W: That's about what I'd feared. I've got an insurance policy for the flat. Would they pay for something like that?
+M: Sometimes. But don't tell them about the nephew until you've read the small print. No, seriously, what they always want is an estimate in writing. I can do that for you, it's £20, and if I get the job, I take it off the bill.
+W: That's fair. How long does it take?
+M: The work itself is two days. But the glue has to dry, and I've got a cello from the orchestra on the table that has to be ready first. I'd say three weeks.
+W: Oh. I've got a concert on the 14th. It's only the amateur orchestra, but there are just four of us in the second violins.
+M: Then I'll lend you one. I've always got a few here for that. I don't charge anything for it, but I'd like you to leave a deposit. £100, and you get it back.
+W: That's very kind. When can I come?
+M: I'm open from Tuesday to Saturday. In the mornings I'm by myself, and then I can't leave the glue. Could you make it in the afternoon?
+W: On Thursday I finish at three.
+M: Thursday it is. Now, there's one thing that's important. Please don't try to put anything back yourself. And don't let anybody near it with glue from the supermarket. I had a gentleman here in the spring who'd meant well, and it took me a week to get the stuff out again.
+W: I won't touch it. Should I take the strings off, for the journey?
+M: No, just loosen them a little, so that there's no pull on the neck. If you take them all off, the post inside falls over. And put a soft towel round it in the case. A towel's better than all that plastic stuff.
+W: A towel. And if any little bits of wood have come off? I think that I saw one on the carpet.
+M: Ah, look for it, please! Go round on your hands and knees if you have to. Every splinter that I don't have to replace is original wood. Put them in an envelope and bring them along.
+W: I'd better do that before anybody hoovers. And how do I find you?
+M: We're in Mill Street, but don't look for a shop window, there isn't one. It's in the courtyard, behind the bakery. If you can smell bread, you're nearly there. Go up the stairs, and it's the green door.
+W: I'll follow my nose. Can I park there?
+M: Not in the courtyard. The baker needs it for his van. There's a car park by the theatre, it's five minutes on foot.
+W: Wonderful. Then I'll see you on Thursday. And thank you, I feel a great deal better.
+M: So will the violin. Goodbye, Ms Penhale.
+== form ONE WORD AND/OR A NUMBER | Halloran's workshop: repair
+| Customer | Judith [[Penhale#Hərf-hərf deyilir: P, E, N, H, A, L, E.]] |
+| Telephone (work) | 0117 496 [[0352#İş telefonunun son dörd rəqəmidir, usta onları bir də təkrar edir.]] |
+| Date of violin | probably about [[1890@She thinks that it's from about 1890#Etiketdəki 1721 saxtadır.]] |
+| Damage | a crack on the front; the [[neck@And the neck's come loose#~ is loose = come loose]] is loose |
+| Bow | needs new [[hair@it does need new hair#Altı ildir dəyişdirilməyib.]] (£55) |
+== notes ONE WORD ONLY | Arrangements
+- For the insurance company, Judith needs a written [[estimate#£20, iş ona verilsə hesabdan çıxılır. ~ written = in writing]]
+- She can borrow a violin if she pays a [[deposit#£100, sonra qaytarılır. ~ borrow = lend]]
+- The violin should be wrapped in a [[towel@put a soft towel round it#Simləri çıxarmaq yox, yalnız boşaltmaq lazımdır. ~ wrapped in = put round it]] for the journey
+- Loose pieces of wood should be brought in an [[envelope#~ pieces = splinters]]
+- The workshop is in a courtyard behind a [[bakery#Teatr yalnız dayanacaq üçün deyilir.]]
+
+@@ A visit to a cave
+M=da:Guide
+You will hear a guide talking to a group of visitors before they go into a cave.
+M: Good afternoon, everybody, and welcome to Harrow Hole. My name's Dennis. I used to be a miner, until they closed the mine in 1993, and then I thought that I'd never have to go underground again. As you can see, that didn't work out.
+M: Before we go in, I'll tell you a little about how the cave was found, because there are two versions of it. In the one that's in the brochure, a shepherd was looking for a lamb. It's a lovely story, and there's a statue of him in the car park. The truth is that it was two boys, in 1871, who weren't at school that morning, as they should've been. They noticed that the snow had melted in one spot on the hillside, and that warm air was coming out of the ground. They told nobody about it for three weeks, because they'd have had to say where they'd been.
+M: That warm air's still a good way of finding caves, by the way. In here, it's 9 degrees, summer and winter. On a day like today you'll be freezing. I can see some of you in sandals and shorts. In January, people take their coats off. If you haven't got a jacket, take one of ours. They're on the hooks behind me. They're not beautiful, but nobody's going to see you.
+M: The cave's about two million years old. That sounds like a lot, but the rock itself is 340 million. It was the bottom of a warm sea once. The water did all the rest, one drop at a time. Rain takes up a little acid from the soil, and then it eats its way through the limestone. Where the water drips from the roof, it leaves a tiny bit of the stone behind, and it grows into those long spikes that you'll have seen in pictures. How fast? In this cave, it's about a centimetre in a hundred years. There's a stump down there where a lord sawed off a piece in 1880 for his fireplace. Since then, it's grown by as much as the width of my finger. So you'll understand why I get a bit cross when somebody touches them. It's not that they break. It's the grease on your skin. The water runs off it, and that's the end of the growing.
+M: We used to have 900 people a day in here. Then, in the nineties, we noticed that the walls were turning green. It was algae, and they lived on our lamps. We'd had them on from morning till night. So now they only come on when a group's in the room, and they go off behind us. It was meant to protect the rock. But I must say that it's made the tour a lot better, too. People used to talk all the way through. Now they whisper.
+--- 16
+M: Now let me tell you what we're going to see. It'll take about an hour, and you can't get lost, there's only one path.
+M: The first room's called the Hall. You could put a church in it, with the tower. It's got the best sound of any place that I know. Every December, the choir from the village sings here, and people come from all over the country for it. If there's anybody among you who can sing, you're very welcome to try. Last week we had a gentleman from Naples, and I nearly missed my tea.
+M: From there we go down 60 steps to the Lake. You won't believe me when I say how deep it is. It looks as if you could walk through it, it's so clear. In fact it's 14 metres. People have actually stepped into it because they thought that there was nothing there. So please stay behind the rope.
+M: After that comes the Letterbox. That's the narrow part. It's about 12 metres long, and you'll have to bend down, and it's tight. If you know that you don't like that sort of thing, tell me now, there's nothing to be ashamed of. I'll open a side door for you, and you'll walk round and meet us on the other side. Nobody'll say anything. My own wife's never been through it.
+M: Behind it is the Bear Room. In 1902, they dug up the bones of 11 bears there, and the tooth of a cave lion. The originals are in the museum in the city, I'm sorry to say. What you'll see is copies. But if you look at the wall, at about the height of my shoulder, there are scratches. Those are real. A bear sharpened its claws there, 30,000 years ago, and it looks as if it had been this morning.
+M: And the last one's the Gallery. There I'll ask you to stand still, and hold on to something, and I'll turn out the lights. All of them. It's only for a minute. You've never seen anything like it, because there's nothing to see. At home, there's always a bit of light, from a street lamp or a clock. Down there, you can hold your hand in front of your face, and your brain will tell you that you can see it. You can't. I've done it several thousand times, and I still look for my hand.
+M: Then there are 112 steps up to the daylight. There's a bench half-way, and I'll be sitting on it. Has everybody got a jacket? The lady at the back? Good. Mind your heads.
+== mcq
+Q How was the cave really discovered? >> it was two boys, in 1871 // Çoban əhvalatı broşüradakı uydurmadır. ~ not at school = weren't at school
++ by children who should have been in school
+- by a shepherd who had lost an animal
+- by miners who were looking for coal
+Q What does Dennis offer the visitors? >> If you haven't got a jacket, take one of ours // ~ something warm = a jacket
++ something warm to put on
+- special shoes
+- a lamp for each person
+Q What is the example of the lord's fireplace meant to show? >> it's grown by as much as the width of my finger // 1880-dən bəri cəmi bir barmaq eni böyüyüb. ~ slowly = a centimetre in a hundred years
++ how slowly the stone grows
+- how valuable the stone is
+- how badly the cave was guarded
+Q Why must visitors not touch the stone? >> It's the grease on your skin // "It's not that they break": sınma səbəb deyil. ~ skin leaves something = grease
++ Their skin leaves something on it.
+- It breaks very easily.
+- It has sharp edges.
+Q What was an unexpected result of the new lighting? >> it's made the tour a lot better, too // ~ quieter = whisper
++ Visitors are quieter than before.
+- More visitors come than before.
+- The tour takes longer than before.
+== match | What does Dennis say about each part of the cave? Choose FIVE answers from the box.
+the Hall = Music is performed there once a year. >> the choir from the village sings here // ~ once a year = every December
+the Lake = It is easy to misjudge. >> It looks as if you could walk through it // Əslində 14 metr dərindir. ~ misjudge = thought that there was nothing there
+the Letterbox = It is possible to avoid it. >> I'll open a side door for you // ~ avoid = walk round
+the Bear Room = Some of the things there are not originals. >> What you'll see is copies // ~ not originals = copies
+the Gallery = Visitors experience complete darkness there. >> I'll turn out the lights. All of them. // ~ complete darkness = all the lights out
+x: It was closed after an accident.
+x: You can buy a drink there.
+
+@@ A project on unfinished online courses
+W=li:Selma, M=fe:Patrick
+You will hear two students, Selma and Patrick, talking about a project on online courses.
+M: Selma, have you got a minute? I've been through the figures from the course on statistics.
+W: The free one from our own university? And how bad is it?
+M: 11,400 people signed up. Guess how many finished it.
+W: 2,000?
+M: 612. That's just over five per cent. And that's normal, apparently. I looked at some other studies, and they all say between five and ten.
+W: That's terrible! If 95 per cent of the students walked out of a lecture, the professor would have to go.
+M: That's what I thought, too. But then I began to wonder whether it's the right way to look at it. There's a box that you fill in at the beginning, and there people were asked what they wanted. 40 per cent wrote that they'd only come to have a look round. One man wrote, "I need week three. The rest I know."
+W: So he does his week three, he's delighted, and we count him as a failure.
+M: Exactly. It's as if you said that a library's no good because hardly anyone reads all the books.
+W: Oh, that's nice. That has to go in. But not everybody was like that. What about the ones who really did want to finish it?
+M: There were about 4,000 of them. And of those, it was about one in seven who managed it. So there's a problem there, all right.
+W: Do we know when they gave up?
+M: That's what's so interesting. I'd have bet on the exam, or on the hard week with the formulas. But most of them had gone before the end of week two. After that, it hardly goes down any more.
+W: So it isn't that it's too difficult.
+M: It can't be. In week two there's nothing but averages.
+W: We did ask them. We had the questionnaire, with the reasons.
+M: And 70 per cent ticked "no time". I don't believe a word of it.
+W: Why not? I'd have ticked that.
+M: That's why. It's what everybody says, it doesn't hurt. Nobody writes, "I watched a series instead." If you look at the 30 people whom we rang up, it's a different story. Hardly any of them mentioned time after the first two minutes. What they said was, "Nobody noticed that I'd gone."
+W: Oh, that's sad.
+M: It is a bit, isn't it? One woman said that she'd waited for an email for a week. If someone had written, she'd have gone back.
+--- 26
+W: And did anything help? They'd tried out a few things last year, hadn't they?
+M: Three. The first was a certificate. You could buy one for £30 at the end. That made no difference to the people who were already in the middle of it. But those who'd paid at the beginning, before the first lesson, nearly all stayed. More than half of them finished.
+W: Naturally. I've got a gym that works like that. I go because I'm annoyed about the money.
+M: You go?
+W: I went. Twice. And the second thing?
+M: Shorter videos. They cut them down from 20 minutes to six, because everybody says that people can't concentrate any more. And people did watch them to the end. But they didn't stay in the course any longer.
+W: That'll annoy Dr Amis. She's spent the whole summer cutting.
+M: I know, I'm not going to be the one who tells her. And the third was groups. 200 people were put into small groups of eight, and they had to meet online once a week, for half an hour. There was no teacher there, just the eight of them.
+W: And?
+M: 38 per cent finished it. Without paying anything.
+W: That's enormous! Why aren't they all doing that?
+M: Because it's a nightmare to organise. They're in 14 time zones. And in some of the groups, there was one person who did all the talking, and the others stopped coming.
+W: I still think that that's our recommendation. It fits what they told us on the phone as well. It's not the length and it's not the difficulty, it's whether there's anybody waiting for you.
+M: I agree. But we've got to be careful. The 200 had volunteered for it. Perhaps they were just the kind of people who finish things anyway.
+W: Hm. That's true. So what would we have needed?
+M: They should've drawn lots. Take 400 who want to be in a group, and only let half of them. Then you'd know.
+W: Could we suggest that as the next step?
+M: That's what I'd do. At the end, under "What should be done next".
+W: Good. What else is still missing? The presentation's on the 23rd.
+M: The chart. I've tried to show how the numbers go down from week to week, and it looks like a ski slope. It's got too many colours. You're better at that.
+W: Send it to me, then, and I'll do it tonight. And you write the introduction?
+M: I've already started it. With the library.
+W: Of course you have. And could you ask Dr Amis if we're allowed to use the quotations from the phone calls? We said that they'd be anonymous, but I'd like to have that in writing.
+M: I'll ask her tomorrow. And I won't mention the videos.
+== mcq
+Q What does Patrick say about the figure of five per cent? >> that's normal, apparently // Başqa tədqiqatlarda 5-10 faizdir. ~ similar = they all say between five and ten
++ It is similar to that of other courses.
+- It is lower than that of other courses.
+- It has been calculated wrongly.
+Q Why does Patrick compare the course with a library? >> It's as if you said that a library's no good // ~ only part = hardly anyone reads all the books
++ Many people only need a part of it.
+- It should be free for everybody.
+- It contains too much information.
+Q What surprised Patrick about the time when people gave up? >> most of them had gone before the end of week two // İmtahanda və ya çətin həftədə gözləyirdi. ~ early = before the end of week two
++ It happened early in the course.
+- It happened just before the exam.
+- It happened in the most difficult week.
+Q Why does Patrick not trust the answers in the questionnaire? >> It's what everybody says, it doesn't hurt // ~ easy excuse = doesn't hurt
++ People gave an easy excuse.
+- Too few people answered it.
+- The questions were not clear.
+Q What was the main complaint of the people who were telephoned? >> Nobody noticed that I'd gone // ~ no interest = nobody noticed
++ Nobody took an interest in them.
+- The lessons were boring.
+- They had received too many emails.
+Q What effect did the shorter videos have? >> they didn't stay in the course any longer // Videonu axıra qədər baxıblar, amma kursu bitirməyiblər.
++ They did not increase the number who finished.
+- They made the course easier to understand.
+- They were watched less often than the long ones.
+Q What was the disadvantage of the small groups? >> it's a nightmare to organise // ~ hard to arrange = nightmare to organise
++ They were hard to arrange.
+- They needed a lot of teachers.
+- They were too expensive.
+Q What is the weak point of the result about the groups? >> The 200 had volunteered for it // Bəlkə onsuz da işini axıra çatdıran adamlardır. ~ chosen to take part = volunteered
++ The people had chosen to take part.
+- The groups were not of equal size.
+- The groups did not meet often enough.
+== notes ONE WORD ONLY | Still to do
+- Selma will improve the [[chart#Çox rəngi var, xizək yamacına oxşayır. ~ improve = you're better at that]]
+- Patrick will ask Dr Amis for permission to use the [[quotations/quotation@use the quotations from the phone calls#Anonim olacaq, amma yazılı icazə lazımdır. ~ permission = allowed to]] from the phone calls
+
+@@ The story of the metre
+M=mi:Lecturer
+You will hear part of a lecture about how the metre came into being.
+M: Good morning. If I ask you how tall you are, you'll give me a number, and I'll know what you mean. That seems so natural to us that we forget how recent it is. In France, shortly before the revolution, there were about 800 names for weights and measures, and because each of them meant something different in the next town, there were probably 250,000 different units. A pint in one village was a third bigger than a pint in the next. For cloth, there was one measure, and for silk there was another. And it was usually the landlord who kept the basket with which the grain was measured. So when the people wrote down their complaints for the king in 1789, they didn't only ask for bread. They asked, over and over again, for one measure.
+M: In 1791, the Academy of Sciences made a proposal. The new unit shouldn't come from any king's foot. It should be taken from nature, so that it'd belong to everybody. First, they thought of a pendulum that swings once a second. But a pendulum swings more slowly at the equator than in Paris. So they chose the earth itself. The metre was to be one ten-millionth of the distance from the North Pole to the equator.
+M: Nobody had ever been to the North Pole, of course. But you don't have to go there. It's enough if you measure a piece of the line exactly and calculate the rest. In June 1792, two astronomers set out from Paris. Jean-Baptiste Delambre went north, to Dunkirk, and Pierre Méchain went south, to Barcelona. They thought that it would take them a year. It took seven.
+M: You have to imagine what it looked like. In the middle of a revolution, a stranger turns up in your village. He climbs the church tower with a strange instrument, looks over to the next one, and writes down numbers. Delambre was arrested again and again as a spy. He hung out white cloths on the towers, so that he could see them from a distance. But white was the colour of the king. After that, he sewed some red and blue on to them.
+M: Méchain had a different problem, and it's a much sadder one. While he was in Barcelona, war broke out between France and Spain, and he couldn't leave. To pass the time, he measured the position of the city again, from another place, and the two results didn't agree. The difference was tiny. But he couldn't find the mistake, and he told nobody. For years he put off coming home, and he wrote desperate letters. At last he went back to Spain to measure everything again, and there he died of a fever in 1804. It was Delambre who found out, when he went through his friend's notebooks. Today we know that Méchain hadn't really made a mistake. He was one of the first to discover that even careful measurements are never quite the same. There was simply no theory for that yet.
+M: In 1799, the result was cast in platinum, and the bar was put in a safe. It's about a fifth of a millimetre too short, by the way, because the earth isn't as regular as they'd thought. It's flattened, and it's got bumps. That didn't matter. What did matter was that people didn't want it. The government had marble metres put up on walls in Paris, so that anybody could compare. You can still see one of them, near the Senate. It didn't help much. In the markets, people went on counting as their grandparents had done, and Napoleon, who needed them for other things, gave in in 1812. It wasn't until 1840 that the metre became compulsory for good.
+M: And then it was trade that did what the revolution couldn't. If you're sending machines from one country to another, the screws have to fit. In 1875, 17 countries signed a treaty in Paris, and each of them got its own copy of the bar. Britain didn't join until nine years later. And today, there are only three countries that don't use the metric system officially, although even there the scientists do.
+M: What happens if you mix the two, we learnt in 1999. A spacecraft that had cost over $100 million reached Mars, and was never heard of again. One team had sent the figures in pounds, and the other one had read them as metric.
+M: Now for my last point. A bar in a safe has got one great weakness. It can get scratched, or lost, or simply change a little, and nobody would notice, because it's the thing that you'd compare it with. So since 1983, the metre hasn't been an object at all. It's defined as the distance that light travels in a tiny fraction of a second. That's the same everywhere, in Paris, in your kitchen and on Mars. If you think about it, that's just what they'd dreamt of in 1791. It belongs to everybody at last. It only took 200 years. For next week, please read the chapter on the kilogram, which has an even more curious story.
+== notes ONE WORD ONLY | The story of the metre
+## Before the revolution
+- Every town had its own units; there was a special measure for [[silk#Parça üçün bir ölçü, ipək üçün başqası.]]
+- Often the [[landlord#Taxıl səbəti onda saxlanılırdı. ~ controlled = kept]] controlled the way in which grain was measured
+## The expedition (1792-1799)
+- The idea of using a [[pendulum#Ekvatorda daha yavaş yellənir. ~ rejected = so they chose the earth itself]] was rejected because it does not behave in the same way everywhere
+- Delambre was often taken for a [[spy#~ taken for = arrested as]]
+- Méchain could not leave Barcelona because of a [[war@war broke out between France and Spain#~ could not leave = couldn't leave]]
+- Méchain's secret was discovered in his [[notebooks/notebook@went through his friend's notebooks#Delambre dostunun qeydlərinə baxanda tapıb.]]
+## The metre in use
+- Examples made of [[marble@The government had marble metres put up#Platin olan seyfdəki əsl çubuqdur.]] were placed on walls in Paris
+- The metre became popular in other countries because of [[trade@it was trade that did what the revolution couldn't#Maşınların vintləri uyğun gəlməlidir.]]
+- In 1999 a mistake with units led to the loss of a [[spacecraft#Marsa çatıb, sonra əlaqə kəsilib. ~ loss = never heard of again]]
+- Today the metre is defined by means of [[light@the distance that light travels#1983-dən bəri.]]

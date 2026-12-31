@@ -107,11 +107,12 @@ function notes(id, gs) {
   const f = `${root}src/notes/${id}.json`, N = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f)) : {};
   const get = n => N[n] || {};
   /* a note written in the source itself: "text ~ word in question = word in passage; ..." */
-  const own = x => { const [ex, p] = (x || '').split(' ~ '); return [ex, p?.split('; ').map(s => s.split(' = ').map(y => y.trim())).filter(y => y.length === 2)]; };
+  const own = x => { const [ex, p] = (x || '').split(/(?:^| )~ /); return [ex, p?.split('; ').map(s => s.split(' = ').map(y => y.trim())).filter(y => y.length === 2)]; };
+  const same = p => (p?.length ? `Sualdakı ${p.map(([a, b]) => `"${a}" burada "${b}"`).join(', ')} kimi verilib.` : '');
   for (const g of gs) {
-    if (g.t === 'gap') { g.pp = {}; for (const n in g.a) { const [ex, pp] = own(g.ex[n]), p = pp || get(n).pp; g.ex[n] = ex || get(n).ex || ''; if (p?.length) g.pp[n] = p; } }
-    else if (g.t === 'multi') { const [ex, pp] = own(g.ex), p = pp || get(g.n[0]).pp; g.ex = ex || get(g.n[0]).ex || ''; if (p?.length) g.pp = p; }
-    else for (const q of g.items) { const [ex, pp] = own(q.ex), p = pp || get(q.n).pp; q.ex = ex || get(q.n).ex || ''; if (p?.length) q.pp = p; }
+    if (g.t === 'gap') { g.pp = {}; for (const n in g.a) { const [ex, pp] = own(g.ex[n]), p = pp || get(n).pp; g.ex[n] = ex || get(n).ex || same(p); if (p?.length) g.pp[n] = p; } }
+    else if (g.t === 'multi') { const [ex, pp] = own(g.ex), p = pp || get(g.n[0]).pp; g.ex = ex || get(g.n[0]).ex || same(p); if (p?.length) g.pp = p; }
+    else for (const q of g.items) { const [ex, pp] = own(q.ex), p = pp || get(q.n).pp; q.ex = ex || get(q.n).ex || same(p); if (p?.length) q.pp = p; }
   }
   return gs;
 }

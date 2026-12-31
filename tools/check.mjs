@@ -14,6 +14,7 @@ function test(t) {
     const src = (p.paras ? p.paras.join('\n') : p.script).toLowerCase(), has = s => !!s && src.includes(s.toLowerCase()), at = nums.length;
     const need = (n, loc, ex) => {
       if (!ex) err(t.id, n, 'no explanation');
+      if (/(^| )~ /.test(ex)) err(t.id, n, 'raw note in explanation');
       if ((p.paras || loc) && flat(loc || '~').some(l => !has(l))) err(t.id, n, 'evidence not in text', loc);
     };
     for (const g of p.groups) {

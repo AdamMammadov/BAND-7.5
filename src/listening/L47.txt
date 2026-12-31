@@ -1,0 +1,220 @@
+# L47 | A journey by night train, a local radio station, a project on voice assistants and the history of the traffic light | hard
+
+@@ A journey by night train
+W=he:Clerk, M=pu:Traveller
+You will hear a telephone conversation between an employee of a travel company and a man who wants to go to Vienna by train.
+W: European Rail Travel, you're speaking to Joanna.
+M: Hello. I'd like to go to Vienna, and I don't want to fly. A friend of mine told me that there's a night train again.
+W: There is, and it's been so popular that we hardly get to do anything else. When would you like to travel?
+M: I've got to be there for a conference that starts on the 9th of May. It's a Thursday. So I thought that I'd leave on the Tuesday.
+W: That'd be the 7th. Let me see. You take the train from London to Brussels first, that's two hours. And in Brussels, the night train doesn't run every day. It goes on Mondays, Wednesdays and Fridays.
+M: Ah. So if I took the one on Wednesday, when would I be there?
+W: At ten to ten on Thursday morning. If it's on time.
+M: The conference opens at nine. No, that's no good. It'd have to be the Monday, then.
+W: The 6th of May. You'd have two days in Vienna before it starts.
+M: I'm sure that I'll survive that. How much time would I have in Brussels? I don't want to run.
+W: Your train gets in at 18.05, and the other one leaves at 19.22. That's more than an hour. I'd never recommend less, because if you miss that one, the next one's two days later.
+M: Good. And what about a bed?
+W: There are three possibilities. A seat, which I wouldn't wish on anybody, a bunk in a compartment for six, or a sleeper with one or two beds.
+M: I'm 1 metre 93, and I snore. I think I'd better have one to myself.
+W: Everyone will be grateful to you. For one person that's £189, and breakfast's included. The bunk would be 79.
+M: I'll take the sleeper. The university's paying. Most of it, anyway.
+W: Then I need your name.
+M: Adrian Lockyer. L, O, C, K, Y, E, R.
+W: And an email address, so that I can send you the tickets?
+M: Can't you send them by post? My telephone's got a habit of dying just when somebody wants to see something.
+W: We can do that, it's £4 extra. They'll be with you within a week. What's the address?
+M: 16 Bishop's Row, Durham.
+--- 6
+W: Now, there are one or two things that you ought to know. You don't have to be awake at the borders. But you do have to show your passport when you get on, and the attendant keeps it until the morning.
+M: He keeps it?
+W: So that nobody has to wake you. It's quite normal. I was nervous about it as well the first time.
+M: All right. And can I get anything to eat? I'll be hungry by eight o'clock.
+W: There used to be a dining car, with white tablecloths. I'm afraid that's gone. The attendant's got soup, and something that calls itself a pizza. If I were you, I'd buy something at the station in Brussels. There's a very good bakery next to platform 4.
+M: That's worth knowing. Is there a shower?
+W: Only in the sleepers, so you're in luck. There's one at the end of the corridor. You get towels, but there isn't any soap. Don't ask me why.
+M: I'll bring some. And can I open the window?
+W: No, they've all got air conditioning now. Some people find it too cold, so take a jumper. And if you're a light sleeper, take something for your ears as well. The train stops for 40 minutes in the middle of the night, in Frankfurt, and they take it apart there. One half goes to Vienna, and the other one goes to Berlin.
+M: They take it apart while I'm in it?
+W: You'll feel a bump, that's all. But that reminds me. It's important that you're in the right carriage. Every now and then, somebody goes to see a friend in the other half, falls asleep there, and wakes up in Berlin.
+M: I don't know anybody who's going to Berlin. What about luggage? I'm taking a poster for the conference. It's in a tube, about so long. Well, you can't see that. A metre and a half.
+W: That isn't a problem. It goes under the bed. What they don't take is bicycles, not in the summer.
+M: And on the way back? I'd like to stay until the Sunday.
+W: On Sundays there isn't one. There's one on the Saturday evening.
+M: Then I'll take that. The same again, please.
+W: On Saturday the sleepers are full, I'm sorry. I could put you on the waiting list, or you could go back in the daytime. You'd have to change twice, in Munich and in Cologne, but it's a beautiful journey, along the Rhine. And it's a third of the price.
+M: By day? Do you know, I rather like that. I'll have a seat by the window, then. On which side's the river?
+W: On the right, if you're coming from Mainz. I'll see to it.
+M: Perfect. What if something goes wrong? If I'm ill, for example?
+W: Up to 14 days before, you get everything back. After that it's half. And if one train's late and you miss the next one, they have to put you up in a hotel. You must get somebody to stamp your ticket, though. Go to the desk at the station, and don't leave without that stamp. Otherwise you won't see a penny.
+M: Stamp. I've written it down. Thank you, you've been very patient with me.
+W: It's a pleasure. I only wish that I were coming with you.
+== form ONE WORD AND/OR A NUMBER | European Rail Travel: booking
+| Outward journey | leaves on [[Monday@It'd have to be the Monday, then#Çərşənbə qatarı konfransa gecikir.]] 6th May |
+| Departure from Brussels | [[19.22/19:22#18.05 Londondan gələn qatarın vaxtıdır.]] |
+| Accommodation | sleeper for one person: £[[189#£79 altı nəfərlik kupedə yerin qiymətidir.]] with breakfast |
+| Name | Adrian [[Lockyer#Hərf-hərf: L, O, C, K, Y, E, R.]] |
+| Tickets | to be sent by [[post#Telefonu tez sönür. ~ sent = with you within a week]] |
+== notes ONE WORD ONLY | Advice for the journey
+- The attendant will keep his [[passport#Gecə sərhəddə oyatmasınlar deyə.]] overnight
+- He should bring his own [[soap@there isn't any soap#Dəsmal verilir, sabun yox.]]
+- The train is divided in [[Frankfurt#Bir yarısı Vyanaya, o birisi Berlinə. ~ divided = take it apart]]
+- On the way back he will travel in the [[daytime/day@you could go back in the daytime#Şənbə yataqlı vaqonlar doludur.]]
+- If he misses a connection, he must get a [[stamp@don't leave without that stamp#Möhür olmasa, pul qaytarılmır.]] on his ticket
+
+@@ A local radio station
+W=sa:Station manager
+You will hear the manager of a local radio station talking to people who are interested in working there as volunteers.
+W: Hello, and thank you all for coming. I'm Gwen, and I run Harbour Radio. That sounds rather grand. There are two of us who get paid, and 74 who don't, and one kettle. I'm hoping that by the end of the evening there'll be 80 who don't.
+W: Let me tell you how it began. In the winter of 2009, we had a flood here. The electricity was off for four days, and nobody knew which roads were open, or where you could get water. A retired ship's engineer called Bob Tranter had an old transmitter in his garage. He put it on the roof of his van, connected it to the battery, and read out everything that people told him. It was completely illegal. Afterwards, he got a letter from the ministry with a fine, and another one from the mayor with a medal. They arrived on the same day. When it was over, people told him that he mustn't stop. So he applied for a licence.
+W: People often ask me who still listens to the radio, when there's so much else. It's a fair question. The answer surprised us as well. We'd thought that it'd be mainly older people, and in the morning it is. But in the evening, half of our listeners are under 35. Many of them have moved here for work, and they don't know anybody yet. They tell us that they like it because it isn't perfect. You can hear that there's somebody sitting there who's just dropped their biscuit.
+W: What we live on is always a bit of a mystery, even to me. We get something from the town, but it's less every year. We don't have advertising. We've talked about it three times, and each time we've voted against it. In the end, it's the listeners who keep us going. 1,300 of them pay £3 a month. And once a year, we sell off everything that people have found in their attics. Last year somebody bought Bob's old van, and gave it back to us.
+W: Now, what do we expect of you? You don't need a beautiful voice. In fact, I get nervous when somebody tells me that they've got one. You don't need to know anything about the technology, either, we'll teach you that in two evenings. What I do need is people who turn up. If you say that you'll be here at six in the morning, there's a town out there that wakes up with you. If you aren't, it's silent. I'd rather have somebody who comes once a month, and really comes, than somebody who promises me every Tuesday.
+W: And please don't worry about mistakes. In my first week, I read out the weather forecast for the wrong day. It said sunshine, and it was pouring. A lady rang up and asked whether I had a window. She's been one of our volunteers for eight years now. She does the weather.
+--- 16
+W: Now, there are several programmes that are looking for people at the moment. I'll tell you a bit about each of them, and afterwards you can put your names down on the lists by the door.
+W: First there's Early Tide. That's our breakfast programme, from six to nine, with news and traffic and tides. For that we always need two people at once, because one alone gets lonely and starts to talk nonsense. You'd never be by yourself there. It's the best place to learn, I think, as long as you can get out of bed.
+W: Then there's Kitchen Table. We go to people's homes, with a microphone, and they cook something and tell us about their lives. We've had a Syrian dentist, and a lady of 96 who'd been a spy, or so she said. For this one you'd need a car. The equipment weighs 20 kilos, and some of the farms are miles from any bus.
+W: Song Lines is the one with the music. I must warn you that there's a waiting list for that. Everybody would like to play their favourite records. At the moment I've got 11 names for one place. You're welcome to be number 12, but don't hold your breath. If you'd like to be on the air soon, choose something else.
+W: What's urgent is Council Matters. I know, the title isn't very exciting. Every other Wednesday, somebody sits in the town hall and listens to what's being decided, and then explains it in ten minutes, so that a normal person can understand it. The gentleman who's done it for the past nine years is moving to Portugal at the end of the month. If I don't find anybody by then, it'll be the first time that nobody's watching them. And they know it.
+W: And finally there's Lights Out, from ten to midnight. People ring up and talk about whatever's on their mind. Sometimes it's very funny, and sometimes it isn't funny at all. That's why we don't let anybody do this one without training. It's a course over three weekends, with a psychologist, and we pay for it. You learn when to say something, and above all when not to.
+W: So. There's tea, as I said, and the kettle's just boiled. If you go through the door on the left, you'll find Bob. He's 81, and he'll show you the studio. Don't let him start on the flood, or you'll miss the last bus.
+== mcq
+Q What made Bob Tranter start broadcasting? >> nobody knew which roads were open // ~ needed information = nobody knew
++ People needed information in an emergency.
+- He had just retired and was bored.
+- The mayor had asked him to do it.
+Q What surprised the station about its listeners? >> half of our listeners are under 35 // Səhər yaşlılar, axşam isə gənclər. ~ young = under 35
++ Many of the evening listeners are young.
+- Most of them live outside the town.
+- They listen mainly in the morning.
+Q Where does most of the station's money come from? >> it's the listeners who keep us going // Reklama üç dəfə "yox" deyilib, şəhərin pulu azalır. ~ regular payments = £3 a month
++ from regular payments by listeners
+- from the town
+- from advertising
+Q What quality is most important to Gwen? >> What I do need is people who turn up // Gözəl səs və texniki bilik lazım deyil. ~ reliable = turn up
++ Volunteers should be reliable.
+- Volunteers should have a pleasant voice.
+- Volunteers should have a lot of time.
+Q Why does Gwen tell the story about the weather forecast? >> please don't worry about mistakes // ~ encourage = don't worry
++ to encourage the volunteers
+- to explain why there are strict rules
+- to complain about a listener
+== match | What does Gwen say about each programme? Choose FIVE answers from the box.
+Early Tide = You will always work with a partner. >> we always need two people at once // ~ with a partner = never be by yourself
+Kitchen Table = You must have your own transport. >> For this one you'd need a car // ~ own transport = a car
+Song Lines = You will have to wait for a place. >> there's a waiting list for that // Bir yerə 11 namizəd var.
+Council Matters = Somebody is leaving soon. >> is moving to Portugal at the end of the month // ~ leaving soon = moving at the end of the month
+Lights Out = You must attend a course first. >> we don't let anybody do this one without training // ~ attend a course = training, three weekends
+x: You will be paid for your work.
+x: You must speak another language.
+
+@@ A project on voice assistants
+W=al:Megan, M=le:Tariq
+You will hear two students, Megan and Tariq, talking about a project on voice assistants.
+W: Tariq, how did it go with your grandfather?
+M: It was wonderful. He said "Play some jazz", and the machine ordered a pair of shoes. Well, it tried to. He's from Glasgow, and he's got no teeth on the left.
+W: Ha! I hope that you recorded that.
+M: Every word. He was in top form. He said that he'd been married for 50 years, so he was used to not being understood.
+W: So that gives us how many people altogether?
+M: 48. Each of them read out the same 40 sentences, and we counted the words that the assistant got wrong. For people who speak the way that they do on the news, it was six in a hundred.
+W: And for the others?
+M: It depends. For Scottish and Northern Irish speakers, it was 19. And for people who'd grown up with another language, it was between 14 and 27.
+W: 27! That's more than one word in four. You couldn't have a conversation like that.
+M: No. But here's what I hadn't expected. I'd have thought that it'd get better if people spoke slowly and clearly.
+W: It doesn't?
+M: It gets worse. As soon as they've been misunderstood once, they start talking to it as if it were deaf. They leave a gap after every word. And the machine's never heard anybody talk like that. It's learnt from normal speech.
+W: So the harder you try, the worse it gets. Poor things. What does Professor Haig say about why it happens in the first place?
+M: It's what we'd guessed. It's what they've been fed with. Those programs learn from recordings, thousands of hours of them, and most of those come from the same sort of people. Audio books, for instance, and speeches. If there's hardly anyone from Glasgow in there, it can't know what Glasgow sounds like.
+W: Then it'd be easy to put right. You'd just have to record more people.
+M: That's what I said, and she laughed at me. She said, "Who's going to pay for it?" The companies know all about it. But it costs a lot, and there's no money to be earned in Glasgow that they aren't earning already.
+--- 26
+W: I had a look at the interviews last night. What struck me was how people deal with it. Hardly anybody's angry with the machine.
+M: No?
+W: They're ashamed. They say things like, "My English isn't good enough." There's a doctor from Lagos who's been speaking English since she was born. She said that she puts on a different voice for it, in the car. Her children laugh at her.
+M: That's awful. That's the most important thing in the whole project, if you ask me. It isn't the percentages.
+W: I'd put it right at the front.
+M: So would I. And then the numbers. Do you think that we should also say what it means in practice? If I can't order my jazz, that isn't the end of the world.
+W: But if you ring your bank, there's a machine on the line now. And Professor Haig told me about a hospital where the doctors dictate their reports. If it writes down 15 instead of 50, that's serious.
+M: Did she say which hospital?
+W: She did, but we're not allowed to use it. I'll look for something that's been published. There must be something.
+M: Good. What about the video? We wanted to show one of the recordings.
+W: Your grandfather, with the shoes. Please! They'll love it.
+M: I've got to ask him first. He signed the form, but that was only for the sound. I don't want people to laugh at him.
+W: They won't be laughing at him. They'll be laughing at the machine. But you're right, ask him. And if he doesn't want to, we'll take the doctor. She's said already that she wouldn't mind.
+M: OK. And we need to say something about what could've gone wrong with our method. We tested only one assistant, for example.
+W: That's true, but it's the one that most people have got. I'd be more worried about the sentences. They were read out from a sheet. Nobody talks like that at home.
+M: Mm. My grandfather held it at arm's length because he'd left his glasses in the kitchen. So in real life the figures would probably be different.
+W: Let's say that openly. She likes it when people do that. Then somebody else can do it with real conversations.
+M: Not us?
+W: I'd like to pass my exams first. How long have we got for the talk, by the way? Is it 20 minutes?
+M: 15, and five for questions. And I'm sure that I know what the first one'll be. Somebody will ask whether it's got better since we did it. They bring out a new version every month.
+W: That's a good point. When did we do the recordings?
+M: In February. I'll repeat it with five of the people before we give the talk, and then we'll have an answer. My grandfather'll be delighted.
+W: Just take the credit card out of the account first.
+== mcq
+Q What did Tariq's grandfather think of his experience with the assistant? >> he was used to not being understood // Zarafat edir. ~ amused = in top form
++ He was amused by it.
+- He was annoyed by it.
+- He was confused by it.
+Q What did the students count? >> we counted the words that the assistant got wrong // ~ misunderstood = got wrong
++ how many words were misunderstood
+- how long the answers took
+- how often people had to repeat a sentence
+Q What did Tariq not expect? >> It gets worse // Yavaş və aydın danışanda nəticə pisləşir. ~ carefully = slowly and clearly
++ Speaking carefully makes the results worse.
+- Older people do better than younger ones.
+- Scottish speakers do better than Irish ones.
+Q According to Professor Haig, why has the problem not been solved? >> it costs a lot, and there's no money to be earned // ~ not worth it = no money to be earned
++ It would not be worth it for the companies.
+- The companies do not know about it.
+- It is technically too difficult.
+Q What did Megan notice in the interviews? >> They're ashamed // Maşına yox, özlərinə qəzəblənirlər. ~ blame themselves = my English isn't good enough
++ People blame themselves.
+- People get angry with the machine.
+- People have stopped using the machine.
+Q Why is the hospital mentioned? >> If it writes down 15 instead of 50, that's serious // ~ harm = that's serious
++ to show that mistakes can be dangerous
+- to show that doctors save time
+- to show that the technology is improving
+Q What must Tariq ask his grandfather? >> He signed the form, but that was only for the sound // ~ agree = signed the form
++ whether he agrees to a video being shown
+- whether he can repeat the sentences
+- whether he would like to come to the talk
+Q What do the students see as the main weakness of their method? >> They were read out from a sheet // ~ not natural = nobody talks like that at home
++ The language was not natural.
+- Only one assistant was tested.
+- The recordings were of poor quality.
+== sentence ONE WORD AND/OR A NUMBER
+- Megan will look for an example that has been [[published#Professorun dediyi xəstəxananın adını çəkmək olmaz.]].
+- Before the talk, Tariq will test [[5/five@I'll repeat it with five of the people#Fevraldan bəri proqram dəyişmiş ola bilər. ~ test again = repeat]] of the speakers again.
+
+@@ The history of the traffic light
+W=ko:Lecturer
+You will hear part of a lecture about the history of the traffic light.
+W: Good morning. On average, you'll spend something like four months of your life waiting at red lights. So I think that it's only fair if we give them an hour of our time. Today I'd like to show you that this very simple thing, three lamps on a pole, is a language. And like every language, it's got a history, and dialects, and people who refuse to speak it.
+W: The first one stood in London, in front of the Houses of Parliament. That was in December 1868, when there wasn't a single car in the world. The trouble was horses. More than 1,000 people a year were being killed on the streets of London at the time, and the members of parliament could hardly get across the road to work. The man who had the idea, John Peake Knight, was an engineer with the railway. So he simply took what he knew from there. During the day there were wooden arms that went up and down, and at night there were a red and a green lamp, and they burned gas. A policeman stood beside it and turned a handle. It was a great success for about three weeks. Then there was a leak, and it blew up in the policeman's face. After that, London had had enough of it for more than 50 years.
+W: But why red and green? Red for danger's very old. It's the colour of blood, and there's a practical advantage as well: it can be seen from further away. On the railways, though, green didn't mean "go" at first. It meant "be careful". "Go" was white. That was a bad idea, as it turned out. An ordinary lamp in a house beside the line could look like a signal. And there's a story from America of a red glass that fell out of its frame. What was left was a white light. The driver went on at full speed, and there was a terrible accident. So white was given up, and green took its place.
+W: The electric traffic light's an American child, and several cities claim to be its birthplace. In Salt Lake City, a young policeman called Lester Wire built one in 1912. It was a wooden box on a pole, and it had a sloping roof, so that the rain would run off. People made fun of it. They used to ask him when the birds were moving in. Two years later, there was one in Cleveland that rang a bell when the light was about to change. And that was the great weakness of all of them. There was only stop and go. There was nothing in between, and so there were crashes exactly at the moment when it changed.
+W: That's where yellow came in. In Detroit in 1920, another policeman, William Potts, added a third lamp. He'd simply had one left over from the railway, they say. And in 1923, Garrett Morgan, the son of former slaves, who ran a sewing machine business, was granted a patent for a signal that could stop the traffic on all sides at once, so that people on foot could cross. He'd seen a bad accident between a car and a carriage. He sold it to General Electric for $40,000, which was a great deal of money.
+W: Now to the dialects. In Japan, the light that tells you to go is called blue, although it's green. The reason's in the language. For centuries, there was one word for both. In 1973, the government found an elegant solution. They didn't change the word, and they didn't change the rule. They chose the bluest green that they could find.
+W: In the city of Syracuse, in the state of New York, there's one traffic light that's upside down. It's got green at the top. It's in a district where many Irish people lived in the 1920s. They couldn't accept that red, which stood for Britain, should be above green, and so their children threw stones at it until the city gave up. It's still like that today.
+W: In East Berlin, a psychologist called Karl Peglau designed a little man with a hat in 1961, because he thought that people react more quickly to a figure that they like. After the reunification of Germany, he was to be replaced by the western one. There were protests. The little man was saved, and today he's on mugs and T-shirts, and he's one of the few things from the east that have moved to the west.
+W: Finally, a word about the button. You press it, you wait, and you've got the feeling that you've done something. In New York, it came out in 2004 that more than three quarters of them weren't connected to anything. Computers had taken over long before, and it would've been too expensive to remove them. Are they useless, then? I'm not so sure. Somebody who's pressed a button waits more patiently than somebody who hasn't. So it does work, only not on the light. It works on us. Next week, we'll look at the roundabout. Please read chapter 9 before then.
+== notes ONE WORD ONLY | The history of the traffic light
+## London, 1868
+- The dangerous traffic at the time consisted of [[horses#Dünyada hələ bir avtomobil də yox idi.]]
+- The system was taken over from the [[railway#Knight orada mühəndis idi. ~ taken over = took what he knew from there]]
+- It was given up after a [[leak#Qaz sızıb, partlayış olub.]] had caused an explosion
+## Colours
+- An advantage of red is that it is visible from a greater distance
+- Originally, [[white#Yaşıl əvvəl "ehtiyatlı ol" demək idi. ~ originally = at first]] was the colour for "go"
+## The United States
+- Lester Wire's light had a [[roof@it had a sloping roof#Quş yuvasına oxşadığı üçün ələ salırdılar.]] to protect it from the rain
+- In Cleveland, a [[bell@rang a bell when the light was about to change#~ warned = about to change]] warned people that the light was going to change
+- Garrett Morgan had the idea after he had seen an [[accident@He'd seen a bad accident#Maşın və at arabası toqquşmuşdu.]]
+## Other countries
+- In Japan, the green light is described as [[blue#Dildə iki rəng üçün bir söz var idi. ~ described as = called]]
+- In East Berlin, the figure with a [[hat#Psixoloq Karl Peglau çəkib.]] was kept after protests
+## The button
+- Pressing a button makes people wait more [[patiently#İşığa yox, insana təsir edir.]]

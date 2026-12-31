@@ -1,0 +1,220 @@
+# L48 | A stolen bicycle, an open-air swimming pool, a survey of hedgehogs and the life of an iceberg | hard
+
+@@ A stolen bicycle
+W=li:Officer, M=mi:Owner
+You will hear a telephone conversation between a police officer and a man whose bicycle has been stolen.
+W: Police non-emergency line, Constable Reid speaking.
+M: Hello. My bicycle's been stolen. I don't suppose that there's much hope, but my insurance says that I've got to report it.
+W: There's more hope than you'd think. We found 140 last month. The trouble is that we hardly ever know whose they are. What's your name, please?
+M: Edmund Farrar. Farrar's F, A, double R, A, R.
+W: Thank you. And where was it taken from?
+M: From outside the library. I'd locked it to the railings, like every day. I went in at two, and when I came out at about a quarter to six, there was just the lock lying there, in two pieces.
+W: Was that today?
+M: Yesterday. Wednesday. I walked home first, and I was too angry to ring anybody.
+W: I can understand that. Now tell me what it looks like.
+M: It's a Carlton, a touring bike. It's green, dark green.
+W: Is there anything about it that you'd recognise straight away? A lot of bikes are green.
+M: The saddle. It's leather, and it's brown, and my dog chewed it when he was a puppy. There's a piece missing at the back.
+W: That's perfect. No, I mean it. You wouldn't believe how useful a dog is. What's it worth, roughly?
+M: I bought it second-hand, for £380. But then I put new wheels on it, and lights, so if I wanted to buy it again, I'd have to pay about 600.
+W: Then I'll write down 600, and we'll put the other figure in brackets. And do you know the frame number?
+M: The what?
+W: There's a number underneath, where the pedals are. Usually it's six or seven figures.
+M: I've never looked. It's a bit late for that now, isn't it?
+W: Perhaps not. Did the shop give you a receipt? It's often on there.
+M: It wasn't a shop, it was a man in Leeds. But wait a moment, I had it repaired in March. They filled in a card. It's in the kitchen drawer, I think. Here it is. Is it this one? WK 27 40 16?
+W: That's it! Now we've got something that we can work with.
+--- 6
+M: So what happens now?
+W: First of all, I'll put the number into the national register. If anybody finds the bike, or tries to sell it to a dealer, it'll come up. And I'll ask the library about their camera. There's one above the entrance.
+M: There is, but there's a tree in front of it. I had a look.
+W: You'd make a good policeman. I'll ask all the same. In winter it's got no leaves. Now, there are some things that you can do yourself, and to be honest, you've got a better chance than we have.
+M: Such as?
+W: Look at the small ads on the internet. Most stolen bikes are up for sale within a week, and usually not more than ten miles away. Don't only look for Carltons. People who steal bikes often don't know what they've got.
+M: And if I find it? Do I go there?
+W: Please don't. That's exactly what you mustn't do. Don't write to them, either, or they'll take it down. Make a copy of the page, with the pictures, and send it to me. We'll do the rest.
+M: All right.
+W: Then there's the market on Sundays, behind the football ground. Go for a walk there. If you see it, stay where you are and ring us. We've usually got someone nearby.
+M: And what do I tell the insurance company?
+W: I'll give you a reference number. They'll want that. Have you got a pen? It's 5518, stroke, C.
+M: 5518 C. They also want to see the lock.
+W: Have you still got it? Good, don't throw it away. They want to know whether it was a decent one. If it was one of those thin cables, some of them won't pay.
+M: It was a thick chain. It cost me £45.
+W: Then you should be fine. They normally wait for four weeks, in case it turns up. And if they've paid, and we find it after that, it belongs to them, by the way, and not to you.
+M: Really? Even the saddle?
+W: Even the saddle. But you can usually buy it back for very little. They don't know what to do with them.
+M: That's something. And what should I do with my next one? If I ever dare to buy one again.
+W: Write down the number, that's the most important thing. Take a photograph. And come to the fire station on the first Saturday of the month. We engrave your postcode into the frame there. It doesn't cost anything, it takes ten minutes, and thieves hate it.
+M: I wish that I'd known that before.
+W: Everyone says that. One last question. Can we get you on this number during the day?
+M: Not between nine and one. I'm a teacher, I have it switched off. A text message would be the best thing.
+W: I'll make a note of it. Good luck, Mr Farrar. And give my regards to the dog.
+== form ONE WORD AND/OR A NUMBER | Theft of a bicycle
+| Owner | Edmund [[Farrar#"Double R": F, A, R, R, A, R.]] |
+| Place | railings outside the [[library#~ outside = from outside]] |
+| Special feature | damaged [[saddle#İt gəmirib. ~ damaged = a piece missing]] |
+| Present value | about £[[600@I'd have to pay about 600#£380 alış qiymətidir.]] |
+| Frame number found on | card from a [[repair@I had it repaired in March#Mağaza qəbzi yoxdur, təmir kartı var.]] in March |
+== notes ONE WORD ONLY | What Edmund should do
+- Look at advertisements on the internet, but do not contact the seller; send the police a [[copy#Özü getməməli və yazmamalıdır. ~ send = send it to me]]
+- Visit the [[market#Futbol meydançasının arxasında, bazar günləri. ~ visit = go for a walk there]] on Sunday
+- Keep the [[lock@They also want to see the lock#Yaxşı olub-olmadığını bilmək istəyirlər. ~ keep = don't throw it away]] for the insurance company
+- Have the [[postcode#Pulsuz, on dəqiqə çəkir. ~ marked = engrave]] marked on his next bicycle
+- The police will contact him by [[text@A text message would be the best thing#Dərsdə telefonu sönülü olur.]]
+
+@@ An open-air swimming pool
+W=em:Speaker
+You will hear a woman giving a talk about an open-air swimming pool that was rescued by local people.
+W: Good evening. I've been asked to tell you how we got our swimming pool back. I'd better say at the start that I can't swim. I'm an accountant. But somebody had to do the sums.
+W: The pool at Marlow Road was opened in 1935. In those days, every town wanted one. It's 50 metres long, it's filled with sea water, and it's got a diving tower that looks like a slice of cake. My mother learnt to swim there, and she met my father in the queue for the changing rooms. In the summer of 1959, there were 4,000 people in there on one day. You couldn't have swum if you'd wanted to. You could only stand.
+W: In 1998, it was closed. The council said that it was the cracks. There were cracks, that's true, and they lost about a bath of water every minute. But they could've been repaired. The real reason was that everyone was flying to Spain, and that nobody was coming any more. In its last summer, there were days with nine visitors. I don't blame anybody. I was in Spain myself.
+W: Then it stood empty for 11 years. When we heard that it was going to be a car park, a few of us met in a kitchen. We thought that we'd need signatures, and we collected 16,000 of them. The council thanked us politely, and nothing happened. What helped was something else. A boy who was doing a school project found out that the diving tower was the only one of its kind that's left in the country. His teacher wrote to the office for historic buildings. Four months later, it was protected by law, and nobody could put a car on it any more.
+W: So there we were, with an empty hole that nobody was allowed to touch. We needed two million pounds. We got half of it from the national lottery. For the rest, we sold the pool. I mean it. We cut it up on paper into squares of ten centimetres, and you could buy one for £25, and you got a certificate. People bought them for weddings, and for grandchildren in Australia. I've got number 1, and it's in the deep end, which is a pity.
+W: What would I do differently? I'd ask the neighbours earlier. We were so sure that everybody would be delighted that we never rang their doorbells. And then there were 30 of them at the first meeting, and they were furious about the noise and the parking. They were quite right. It cost us a year. If we'd gone round with a cake at the beginning, it would've been open in 2012.
+--- 16
+W: But it's open now, and it has been for a good while. I'd like to tell you what goes on there, because it isn't only swimming, and some of it might be something for you.
+W: If you do want to swim, and you want to have some peace, come to the Early Birds. They're in the water at six. There's no music, no children, and nobody talks before the coffee. You have to be a member for that. It costs £90 a year, and I'm told that it's cheaper than a doctor.
+W: Then there are the Icebergs. They swim all through the winter, without a wetsuit, at four or five degrees. You can't simply jump in with them, though. We ask you to begin in September and to come every week, so that your body gets used to it bit by bit. If you turn up in January and say that you'd like to have a go, we'll give you a cup of tea and send you home.
+W: On Thursday afternoons, there's the Slow Lane. It's for people who've been ill, or who are afraid of the water. There's always somebody in there with you, one helper to each person. It's the only one where we're desperately looking for people at the moment. If you can swim, and you've got two hours to spare, please come and see me afterwards. I'd do it myself, but I'd be one of those who need the helper.
+W: In August, there's the Floating Cinema. You lie on an air bed and watch a film. It started as a joke. Now it's sold out within an hour, every year. So write down the 1st of June, at nine o'clock in the morning. If you try at ten, it's too late.
+W: And the last one's what I like best, and it's the Empty Pool. In October, we let the water out for two weeks, because it has to be cleaned. And then the town's orchestra goes down to the bottom and plays there. It sounds like nothing else on earth. It doesn't cost anything, but do bring something to sit on, because the floor's wet, and it slopes.
+W: I'm often asked whether it makes any money. I'm the accountant, so I'll tell you the truth. It doesn't. Every year we're about £20,000 short, and every year somebody bakes 2,000 cakes. But my granddaughter learnt to swim there last summer. I've tried to put that into the accounts, and I couldn't find the right column.
+== mcq
+Q What does the speaker say about the closure in 1998? >> The real reason was that everyone was flying to Spain // Çatlar bəhanə idi, təmir etmək olardı. ~ too few visitors = nobody was coming any more
++ The pool had too few visitors.
+- The pool could not be repaired.
+- The town needed a car park.
+Q What saved the pool from being destroyed? >> it was protected by law // İmzalar kömək etmədi. ~ school project = a boy who was doing a school project
++ a discovery made during a school project
+- the signatures of local people
+- a donation from a rich person
+Q How did the group raise half of the money? >> We cut it up on paper into squares // Digər yarısı lotereyadan gəlib. ~ symbolic = on paper
++ They sold symbolic pieces of the pool.
+- They organised weddings at the pool.
+- They borrowed it from the neighbours.
+Q What mistake does the speaker admit? >> I'd ask the neighbours earlier // ~ not consulted = never rang their doorbells
++ They had not talked to the people living nearby.
+- They had started the work too early.
+- They had calculated the costs wrongly.
+Q What does the speaker's last remark about her granddaughter suggest? >> I couldn't find the right column // ~ cannot be measured = couldn't find the right column
++ The value of the pool cannot be expressed in money.
+- The accounts contain a mistake.
+- Swimming lessons should be more expensive.
+== match | What does the speaker say about each activity? Choose FIVE answers from the box.
+Early Birds = You must be quiet. >> nobody talks before the coffee // ~ quiet = no music, no children
+Icebergs = You must prepare for it over a longer period. >> so that your body gets used to it bit by bit // ~ prepare = begin in September
+Slow Lane = More helpers are needed. >> we're desperately looking for people at the moment // ~ needed = looking for people
+Floating Cinema = You must book as early as possible. >> it's sold out within an hour // ~ book early = 1st of June, at nine
+Empty Pool = You must bring something with you. >> do bring something to sit on // ~ bring something = bring something to sit on
+x: It is only for members' children.
+x: It takes place in another building.
+
+@@ A survey of hedgehogs
+W=he:Ines, M=ge:Callum
+You will hear two students, Ines and Callum, talking about a survey of hedgehogs.
+M: Ines, I've emptied the last of the tunnels. Do you want to hear about it?
+W: Go on. How many hedgehogs?
+M: 31 tunnels with footprints. And one with a shoe in it.
+W: A shoe?
+M: A child's shoe. I've put it on the wall. Now, 31 out of 120, that's just over a quarter. What did you expect?
+W: Less, honestly. After all that one hears. They say that we've lost half of them since the year 2000.
+M: In the countryside, yes. In the towns it isn't so bad. It's even got a little better in the last few years. We've got to be careful not to mix up the two.
+W: I had mixed them up. Good. Was it difficult to tell the prints apart?
+M: Not at first. A hedgehog's looks like a tiny hand. But the ink had dried in some of them, because of the heat. I had to throw away nine. I'd put a bit more oil in it next time.
+W: And the cats?
+M: Everywhere. There's hardly a tunnel without a cat. They eat up the food, and then they lie down in it.
+W: Ha! So where were the 31? Is there a pattern?
+M: That's what I've been looking at all morning. I'd been sure that it'd be the big gardens. Dr Moss thought so, too. But the size makes hardly any difference. There were some in gardens that are no bigger than this room.
+W: So what is it, then?
+M: Fences. If there's a hole in the fence, they're there. If there isn't, they aren't. It's as simple as that. A hedgehog walks two kilometres in a night. It doesn't need one big garden, it needs 30 little ones, and it has to be able to get from one to the next.
+W: And people put up new fences, with concrete at the bottom, because they last longer.
+M: Exactly. In Alder Close, there are 22 gardens, and they're lovely, with ponds and everything. There wasn't a single hedgehog in any of them.
+W: That's our main point, isn't it? A hole of 13 centimetres. It doesn't cost anything.
+M: The size of a CD, I always say. But the first-years don't know what that is.
+--- 26
+W: Now I'll tell you about the people. I had conversations at 64 front doors. Nearly all of them were nice. I got three pieces of cake.
+M: I got a wet shoe.
+W: What amazed me was how much people get wrong because they mean well. Two thirds of them put out milk.
+M: Oh no. They can't digest it.
+W: I know. I had to break it to an old lady who'd been doing it for 40 years. She was close to tears. I didn't know where to look.
+M: What did you say?
+W: That the hedgehogs had obviously liked her in spite of it. She's putting out water now, and cat food.
+M: You're better at this than I am. And did you ask them whether they'd cut a hole in their fence?
+W: I did, and that's the interesting part. 50 out of 64 said that they would. But when I asked whether I could come back in two weeks and look, it was only 21.
+M: So there's a big difference between what people say and what they do.
+W: There always is. But do you know what helped? If the neighbours had already done it. In Birch Road, there was one family that had one with a little sign over it. "Hedgehog Street". And within a month, there were nine on the same side of the road.
+M: Then that's what we ought to recommend. Not leaflets for everybody, but one family in every street, and a sign.
+W: I like that. Dr Moss'll ask what the evidence is, though. One road isn't very much.
+M: No. We could say that it's an observation, and that somebody ought to test it. In ten streets with signs, and ten without.
+W: I'd love to do that. Is there any money left?
+M: £60. That'd be enough for the signs. The real question's when. They'll be asleep from November.
+W: Not until spring, then. All right, we'll put it in as a plan. What about the map? You said that you'd draw one.
+M: It's nearly finished. I've marked every garden with a dot, red if there were hedgehogs and grey if there weren't. You can see the fences straight away, without anyone having to explain them. But I'm not sure if I'm allowed to show the house numbers.
+W: Definitely not. We promised them that. Leave out the names of the streets as well, if you can.
+M: Then nobody will know where it is.
+W: They'll know that it's a town. That's enough. By the way, who's going to tell Alder Close?
+M: You are. You're the one who gets the cake.
+== mcq
+Q What does Callum say about the number of hedgehogs in general? >> In the towns it isn't so bad // Azalma əsasən kənddədir. ~ differs = not to mix up the two
++ The situation is different in towns and in the country.
+- It has fallen by half in towns.
+- It is impossible to estimate.
+Q Why could some of the tunnels not be used for the results? >> the ink had dried in some of them // ~ weather = heat
++ The weather had been too hot.
+- Cats had destroyed them.
+- Children had moved them.
+Q What did Callum find out about the size of the gardens? >> the size makes hardly any difference // Dr Moss da əksini düşünürdü. ~ unimportant = hardly any difference
++ It is almost unimportant.
+- Hedgehogs prefer large gardens.
+- Hedgehogs avoid very small gardens.
+Q Why are there no hedgehogs in Alder Close? >> If there isn't, they aren't // Yeni hasarların altı betondur. ~ cannot get in = no hole in the fence
++ They cannot get into the gardens.
+- There is nothing for them to eat there.
+- The ponds are dangerous for them.
+Q How did Ines feel when she spoke to the old lady? >> I didn't know where to look // Qadın 40 ildir süd qoyurmuş. ~ embarrassed = didn't know where to look
++ embarrassed
+- annoyed
+- amused
+Q What did Ines notice when she asked about holes in fences? >> it was only 21 // 50 nəfər "hə" dedi, yoxlamağa isə 21-i razı oldu. ~ fewer = only 21
++ Fewer people were serious about it than had said yes.
+- Most people refused immediately.
+- People wanted to be paid for it.
+Q What made people in Birch Road change their fences? >> If the neighbours had already done it // ~ example = neighbours had done it
++ the example of one family
+- a leaflet
+- a visit from Dr Moss
+Q What will Callum leave out of the map? >> We promised them that // ~ identify = house numbers
++ information that identifies the houses
+- the gardens without hedgehogs
+- the position of the fences
+== flow ONE WORD ONLY | The next experiment
+- Buy [[signs/sign@That'd be enough for the signs#£60 qalıb.]] with the money that is left
+- Wait until [[spring@Not until spring, then#Noyabrdan yatırlar. ~ wait until = not until]], and then compare ten streets that have them with ten that do not
+
+@@ The life of an iceberg
+M=da:Lecturer
+You will hear part of a lecture about icebergs.
+M: Good morning. Today I'd like to tell you a life story. It begins about 15,000 years ago with a snowflake, and it ends, in the usual case, somewhere off Newfoundland, with a sound like frying bacon. I'll come back to the bacon.
+M: An iceberg isn't frozen sea water. That's the first thing that people get wrong. If you put a piece of it in your glass, it's perfectly good to drink. It's snow that fell on land, in Greenland or in the Antarctic, and never melted. More and more of it came on top, and the air was pressed out until it turned into ice. That ice flows, very slowly, down to the coast, and when it gets there, pieces break off. The experts say that the glacier calves, as if it were a cow. In Greenland, that happens to tens of thousands of icebergs a year. Only a few hundred get as far as the shipping routes.
+M: What you see is about a tenth. Everybody knows that one. What's less well known is that they roll over. Under the water, they melt faster than above it, so the shape changes all the time, and at some point the top's too heavy. That can happen without any warning. If you ever paddle past one in a kayak, stay at least as far away as it's long.
+M: And they aren't always white. The white comes from the bubbles of air. When the ice is very old, and they've been pressed out of it, it looks blue. In the Antarctic, there are even green ones. For a long time, that was a riddle. The latest explanation is iron. The glacier rubs it off the rocks, and it gets into the ice from below.
+M: Now to the chapter that you've all been waiting for. In April 1912, the Titanic hit an iceberg, and more than 1,500 people died. Two years later, 13 countries set up the International Ice Patrol. At first, they sent out ships, later on aeroplanes, and nowadays it's mostly satellites. They've tried a few other things, too. They bombed icebergs, and they painted them, so that they could follow them. Neither was much use. You can drop a bomb on something like that, and it hardly notices. But where the patrol's been on duty, and people have listened to its warnings, no ship's been lost to an iceberg since.
+M: The people who work on the oil platforms off Canada can't just sail round them. So they do something that sounds like a children's book. They put a rope round the iceberg, and pull. It takes two ships. They don't have to stop it, that'd be impossible. It's enough if they change its direction by a few degrees, early enough, and then it goes past.
+M: That gave some people bigger ideas. In 1977, a Saudi prince paid for a conference in Iowa, of all places. The question was whether you could pull an iceberg from the Antarctic to Arabia, for drinking water. For the opening, he had a small one flown in from Alaska, and it was served in the drinks. The engineers worked it out very carefully. The answer was that you'd arrive with a rope and nothing on it. But the idea never quite dies. Every few years, somebody wants to do it for Cape Town.
+M: The really big ones are found in the south, and they have names, or at least numbers. The letter tells you in which quarter of the Antarctic they were first seen. In July 2017, A68 broke off, and it was more than twice the size of Luxembourg. It drifted north for three and a half years, and it was heading straight for the island of South Georgia. Biologists were extremely worried about the penguins there. If it had got stuck in front of the coast, the parents would've had to swim round it to find food, and their young would've starved. In the end, it broke up before it got there.
+M: But they don't only do damage. On its way, a giant like that drops dust and stones that it's carried with it from the land. That's fertiliser for the sea. Behind it, there's a trail of tiny plants, for hundreds of kilometres, which you can see from space. And where there are plants, there's soon everything else, from shrimps to whales. And when these plants die and sink, they take carbon down with them. So an iceberg helps the climate a little while it's melting. I wouldn't rely on it, though.
+M: And now to the bacon. When the ice melts, the bubbles in it burst, and they've been under pressure for thousands of years. It crackles and hisses. Sailors have a name for it, they call it "bergy seltzer". You can hear it from a boat, and under water it's as loud as a motorway. What you're hearing is air that was last in the open when people were painting horses on the walls of caves. I think that's rather a fine way to end a life. Next week we'll go back to the land, and to the glaciers that all this comes from.
+== notes ONE WORD ONLY | The life of an iceberg
+## General facts
+- Icebergs consist of old [[snow@It's snow that fell on land#Dəniz suyu deyil, içmək olar. ~ consist of = It's]] and not of frozen sea water
+- They can turn over because they [[melt@they melt faster than above it#~ turn over = roll over]] more quickly under water
+- Ice without air bubbles looks [[blue#Ağ rəng hava qabarcıqlarından gəlir.]]
+- Green icebergs probably contain [[iron#Buzlaq qayalardan qoparır. ~ probably = the latest explanation]]
+## Icebergs and people
+- Today, the Ice Patrol mainly uses [[satellites#Əvvəl gəmilər, sonra təyyarələr. ~ mainly = mostly]]
+- Near oil platforms, two ships use a [[rope@They put a rope round the iceberg#~ change its course = change its direction]] to change an iceberg's course
+- At a conference in 1977, ice from Alaska was used in the [[drinks#~ used = served]]
+## Icebergs and nature
+- In South Georgia, there were fears for the [[penguins@worried about the penguins#~ fears = worried]]
+- Material from icebergs helps small [[plants@a trail of tiny plants#Toz və daşlar gübrə kimidir. ~ small = tiny]] to grow in the sea
+- When they die, these carry [[carbon#~ carry = take down with them]] to the bottom
