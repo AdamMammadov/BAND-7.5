@@ -22,7 +22,7 @@ writeFileSync(`${root}js/old-audio.js`, `export default ${JSON.stringify(mp3.fil
 
 /* big text files are fetched in the background, each with its own version */
 const lazy = f => /^data\/(l|r|pod)\/|^data\/(writing-bank|essays|phrases|audiobooks)\.json$|^audio\/t\//.test(f);
-const all = ['index.html', 'manifest.webmanifest', ...['css', 'js', 'data', 'fonts', 'icons', 'audio/t'].flatMap(walk), 'books/index.json', 'audio/times.json'].filter(f => !/\/\./.test(f)).sort();
+const all = ['index.html', 'manifest.webmanifest', ...['css', 'js', 'data', 'fonts', 'icons', 'audio/t'].flatMap(walk), 'books/index.json'].filter(f => !/\/\./.test(f)).sort();
 const files = all.filter(f => !lazy(f)), late = all.filter(lazy);
 const texts = Object.fromEntries(late.map(f => [f, sha(readFileSync(root + f)).slice(0, 8)]));
 const v = sha(files.map(f => f + sha(readFileSync(root + f))).join() + JSON.stringify(texts)).slice(0, 10);

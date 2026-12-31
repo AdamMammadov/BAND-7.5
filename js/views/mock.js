@@ -8,7 +8,7 @@ import { grade } from './writing.js';
 import { scoreTalk } from './speaking.js';
 import * as ai from '../ai.js';
 
-const SEC = { listening: ['Listening', '4 hissə, 40 sual', 32], reading: ['Reading', '3 mətn, 40 sual', 60], writing: ['Writing', 'Task 1 və Task 2', 60], speaking: ['Speaking', 'Part 1, 2 və 3', 14] };
+const SEC = { listening: ['Listening', '4 hissə, 40 sual', 33], reading: ['Reading', '3 mətn, 40 sual', 60], writing: ['Writing', 'Task 1 və Task 2', 60], speaking: ['Speaking', 'Part 1, 2 və 3', 14] };
 const ALL = Object.keys(SEC);
 const url = (m, k) => ({ listening: `#/test/${m.l}/exam/mock`, reading: `#/test/${m.r}/exam/mock`, writing: '#/mock/writing', speaking: '#/speaking/exam/mock' })[k];
 const again = () => dispatchEvent(new HashChangeEvent('hashchange'));
@@ -27,7 +27,7 @@ const strip = m => `<ol class="secs">${ALL.map((k, i) => { const on = m.on.inclu
 
 async function start(el) {
   const full = (await tests()).filter(t => t.kind === 'full'), past = S.hist.filter(h => h.skill === 'mock'), W = await tasks();
-  const opts = k => { const l = full.filter(t => t.skill === k), some = t => t.parts.filter((_, i) => S.seen[`${t.id}:${i}`]).length, un = l.find(t => !some(t)) || l[0]; return l.map(t => { const n = some(t); return `<option value="${t.id}" ${t === un ? 'selected' : ''}>${+t.id.slice(1)}. ${esc(t.title)}${n === t.parts.length ? ' (həll olunub)' : n ? ' (başlanıb)' : ''}</option>`; }).join(''); };
+  const opts = k => { const l = full.filter(t => t.skill === k), some = t => t.parts.filter((_, i) => S.seen[`${t.id}:${i}`]).length, un = l.find(t => !some(t)) || l[0]; return l.map(t => { const n = some(t); return `<option value="${t.id}" ${t === un ? 'selected' : ''}>${+t.id.slice(1)}. ${t.hard ? 'Çətin: ' : ''}${esc(t.title)}${n === t.parts.length ? ' (həll olunub)' : n ? ' (başlanıb)' : ''}</option>`; }).join(''); };
   el.innerHTML = `<header class="top"><h1>Tam imtahan</h1><p>Dörd bölmə ardıcıl gedir: Listening, Reading, Writing, Speaking. Bir bölmə bitəndə növbəti özü açılır, sonda ümumi bal və təhlil çıxır. Vaxtın azdırsa, yalnız istədiyin bölmələri seç.</p></header>
   <form id="f"><div class="pickers">${ALL.map((k, i) => `<div class="pick"><label class="hd"><input type="checkbox" name="${k}" checked><b>${i + 1}. ${SEC[k][0]}</b></label><p class="mute">${SEC[k][1]}, ${k === 'speaking' ? '11-14' : SEC[k][2]} dəqiqə</p>${k === 'listening' || k === 'reading' ? `<label class="f"><span>Test</span><select id="${k[0]}">${opts(k)}</select></label>` : k === 'writing' ? '<p>Task 1 qrafik və Task 2 esse, yazmadığın mövzulardan. İki tapşırıq arasında keçə bilirsən.</p>' : '<p>Examiner sualı səslə verir, cavabın yazılır. Mikrofon lazımdır.</p>'}</div>`).join('')}</div>
   <p class="row"><button id="go"></button><span class="mute" id="sm"></span></p></form>

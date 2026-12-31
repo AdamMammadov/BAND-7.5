@@ -17,8 +17,7 @@ export async function byId(id) {
   if (t || !/^[LR]\d\d$/.test(id)) return t;
   return get(`data/${id[0].toLowerCase()}/${id}.json`);
 }
-const times = once(() => get('audio/times.json'));
-export const lineTimes = async key => (await times())[key] || get(`audio/t/${key}.json`).then(j => j.t);
+export const lineTimes = key => get(`audio/t/${key}.json`).then(j => j.t);
 
 export function lines(part) {
   return part.script.trim().split('\n').map(l => l.trim()).filter(l => l && !/^\[p\d+\]$/.test(l)).map(l => { const i = l.indexOf(': '); return { who: l.slice(0, i), t: l.slice(i + 2) }; });
