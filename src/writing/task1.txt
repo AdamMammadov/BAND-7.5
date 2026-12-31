@@ -726,3 +726,295 @@ Dried in an oven (24 to 48 hours)
 Heated at 200 to 980°C, then up to 1,300°C
 Cooled for 48 to 72 hours
 Packed and delivered
+
+# line | thousand | Cars, bicycles and buses crossing a bridge
+The line graph below shows how many cars, bicycles and buses crossed a bridge in a city on an average day between 1990 and 2020.
+x: 1990, 1995, 2000, 2005, 2010, 2015, 2020
+Cars: 42, 47, 51, 49, 38, 29, 24
+Bicycles: 6, 6, 8, 13, 21, 32, 41
+Buses: 2, 2, 3, 3, 4, 4, 5
+
+# line | % | People who read a newspaper
+The line graph below shows the percentage of people in three age groups who read a printed newspaper every day from 1995 to 2025.
+x: 1995, 2000, 2005, 2010, 2015, 2020, 2025
+18-34: 48, 41, 30, 17, 8, 4, 2
+35-54: 63, 60, 53, 41, 27, 16, 9
+55 and over: 71, 72, 70, 66, 58, 47, 36
+
+# line | kWh | Electricity used in a home during one day
+The graph below shows how much electricity an average home used at different times of the day in winter and in summer.
+x: 0:00, 4:00, 8:00, 12:00, 16:00, 20:00, 24:00
+Winter: 0.4, 0.3, 1.1, 0.7, 0.9, 1.8, 0.5
+Summer: 0.3, 0.2, 0.6, 0.5, 0.5, 0.9, 0.4
+
+# line | thousand | Births and deaths
+The line graph below shows the number of births and deaths in one country between 1950 and 2020, with a forecast up to 2050.
+x: 1950, 1965, 1980, 1995, 2010, 2020, 2035, 2050
+Births: 98, 121, 94, 82, 74, 66, 58, 53
+Deaths: 71, 68, 66, 67, 69, 75, 88, 97
+
+# line | % | Three ways of paying
+The graph below shows how customers in one country paid for their shopping between 2008 and 2024.
+x: 2008, 2012, 2016, 2020, 2024
+Cash: 68, 59, 44, 23, 15
+Card: 31, 39, 50, 58, 49
+Phone: 1, 2, 6, 19, 36
+
+# line | million | Trees planted and lost
+The line graph below shows the number of trees that were planted and the number that were lost in a region each year between 2000 and 2024.
+x: 2000, 2004, 2008, 2012, 2016, 2020, 2024
+Planted: 1.2, 1.4, 1.9, 2.8, 4.1, 5.6, 5.9
+Lost: 5.1, 5.4, 4.8, 3.9, 3.2, 3.6, 2.7
+
+# line | € | Average price of a cinema ticket, a concert ticket and a football ticket
+The graph below compares the average prices of three kinds of tickets in a European city from 2000 to 2024.
+x: 2000, 2006, 2012, 2018, 2024
+Cinema: 6, 7, 9, 11, 13
+Concert: 28, 37, 52, 68, 104
+Football: 19, 26, 33, 41, 46
+
+# line | % | Glass, paper and plastic that is recycled
+The line graph below shows the proportion of three materials that was recycled in one country between 1995 and 2020.
+x: 1995, 2000, 2005, 2010, 2015, 2020
+Glass: 42, 53, 60, 67, 71, 74
+Paper: 34, 45, 61, 73, 79, 80
+Plastic: 4, 7, 14, 22, 29, 33
+
+# bar | hours | Sleep by age
+The bar chart below shows how many hours people in five age groups sleep on weekdays and at weekends.
+x: 6-12, 13-18, 19-30, 31-60, over 60
+Weekdays: 9.6, 7.1, 6.9, 6.7, 6.4
+Weekends: 10.1, 9.4, 8.6, 7.6, 6.6
+
+# bar | % | Women in parliament
+The bar chart below shows the percentage of members of parliament who were women in five countries in 1990 and 2020.
+x: A, B, C, D, E
+1990: 38, 12, 7, 21, 9
+2020: 47, 40, 24, 32, 11
+
+# bar | thousand | New homes
+The bar chart below shows the number of houses and flats that were built in a country in five different years.
+x: 1980, 1990, 2000, 2010, 2020
+Houses: 124, 141, 118, 63, 47
+Flats: 52, 47, 69, 71, 108
+
+# bar | % | What people do on a train
+The bar chart below shows what passengers in two age groups do during a long train journey. They could give more than one answer.
+x: Phone, Read, Sleep, Work, Talk, Look out
+Under 35: 88, 21, 46, 33, 24, 19
+Over 55: 41, 62, 28, 9, 37, 71
+
+# bar | tonnes | Fruit exports
+The chart below shows the amount of four kinds of fruit that were exported by a country in 2005, 2015 and 2025.
+x: Apples, Oranges, Grapes, Berries
+2005: 620, 940, 310, 40
+2015: 580, 870, 460, 170
+2025: 410, 890, 530, 390
+
+# bar | % | Reasons for moving house
+The bar chart below shows the main reasons why people in a city and in the countryside moved house in 2023.
+x: Work, Larger home, Price, Family, Quieter area
+City: 24, 31, 22, 9, 14
+Countryside: 37, 16, 11, 28, 8
+
+# bar | °C | Hottest day of the year
+The bar chart below shows the highest temperature that was measured in four cities in 1984 and in 2024.
+x: Port Allen, Marbury, Sand Bay, Highfield
+1984: 31, 34, 38, 27
+2024: 36, 37, 39, 34
+
+# bar | minutes | Time spent on meals
+The bar chart below shows how much time people in five countries spend each day on preparing meals and on eating them.
+x: Country A, Country B, Country C, Country D, Country E
+Preparing: 29, 58, 52, 74, 37
+Eating: 63, 129, 121, 84, 95
+
+# pie | % | How students pay for their studies
+The pie charts below show how students at a university paid for their studies in 2000 and in 2020.
+x: Parents, Bank loan, Part-time job, Scholarship, Savings
+2000: 52, 12, 14, 16, 6
+2020: 31, 34, 22, 8, 5
+
+# pie | % | Use of water in three countries
+The pie charts below show how water is used in three countries.
+x: Farming, Industry, Homes
+Country A: 84, 6, 10
+Country B: 27, 51, 22
+Country C: 58, 13, 29
+
+# pie | % | How people heard about a festival
+The pie charts below show how visitors heard about a music festival in 2010 and in 2024.
+x: Friends, Radio, Newspapers, Posters, Social media
+2010: 29, 24, 26, 13, 8
+2024: 27, 7, 3, 5, 58
+
+# pie | % | Materials in household waste
+The pie charts below show what household waste consisted of in one city in 1970 and in 2020.
+x: Food, Paper, Plastic, Glass and metal, Ash and dust, Other
+1970: 24, 30, 2, 17, 21, 6
+2020: 38, 17, 22, 8, 1, 14
+
+# pie | % | Nurses by age
+The pie charts below show the ages of nurses in a country in 1995 and in 2025.
+x: Under 30, 30-39, 40-49, 50-59, 60 and over
+1995: 33, 31, 21, 12, 3
+2025: 16, 19, 24, 28, 13
+
+# table | Four public libraries
+The table below gives information about four public libraries in a city in 2024.
+Library | Visitors per year (thousand) | Books | Computers | Opening hours per week
+Central | 640 | 310,000 | 120 | 68
+Riverside | 185 | 62,000 | 34 | 45
+Northgate | 92 | 71,000 | 12 | 28
+Hill Park | 140 | 38,000 | 40 | 52
+
+# table | Tall buildings
+The table below shows the number of buildings higher than 150 metres in five cities in 1990, 2005 and 2020.
+City | 1990 | 2005 | 2020
+City A | 134 | 189 | 283
+City B | 41 | 176 | 353
+City C | 2 | 48 | 201
+City D | 27 | 71 | 94
+City E | 8 | 9 | 12
+
+# table | Cost of a journey
+The table below compares five ways of travelling between two cities that are 480 kilometres apart.
+Transport | Time (hours) | Price (€) | Carbon dioxide per person (kg)
+Plane | 3.5 | 95 | 74
+Fast train | 2.8 | 82 | 3
+Night train | 8.0 | 54 | 5
+Coach | 6.5 | 24 | 13
+Car (one person) | 5.0 | 88 | 81
+
+# table | Students at a language school
+The table below shows the number of students at a language school by level and by reason for learning.
+Level | Work | Travel | University | Family
+Beginner | 64 | 112 | 18 | 39
+Intermediate | 131 | 57 | 96 | 22
+Advanced | 74 | 11 | 143 | 6
+
+# table | Endangered animals
+The table below shows the estimated number of five kinds of animals in the wild in three different years.
+Animal | 1980 | 2000 | 2020
+Animal A | 1,100 | 1,120 | 1,860
+Animal B | 380 | 620 | 1,060
+Animal C | 98,000 | 41,000 | 17,500
+Animal D | 4,900 | 2,300 | 3,100
+Animal E | 260 | 60 | 10
+
+# mixed | Museums and their visitors
+The charts below show the number of visitors to a museum and where these visitors came from in 2024.
++ bar | thousand | Visitors by season
+x: Spring, Summer, Autumn, Winter
+Adults: 86, 174, 92, 61
+Children: 48, 57, 71, 39
++ pie | % | Where visitors came from
+x: Same city, Rest of the country, Europe, Rest of the world
+2024: 21, 34, 29, 16
+
+# mixed | Online shopping
+The charts below show how much people spent on the internet between 2012 and 2024 and what they bought in 2024.
++ line | € billion | Money spent on the internet
+x: 2012, 2015, 2018, 2021, 2024
+Total: 14, 23, 37, 78, 84
++ pie | % | Products in 2024
+x: Clothes, Electronics, Food, Books, Furniture, Other
+2024: 31, 24, 17, 5, 12, 11
+
+# mixed | A hospital
+The table and the chart below give information about a hospital in 2004, 2014 and 2024.
++ table | Beds, doctors and nurses
+Year | Beds | Doctors | Nurses
+2004 | 620 | 140 | 510
+2014 | 540 | 185 | 560
+2024 | 460 | 240 | 530
++ line | days | Average length of stay
+x: 2004, 2009, 2014, 2019, 2024
+Days: 9.1, 7.8, 6.6, 5.4, 4.7
+
+# mixed | Fishing in a region
+The charts below show the amount of fish that was caught in a region and the number of people who worked in fishing.
++ bar | thousand tonnes | Fish caught in the sea and fish raised on farms
+x: 1990, 2000, 2010, 2020
+Sea: 410, 365, 240, 215
+Farms: 20, 75, 190, 340
++ line | thousand | People who worked in fishing
+x: 1990, 2000, 2010, 2020
+People: 21, 17, 9, 8
+
+# process | How paper is recycled
+The diagram below shows how old newspapers are turned into new paper.
+Newspapers collected from homes and offices
+Sorted by hand and machine
+Mixed with warm water to a pulp
+Staples and plastic removed by a sieve
+Ink washed out with soap and air bubbles
+Pulp spread on a moving belt
+Water pressed out by rollers
+Paper dried at 120 °C
+Wound onto rolls of up to 20 tonnes
+Printed again
+loop
+
+# process | How cheese is made
+The diagram below shows how hard cheese is made on a farm.
+Cows milked twice a day
+Milk heated to 32 °C
+Rennet added; milk becomes solid after 40 minutes
+Solid part cut into small pieces
+Liquid drained off and fed to pigs
+Pieces pressed into round forms for one night
+Cheese left in salt water for 2 days
+Stored in a cool cellar for 6 to 18 months
+Turned and brushed every week
+Sold in shops and markets
+
+# process | The life of a butterfly
+The diagram below shows the life cycle of a butterfly.
+Female lays up to 300 eggs on a leaf
+Caterpillar comes out after 5 days
+Caterpillar eats leaves for 3 to 4 weeks and changes its skin 4 times
+Caterpillar hangs from a branch and forms a case
+Body changes completely inside the case (2 weeks)
+Butterfly breaks the case and dries its wings
+Butterfly lives for 2 to 6 weeks and feeds on nectar
+Butterfly finds a partner
+loop
+
+# process | Electricity from the wind
+The diagram below shows how the wind is used to produce electricity for homes.
+Wind turns three blades
+Blades turn a slow shaft (15 turns a minute)
+Gearbox increases speed to 1,500 turns a minute
+Generator produces electricity
+Cables carry electricity down the tower
+Transformer raises voltage
+Electricity travels through the national network
+Second transformer lowers voltage
+Used in homes
+
+# process | How a book is published
+The diagram below shows the stages through which a book passes before it reaches the reader.
+Author sends manuscript to an agent
+Agent offers it to several publishers
+Publisher buys the rights
+Editor and author revise the text (6 to 12 months)
+Designer creates the cover
+Text checked for mistakes
+Pages printed and bound
+Copies sent to a warehouse
+Bookshops and online shops order copies
+Reader buys the book
+
+# process | How salt is produced from the sea
+The diagram below shows how salt is obtained from sea water.
+Sea water flows into large shallow pools
+Sun and wind evaporate part of the water
+Water moves to smaller pools as it becomes saltier
+Salt crystals form on the bottom
+Remaining water drained off
+Salt collected by machines
+Washed with clean salt water
+Dried in hot air
+Sorted by size
+Packed and transported

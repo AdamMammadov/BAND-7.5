@@ -2,13 +2,14 @@ import { $, $$, esc, md, mmss, toast, uid, day, icon, shuffle } from '../util.js
 import { S, save, track, result, files, overall } from '../store.js';
 import { part1 as base1, cards as cards1, phrases } from '../../data/speaking.js';
 import { part1 as more1, cards as cards2 } from '../../data/speaking2.js';
+import { part1 as last1, cards as cards3, discuss } from '../../data/speaking3.js';
 import { speak, hush, record, wav, base64, dictate } from '../speech.js';
 import { gradeHtml, learn } from '../check.js';
 import { coachText } from '../coach.js';
 import { aiBox } from '../review.js';
 import * as ai from '../ai.js';
 
-const part1 = [...base1, ...more1], cards = [...cards1, ...cards2];
+const part1 = [...base1, ...more1, ...last1], cards = [...cards1, ...cards2, ...cards3];
 const TABS = { '': 'Part 2 və 3: cue card', p1s: 'Part 1: qısa suallar', live: 'Canlı söhbət', phrases: 'Danışıq ifadələri', mine: 'Yazıların' };
 
 export default function (el, [a = '', b]) {
@@ -37,7 +38,7 @@ export default function (el, [a = '', b]) {
   $$('[data-say]', el).forEach(x => (x.onclick = () => { hush(); speak(x.dataset.say.replace(/\.\.\./g, '')); }));
   return hush;
 }
-const DISCUSS = [['Education', 'How has education in your country changed since your parents were at school?'], ['Technology', 'Do you think people depend too much on technology these days?'], ['Work', 'What makes people satisfied with their jobs?'], ['Cities', 'Why do so many people move from villages to big cities?'], ['Environment', 'Who should do more to protect the environment, individuals or governments?'], ['Culture', 'Is it important for countries to keep their traditions?'], ['Travel', 'How does travelling change the way people think?'], ['Health', 'Why do people find it difficult to live a healthy life?'], ['Media', 'Can we trust the news that we read online?'], ['Family', 'How are families today different from families in the past?'], ['Money', 'Should children learn how to manage money at school?'], ['Success', 'How do people in your country usually define success?']];
+const DISCUSS = [['Education', 'How has education in your country changed since your parents were at school?'], ['Technology', 'Do you think people depend too much on technology these days?'], ['Work', 'What makes people satisfied with their jobs?'], ['Cities', 'Why do so many people move from villages to big cities?'], ['Environment', 'Who should do more to protect the environment, individuals or governments?'], ['Culture', 'Is it important for countries to keep their traditions?'], ['Travel', 'How does travelling change the way people think?'], ['Health', 'Why do people find it difficult to live a healthy life?'], ['Media', 'Can we trust the news that we read online?'], ['Family', 'How are families today different from families in the past?'], ['Money', 'Should children learn how to manage money at school?'], ['Success', 'How do people in your country usually define success?'], ...discuss];
 
 /* live conversation: record, stop on silence, let the model answer, speak, repeat */
 async function live(el, id) {

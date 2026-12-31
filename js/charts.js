@@ -5,8 +5,8 @@ const C = i => `var(--s${i + 1})`;
 const legend = n => n.length < 2 ? '' : `<div class="legend">${n.map((x, i) => `<span><i style="background:${C(i)}"></i>${esc(x)}</span>`).join('')}</div>`;
 const num = v => (Math.abs(v) >= 1000 ? (+v.toFixed(2)).toLocaleString('en-GB') : String(+v.toFixed(2)));
 const edge = (max, unit) => Math.max(34, num(max).length * 8.2 + (unit === '%' ? 26 : 14));
-const unitOf = d => (d.unit && d.unit !== '%' ? `<p class="unit en">${esc(d.unit[0].toUpperCase() + d.unit.slice(1))}</p>` : '');
-const nice = m => { const s = 10 ** Math.floor(Math.log10(m)); return [1, 2, 2.5, 5, 10].map(k => k * s).find(k => k * 5 >= m) || s * 10; };
+const unitOf = d => (d.unit && d.unit !== '%' ? `<p class="unit en">${esc(/^[a-z]{3}/.test(d.unit) ? d.unit[0].toUpperCase() + d.unit.slice(1) : d.unit)}</p>` : '');
+const nice = m => { const s = 10 ** Math.floor(Math.log10(m)); return [0.2, 0.25, 0.5, 1, 2, 2.5, 5, 10].map(k => k * s).find(k => k * 5 >= m) || s * 10; };
 
 function tableOf(d) {
   const k = Object.keys(d.series);

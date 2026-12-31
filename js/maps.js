@@ -81,6 +81,8 @@ export function plan(items) {
     if (k === 'gate') { const [x, y] = n(w.slice(1, 3)); return `${P(`M${x - 14} ${y}h28`, 'gate')}${rest(3) ? T(x, y - 9, rest(3)) : ''}`; }
     if (k === 'text') return T(+w[1], +w[2], rest(3));
     if (k === 'sea') return items.some(i => i.startsWith('island')) ? '' : `${P('M0 0H300V40Q220 56 150 44T0 48z', 'water')}${T(150, 24, 'Sea')}`;
+    if (k === 'river') { const y = +w[1]; return `${P(`M0 ${y - 12}Q75 ${y - 20} 150 ${y - 12}T300 ${y - 12}V${y + 12}Q225 ${y + 20} 150 ${y + 12}T0 ${y + 12}z`, 'water')}${T(150, y + 4, 'River')}`; }
+    if (k === 'shore') return `${B(0, +w[1], 300, 260 - w[1], '', 'water')}${T(150, (+w[1] + 268) / 2, 'Sea')}`;
     if (k === 'coast') return P('M0 0H300V40Q220 56 150 44T0 48z', 'water');
     if (k === 'island') { const [x, y, W, H] = n(w.slice(1, 5)); return `<rect width="300" height="260" class="water"/><ellipse cx="${x + W / 2}" cy="${y + H / 2}" rx="${W / 2}" ry="${H / 2}" class="land"/>`; }
     if (k === 'wall') return P('M8 8H292V252H8z', 'wall');

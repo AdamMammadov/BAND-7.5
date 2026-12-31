@@ -527,3 +527,190 @@ To conclude, routine provides strength and change provides growth. A person who 
 Many people today feel that they never have enough time. Why is this? What can they do about it?
 # Opinion | life
 The qualities that a person needs to become a success cannot be learned at a university. To what extent do you agree or disagree?
+
+# Opinion | edu
+Homework should be abolished for children in primary school. To what extent do you agree or disagree?
+# Opinion | edu
+Teachers should be paid according to how well their students do in examinations. To what extent do you agree or disagree?
+# Discussion | edu
+Some people think that history is the most important school subject, while others believe that science and technology matter more in the modern world. Discuss both these views and give your own opinion.
+# Discussion | edu
+Some people believe that pupils should be taught in classes according to their ability. Others think that pupils of different abilities should learn together. Discuss both these views and give your own opinion.
+# Advantages | edu
+In some countries parents teach their children at home instead of sending them to school. Do the advantages of this outweigh the disadvantages?
+# Advantages | edu
+An increasing number of students choose to study at a university in a foreign country. Do the advantages of this development outweigh the disadvantages?
+# Problem | edu
+In many schools the behaviour of pupils has become worse. What are the causes of this? What can teachers and parents do about it?
+# Problem | edu
+Many students find it difficult to concentrate during long lessons or lectures. What are the reasons for this? What can be done to help them?
+# Two-part | edu
+In some countries more and more adults return to education after the age of forty. Why do they do this? Is it a positive or a negative development?
+# Two-part | edu
+Some students choose subjects at university that are unlikely to lead to a well-paid job. Why do they do so? Should they be encouraged to choose differently?
+# Opinion | edu
+Every student should learn how to write computer programs. To what extent do you agree or disagree?
+# Opinion | edu
+University education should be available only to those students who achieve the best results. To what extent do you agree or disagree?
+# Opinion | tech
+People rely too much on their phones to remember things and to find their way. To what extent do you agree or disagree?
+# Opinion | tech
+Social media companies should be held responsible for false information that is spread by their users. To what extent do you agree or disagree?
+# Discussion | tech
+Some people think that cars without drivers will make roads safer, while others are afraid of them. Discuss both these views and give your own opinion.
+# Discussion | tech
+Some people believe that children should learn to use computers as early as possible. Others think that this can harm them. Discuss both these views and give your own opinion.
+# Advantages | tech
+Many people now use programs that translate languages instead of learning a language themselves. Do the advantages of this outweigh the disadvantages?
+# Advantages | tech
+In many shops, machines have replaced the people who used to work at the till. Do the advantages of this development outweigh the disadvantages?
+# Problem | tech
+Many older people find it hard to use modern technology, although more and more services are available only online. What problems does this cause? How can they be solved?
+# Two-part | tech
+Many people replace their phones and other devices although they still work. Why do they do this? What effects does it have?
+# Two-part | tech
+More and more people work with artificial intelligence every day. In what ways does it change the way people work? Is this a positive or a negative development?
+# Opinion | env
+Governments should forbid the sale of cars that run on petrol. To what extent do you agree or disagree?
+# Opinion | env
+It is more important to protect farmland than to protect forests. To what extent do you agree or disagree?
+# Discussion | env
+Some people think that environmental problems should be solved by all countries together, while others believe that each country should solve its own. Discuss both these views and give your own opinion.
+# Discussion | env
+Some people believe that economic growth is the only way to end poverty. Others think that growth damages the environment and should be stopped. Discuss both these views and give your own opinion.
+# Advantages | env
+Some countries have built large wind farms in the countryside and off the coast. Do the advantages of this outweigh the disadvantages?
+# Problem | env
+Many species of insects and birds are disappearing from the countryside. What are the causes of this? What can be done to protect them?
+# Problem | env
+In some regions floods and droughts have become more frequent. What problems do they cause for the people who live there? How can governments prepare for them?
+# Two-part | env
+Many people say that they care about the environment but do not change the way they live. Why is this the case? What could persuade them to act differently?
+# Opinion | health
+All children should be taught at school how to cook healthy meals. To what extent do you agree or disagree?
+# Opinion | health
+Smoking should be forbidden in all public places, including streets and parks. To what extent do you agree or disagree?
+# Discussion | health
+Some people think that modern medicine is always the best treatment, while others trust traditional methods. Discuss both these views and give your own opinion.
+# Discussion | health
+Some people believe that health care should be free for everyone. Others think that people should pay for it themselves. Discuss both these views and give your own opinion.
+# Advantages | health
+More and more people speak to a doctor by video instead of visiting a surgery. Do the advantages of this outweigh the disadvantages?
+# Problem | health
+Many people sleep less than doctors recommend. What are the causes of this? What can be done to improve the situation?
+# Problem | health
+In many countries there are not enough doctors and nurses in rural areas. What problems does this cause? How can they be solved?
+# Two-part | health
+Many people look for information about their health on the internet before they see a doctor. Why do they do this? Is it a positive or a negative development?
+# Opinion | work
+Companies should not be allowed to contact their employees outside working hours. To what extent do you agree or disagree?
+# Opinion | work
+The best managers are those who have done every job in the company themselves. To what extent do you agree or disagree?
+# Opinion | work
+Employers should not look at the social media pages of people who apply for a job. To what extent do you agree or disagree?
+# Discussion | work
+Some people think that it is better to work for a large company, while others prefer a small one. Discuss both these views and give your own opinion.
+# Discussion | work
+Some people believe that experience is more important than qualifications when somebody is chosen for a job. Others disagree. Discuss both these views and give your own opinion.
+# Advantages | work
+Many people today start their own business instead of working for somebody else. Do the advantages of this outweigh the disadvantages?
+# Advantages | work
+In some offices people no longer have a desk of their own and sit in a different place every day. Do the advantages of this outweigh the disadvantages?
+# Problem | work
+Many employees are not satisfied with their jobs. What are the reasons for this? What can employers do about it?
+# Two-part | work
+In the past many people had one job for their whole life. Today they change jobs several times. Why has this happened? What are the effects on individuals and on companies?
+# Opinion | society
+People should be judged by what they do for others and not by how much they own. To what extent do you agree or disagree?
+# Opinion | society
+A country should be measured by the way it treats its poorest people. To what extent do you agree or disagree?
+# Opinion | society
+Young people today have an easier life than their grandparents had. To what extent do you agree or disagree?
+# Discussion | society
+Some people think that it is good for a country to have people from many different cultures, while others believe that this causes problems. Discuss both these views and give your own opinion.
+# Discussion | society
+Some people think that giving money to charity is the best way to help others. Others believe that it is better to give one's time. Discuss both these views and give your own opinion.
+# Advantages | society
+In some countries young people have to do a year of service for the community after school. Do the advantages of this outweigh the disadvantages?
+# Advantages | society
+In many countries the number of young people is larger than the number of old people. Do the advantages of this situation outweigh the disadvantages?
+# Problem | society
+Many older people feel lonely. What are the causes of this? What can be done to help them?
+# Problem | society
+In some countries young people take little interest in politics. What problems does this cause? What can be done to change it?
+# Two-part | society
+In many countries women now have the same jobs as men. What changes has this brought to families? Is this a positive or a negative development?
+# Two-part | society
+Many people admire famous people and want to be like them. Why is this so? Are famous people good models for the young?
+# Opinion | crime
+People who drive too fast should lose their licence for life. To what extent do you agree or disagree?
+# Opinion | crime
+The police should not carry guns. To what extent do you agree or disagree?
+# Discussion | crime
+Some people believe that crime is the result of poverty, while others think that some people are simply bad by nature. Discuss both these views and give your own opinion.
+# Problem | crime
+Many people who are released from prison commit another crime. What are the reasons for this? What can be done to prevent it?
+# Two-part | crime
+More and more crimes are committed over the internet. Why is this happening? What can people do to protect themselves?
+# Advantages | crime
+Some countries let citizens report small offences, such as illegal parking, with an app on their phone. Do the advantages of this outweigh the disadvantages?
+# Opinion | culture
+Museums should return works of art to the countries from which they were taken. To what extent do you agree or disagree?
+# Opinion | culture
+The best way to understand another culture is to learn its language. To what extent do you agree or disagree?
+# Discussion | culture
+Some people think that clothes say a lot about a person. Others believe that one should never judge people by what they wear. Discuss both these views and give your own opinion.
+# Discussion | culture
+Some people think that artists should have complete freedom, while others believe that there must be limits. Discuss both these views and give your own opinion.
+# Advantages | culture
+Because of international trade, people in different countries now buy the same products and wear the same clothes. Do the advantages of this outweigh the disadvantages?
+# Problem | culture
+Many traditional crafts are disappearing. What are the causes of this? What can be done to keep them alive?
+# Two-part | culture
+More and more people travel alone. Why do they choose to do so? Is this a positive or a negative development?
+# Opinion | media
+Printed newspapers have no future. To what extent do you agree or disagree?
+# Discussion | media
+Some people believe that television has a bad influence on children, while others think that children can learn a great deal from it. Discuss both these views and give your own opinion.
+# Advantages | media
+Today anyone can publish a video that is seen by millions of people. Do the advantages of this outweigh the disadvantages?
+# Two-part | media
+Many people spend several hours a day playing computer games. Why are these games so popular? What effects can they have?
+# Opinion | city
+Cities should close their streets to traffic on one day every week. To what extent do you agree or disagree?
+# Discussion | city
+Some people think that governments should invest in new railways, while others believe that the money should be spent on roads. Discuss both these views and give your own opinion.
+# Advantages | city
+Some governments are building completely new cities in order to take pressure off the capital. Do the advantages of this outweigh the disadvantages?
+# Problem | city
+Noise is a serious problem in many towns. What are the main causes of it? What can be done to reduce it?
+# Two-part | city
+In many cities famous sights are overcrowded with tourists. What problems does this cause for the inhabitants? What could be done about it?
+# Opinion | sport
+Sports lessons should be as long as lessons in mathematics. To what extent do you agree or disagree?
+# Discussion | sport
+Some people think that dangerous sports should be forbidden, while others believe that everyone should be free to choose. Discuss both these views and give your own opinion.
+# Opinion | food
+People who produce food should earn more than people who sell it. To what extent do you agree or disagree?
+# Two-part | food
+In many countries fewer people cook at home, and more people order meals. Why is this happening? What effects does it have on families and on health?
+# Discussion | food
+Some people think that new kinds of food produced in laboratories can solve the problem of hunger. Others are against them. Discuss both these views and give your own opinion.
+# Opinion | family
+Grandparents play a less important part in family life than in the past. To what extent do you agree or disagree?
+# Two-part | family
+Many young adults continue to live with their parents until the age of thirty. What are the reasons for this? What effects does it have?
+# Opinion | science
+Space tourism should not be allowed because it is of no use to society. To what extent do you agree or disagree?
+# Advantages | science
+Scientists can now change the genes of plants and animals. Do the advantages of this outweigh the disadvantages?
+# Opinion | money
+Lending money to a friend is always a mistake. To what extent do you agree or disagree?
+# Advantages | money
+Many people today buy things on credit and pay for them later. Do the advantages of this outweigh the disadvantages?
+# Discussion | life
+Some people believe that it is better to accept a bad situation, such as an unsatisfactory job. Others think that one should always try to change it. Discuss both these views and give your own opinion.
+# Discussion | life
+Some people like to plan their lives carefully, while others prefer to let things happen. Discuss both these views and give your own opinion.
+# Opinion | life
+The most important decisions in life should be made quickly. To what extent do you agree or disagree?

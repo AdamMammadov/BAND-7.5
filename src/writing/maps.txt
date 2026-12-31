@@ -286,3 +286,110 @@ b 180 24 100 70 Farm shop
 green 140 120 64 100 Garden
 b 214 120 66 100 Car park
 circle 70 190 20 Pond
+
+# map | A town square
+The plans below show a town square in 1985 and the same square today.
+@ 1985
+frame
+b 24 24 110 40 Town hall
+b 24 170 110 44 Shops
+b 180 24 90 60 Cinema
+b 180 110 100 100 Car park
+circle 90 116 18 Fountain
+@ Today
+frame
+b 24 24 110 40 Town hall
+b 24 170 110 44 Cafés
+b 180 24 90 60 Theatre
+green 180 110 100 50 Garden
+b 180 170 100 40 Market
+circle 90 116 18 Fountain
+
+# map | A factory that became homes
+The maps below show an industrial area in 1970 and the plans for the same area in 2030.
+@ 1970
+river 30
+b 30 70 110 70 Factory
+b 30 160 60 50 Warehouse
+b 180 70 90 50 Workers' houses
+b 180 150 90 60 Power station
+road h 232
+@ 2030
+river 30
+b 30 70 110 70 Flats
+b 30 160 60 50 Gallery
+b 180 70 90 50 Workers' houses
+green 180 150 90 60 Park
+b 104 160 60 50 Café
+road h 232
+
+# map | A hospital, now and planned
+The plans below show a small hospital today and the changes that are planned.
+@ Today
+frame
+b 24 24 80 60 Wards
+b 120 24 70 60 Emergency
+b 210 24 70 60 Offices
+green 24 110 120 100 Garden
+b 170 120 110 90 Car park
+@ Planned
+frame
+b 24 24 80 60 Wards
+b 120 24 70 60 Emergency
+b 210 24 70 60 Children's ward
+b 24 110 70 100 New wards
+green 104 110 50 100 Garden
+b 170 120 110 40 Offices
+b 170 170 110 40 Car park
+
+# map | A small harbour
+The maps below show a harbour in 1920 and today.
+@ 1920
+shore 176
+b 30 110 60 44 Fish market
+b 110 110 60 44 Boat yard
+b 200 30 80 50 Cottages
+green 30 30 140 60 Fields
+road h 162
+@ Today
+shore 176
+b 30 110 60 44 Fish restaurant
+b 110 110 60 44 Museum
+b 200 30 80 50 Cottages
+b 30 30 140 60 Hotel
+b 200 110 80 44 Yacht club
+road h 162
+
+# map | A school playground
+The plans below show a school playground before and after it was redesigned.
+@ Before
+frame
+b 24 24 256 40 School building
+b 24 84 256 130 Concrete yard
+@ After
+frame
+b 24 24 256 40 School building
+green 24 84 110 60 Grass
+circle 60 184 22 Pond
+b 150 84 130 50 Climbing area
+b 150 150 60 64 Outdoor class
+green 220 150 60 64 Vegetables
+
+# map | The ground floor of an office
+The plans below show the ground floor of an office building in 2010 and in 2024.
+@ 2010
+frame
+b 24 24 60 50 Manager
+b 100 24 60 50 Meeting room
+b 180 24 100 50 Archive
+b 24 100 180 60 Desks
+b 220 100 60 60 Kitchen
+b 100 180 90 34 Reception
+@ 2024
+frame
+b 24 24 60 50 Phone rooms
+b 100 24 60 50 Meeting room
+b 180 24 100 50 Meeting room 2
+b 24 100 100 60 Shared desks
+b 140 100 140 60 Café
+b 100 180 90 34 Reception

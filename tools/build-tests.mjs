@@ -62,14 +62,14 @@ function groups(blocks, first, src, id, listening) {
       order(hits, kind);
       if (kind === 'wordbank') {
         const opts = [...Object.values(a).map(x => x[0]), ...extra].sort((x, y) => x.localeCompare(y)).map((o, i) => [LET[i], o]);
-        out.push({ t: 'match', tag: 'wordbank', reuse: false, title, lead: `Complete the summary using the list of words, A-${LET[opts.length - 1]}, below.`, summary: text, opts, items: Object.keys(a).map(k => ({ n: +k, q: '', a: opts.find(o => o[1] === a[k][0])[0], loc: loc[k] })) });
+        out.push({ t: 'match', tag: 'wordbank', reuse: false, title, lead: `Complete the summary using the list of words, A-${LET[opts.length - 1]}, below.`, summary: text, opts, items: Object.keys(a).map(k => ({ n: +k, q: '', a: opts.find(o => o[1] === a[k][0])[0], loc: loc[k], ex: ex[k] })) });
       } else out.push({ t: 'gap', tag: kind === 'table' ? 'notes' : kind, look: kind, fig, lim, title, text, a, ex, loc });
     } else if (['tfng', 'ynng'].includes(kind)) {
       const hits = [], items = L.map(l => { const m = l.match(/^(T|F|NG|Y|N)\s+(.*)$/), [q, s, x] = cut(m[2]), h = cite(s, q); hits.push(h); return { n: n++, q, a: m[1], loc: h.loc, ex: x }; });
       order(hits, kind);
       out.push({ t: kind, tag: kind, lead: kind === 'tfng' ? 'Do the following statements agree with the information given in the passage?' : 'Do the following statements agree with the claims of the writer?', items });
     } else if (kind === 'short') {
-      const hits = [], items = L.map(l => { const [q, ans] = l.split(' = '), [w, s] = ans.split('@'), alts = w.split('/').map(x => x.trim()), h = s ? cite(s, q) : find.word(alts[0], at) || (bad(`${id} short ${w}`), { loc: '', u: 0, k: 0 }); if (!s && h.many > 1 && !listening) bad(`${id} short "${w}" ${h.many} times`); at = h.u * 1e5 + h.k; hits.push(h); return { n: n++, q, a: alts, loc: h.loc }; });
+      const hits = [], items = L.map(l => { const [line, ex] = l.split(' // '), [q, ans] = line.split(' = '), [w, s] = ans.split('@'), alts = w.split('/').map(x => x.trim()), h = s ? cite(s, q) : find.word(alts[0], at) || (bad(`${id} short ${w}`), { loc: '', u: 0, k: 0 }); if (!s && h.many > 1 && !listening) bad(`${id} short "${w}" ${h.many} times`); at = h.u * 1e5 + h.k; hits.push(h); return { n: n++, q, a: alts, loc: h.loc, ex }; });
       order(hits, kind);
       out.push({ t: 'short', tag: 'short', lim: lim || 'NO MORE THAN TWO WORDS AND/OR A NUMBER', items });
     } else if (kind === 'mcq' || kind === 'multi') {
