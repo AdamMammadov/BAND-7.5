@@ -1,186 +1,201 @@
-# L26 | Swimming lessons, a country park, street names and the bamboo
-@@ Booking swimming lessons
-W=no:Receptionist, M=ge:Father
-You will hear a father telephoning a sports centre about swimming lessons for his daughter.
-W: Riverside Sports Centre, good afternoon.
-M: Hello. I'd like some information about swimming lessons for my daughter, please.
-W: Certainly. How old is she?
-M: She's six. Well, she'll be seven in May.
-W: And can she swim at all?
-M: Not really. She can float, and she isn't afraid of the water. But she can't swim without her armbands.
-W: Then she'd start in level 2. The levels are named after animals. Level 1 is Frogs, and level 2 is Turtles.
-M: She'll like that. When do the Turtles meet?
-W: There are two groups, one on Tuesday at 4:30, and one on Saturday at 9:15.
-M: I can't get away from work on a Tuesday. So Saturday would be better.
-W: Let me check. Yes, there are two places left in that group. The course is ten weeks, and it starts on the 21st of January.
-M: And what does it cost?
-W: It's £85 for the ten weeks. But if you're a member of the centre, it's £68.
-M: I'm not a member, no.
-W: Then it's £85. Shall I put her name down?
-M: Yes, please. It's Imogen Pascoe. I-M-O-G-E-N, and then P-A-S-C-O-E.
-W: Lovely. And a phone number, in case we have to cancel a lesson?
-M: It's 07700 900 482.
-W: 482. Thank you.
---- 7
-M: Is there anything that she needs to bring?
-W: A swimming costume, of course, and a towel. All the children have to wear a cap, and you can buy one here for £3. And goggles are allowed, but we don't recommend them for beginners.
-M: Why not?
-W: They spend half the lesson playing with them. And the teacher likes them to get used to water in their eyes.
-M: That makes sense. Who's the teacher?
-W: It's Mr Okafor. He's been with us for years, and he used to swim for his country.
-M: And can parents watch?
-W: You can watch from the café upstairs. There's a big window. We ask parents not to stand next to the pool, because the children look at them instead of the teacher.
-M: I can imagine. Is there anywhere to park?
-W: There's a car park behind the building. It's free for two hours, but you have to type your number plate into the machine at reception, or you'll get a fine. People forget that every week.
-M: I'll try to remember. And what if she's ill, and she misses a lesson?
-W: We can't give you your money back, I'm afraid. But if you let us know before 8 o'clock in the morning, she can come to another lesson that week.
-M: That's fair. Oh, and does she get anything at the end? A certificate?
-W: They all get a badge, and there's a little race in the last week. Nobody loses. We make sure of that.
-M: Wonderful. Thank you for your help.
-== form ONE WORD AND/OR A NUMBER | Riverside Sports Centre: children's lessons
-| Name of group | [[Turtles#Level 1 "Frogs", level 2 isə "Turtles". Qız level 2-dən başlayır.]] (level 2) |
-| Day | [[Saturday#Çərşənbə axşamı ata işdədir: "So Saturday would be better".]] |
-| Starts on | [[21st/21#Kursun başladığı gün: "the 21st of January". On həftə isə müddətdir.]] January |
-| Price | £[[85#£68 üzvlər üçündür, ata isə üzv deyil.]] |
-| Name of child | Imogen [[Pascoe#Hərf-hərf deyilir: P-A-S-C-O-E.]] |
-| Phone | 07700 900 [[482#Son üç rəqəm qadın tərəfindən təkrarlanır: "482".]] |
-== notes ONE WORD ONLY | Information for parents
-- Children must wear a [[cap#"All the children have to wear a cap". Goggles icazəlidir, amma məsləhət görülmür. ~ must wear = have to wear]]
-- Parents can watch from the [[café/cafe#Hovuzun yanında durmaq olmaz, yuxarıdakı kafedən baxmaq olar.]]
-- Parking: enter the number of the car in the machine at [[reception#"type your number plate into the machine at reception", yoxsa cərimə gəlir. ~ enter = type]]
-- At the end of the course every child gets a [[badge#Ata "certificate" soruşur, cavab isə "They all get a badge".]]
+# L26 | Swimming lessons for an adult, a guided walk in a country park, a project on street names and the uses of bamboo | rev2
 
-@@ Fernhill Country Park
-S=li:Ranger
-You will hear a park ranger talking to a group of new volunteers at a country park.
-S: Good morning, and thank you all for coming, especially in this weather. I'm Josie Marsh, and I'm the head ranger here at Fernhill. Before I send you out with a map, let me tell you a little about the place.
-S: Fernhill looks as if it's always been like this, but it hasn't. A hundred years ago there was a coal mine here. When it closed, in 1968, the land was black, and nothing grew on it. The lake was a hole in the ground, and it filled with water by itself when they switched off the pumps. The council wanted to use it for rubbish. It was the people from the village who planted the first trees, with their own hands, and there are 40,000 of them now.
-S: We get about 300,000 visitors a year. You might think that our biggest problem is litter, and there's plenty of it. But what really worries me is dogs. I love dogs. I've got two. But if they run through the long grass in spring, the birds that nest on the ground leave their eggs, and they don't come back. So from March to July, dogs must be on a lead. A large part of your job will be to tell people that, and to tell them nicely. If you explain the reason, nine out of ten will say thank you. If you just point at the sign, they'll argue.
-S: Now, some practical things. You'll work in pairs, always. That isn't because it's dangerous. It's because we've found that volunteers who work alone get bored, and give up after a month. You'll get a green jacket, a radio and a first-aid kit. Please don't take the jacket home. We started with 30, and we've got 12 left.
-S: And please write things down. If you see an otter, or a broken bench, or a child who's lost a shoe, put it in the book in the office. It sounds dull, but that book is how we prove to the council every year that this park's worth the money.
+@@ Swimming lessons for an adult
+W=ge:Receptionist, M=he:Caller
+You will hear a telephone conversation between a man who would like to learn to swim and the receptionist of a swimming pool.
+W: Kingsmead Baths, how can I help you?
+M: Good morning. I'd like to ask about swimming lessons.
+W: For your child?
+M: For me, I'm afraid. I'm 46, and I can't swim.
+W: There's no need to be afraid of saying that. One in three adults in this country can't. We've got a group for that, and it's called "Never Too Late".
+M: Oh, that's a relief. I'd pictured myself among a lot of six-year-olds with armbands.
+W: No, no. The youngest in there's 31, and the oldest's 74. When would it suit you?
+M: What's on offer?
+W: There's Monday at noon and Thursday evening, from a quarter past eight to nine. After eight, the pool's closed to everybody else, so there's no one watching.
+M: That's exactly what I'd have wished for. Thursday, then.
+W: It's a course of 12 lessons. A new one starts on the 6th of February.
+M: And what does it cost?
+W: It's £96 altogether, and that includes the entrance fee. If you live in the town, you get ten per cent off.
+M: I don't, we're out in Farley. Never mind.
+W: Could I have your name, please?
+M: Desmond Achterberg. It's a Dutch name. A, C, H, T, E, R, B, E, R, G.
+W: Thank you. And is there anything that we ought to know? Problems with your heart, or your ears?
+M: I've got asthma, but only slightly. I always carry a spray with me.
+W: I'll make a note of that for the teacher. And please leave the spray at the side of the pool, and not in your locker. Have you ever been in deep water?
+M: Once. I fell off a boat when I was eight. My uncle pulled me out by my hair. Since then, I've been a man who takes showers.
+W: I see. That's more common than you'd think. I'll put that down as well, if I may. It makes a difference to how she begins.
+--- 6
+M: Who's the teacher?
+W: Her name's Ruta. She used to swim for Lithuania. And do you know what she does in the first lesson? Nobody swims. You sit on the steps, and you put your face in the water and blow bubbles.
+M: I think I could manage that.
+W: You'd be surprised, it's the hardest part. She says that if you can breathe out under water, the rest's a matter of time.
+M: What do I have to bring with me?
+W: Swimming trunks, not shorts, they get heavy when they're wet. A towel, goggles, and a pound coin for the locker. You get that back. Caps are compulsory, but we lend you one.
+M: Goggles. Do you sell those?
+W: We do, but the ones at the supermarket are half the price, and they're just as good. I didn't say that.
+M: I didn't hear it. And where do I go when I get there?
+W: Don't come in by the main entrance, it's locked by then. There's a side door on Weaver Street, next to the bicycle stands. You ring the bell, and the caretaker lets you in. It'd be best if you were there by eight.
+M: Weaver Street. And what if I can't go on? If I get into the water and I panic?
+W: Then you get out, and you sit down on the bench, and nobody says a word. That's happened to nearly all of them. There's a flask of tea there, Ruta's mother makes it. It's got a good deal of honey in it.
+M: You're making it sound almost pleasant. Can my wife come and watch?
+W: The first time, yes. After that, we'd rather that she didn't. People are braver when they're not being watched by somebody who loves them.
+M: That's a very clever remark.
+W: It isn't mine, it's hers. May I ask you something? Why now?
+M: My daughter's getting married in the summer. On an island. There's a party on a boat, and I've been making excuses for months.
+W: Then you've got from February to July. That's plenty of time. After the 12 lessons, most people can do one length. That's 25 metres. Last year, there was a lady of 70 who swam to the end, held on to the edge and wouldn't let go, because she was laughing so much.
+M: I'd like to have that, too. What do I need to do to sign up?
+W: You've already done it. You can pay when you come. In cash or by card. And eat something light beforehand, not later than seven.
+M: I'll have a banana. If I'm still able to eat at all.
+== form ONE WORD AND/OR A NUMBER | Kingsmead Baths: course for adults
+| Day | [[Thursday@Thursday, then#Bazar ertəsi günorta da var. Səkkizdən sonra hovuz bağlıdır.]] evenings |
+| Start of the course | 6th [[February#12 dərs.]] |
+| Price | £[[96@It's £96 altogether#Şəhərdə yaşamır, güzəşt yoxdur.]] |
+| Name | Desmond [[Achterberg#Holland soyadı: A, C, H, T, E, R, B, E, R, G.]] |
+| Health | suffers from slight [[asthma#Spreyi hovuzun kənarına qoymalıdır.]] |
+== notes ONE WORD AND/OR A NUMBER | The lessons
+- In the first lesson, people practise [[breathing/bubbles@you put your face in the water and blow bubbles#Üzmürlər, suya hava buraxırlar.]] under water
+- To bring: trunks, a towel, [[goggles#Supermarketdə yarı qiymətinədir.]] and a coin for the locker
+- Use the door on [[Weaver@There's a side door on Weaver Street#Əsas giriş o vaxt bağlı olur.]] Street
+- For people who need a break, there is tea with [[honey#Rutanın anası dəmləyir.]]
+- At the end of the course, most people can swim [[25/twenty-five@That's 25 metres#Bir uzunluq. ~ length = 25 metres]] metres
+
+@@ A guided walk in a country park
+M=mi:Ranger
+You will hear a park ranger giving information to visitors to a country park.
+M: Good morning, everybody. My name's Callum, I'm one of the two rangers here at Hallmere, and the other one's my dog. If you've got a sausage in your rucksack, he already knows.
+M: You wouldn't think so, but 40 years ago, there was nothing here at all. It was a hole. They dug gravel out of here for the motorway, until 1981, and then they went away, and left it. The lake came all by itself, because somebody'd turned off the pumps. There was a plan to fill it with rubbish. And then a teacher from the village counted the birds with her class for a year, and sent the list to the ministry. There were 114 kinds. The children are in their fifties now, and some of them'll be out here today, looking after the paths.
+M: What I'm most often asked is whether you can swim in it. I'm afraid not. It isn't the water, that's cleaner than in most pools. It's the edge. It drops straight down to 14 metres, and it's icy cold just below the surface, even in July. We had an accident here in 2016. Since then, there's been a rule, and I'd ask you not to argue about it. If you want to cool off, there's a stream by the gate where you can paddle.
+M: The second question's about the beavers. Yes, they're here. We released a pair in 2019, and now there are 11. People were against it at first. The farmers thought that they'd flood their fields. And what happened was the opposite. In the wet winter two years ago, the village stayed dry, for the first time in living memory, because the dams hold back the water. The farmer who'd collected the signatures against it brings his grandchildren here on Sundays now.
+M: Will you see them today? I'd be lying if I said so. They get up when you're having your dinner. But you'll see what they've been up to. There's a willow as thick as my body, and it's been gnawed right through. It took them three nights.
+M: There's one thing that I'd like to ask you. We've put up small boxes along the path, with a slot for your phone. You put it in, you press, and it takes a photograph, always from exactly the same place. You send it to us, and we put them all together. In that way, we've got a film of the whole year, with 9,000 pictures in it, made by people who've never met one another. You can see the reeds breathing.
+M: And please stay on the path between the lake and the wood until the end of June. There's a bird that nests on the ground there, and it looks exactly like a stone. I trod on one of those stones in my first year. I've never told my boss.
 --- 16
-S: Right, let's look at the map. We're at the main gate, in the bottom left-hand corner, and you've all seen the car park. In the middle is the lake, and there's a path that goes all the way round it.
-S: The visitor centre is where you'll start and finish your day. From the car park, go along the bottom of the map, on the path, until you're directly south of the lake. It's the building just below the path there.
-S: If you follow the path from the gate up the left-hand side, about halfway along the lake you'll see a wooden hut on your left. That's the bird hide. You can sit in there for hours, and nobody will know. Please be quiet when you walk past it.
-S: The old mine tower's the only thing that's left from the coal days. It's in the top left-hand corner of the park, well away from the path. It isn't safe, so don't let anybody climb it, whatever they say.
-S: Then there's the picnic area. It used to be next to the car park, but people complained about the noise. We've moved it, and it's now at the very top of the map, straight across the water from the visitor centre. It's got the best view in the park.
-S: And the adventure playground. If you go round to the right-hand side of the lake, it's outside the path, exactly opposite the bird hide. We put it as far from the birds as we could, as you can imagine.
-S: OK. Has everybody got a map? Then let's go and get wet.
+M: So, let's have a look at the map. We're here at the gate, in the bottom left-hand corner, and next to it's the car park. There's one path, and it goes right round the lake, two and a half miles. You can't get lost. That's what I tell everybody, and then I go and look for them in the evening.
+M: If you go to the left from here, so up the left-hand side, you'll soon see some old brick walls among the trees, on the outer side of the path. That was the workers' canteen. We've turned it into a bat house. It's got no windows, and I'd ask you not to shine a light in. There are 300 of them hanging there, and they've got babies.
+M: You carry on, and in the top left-hand corner, that's where the beavers' dam is. There's a wooden platform. You can see it from above. It's 40 metres long, and there isn't a single nail in it.
+M: Right at the top, in the middle, is the tower. It's got 82 steps, and on a clear day, you can see the sea. On a day like today, you can see the car park.
+M: Then you come down the right-hand side of the lake. In the top right-hand corner, there's nothing but nettles, you can walk straight past that. But half-way down, on the right, there's a meadow, and there are the orchids. They'll be in flower for about another ten days. There are bees that think that the flower's a female bee. They come away disappointed, every time, and they never learn.
+M: And at the bottom, in the middle, almost back at the car park, there's the café. It's run by a couple who used to be teachers. The soup's good. The carrot cake's better. And if you look out from there across the water, you'll see an island. You can't get to that. It belongs to the terns, and they know how to defend it. They aim at your head.
+M: Right. That's all from me. If you find a glove, hang it on a branch. There's one up there that's been waiting for its owner since 2020. We've grown rather fond of it.
 == mcq
-Q What does Josie say about the history of the park? >> It was the people from the village who planted the first trees // Şura zibil üçün istifadə etmək istəyirdi, ağacları isə kənd camaatı əkib. ~ local people = the people from the village
-+ Local people helped to create it.
-- The council planned it carefully.
-- The lake is older than the mine.
-Q What worries Josie most? >> But what really worries me is dogs // "Litter" çoxdur, amma əsas narahatlıq itlərdir: quşlar yuvasını tərk edir.
-+ the effect of dogs on birds
-- the amount of litter
-- the number of visitors
-Q How should volunteers speak to visitors who break a rule? >> If you explain the reason, nine out of ten will say thank you // Sadəcə lövhəni göstərsən, mübahisə edirlər. ~ tell them why it exists = explain the reason
-+ They should tell them why it exists.
-- They should show them the sign.
-- They should call a ranger.
-Q Why do volunteers work in pairs? >> volunteers who work alone get bored, and give up after a month // "That isn't because it's dangerous" ilə tələ aradan qalxır. ~ stay longer = give up after a month (əksi)
-+ They stay longer if they are not alone.
-- The work can be dangerous.
-- There are not enough radios.
-Q What is the book in the office used for? >> that book is how we prove to the council every year that this park's worth the money // Şuraya parkın pula dəydiyini sübut edir.
-+ to show why the park should be paid for
-- to find the owners of lost things
-- to count rare animals for scientists
+Q What was at Hallmere in the past? >> They dug gravel out of here for the motorway // ~ material for road building = gravel for the motorway
++ a place where material for road building was taken from
+- a rubbish tip
+- a swimming pool
+Q Why is swimming forbidden? >> It drops straight down to 14 metres // Su təmizdir, problem sahildədir. ~ suddenly deep = drops straight down
++ The lake is suddenly very deep.
+- The water is polluted.
+- It would disturb the birds.
+Q What effect have the beavers had? >> the village stayed dry, for the first time in living memory // ~ protected from floods = stayed dry
++ The village has been protected from floods.
+- Some fields have been destroyed.
+- The number of birds has fallen.
+Q What are visitors asked to do along the path? >> it takes a photograph, always from exactly the same place // ~ record = film of the whole year
++ help to record how the park changes
+- pick up rubbish
+- count the animals that they see
+Q Why should visitors stay on the path until the end of June? >> There's a bird that nests on the ground there // ~ eggs = nests
++ because birds are nesting there
+- because the ground is wet
+- because new trees have been planted
 == map park | Label the map below. Choose the correct letter, A-H.
-visitor centre = H >> until you're directly south of the lake. It's the building just below the path there // Gölün tam cənubunda, cığırın altında: H.
-bird hide = A >> about halfway along the lake you'll see a wooden hut on your left // Sol tərəflə yuxarı gedəndə, gölün ortası bərabərində solda: A.
-old mine tower = B >> It's in the top left-hand corner of the park, well away from the path // Yuxarı sol künc: B.
-picnic area = C >> it's now at the very top of the map, straight across the water from the visitor centre // Əvvəl dayanacağın yanında idi, indi ən yuxarıda, mərkəzlə üzbəüz: C.
-adventure playground = F >> it's outside the path, exactly opposite the bird hide // Sağ tərəfdə, bird hide ilə üzbəüz: F.
+bat house = A >> some old brick walls among the trees, on the outer side of the path // Soldan yuxarı gedəndə, cığırın xarici tərəfi: A.
+beavers' dam = B >> in the top left-hand corner, that's where the beavers' dam is // Yuxarı sol künc: B.
+tower = C >> Right at the top, in the middle, is the tower // Yuxarıda, ortada: C. Yuxarı sağda (D) yalnız gicitkən var.
+orchids = F >> half-way down, on the right, there's a meadow // Sağ tərəfin ortası: F.
+café = H >> at the bottom, in the middle, almost back at the car park // Aşağıda, ortada: H.
+x: E
 
 @@ A project on street names
-A=he:Zoe, B=pu:Callum
-You will hear two students called Zoe and Callum discussing a geography project about street names.
-A: So, Callum, street names. When Professor Reid suggested it, I thought it was a joke.
-B: So did I. I'd wanted to do something about floods. But I've been reading all weekend, and I've changed my mind. You can read a town's whole history on its signs.
-A: Give me an example.
-B: Well, in the city centre there's Cloth Lane, Baker Street and Fish Street, all next to each other. In the Middle Ages, people who did the same work lived together. So the names tell you what was made there.
-A: OK. But isn't that true of every old town? The professor will say that we need something new.
-B: That's what I was afraid of. But then I looked at the new part, the streets that were built in the 1960s. They're all named after trees. Oak Road, Birch Avenue, Cherry Close. And there isn't a tree in any of them.
-A: I grew up in Cherry Close!
-B: There you are. The builders just thought that it sounded nice. It helped them to sell the houses.
-A: That's a much better question. Not what the names mean, but who chooses them, and why.
-B: Exactly. And there's another thing. I counted the streets that are named after people. There are 214 of them. Guess how many are women.
-A: Thirty?
-B: Nine. And four of those are queens.
-A: That's terrible. I mean, it's terrible, but it's great for us.
-B: And in some cities they're changing that. In Paris, a group of women put up their own signs one night, on 60 streets, with women's names on them.
-A: Did it work?
-B: The signs were taken down after a week. But since then, more than half of the new streets have been named after women.
-A: I don't like it when they change old names, though. People get lost, and the letters don't arrive. I'd rather keep the old ones, and be fair with the new ones.
-B: I'm not so sure. What if the street's named after somebody who sold slaves? We've got one of those as well.
-A: Then I'd put up a sign to explain who he was. If you take the name away, people forget that it ever happened.
-B: Hm. That's a good point. We should put both opinions in the report.
+W=be:Dr Okafor, M=al:Ed
+You will hear a student called Ed talking to his tutor, Dr Okafor, about his project on street names.
+W: Come in, Ed. Is that a street sign you've got under your arm?
+M: The council was throwing it away. I asked first, I promise. It says "Pudding Lane", and there hasn't been a pudding there since 1790.
+W: Ha! Sit down. So how are you getting on with the names?
+M: I've got all 1,140 streets of the city in a table. It took me the whole of the holidays. And I've sorted them according to what they're called after. Trees, professions, places, people.
+W: And what struck you?
+M: I'd expected that there'd be few women. Everybody knows that. It's nine per cent of the ones that are named after people. But what I hadn't expected was where they are. They're all on the outskirts, in the new housing estates. Someone noticed in the 90s that there weren't any, so they were all put in at once. There's an entire estate with nothing but women writers, next to the motorway.
+W: So they've been given a street, and at the same time they've been pushed out to the edge. That's a very fine observation. Have you got a map of it?
+M: That's what I wanted to show you. The centre's blue, and there's a pink ring round it.
+W: That says more than ten pages. Then what about the oldest ones?
+M: They're the most honest. In the Middle Ages, the streets were called after what you found there. Fish Street, Baker Street, Cutthroat Alley. Nobody decided on it. It was simply directions.
+W: And when did that stop?
+M: Around 1800. Then come the kings and generals. The town council gave out the names, and they weren't telling you what was there any longer, but who was in charge.
+W: That'd be your turning point, then. From describing to honouring. I'd build the whole thing around that.
+M: I had it in order of the alphabet.
+W: I noticed that. It's very tidy, and one falls asleep at C.
 --- 26
-A: So how are we going to divide the work? There's a lot of it.
-B: I've started to make a database, with every street, the year, and the kind of name. It's boring, but I quite like it. I'll finish that.
-A: Good, because I'd make mistakes. What about the archive? Someone's got to look at the old maps.
-B: You can only get in with an appointment, and it's just on Wednesday mornings. I've got a lab class then.
-A: Then I'll do it. I love old maps anyway.
-B: And we need to interview somebody at the council. The person who actually decides on the names.
-A: Let's do that together. If two of us are there, one can ask the questions, and the other can write.
-B: Fine. And the questionnaire? I thought we could ask people in the street whether they know who their street's named after.
-A: My sister works for a company that does surveys. She could send it out by email, and we'd get hundreds of answers.
-B: Would she? That would save us days. OK, ask her.
-A: And then the presentation. You're much better at speaking than I am.
-B: Oh no. You always say that. The last one, I did all by myself, and I was sick the night before. We'll each do half.
-A: All right, all right. Half each. But you begin.
+M: OK, I'll rearrange it. Then I'd like to do the part about renaming. There's a quarrel about Harcourt Street at the moment. He was a slave trader. One group wants to get rid of the name, and the other says that you're rubbing out history.
+W: And what do you say?
+M: I went there and rang the doorbells. 62 of them. And hardly anybody knew who he was. So you can't really rub it out, because it isn't there.
+W: That's an argument. And do the people who live there want a change?
+M: Most of them were against it. But not because of him. Because of the letters. You've got to tell your bank, and the gas company, and your doctor.
+W: Of course. Nobody ever writes about that. What do other cities do? You wanted to look into that.
+M: There are several ways. In Berlin, they've changed quite a few. In some places, they leave the name and put up a second little sign underneath that explains who it was. And there's a town in Spain that did something clever. They kept the name and found another person who was also called that. A nurse.
+W: So it's still the same street, on every envelope. That's wonderful! Have you got a source for that?
+M: Only a newspaper article.
+W: Then write to the town hall there. It's worth it. And how are you going to finish?
+M: I'd like to have a chapter about the names that nobody's written down. The ones that people really use. My grandmother never says "Station Road". She says "Up by the horse". There was a statue of a horse there until 1955.
+W: Oh, that's lovely. Do you know what I'd do? Go to an old people's home with a map, a big one, and let them write on it.
+M: With felt pens. And I'd bring some cake along. That could be the best chapter.
+W: Take a recording with it, if they'll let you. It's not only the names, it's what they tell you about them. And do it soon, Ed. That isn't an archive that stays open for ever.
+M: I'll go this week. My grandmother can introduce me, she knows everyone. When would you like to see the first part?
+W: Let's say the 20th of March. Ten pages, and the map. And what are you going to do with the sign?
+M: It's going up in my kitchen. We can't cook, but we do a good pudding.
 == mcq
-Q What did Callum think of the topic at first? >> So did I. I'd wanted to do something about floods // Zoe zarafat sanmışdı, "So did I": Callum da. ~ not serious = a joke
-+ He did not think it was a serious topic.
-- He thought it would be too difficult.
-- He thought it was better than floods.
-Q Why are streets in the new part of town named after trees? >> The builders just thought that it sounded nice. It helped them to sell the houses // Orada ağac yoxdur, ad satış üçün seçilib. ~ attract buyers = helped them to sell the houses
-+ to attract buyers
-- to remember a forest that was there
-- to follow the council's rules
-Q What do the students decide to study? >> Not what the names mean, but who chooses them, and why // Mənası deyil, kimin və niyə seçdiyi.
-+ the reasons behind the choice of names
-- the meaning of medieval names
-- the number of trees in the city
-Q What happened after the action in Paris? >> since then, more than half of the new streets have been named after women // Lövhələr bir həftədən sonra çıxarılıb, amma siyasət dəyişib. ~ policy changed = since then, more than half of the new streets
-+ The way of naming new streets changed.
-- The new signs were allowed to stay.
-- The old names were replaced.
-Q What does Zoe think about the street of the man who sold slaves? >> Then I'd put up a sign to explain who he was // Adı silsən, tarix unudulur: "people forget that it ever happened". ~ information should be added = put up a sign to explain
-+ Information about him should be added.
-- The street should get a new name.
-- Nothing should be done.
-== match | Who will do each of the following tasks? Choose the correct answer. You may use any letter more than once.
-finish the database = Callum >> It's boring, but I quite like it. I'll finish that // Callum özü boynuna götürür.
-visit the archive = Zoe >> Then I'll do it. I love old maps anyway // Callum-un çərşənbə günü dərsi var, ona görə Zoe gedir.
-interview a person at the council = both Zoe and Callum >> Let's do that together // Biri soruşur, biri yazır.
-send out the questionnaire = somebody else >> She could send it out by email, and we'd get hundreds of answers // "She" Zoe-nin bacısıdır, yəni başqa adam.
-give the presentation = both Zoe and Callum >> We'll each do half // Zoe Callum-a vermək istəyir, amma yarı-yarı razılaşırlar.
+Q What surprised Ed about the streets named after women? >> what I hadn't expected was where they are // Az olduğunu bilirdi, yerləri təəccübləndirdi. ~ location = where they are
++ their location
+- their small number
+- their length
+Q What does Ed say about the oldest street names? >> It was simply directions // ~ practical = what you found there
++ They had a practical purpose.
+- They were chosen by the king.
+- They have all disappeared.
+Q What does Dr Okafor criticise? >> It's very tidy, and one falls asleep at C // ~ order = alphabet
++ the order in which Ed presents his results
+- the number of streets that he has looked at
+- the way in which he has drawn the map
+Q Why are many residents against a new name? >> Because of the letters // Bank, qaz şirkəti, həkim. ~ inconvenient = got to tell your bank
++ It would be inconvenient for them.
+- They think that it would destroy history.
+- They are proud of Harcourt.
+Q What did the Spanish town do? >> found another person who was also called that // ~ same name = kept the name
++ It dedicated the street to somebody else with the same name.
+- It put up a second sign.
+- It asked the residents to vote.
+== flow ONE WORD ONLY | Ed's next steps
+- Arrange the text around the change from describing to honouring
+- Write to the town [[hall#İspaniya şəhərindəki hekayə üçün mənbə lazımdır.]] in Spain in order to confirm the story
+- Take a large [[map@Go to an old people's home with a map#Qələmlərlə üstündə yazacaqlar.]] and some [[cake#Tort da aparacaq.]] to a home for old people
+- With their permission, make a [[recording#Təkcə adlar yox, danışdıqları da vacibdir. ~ with their permission = if they'll let you]] of what they say
+- Hand in the first ten pages by the 20th of [[March#Xəritə ilə birlikdə.]]
 
-@@ Lecture: bamboo
-L=is:Lecturer
-You will hear part of a lecture about bamboo as a building material.
-L: Good afternoon. In this course we've looked at steel, concrete and glass. Today we come to a material that you may think of as food for pandas. It's bamboo, and about a billion people live in houses which are made of it.
-L: First of all, what is it? It looks like a tree, but it isn't one. It's a grass. And like the grass in your garden, it doesn't die when you cut it. The roots stay alive, and they send up new stems. That's a great advantage over wood. If you cut down an oak, you have to plant another one, and wait for 80 years. Bamboo can be harvested after four or five.
-L: It's also the fastest-growing plant that we know. Some kinds grow 90 centimetres in a single day. You can't quite see it, but people say that on a quiet night you can hear it. What's strange is its flowers. Many kinds flower only once in 60 or even 120 years, and then all of them flower at the same time, everywhere in the world, and die. Nobody really understands how they know. When it happens, it's a disaster, because the seeds feed millions of rats, and when the rats have finished the seeds, they start on the farmers' rice.
-L: Now, as engineers you'll want to know about its strength. If you pull it, bamboo's as strong as some kinds of steel, and it weighs a sixth as much. The secret's in its shape. It's a hollow tube, and there are walls across it every 30 centimetres or so, which stop it from folding. The strong fibres are on the outside, exactly where they're needed. An engineer couldn't have designed it better. In Hong Kong, workers still use it for the scaffolding around skyscrapers, although less and less. They tie it together with strips of nylon, and an experienced team can cover a building in a couple of days.
-L: It behaves very well in an earthquake, too. In 1991 there was a strong earthquake in Costa Rica. Close to the centre, there were 20 new bamboo houses. The hotels made of concrete around them fell down. All 20 of the houses were still standing. The reason's simple. Bamboo bends, and concrete doesn't.
-L: So why don't we use it everywhere? There are three problems. The first is insects. Bamboo contains a lot of sugar, and beetles love it. If it isn't treated, it'll be full of holes in two years. The traditional method is to leave it in a river for some weeks, so that the sugar's washed out. Today it's usually put in a solution of salt, borax to be exact, which is cheap, and which isn't harmful to people.
-L: The second problem's the joints. How do you connect two round tubes? If you use a nail, the stem splits. For centuries people used rope. The Colombian architect Simón Vélez had a better idea. He filled the last section with cement, and put a metal bolt through it. That changed everything, and it allowed him to build bridges and even a cathedral.
-L: And the third problem, perhaps the most serious, isn't technical at all. In many countries bamboo's called "poor man's wood". As soon as a family has some money, they build a house of concrete, even if it's hot in summer and dangerous in an earthquake. If we want to change that, we'll have to use it for schools, airports and expensive hotels. People don't copy their poor neighbours. They copy the rich ones.
-== notes ONE WORD ONLY | Bamboo as a building material
+@@ The uses of bamboo
+M=fa:Lecturer
+You will hear part of a lecture about bamboo.
+M: Good morning. I've brought a plant with me, and I'd ask those of you in the front row to keep an eye on it. Under ideal conditions, some kinds of this grow by 90 centimetres in a day. That's about four centimetres an hour. By the end of this lecture, it could've taken my hat off. This one's from a garden centre, so it probably won't.
+M: Bamboo's a grass. That's the first thing to remember. A tree gets thicker every year. A bamboo stalk comes out of the ground with the thickness that it's going to have for life, and then it shoots up like a telescope, and after about two months, it's finished. After that, it only gets harder. After four or five years, you can cut it, and the roots simply send up a new one. An oak needs 80 years, and then it's gone.
+M: It's hollow, and that's the secret of its strength. A tube's much harder to bend than a rod of the same weight. And every so often, there's a wall inside it, so that it doesn't buckle. Aircraft engineers would be pleased with that. In terms of its weight, it can stand up to being pulled as well as some kinds of steel. In Hong Kong, they've been putting up scaffolding of bamboo round skyscrapers for generations, held together with nylon strips, 60 storeys high. A team can cover an entire front in a day.
+M: There's also something quite uncanny about it, and nobody can fully explain it. Most kinds flower only once in their lives, and then they die. That can take 60 years, or 120. And all the plants of the same kind flower at the same time, all over the world, no matter where they've been taken to. As if they'd got a clock in them that was once set. In the north-east of India, it happens about every 48 years. The seeds bring the rats, millions of them, and when they've eaten the seeds, they go for the rice. In 1959, there was a famine there. People had warned the government. It thought that that was superstition. When it was due again in 2007, they were prepared, and paid people for every rat's tail that they brought in.
+M: What's it been used for? It'd be quicker to list what it hasn't been used for. The oldest Chinese books were written on strips of it, tied together with string, from top to bottom, and that's one reason why Chinese was written downwards. When Thomas Edison was looking for a thread for his light bulb, he tested 6,000 plants, and what worked best was a piece of bamboo from a fan. It burned for 1,200 hours. And in the sixth century, it's said, two monks smuggled the eggs of the silkworm out of China in their hollow sticks. You can guess what those were made of.
+M: Now it's being sold to us as the material that'll save the planet, so I'd like to be a bit of a spoilsport. It's true that it needs hardly any fertiliser, and that it holds the soil together with its roots. In a landslide area, there's nothing better. But if you buy socks that say "bamboo" on them, what you've got there's viscose. The plant's been dissolved in chemicals, some of which are poisonous. There's nothing left of it but the name. And in southern China, natural forests have been cut down to make room for it. A plantation of only one plant is a green desert, whatever it's called.
+M: And those reusable cups that were so popular? Bamboo powder, held together by plastic. Hot coffee lets out substances that you wouldn't want to drink. They've been banned in the European Union.
+M: So where does its future lie? I'd say, in building. The problem was always that every stalk's different. An architect can't do much with that. Now they cut it into strips and glue it together into beams. In Colombia, houses made of it were still standing after the earthquake of 1999, when the concrete ones next door had collapsed. It gives a little, and then it comes back. For a long time, it was regarded there as the timber of the poor. That's changing. As so often, the poor knew something.
+M: That's the end of my time. Has it moved? No? Well, I can always hope.
+== notes ONE WORD ONLY | The uses of bamboo
 ## The plant
-- It is a kind of [[grass#"It looks like a tree, but it isn't one. It's a grass."]]
-- After cutting, new stems grow from the [[roots#"The roots stay alive, and they send up new stems". ~ grow from = send up]]
-- When it flowers, the seeds are eaten by [[rats#Siçovullar toxumu bitirəndən sonra düyüyə keçir.]]
-## Strength
-- Its shape is a hollow [[tube#"It's a hollow tube", içində hər 30 sm-dən bir arakəsmə var.]] with walls across it
-- In Hong Kong it is tied together with strips of [[nylon#Göydələnlərin ətrafındakı iskele neylon lentlə bağlanır.]]
-- In an [[earthquake@In 1991 there was a strong earthquake#Beton otellər yıxıldı, 20 bambuk ev qaldı.]] in Costa Rica bamboo houses were not damaged
+- Bamboo is not a tree but a kind of [[grass#Hər il qalınlaşmır.]]
+- After cutting, a new stalk grows from the [[roots/root#Palıd isə bir dəfəyə gedir.]]
+- It is strong because it is [[hollow#Boru eyni çəkidə çubuqdan çətin əyilir.]] and has walls inside
+- In Hong Kong, it is used as [[scaffolding#Göydələnlərin ətrafında, 60 mərtəbə.]] on high buildings
+## Flowering
+- All plants of one kind flower at the same time and then die
+- In north-east India, this leads to large numbers of [[rats/rat#Toxumdan sonra düyüyə keçirlər.]]
+## Uses in the past
+- The oldest Chinese [[books/book#İplə bağlanmış zolaqlar.]] were written on strips of bamboo
+- Edison used bamboo from a [[fan#6000 bitkini yoxlayıb.]] in his light bulb
 ## Problems
-- Insects are attracted by the [[sugar@Bamboo contains a lot of sugar#Böcəklər tərkibindəki şəkərə görə gəlir. ~ are attracted by = beetles love it]] in it
-- It can be protected with a solution of [[salt#Ənənəvi üsul çayda saxlamaqdır, indi isə duz məhlulu. ~ protected = treated]]
-- Joints are stronger if the last section is filled with [[cement#Mismar bambuku çatladır, ip köhnə üsuldur. Vélez sement doldurub bolt keçirib.]]
-- In many countries it is seen as a material for [[poor@poor man's wood#"poor man's wood": kasıb materialı sayılır.]] people
+- Bamboo [[socks/sock#Əslində viskozdur, bitkidən yalnız ad qalıb.]] are really made with the help of chemicals
+- Some reusable cups contain [[plastic#Avropa İttifaqında qadağan olunub.]] and are no longer allowed in the EU
+## The future
+- In Colombia, bamboo houses survived an [[earthquake#1999. Beton evlər uçmuşdu. ~ survived = still standing]]
