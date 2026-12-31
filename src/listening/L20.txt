@@ -1,191 +1,209 @@
-# L20 | A painting class, a university open day, a study of queues and volcanoes
-@@ Booking a cottage
-W=al:Owner, M=pu:Customer
-You will hear a telephone conversation between a man and the owner of a holiday cottage.
-W: Hello, Rose Cottage.
-M: Oh, hi. I found your cottage on a website, and I'm wondering if it's free in the second half of May.
-W: Let me get the calendar. Which week, exactly?
-M: From Saturday the 17th, for a week.
-W: I've got somebody staying until the 18th, I'm afraid. But if you could come a week later, it's free from the 24th.
-M: The 24th. I think that would work. Yes, let's say the 24th.
-W: How many of you will there be?
-M: Four adults. Two couples. How many bedrooms are there?
-W: There are two. One's got a double bed, and the other one's got two single beds, but we can push them together.
-M: Great. And what's the kitchen like? We love cooking.
-W: It's big. It's got everything that you'd need, and there's a dishwasher. The only thing that it hasn't got is a microwave. We've never liked them.
-M: Nor do I. And is there a washing machine?
-W: There is, but it's in the shed, next to the house.
-M: OK. How about internet? One of my friends might have to work.
-W: The wifi's good in the living room. It doesn't really reach the bedrooms. The walls are 60 centimetres thick.
-M: That's fine. She can work in the living room.
---- 5
-W: And you should know that there's no phone signal in the village. If you walk up to the church you can get one.
-M: That sounds rather nice, actually. How much is it for the week?
-W: It's £540 in May. In the summer it goes up to £720.
-M: And does that include heating?
-W: Yes, everything's included, except for wood for the fire. You can buy that from the farm down the road. It's £6 a bag.
-M: OK. How do we get there? We'll be coming by car, from London.
-W: Leave the motorway at junction 14, and follow the signs to Ludlow. After about 8 miles you'll come to a village called Craven. Turn left at the pub, and we're the last house.
-M: Left at the pub. Fine. What time can we arrive?
-W: Any time after 3. You'll find the key under a flowerpot, next to the front door.
-M: Really? That's very trusting.
-W: Well, it's that kind of village. The bread and the milk will be on the table. Do any of you have any special needs with food?
-M: One of us can't have milk. She drinks the kind that's made from oats.
-W: I'll get some of that, then. Oat milk. What are you planning to do while you're here?
-M: Walking, mostly. Are there any maps in the house?
-W: There's a whole shelf of them. And if it rains, there's a castle at Stokesay that's worth a visit. It's the most beautiful one in the county.
-M: Lovely. How do I pay?
-W: By bank transfer. Half now, and half when you come. I'll send you my details. What's your name?
-M: It's Jonathan Speight. S-P-E-I-G-H-T.
-W: Speight. Thank you. And you can cancel up to 21 days before, and I'll give you your money back.
-M: Perfect. We're looking forward to it.
-== notes ONE WORD AND/OR A NUMBER | Rose Cottage
-- Available from [[24/24th@it's free from the 24th]] May, for one week
-- Two bedrooms
-- The kitchen does not have a [[microwave]]
-- The washing machine is in the [[shed]]
-- Use the internet in the [[living]] room
-- For a phone signal, go to the [[church]]
-== notes ONE WORD AND/OR A NUMBER | Practical details
-- Price for the week: £[[540]]
-- Not included: [[wood]] for the fire
-- In Craven, turn left at the [[pub]]; it is the last house
-- The [[key]] is under a flowerpot
-- Customer's name: Jonathan [[Speight]]
+# L20 | A painting course for a beginner, an open day at a university, a study of queues and living with volcanoes | rev2
 
-@@ A university open day
-S=em:University officer
-You will hear a member of staff welcoming students to an open day at a university.
-S: Good morning, everyone, and welcome to Westfield University. My name's Sarah Quinn, and I work in the student office. I hope you'll leave this afternoon with a good idea of what it's like to study here.
-S: Let me begin with something that surprises most people. We're not in the city, as you've noticed. Students often tell us that they were worried about that before they came. But when we ask them at the end of their first year what they like best, the answer isn't the teaching, I'm sorry to say, or the sports centre. It's that everything's in one place. You can get out of bed at ten to nine and be in your lecture at nine.
-S: We've got just under 9,000 students. We used to grow by a few hundred every year. But three years ago we decided to stop, because we didn't want to lose what makes this place special. In your first week you'll be put into a group of eight, with your own tutor, and you'll meet every week. Not many universities can still offer that.
-S: What about money? I know that it's on everybody's mind. The rooms on campus aren't the cheapest in the region, I'll be honest. But the price includes your heating, your internet, and a bus pass. So when you compare, please make sure that you compare the whole thing.
-S: And work. About 60 per cent of our students have a part-time job. We don't recommend more than 15 hours a week. Many of the jobs are here on campus, in the cafés or the library, and the good thing about those is that your boss knows when you've got exams.
---- 15
-S: Now, let's look at your maps, and I'll show you where things are happening today. The main gate, where you came in, is in the bottom left-hand corner. From there the road goes along the bottom of the map, and then it turns and goes up the right-hand side. In the middle there's a big lawn.
-S: We'll start with the most important thing, lunch. It's free, and it's being served in the Student Centre. That's the building at the top of the map, right behind the lawn, in the centre.
-S: If you want to know about accommodation, go to Hart House. Follow the road from the gate along to the corner, where it turns. It's there, in the bottom right-hand corner.
-S: The library's giving tours every half hour. It's on the left-hand side of the lawn, as you look at the map. It's the building with the big clock.
-S: The science labs are open until 2. They're on the other side of the road from everything else. Go round the corner and halfway up the right-hand side of the map, and you'll see them across the road.
-S: For anyone who's interested in music or drama, the Arts Theatre has a show at 12. That's in the top left-hand corner, behind the library.
-S: And if you're feeling lost, there's an information desk. It's in the small building between the road and the lawn, at the bottom of the map. The staff there are wearing yellow shirts.
-S: Right, off you go. Enjoy your day.
+@@ A painting course for a beginner
+W=be:Secretary, M=mi:Caller
+You will hear a telephone conversation between a man who would like to learn to paint and the secretary of an art centre.
+W: Riverside Arts, Josephine speaking.
+M: Hello. I've just retired, and my colleagues gave me an easel as a leaving present. It's been standing in the living room for a month, and it's beginning to look at me.
+W: Then we'd better do something about it. Have you painted before?
+M: Fences. No, not since school. I was a pilot for 34 years. I know quite a lot about clouds.
+W: That's more than most people start with! What did you have in mind? We've got watercolour, oils and portrait drawing.
+M: I'd thought of watercolours. It looks like the easiest.
+W: I'm going to be honest with you. It's the hardest. You can't correct anything. With oils, you just scrape it off and start again. I send all the beginners there first.
+M: Oils, then. I like the idea of scraping it off. When's that on?
+W: There's a group on Tuesday mornings and one on Friday afternoons. The Tuesday one's got a waiting list.
+M: Friday, then. What time?
+W: From two until half past four. It begins on the 23rd of January and it goes on for ten weeks. We leave out one Friday, that's the 27th of March, since we've got an exhibition to put up.
+M: The 23rd of January. And how much is that?
+W: £215 for the ten weeks. If you're over 65, it's 180.
+M: I'm 64. My birthday's in February.
+W: What a shame. Although, well, by the time the course is over, you'll be 65. Let me put down 180, and nobody's going to check.
+M: That's very sweet of you. Is the paint included?
+W: Paint, turpentine and an apron. What you'd have to buy yourself is brushes and canvas. We sell them here at cost price, about £30 for a set that'll last you for years.
+M: And do I bring my easel?
+W: Leave it at home, we've got plenty. It'll be glad of the rest. What name is it?
+M: Hugo Lathbury. L, A, T, H, B, U, R, Y.
+--- 6
+W: And could I have a contact number, Mr Lathbury?
+M: Yes, it's 07700 900 538.
+W: Thank you. Now, do you know where we are?
+M: You used to be behind the cathedral.
+W: That was before the flood. We're in the old fire station now, on Weir Street. You can't miss it, it's got three enormous red doors. The studio's on the first floor, where the men used to sleep. And there's still a pole.
+M: Is one allowed to use it?
+W: The teacher does. Everybody else's got to sign something. By the way, wear old clothes, and I mean ones that you'd be happy to throw away. The apron doesn't cover your sleeves, and oil paint never comes out. And I'd leave your watch at home.
+M: Understood. And who teaches the course?
+W: Her name's Agnieszka Wolska. She restores paintings for the museum, that's her real job. She'll make you spend the entire first afternoon on one egg.
+M: An egg?
+W: A white egg on a white plate. By half past four, you'll have found out that there isn't any white in it. People moan about it, and then they tell me about it for years.
+M: I used to look at clouds like that. How many of us are there?
+W: 11 with you, and it's 12 at the most. It's a mixed bunch. There's a midwife, two students and a gentleman of 90 who only paints ships. They all go to the pub together afterwards, that's the unofficial part of the course.
+M: That sounds better and better. And what if I miss a lesson? I've promised my daughter that I'll look after the grandchildren now and then.
+W: You can make up for it on the Tuesday, if someone's away. Just send me a message. And there's an open studio on Sundays, from ten to four. You can come and work on your own, that's included in the price. It's only that you've got to bring something for the coffee table. A cake, or biscuits.
+M: I can bake a very decent lemon cake.
+W: Then you'll be the most popular man in the building. I'll put a form in the post for you. If I've got that back by the 9th, your place is safe. And there's an exhibition at the end, everyone shows one picture. You don't have to decide about that now.
+M: I'm not hanging an egg on a wall.
+W: That's what they all say. My first one's in my mother's kitchen. She thinks it's a potato.
+== form ONE WORD AND/OR A NUMBER | Riverside Arts: enrolment
+| Former occupation | [[pilot#34 il. Buludları yaxşı tanıyır. ~ former = retired]] |
+| Course | painting in [[oils/oil@Oils, then#Akvarel ən çətinidir, düzəltmək olmur.]] on Friday afternoons |
+| First lesson | [[23rd/23/the 23rd@It begins on the 23rd of January#Martın 27-si dərs olmayan gündür.]] January |
+| Price | £[[180@Let me put down 180#215 tam qiymətdir, o hələ 65 deyil, amma güzəşt edir.]] |
+| Name | Hugo [[Lathbury#Hərf-hərf: L, A, T, H, B, U, R, Y.]] |
+== notes ONE WORD AND/OR A NUMBER | Information
+- The art centre is in the former [[fire@We're in the old fire station now#Üç böyük qırmızı qapısı var.]] station
+- Students should wear old [[clothes#Yağlı boya heç vaxt çıxmır.]] and no watch
+- In the first lesson, everybody paints an [[egg#Ağ yumurta, ağ boşqabda.]] on a plate
+- Students may work in the studio on [[Sundays/Sunday#Saat ondan dördə qədər, qiymətə daxildir.]] without paying more
+- They are then expected to bring a [[cake#Və ya biskvit. Onun limonlu keksi var. ~ expected = got to]] or biscuits
+
+@@ An open day at a university
+W=ko:Student
+You will hear a student welcoming visitors on the open day of a university.
+W: Good morning, and welcome to Ashcombe University. I'm Nell, I'm in my third year, I'm doing history, and I'm being paid in sandwiches to tell you the truth.
+W: I know that you've got a brochure. On page three, there's a photograph of six people laughing under a tree. I'm the second from the left. It was four degrees, and we'd been standing there for an hour. So let me tell you a few things that aren't in there.
+W: What I'd have liked to know at your age is that the first six weeks are awful. For almost everybody. You sit in your room, and you can hear other people laughing in the kitchen, and you think that you're the only one who hasn't got any friends. They think so as well, that's why they're laughing so loudly. It passes. If someone had told me that, I wouldn't have gone home every weekend. That was my biggest mistake.
+W: People often ask how you should choose a subject. The parents ask whether you can get a job with it. I had a look at the figures for you. Five years after they've finished, about half of our graduates are doing something that's got nothing to do with what they studied. My flatmate did music, and she's working for a bank now. They took her because she'd organised a tour for 60 people. So take whatever gets you out of bed in the morning. You'll need that in February.
+W: Let me say something about money, since nobody likes to talk about it. The rent's what eats you up. A room on the campus costs £142 a week. In town, it's about 110, but then you pay for the heating and the bus, and in the end, there's hardly any difference. What does make a difference is the hardship fund. There are £300,000 in it, and every year a third of that's left over, because people are too embarrassed to apply. There's one form, and it takes a quarter of an hour. I had £600 out of it in my first year. I bought a winter coat and a bicycle, and I'm not in the least embarrassed.
+W: And what's different about Ashcombe, compared with other universities? I went to look at four of them. The buildings were nicer elsewhere, to be honest. Here, somebody asked me what I thought. In the first seminar. I'd never been asked that at school. There are 12 of you at most, and the professor knows your name by the second week. That's lovely, except when you haven't done the reading.
+W: Oh, and one practical thing. The sandwiches are in the tent from noon, and there are 400 of them and 900 of you. I'm only mentioning it.
+--- 16
+W: If you'd open the map, I'll show you what's worth seeing. You came in by the main gate, that's in the bottom left-hand corner. The road goes along to the right and then up the side. And in the middle, there's the big lawn. If you've got that, you've got everything.
+W: The sandwiches first, naturally. The tent's between the road and the lawn, right in front of you when you look up from the bottom of the map. You can't miss it, it's got a flag.
+W: On the left-hand side of the lawn, there's the building with the clock. That used to be the library, and a lot of people still call it that. These days, it's where you go if you've got problems of any kind, with money, or with your health, or with your landlord. It's called the Advice Centre. The clock's always seven minutes fast, by the way. Nobody's ever been late because of it.
+W: The new library's at the top, behind the lawn, in the centre. It's open round the clock, and there's a room with beanbags on the third floor. I've spent more nights there than I'd like to tell my mother.
+W: If you're interested in science, follow the road to the right. When it turns and goes up, there are two buildings on the far side of the road. The one half-way up, level with the lawn, that's the laboratories. They're doing experiments there at 11 and at two, and something always goes bang.
+W: And if you carry on up that road right to the very top, there's the sports centre, on the right-hand side as well. That's where the swimming pool is. You can have a free swim today, if you've thought of bringing your things. Don't mix it up with the building in the bottom right-hand corner, that's got the same roof. That's the heating plant.
+W: Finally, the theatre. That's where I spend most of my time. It's behind the building with the clock, up in the top left-hand corner. We're rehearsing at one, and you may come in and watch. It's a tragedy. It wasn't supposed to be.
+W: Right. If you've got any questions that you don't want to ask in front of your parents, I'll be by the tent. I'll be the one who's eating.
 == mcq
-Q What do students like most about the university? >> It's that everything's in one place
-+ It is convenient to live and study there.
-- The teaching is excellent.
-- It has a good sports centre.
-Q Why did the university decide not to grow any more? >> we didn't want to lose what makes this place special
-+ to protect its character
-- to save money
-- because there was no more space
-Q What does Sarah say about rooms on campus? >> the price includes your heating, your internet, and a bus pass
-+ Several services are included in the price.
-- They are the cheapest in the area.
-- They are only for first-year students.
-Q What is the advantage of a job on campus? >> your boss knows when you've got exams
-+ The employer understands students' needs.
-- It is better paid than other jobs.
-- Students can work more than 15 hours.
+Q What does Nell say about the photograph in the brochure? >> It was four degrees, and we'd been standing there for an hour // ~ true picture = the truth
++ It does not give a true picture.
+- It was taken a long time ago.
+- It shows some of her best friends.
+Q What was Nell's mistake in her first weeks? >> I wouldn't have gone home every weekend // ~ away from the university = home
++ She spent too much time away from the university.
+- She chose the wrong subject.
+- She was too loud in the kitchen.
+Q What should students consider when they choose a subject? >> take whatever gets you out of bed in the morning // ~ really interested = gets you out of bed
++ what they are really interested in
+- which jobs are available
+- what their friends are choosing
+Q What does Nell say about the hardship fund? >> people are too embarrassed to apply // Hər il üçdə biri qalır. ~ too few = a third left over
++ Too few students make use of it.
+- It is difficult to get money from it.
+- It is only for students in their first year.
+Q Why did Nell decide on Ashcombe? >> Here, somebody asked me what I thought // Binalar başqa yerdə daha gözəl idi. ~ opinion = what I thought
++ Her opinion was valued there.
+- She liked the buildings.
+- It was close to her home.
 == map campus | Label the map below. Choose the correct letter, A-H.
-Student Centre = B >> at the top of the map, right behind the lawn, in the centre
-Hart House = H >> in the bottom right-hand corner
-library = D >> on the left-hand side of the lawn
-science labs = E >> halfway up the right-hand side of the map, and you'll see them across the road
-Arts Theatre = A >> in the top left-hand corner, behind the library
-information desk = G >> between the road and the lawn, at the bottom of the map
+Advice Centre = D >> there's the building with the clock // Üstündə saat olan bina: D. Əvvəl kitabxana idi.
+library = B >> The new library's at the top, behind the lawn, in the centre // Çəmənin arxasında, yuxarıda: B.
+laboratories = E >> The one half-way up, level with the lawn // Yolun o biri tərəfi, ortada: E.
+sports centre = C >> right to the very top // Yolun ən yuxarısı, sağda: C. Aşağı sağdakı (H) istilik stansiyasıdır.
+theatre = A >> up in the top left-hand corner // Saatlı binanın arxası: A.
+x: F
 
 @@ A study of queues
-A=no:Leila, B=le:Tom, T=fa:Dr Hart
-You will hear two students called Leila and Tom talking to their tutor about a project on queues.
-T: Come in, both of you. So, you're doing your project on queues. I've been looking forward to this one. How did you choose it?
-A: We were standing in one, actually. It was at the post office. There were two lines, and we chose the shorter one, and of course the other one moved faster.
-B: And I said that it always happens to me. And Leila said, that's impossible, it can't always happen to you.
-T: And who was right?
-A: I was, in theory. If there are three lines next to each other, the chance that yours is the fastest is only one in three. So two times out of three, you'll see somebody else getting ahead.
-B: So I'm not unlucky. It's just mathematics.
-T: Very good. Then what did you look at?
-B: We compared two systems. In supermarkets there's usually a separate line for every checkout. But in banks and airports there's often one long line, and the person at the front goes to the next free desk.
-A: The odd thing is that the average waiting time is about the same. But people are much happier with the single line.
-T: Why do you think that is?
-A: Because it's fair. Nobody who came after you gets served before you. We interviewed 80 people, and that came up again and again. They hardly mentioned the time.
-T: That's a real finding. And was there anything that you didn't expect?
-B: Yes. We thought that people would hate long lines. But when there were a lot of people behind them, they felt better. Even if there were just as many in front.
-A: They look back and they think, well, at least I'm not him.
-T: Human nature! Now, I've got one question about your method. You interviewed people while they were waiting?
-B: Yes, in the line.
-T: Don't you think that talking to you made the time pass faster?
-A: Oh dear. So by asking them about it, we changed it.
-T: I'm afraid so. It's not a disaster, but you have to mention it.
---- 27
-T: Let's talk about your conclusions. What would you tell a company that wants to make waiting less unpleasant?
-B: We looked at several ideas. The first is telling people how long it'll take. Like those signs at bus stops.
-A: That works well, but only if it's true. If the sign says 5 minutes and it takes 10, people are angrier than if there'd been no sign at all.
-T: So it's a risk. What about music?
-B: When you're on the phone, you mean? The research says it makes no difference if people like it, and it makes things worse if they don't.
-T: Then it's hardly worth it. What else?
-A: Mirrors. There's a famous story about a hotel in New York where people complained about the lifts. They were too slow. The manager put mirrors next to them, and the complaints stopped, because everyone was busy looking at themselves.
-T: And it cost him almost nothing.
-B: Right. It's the cheapest idea that we found.
-T: And letting people pay to go to the front, as they do at some theme parks?
-A: People really dislike that. Well, the ones who don't pay do. It's good for the company, but it destroys that feeling of fairness.
-T: It's all there. Now write it up, and keep it short. I don't want to have to wait for it.
+W=he:Dr Marchant, M=le:Ben
+You will hear a student called Ben discussing his study of queues with his tutor, Dr Marchant.
+W: Ben, I'm sorry that you had to wait. Was it bad?
+M: 11 minutes. I timed it. That's what I'm here about.
+W: I'd have been disappointed if you hadn't. So how did you get into queues?
+M: I had a job at an airport, in the summer. People were always complaining about how long they'd had to wait for their bags. The airport took on more staff, they got it down to eight minutes, and they went on complaining. And then somebody had an idea. They moved the gates further away. People had to walk for six minutes, and wait for two. There were hardly any complaints after that.
+W: That's a well-known story, isn't it? Houston, if I remember rightly.
+M: Yes, and I thought that it'd happened in ours as well. But when I asked my old boss, he laughed and said that they'd simply built a new terminal.
+W: So be careful with it. Tell it as something that's been told. But it does get to the heart of the matter.
+M: That's it. It isn't the time that people mind, it's having nothing to do.
+W: Good. And then you went out and watched people. Where?
+M: In the post office, the canteen and the emergency department. I'd expected that it'd be worst in the hospital. They wait for three hours there! And they were remarkably calm. The angriest ones were in the canteen, after four minutes.
+W: How do you explain that?
+M: I think it's fairness. In the hospital, someone comes out and says, "There's been an accident, those people have got to go first." Everyone nods. In the canteen, there are two queues, and the other one's always faster.
+W: Is it, though?
+M: No! I counted. That's the point. If you're in a slow queue, you look at the fast one. If you're in the fast one, you're looking at the food. So you only ever notice it when you're losing.
+W: That's a lovely sentence. Has it been studied?
+M: There's a man at MIT who's been doing it for 40 years. They call him Dr Queue. I wrote to him, and he answered within ten minutes.
+W: He'd have to, really. What did he say?
+M: That I should look at the end. People don't remember how long it took altogether. They remember how it went in the last few minutes. If it speeds up at the end, they're satisfied.
+--- 26
+W: So what's your experiment going to look like?
+M: I'd like to change something in the canteen, and see whether people are less annoyed. The manager's given me two weeks.
+W: Generous of him.
+M: He's desperate. They throw spoons. I had four ideas, and I wanted to ask you which one you'd take. The first was one single queue for both counters, like at the bank.
+W: It's fair, and it's been shown to work. But that's been done a hundred times. And have you measured the room?
+M: It'd go out of the door and into the car park. OK, so that's out. The second one's a mirror.
+W: A mirror?
+M: Yes, a big one, along the wall. That's why they've got them next to lifts. People look at themselves, and it's gone in no time.
+W: Ha! I've always wondered. That's charming. And it's cheap. What else?
+M: Music. But everybody hates somebody's music. And the fourth's a sign that tells you how long it'll take. "From here, seven minutes."
+W: They've got those at theme parks.
+M: Right, and they cheat. They write 40, and it only takes 30. And everybody's delighted.
+W: You wouldn't be allowed to cheat, though. Not under our rules.
+M: I know. But I could be honest, and see if that's enough.
+W: I'd do two of them, then. The mirror in the first week and the sign in the second. No, wait, that isn't clean. In the second week, the food might be better.
+M: On alternate days, perhaps? Monday the mirror, Tuesday the sign, and Wednesday nothing at all.
+W: Much better. And over two weeks, you'd shift it by one day. How are you going to measure annoyance? By counting spoons?
+M: With a button. At the till. A green face, a yellow one and a red one.
+W: They're all over airports, those things. Do people take them seriously?
+M: The children press all three. But we're a university.
+W: Exactly. That's what I'm worried about. Do that, but ask 20 people a day as well, face to face. And there's one question that I'd like to have in there. "How long did you wait?" And you compare that with the clock.
+M: Oh, that's good. Then I'd see whether a mirror makes time go faster.
+W: And that'd be your title. When will you let me have something in writing?
+M: Three weeks after the experiment. The 27th of March.
+W: Put it under my door. I don't want you to have to stand outside again.
+M: To be honest, I rather enjoyed it. There's a crack in your wall that looks like Norway.
 == mcq
-Q What did Leila explain to Tom about choosing a queue? >> the chance that yours is the fastest is only one in three
-+ It is normal for another queue to be faster.
-- He usually chooses the wrong queue.
-- Short queues are always slower.
-Q What did the students find out about having a single queue? >> the average waiting time is about the same
-+ It does not reduce the waiting time much.
-- It is used in most supermarkets.
-- It takes up less space.
-== multi
-Q Which TWO things did the students find out about people in queues? >> They hardly mentioned the time
-+ They care more about fairness than about time. >> They hardly mentioned the time
-+ They feel better if many people are behind them. >> when there were a lot of people behind them, they felt better
-- They become angry when somebody talks to them.
-- They like to have several lines to choose from.
-- They usually pick the line that moves fastest.
-== mcq
-Q What problem does Dr Hart notice? >> So by asking them about it, we changed it
-+ The interviews affected the results.
-- Too few people were interviewed.
-- The questions were not clear.
-Q What does he tell the students to do about the problem? >> It's not a disaster, but you have to mention it
-+ refer to it in their work
-- repeat the interviews
-- ignore it
-== match | What do the speakers say about each way of making waiting less unpleasant? Choose FOUR answers from the box.
-showing the waiting time = It must be accurate. >> only if it's true
-music = It does not help. >> it makes no difference if people like it
-mirrors = It is not expensive. >> And it cost him almost nothing
-paying to go first = It seems unfair to other people. >> it destroys that feeling of fairness
-x: It takes a long time to prepare.
-x: It only works in small shops.
+Q What does Dr Marchant say about the story of the airport? >> Tell it as something that's been told // ~ may not be true = something that's been told
++ Ben should make clear that it may not be true.
+- Ben should leave it out.
+- It happened in several cities.
+Q What surprised Ben about the hospital? >> they were remarkably calm // Üç saat gözləyirlər, amma yeməkxanadakılar daha əsəbidir. ~ patient = calm
++ The people there were patient.
+- The people there had to wait for so long.
+- The staff did not give any explanation.
+Q How does Ben explain the anger in the canteen? >> the other one's always faster // ~ treated unfairly = fairness
++ People feel that they are being treated unfairly.
+- The food is often cold.
+- People there have little time.
+Q What advice did the expert from MIT give? >> They remember how it went in the last few minutes // ~ final part = last few minutes
++ to pay attention to the final part of the waiting time
+- to compare different countries
+- to measure the total time exactly
+Q Why do they decide against a single queue? >> It'd go out of the door and into the car park // ~ not enough space = have you measured the room
++ There is not enough space.
+- People would find it unfair.
+- The manager does not allow it.
+== flow ONE WORD ONLY | The experiment in the canteen
+- On different days: a large [[mirror#Liftlərin yanındakı kimi: adam özünə baxır.]] on the wall, or a [[sign#Vaxtı düzgün göstərməlidir, aldatmaq olmaz.]] which shows the waiting time
+- After paying, customers press a [[button@With a button. At the till#Yaşıl, sarı, qırmızı üz. ~ after paying = at the till]] with a green, yellow or red face
+- Ben asks 20 people a day how long they have waited and compares the answers with the [[clock#Zamanın daha tez keçib-keçmədiyini görəcək.]]
+- He puts his report under the [[door#27 mart.]] of Dr Marchant's office
 
-@@ Lecture: living with volcanoes
-L=da:Lecturer
-You will hear part of a lecture about volcanoes and the people who live near them.
-L: Good morning. About one person in ten lives close enough to an active volcano to be in danger from it. Today I'd like to look at why they live there, and at what scientists can do to protect them.
-L: The why is easy to answer. It's the soil. Volcanic ash is full of minerals, and after a few hundred years of rain it becomes some of the richest farmland in the world. On the slopes of Vesuvius, near Naples, the same field can give three or four harvests a year. In Java, in Indonesia, the most crowded farmland on earth lies in the shadow of volcanoes. There are other reasons too. In Iceland the heat below the ground warms nine out of ten homes. And there's tourism, of course.
-L: Now, what's the danger? Most people think of lava, the red liquid rock that you see in films. But lava's usually slow. You can walk away from it, though your house can't. The real killer is a cloud of hot gas and ash, which rushes down the mountain at several hundred kilometres an hour. That's what destroyed the town of Saint-Pierre, in Martinique, in 1902. Around 28,000 people died within minutes. One of the few survivors was a prisoner, in an underground cell with very thick walls.
-L: There's also mud. When a volcano that's covered with snow erupts, the snow melts, and mixes with ash. In 1985, in Colombia, a river of mud buried the town of Armero at night. More than 20,000 people lost their lives. What makes it so painful is that scientists had made a map which showed exactly what would happen. The officials had it on their desks. But they were worried about the cost of moving everyone for nothing.
-L: So can we predict an eruption? Unlike earthquakes, volcanoes nearly always give a warning. As the liquid rock rises, it causes hundreds of small earthquakes. The ground swells, by just a few centimetres, and satellites can measure that. And the gas that comes out changes. In 1991 scientists used all three of these signs at Mount Pinatubo in the Philippines. They were almost certain, but the local people didn't believe them, as the volcano had been quiet for 500 years. So they showed them a film of what an eruption can do. It worked. About 60,000 people left, and two days later the mountain exploded. That film probably saved more lives than any machine.
-L: That brings me to my main point. The difficult part isn't the geology. It's the communication. If you tell people to leave and nothing happens, they won't listen to you the next time. In 1976, on the island of Guadeloupe, 70,000 people were moved from their homes for more than three months, while experts argued with each other on television. There was no large eruption. People lost their income, and their trust in science.
-L: What seems to work best is involving the people themselves. In Ecuador, around a volcano called Tungurahua, there's a network of volunteers, most of them farmers. They look, they listen, and they report to the scientists by radio every evening. When the volcano became dangerous in 2006, they knew what to do, and they trusted the message, because it came from their neighbours.
-L: And there's one more thing that we can learn from history. Volcanoes can change the climate of the whole planet. When Tambora erupted in Indonesia, in 1815, so much dust went into the atmosphere that Europe had no summer in the following year. Crops failed, horses starved, and some people think that this is what led a German inventor to build a machine with two wheels, the ancestor of the bicycle.
+@@ Living with volcanoes
+W=ae:Lecturer
+You will hear part of a lecture about people who live near volcanoes.
+W: Good afternoon. There's a question that I'm asked whenever I tell somebody what I do. "Why on earth do people live there?" There are around 800 million of them, a tenth of mankind, who've got an active volcano less than 100 kilometres away. Are they all mad? Today I'd like to show you that they aren't.
+W: The first answer's lying on the ground. Volcanic ash contains nearly everything that a plant needs, and it holds water like a sponge. On the slopes of Vesuvius, they grow tomatoes that taste the way that tomatoes ought to taste. On Java, you can harvest rice three times a year. If your family's hungry every year, and the mountain only goes off every 200 years, then that's not madness, that's arithmetic.
+W: There's heat as well. In Iceland, nine out of ten houses are heated with hot water from the ground, they grow bananas in greenhouses, and the pavements in the capital are warmed from below, so that nobody slips. A power station on the edge of a crater isn't a pretty sight, but it's clean and it never runs out. And then there are the metals. Most of the world's copper was deposited by old volcanoes. So you've all got a piece of one in your pocket.
+W: The second answer has to do with memory. A volcano that hasn't erupted within living memory's simply a mountain. When Vesuvius broke out in the year 79, the people of Pompeii didn't even have a word for what was happening. There'd been an earthquake 17 years before, and they were still busy with the repairs. In 1902, on the island of Martinique, there was ash falling on the town of Saint-Pierre for weeks. The horses were dropping dead in the streets. But there was an election on the Sunday, and the newspaper wrote that there was no reason to leave. Of nearly 30,000 people, two or three survived. One of them was in prison, in a cell with very thick walls.
+W: Can't we predict it? Better than earthquakes, at any rate. The mountain swells, it trembles, and the gas changes. In 1991, scientists in the Philippines persuaded the authorities to clear the area around Pinatubo, two days before the largest eruption in decades. It saved at least 5,000 lives. What isn't mentioned as often is how they managed to do it. They showed a film. It'd been put together by two French volcanologists, Katia and Maurice Krafft, from their own pictures, and it showed what a cloud of hot ash does. No one who'd seen it asked any more questions. The Kraffts themselves had died in one, in Japan, 12 days before.
+W: But a warning's got its price. If you clear a town, and then nothing happens, nobody'll listen to you the next time. In 1976, 70,000 people on Guadeloupe were taken away for months because of a volcano that did no more than cough. The experts quarrelled in public, and people still talk about it. So we've got to learn to say, not "It's coming" and not "Go home", but "There's a chance of 30 per cent." And people have got to learn to hear it.
+W: One thing I've come to respect in the course of the years is what the locals know. On an island in Indonesia, Simeulue, there's a lullaby that's about the ground shaking and the sea going away. "Run to the hills," it says. In 2004, when the great wave came, almost all of the 78,000 people there were saved, by a song. Something similar exists around many volcanoes, they've got gods and stories, and we used to smile at that. A story that's told every evening lasts for longer than a brochure from the ministry.
+W: And finally, volcanoes concern you even if you live in a place that's as flat as a pancake. In April 1815, Tambora in Indonesia exploded. The ash went up into the stratosphere and dimmed the sun. The next year had no summer. In Europe, it snowed in June, the harvest failed, and the horses starved, because there weren't any oats. A German forest official by the name of Karl Drais thought about how one could get about without a horse, and he built a machine with two wheels. So if you came here by bicycle this morning, you might send a word of thanks to Indonesia.
 == notes ONE WORD ONLY | Living with volcanoes
-## Why people live near volcanoes
-- The [[soil@It's the soil]] is very good for farming
-- In Iceland, most homes get their [[heat]] from under the ground
-## Dangers
-- Lava is slow; clouds of gas and [[ash@a cloud of hot gas and ash]] kill more people
-- In Saint-Pierre a [[prisoner]] survived because of the walls around him
-- 1985: Armero was covered by [[mud@a river of mud]]
-## Prediction
-- Signs: small earthquakes, changes in the ground and in the [[gas@the gas that comes out changes]]
-- 1991: a [[film]] persuaded people to leave their homes
-- 1976: a false alarm in Guadeloupe made people lose [[trust]] in scientists
-- In Ecuador, volunteers send information by [[radio]]
-## Effects on climate
-- 1816: because of dust from Tambora there was no [[summer]] in Europe
+## Advantages
+- Volcanic ash is rich in food for plants and can store [[water#Süngər kimi saxlayır. ~ store = hold]]
+- In Iceland, warm water is used to heat houses, greenhouses and even [[pavements/pavement#Heç kim sürüşməsin deyə.]]
+- Volcanoes have left large amounts of [[copper#Hamımızın cibində bir parça var.]]
+## Disasters
+- In 1902, people stayed in Saint-Pierre because there was going to be an [[election#Qəzet getməyə səbəb olmadığını yazıb.]]
+- One of the few survivors was in [[prison#Çox qalın divarlı kamerada.]]
+## Predictions
+- In 1991, a [[film#İki fransız vulkanoloqun çəkdiyi görüntülər.]] helped to convince people near Pinatubo to leave
+- Unnecessary warnings can lead to a loss of trust
+## Local knowledge
+- In Simeulue, a [[song/lullaby@by a song#78 min nəfər xilas olub.]] saved thousands of people in 2004
+- Traditional [[stories/story@they've got gods and stories#Nazirliyin broşürasından uzun yaşayır.]] are often remembered longer than official information
+## The eruption of 1815
+- After it, Europe had a year without a [[summer#İyunda qar yağıb.]]
+- The lack of horses led to the invention of the first [[bicycle/bike#Karl Drais, iki təkərli maşın.]]

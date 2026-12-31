@@ -1,198 +1,210 @@
-# L17 | A taxi to the airport, a chocolate factory, a business plan and the history of bread
-@@ Booking airport transport
-M=mi:Operator, W=al:Customer
-You will hear a telephone conversation between a customer and a man who works for a taxi company.
-M: Swan Cars, good evening.
-W: Hello. I'd like to book a taxi to the airport for next week.
-M: No problem. Which airport is that?
-W: It's Stansted.
-M: And what day are you travelling?
-W: On Tuesday. That's the 18th.
-M: OK. What time's your flight?
-W: It leaves at 11:40 in the morning.
-M: Then you'll want to be there by 9:40 at the latest. At that time of day it can take an hour and a half. So I'd say that we should pick you up at 8.
-W: 8? I was thinking of half past seven, to be safe.
-M: Half past seven's fine. It's up to you. And how many passengers?
-W: There are five of us. Two adults and three children.
-M: In that case you'll need a bigger car. We've got a van that takes up to seven. How much luggage have you got?
-W: Four suitcases. Oh, and a pushchair.
-M: That'll all go in. Do you need any child seats?
-W: Just one, for my youngest. She's 2. The others are 9 and 11.
-M: One child seat. Fine. And the address, please?
-W: It's 34 Lindon Avenue. That's L-I-N-D-O-N.
-M: With an I? Not Lyndon with a Y?
-W: That's right, with an I.
+# L17 | A taxi to the airport, a small chocolate factory, a business plan for a mobile library and the history of bread | rev2
+
+@@ A taxi to the airport
+W=al:Operator, M=da:Customer
+You will hear a telephone conversation between a man who wants to book a taxi and an operator at a taxi company.
+W: Crown Cars, good evening.
+M: Good evening. I need a taxi to the airport, and it's got to be a reliable one, because the last time I missed my flight.
+W: Not with us, I hope?
+M: No, no. That's why I'm ringing you.
+W: Then let's do it properly. Which airport, and when?
+M: Stanwick. I'm flying on Wednesday at five to eight in the morning.
+W: And they want you there two hours before. From where?
+M: 14 Ferry Road, in Aldham.
+W: That's 50 minutes if the roads are clear. At that time of day, there's usually nothing on the motorway. But they're working on the bridge at the moment, so I'd allow for a bit extra. How does a quarter to five sound?
+M: It sounds dreadful. But yes, let's do that.
+W: How many of you'll be travelling?
+M: There are three of us. My wife, my mother-in-law and me.
+W: And how much luggage?
+M: Four cases, and a cello.
+W: A cello! In that case, an ordinary car won't do. I'd send you an estate car.
+M: Would that be big enough? It's in a hard case. It's about as tall as my wife.
+W: With three passengers, one of the seats at the back would have to be folded down, and then somebody'd be sitting on the roof. No, you're right. I'll make it a minibus. It's £12 more.
+M: That's fine. It's got its own seat on the plane as well, you know. It cost more than mine.
+W: You're joking! And what name's it under?
+M: Kowalczyk. I'll spell that for you. K, O, W, A, L, C, Z, Y, K.
+W: Thank you. And is that the number you're ringing from, ending in 208?
+M: That's my office. Could you take my mobile? It's 07700 900 762.
+W: 762. The driver'll send you a message when he sets off, and another one when he's outside your door. Please don't let him ring the bell, unless you want to wake the street.
 --- 6
-M: And your name?
-W: Carol Hadley. H-A-D-L-E-Y.
-M: Thank you. Is there anything that the driver should know? Is it easy to find?
-W: Not really. The satnav always sends people to the wrong end of the street. Tell him to look for the house with the blue gate, opposite the park.
-M: Blue gate, opposite the park. Got it. Would you like us to bring you home again?
-W: Yes, please. We're back on the 29th. The plane lands at 6 in the evening.
-M: What's the flight number? Then we can check if it's late.
-W: It's BA 2670.
-M: 2670. Good. The driver will be waiting for you at the information desk. He'll have a sign with your name on it.
-W: Great. And what will it cost?
-M: It's £85 each way for the van. But if you book both journeys, it's £155 altogether.
-W: OK, I'll take both. Can I pay with a card?
-M: Yes, you can pay the driver, or do it now. If you do it now, I can send you a receipt by email.
-W: I'll do it now, then. My company needs a receipt.
-M: Of course. And one last thing. If your plane's late, we wait for 60 minutes for free. After that it's £10 for every half hour.
-W: That's fair enough.
-== form ONE WORD AND/OR A NUMBER | Swan Cars: booking
-| Going to | [[Stansted]] airport |
-| Date | Tuesday 18th |
-| Pick-up time | [[7:30/7.30/half past seven@Half past seven's fine]] am |
-| Passengers | [[5/five@There are five of us]] |
-| Luggage | four suitcases and a [[pushchair]] |
-| Child seats | one |
-| Address | 34 [[Lindon]] Avenue |
-| Name | Carol [[Hadley]] |
-== notes ONE WORD AND/OR A NUMBER | Other details
-- The house has a blue [[gate]] and is opposite the park
-- Return flight: BA [[2670]]
-- The driver will wait at the [[information]] desk
-- Total cost for both journeys: £[[155]]
+M: And what's the fare?
+W: It's a fixed price for the airport, £74. With the larger vehicle, that makes 86. It doesn't get any more expensive, even if you're stuck in a traffic jam. And it isn't any cheaper if you aren't.
+M: Can I pay by card?
+W: You can, in the taxi, or now over the telephone. If you pay in advance, you save five per cent.
+M: I'd rather pay the driver, if you don't mind. As I said, once bitten, twice shy.
+W: I quite understand. Is there anything else that he ought to know? Does your mother-in-law need any help?
+M: She's 84, and she's had a new hip. She can walk all right, but she can't climb. Would she be able to get in?
+W: There's a step that folds out, and he'll give her a hand. I'll put you down for Yusuf. He's the best one for that. He's got a mother of his own at home, and he drives as if there were eggs on the back seat.
+M: That's just what I was hoping for. And we're coming back on the 28th. Could you pick us up as well?
+W: Of course. What time do you land?
+M: At ten past nine in the evening. The flight number's BK 417.
+W: I'll put that in, then the driver can see whether you're late, and he won't leave without you. The first 45 minutes of waiting are free. Where would you like to meet him? The usual place is by the information desk, but there's such a crowd there at that time that you can hardly find your own children.
+M: What would you suggest?
+W: There's a flower stall on the left as you come out, and it's shut in the evening. He'll be standing in front of that with your name on a board. I hope he can spell it.
+M: Nobody ever has yet. My mother-in-law gets cold very easily, by the way.
+W: He'll have the heating on. And there's one thing that I'd advise you to do. The night before, put your passports in your shoes.
+M: In my shoes?
+W: You can't leave the house without them. My husband thought of that. We had to turn round on the motorway once, with a gentleman who'd left his on the piano.
+M: I'll tell my wife. She'll think I've gone mad. Well, thank you. So that's a quarter to five on Wednesday.
+W: I'll send you a confirmation by text. And please read the address through once more. There's a Ferry Lane in Aldham as well, and the people there are getting a bit tired of us.
+== form ONE WORD AND/OR A NUMBER | Crown Cars: booking
+| To | Stanwick Airport |
+| Pick-up time | [[4.45/4:45/quarter to five/04.45/04:45@How does a quarter to five sound#Uçuş 7:55-dədir, körpüdə təmir var.]] a.m. on Wednesday |
+| Luggage | four cases and a [[cello#Hündürlüyü arvadının boyu qədərdir.]] |
+| Type of vehicle | [[minibus@I'll make it a minibus#Universal avtomobil kiçik olardı.]] |
+| Name | [[Kowalczyk#Hərf-hərf: K, O, W, A, L, C, Z, Y, K.]] |
+| Total price | £[[86@that makes 86#74 adi maşının sabit qiymətidir, 12 əlavə.]] |
+== notes ONE WORD AND/OR A NUMBER | Further details
+- One passenger is elderly and has had an operation on her [[hip#84 yaşı var, dırmaşa bilmir.]]
+- Return: on the [[28th/28/twenty-eighth@we're coming back on the 28th#Axşam 9:10-da enirlər.]], flight BK 417
+- The driver waits free of charge for the first [[45/forty-five@The first 45 minutes of waiting are free#Reys gecikərsə, sürücü proqramda görür.]] minutes
+- The driver will be waiting in front of the [[flower/flowers@There's a flower stall on the left#Məlumat masasının yanı çox adamlıdır.]] stall
+- The operator advises passengers to put their passports in their [[shoes#Onlarsız evdən çıxmaq olmur.]]
 
-@@ A visit to a chocolate factory
-S=sa:Guide
-You will hear a guide welcoming visitors to a chocolate factory.
-S: Good morning, and welcome to Hartwell's. If you can smell something delicious, that's because today is a production day. My name's Bethany, and I'll be showing you round.
-S: Hartwell's was started in 1908 by two sisters, Edith and Mary. They'd inherited a small tea room, and they began to make chocolates to sell with the tea. Before long people were coming for the chocolates and leaving without drinking anything, so they closed the tea room and bought a machine.
-S: During the war they couldn't get sugar. A lot of companies like this one went out of business. The sisters survived by making soup for the army. We've still got one of the tins, and you'll see it in the display case on your way out. I wouldn't open it.
-S: The company still belongs to the family. We've had offers from the big international firms, as you'd imagine. The answer's always been the same. The present director, who's Mary's great-grandson, says that if we grew any bigger we'd have to use machines for the decoration. And he wants every chocolate to be finished by hand.
-S: We buy our beans directly from 26 farms in Ghana. We pay them about a fifth more than the market price. It's partly because we think it's fair, but it's also good for us. Farmers who earn a decent living can afford to take their time, and the longer the beans are dried in the sun, the better the taste.
-S: Now, before we go in. You'll need to wear a white coat, and one of these rather attractive hats. Take off your watches and rings, please, and leave them in a locker. You can keep your phones, but no videos. I'm sorry about that. One of our machines was built for us and nobody else has one like it.
---- 15
-S: So let me explain how chocolate's made, and then you'll understand what you're looking at.
-S: When the beans arrive, they've already been dried. The first thing we do is clean them. You'd be surprised at what we find: stones, bits of wood, and once a gold tooth.
-S: Then they're roasted. It's the most important moment of all. We do it at a low temperature, for about half an hour. Our roaster, Mr Ansah, doesn't use a clock. He listens. The beans make a cracking noise when they're ready.
-S: After that the shells are taken off. We used to throw them away, but now they go to local gardeners, who put them round their plants. Slugs hate them.
-S: What's left is crushed between heavy rollers. There's a lot of fat in a cocoa bean, more than half of it's fat, and so it doesn't turn into powder, as you might expect. It becomes a thick liquid.
-S: Now sugar's added, and milk powder if we're making milk chocolate. And then it's stirred, for up to three days. That's what makes it smooth. If you stopped after an hour, it would feel like sand in your mouth.
-S: Then it has to be cooled, very carefully, to exactly the right temperature. If that goes wrong, the chocolate turns grey, and it won't break with a nice snap.
-S: And finally it's poured into moulds, or used to cover a filling. And then it goes to the ladies who do the decoration. They can finish 50 chocolates a minute. Please don't talk to them, they're counting.
-S: Right. Hats on, everybody.
+@@ A small chocolate factory
+W=fe:Owner
+You will hear the owner of a small chocolate factory talking to visitors at the beginning of a tour.
+W: Good morning. I'd ask you to breathe in deeply through your nose. That's the reason why nobody who works here's ever in a bad temper. My name's Celestine Dubois. I'm the owner, and until ten years ago, I was a tax inspector.
+W: You're laughing. Everybody laughs. But it's not such a big step. In both professions, you've got to be extremely precise, and people are always asking whether you couldn't make an exception. I got into it through my grandfather. He'd planted cocoa in Grenada, and he died without having ever tasted a bar of chocolate that was made from his own beans. They were put on a ship, and that was that. I found it out from his letters. I couldn't sleep for a week, and then I handed in my notice.
+W: Now, what do we do differently? The big companies buy beans from all over the world and mix them, so that a bar always tastes the same. That's an achievement, and I'm not going to look down on it. We do the opposite. Each bar comes from a single farm, and on the back there's a name, not of a country but of a person. And if it rained a lot that year, you'll taste it. People ring up and say that last year's was better. I say, "Tell the weather."
+W: We don't put much in. There's cocoa, and there's sugar, and that's it. The question that I'm asked most often is how much cocoa there ought to be in good chocolate. People think that the higher the figure, the better it must be. That's nonsense. It's like judging a wine by how much alcohol's in it. I've eaten a 90 per cent one that tasted of car tyres, and there's a 62 that I'd like to be buried with. Don't look at the number, look at the list. If there are more than four things on it, put it back.
+W: I'd better say something about the price as well. £7 for a bar, I can see it on your faces. A farmer gets about 6 per cent of what an ordinary bar costs. With us, it's 30. I know that figure very well, because I drive the accountants mad with it. I'm not claiming that we're saving the world. We make 200 bars a day. The big factory in York makes six million. But one of our farmers has just sent his daughter to university. She's studying law. She says that she'd like to have a look at our contract.
+W: One more piece of advice before we start, for the tasting. Don't chew. I know, it's hard. Put it on your tongue and wait. In the first ten seconds, you taste the sugar, and most people have swallowed it by then. What comes after that's the real thing.
+--- 16
+W: We'll go round in the order in which the beans go. There are five rooms, and in every room there's something that you might easily overlook.
+W: In the first one, there are the sacks. You'll see a table with a lamp, and somebody sorting beans by hand. We take out stones, twigs, and once, a very surprised beetle. It's the most boring job in the house, and everybody has to do it, one hour a day, me included. That was a condition of mine. It keeps you from getting ideas.
+W: Next's the roasting room. The machine's from 1936. It came out of a coffee shop in Turin, and there's no thermostat on it. Osvaldo does it by ear. When the beans are ready, they crack, twice, and after the second one, you've got about 15 seconds. We offered him a computer. He was offended for a month.
+W: Then we go to the stone mill. You'll have to put on ear protectors, they're hanging by the door. Two wheels of granite go round and round, for three days and three nights, until it's so fine that your tongue can't feel it any more. If there's a power cut, it sets hard, and then we've got to get it out with a chisel. That's happened twice. We've had our own generator ever since.
+W: The fourth room's the one with the glass wall, and I must ask you to stay outside. It's got to be exactly 20 degrees in there, and 30 visitors are like 30 little stoves. This is where the chocolate's poured into the moulds. If the temperature's half a degree out, it doesn't shine, and it doesn't break with a proper snap.
+W: And finally, the packing room. All the paper's printed by a workshop for people with disabilities on the other side of the canal. They design it themselves as well. I don't interfere. Last Christmas, there was a crocodile on it. I had my doubts. It's the only one that's ever sold out in a week.
+W: So, hats on, please, and hairnets for the gentlemen with beards. And if anyone says at the end that they don't like chocolate, there's tea. We had someone like that in 2019.
 == mcq
-Q Why did the sisters close their tea room? >> people were coming for the chocolates and leaving without drinking anything
-+ Customers were more interested in the chocolates.
-- They wanted to make soup instead.
-- They could not get enough sugar.
-Q Why does the director not want the company to grow? >> he wants every chocolate to be finished by hand
-+ He wants to keep a traditional way of working.
-- He is afraid of large international firms.
-- There is no space for more machines.
-Q Paying farmers a higher price >> the longer the beans are dried in the sun, the better the taste
-+ leads to better beans.
-- makes the chocolate more expensive.
-- is required by law.
-Q Visitors are not allowed to >> You can keep your phones, but no videos
-+ film inside the factory.
-- take their phones into the factory.
-- wear a hat in the factory.
-== flow ONE WORD ONLY | How chocolate is made
-- The beans are cleaned, to remove things such as stones
-- They are roasted until they make a certain [[noise]]
-- The [[shells]] are removed, and are given to gardeners
-- The beans are crushed and become a [[liquid]]
-- Sugar and sometimes milk are added, and the mixture is stirred until it is [[smooth]]
-- It is cooled carefully, so that it does not turn [[grey/gray]]
-- It is poured into [[moulds/molds]], or used to cover a filling
+Q Why did Celestine give up her old job? >> I found it out from his letters // Babası öz paxlasından şokolad dadmamışdı. ~ family history = grandfather's letters
++ She had learnt something about her family's history.
+- She had been looking for a more creative job.
+- She had inherited a cocoa farm.
+Q What is special about Celestine's chocolate? >> if it rained a lot that year, you'll taste it // Böyük şirkətlər eyni dad üçün qarışdırır. ~ vary = last year's was better
++ Its taste can vary from year to year.
+- It is a mixture of beans from many countries.
+- It contains less sugar than other kinds.
+Q What does she say about the percentage of cocoa? >> Don't look at the number, look at the list // ~ quality = good chocolate
++ It says little about the quality.
+- It should be at least 62.
+- It is often printed incorrectly.
+Q Why does she mention the farmer's daughter? >> one of our farmers has just sent his daughter to university // ~ pays off = 30 per cent instead of 6
++ to show what the higher payment makes possible
+- to show that young people are leaving the farms
+- to introduce a new member of the company
+Q What advice does she give for the tasting? >> Put it on your tongue and wait // ~ patient = wait
++ to be patient
+- to start with the sweetest kind
+- to drink something in between
+== match | What does Celestine say about each room? Choose FIVE answers from the box.
+the sorting room = Everybody in the firm has to work there. >> everybody has to do it, one hour a day // ~ everybody in the firm = me included
+the roasting room = The work there depends on somebody's experience. >> Osvaldo does it by ear // Termostat yoxdur. ~ experience = by ear
+the mill = An interruption there would have serious consequences. >> If there's a power cut, it sets hard // ~ interruption = power cut
+the room with the glass wall = Visitors are not allowed to go in. >> I must ask you to stay outside // Temperatur dəqiq 20 dərəcə olmalıdır.
+the packing room = The material comes from a social project nearby. >> a workshop for people with disabilities on the other side of the canal // ~ nearby = other side of the canal
+x: It was opened only recently.
+x: Visitors can buy things there at a lower price.
 
-@@ A business plan for a bicycle café
-A=em:Rosa, B=er:Kieran, T=le:Mr Patel
-You will hear two business students called Rosa and Kieran talking to their tutor about their business plan.
-T: Right, Rosa and Kieran. You've written a plan for a café where people can have their bikes repaired. Tell me where the idea came from.
-A: From waiting. I took my bike to be mended, and they said that it would take an hour. There was nowhere to sit, and it was raining. I thought, if only I could get a coffee.
-T: That's how a lot of good businesses begin. And is there a market for it?
-B: We think so. We counted the bikes that go past the station, and it's about 900 a day. The nearest repair shop's 3 kilometres away.
-T: Good. Now, your plan says that you'd make most of your money from repairs. Are you sure about that?
-A: Well, that's the main attraction.
-T: It may be what brings people in. But look at your own figures. A repair takes 40 minutes of a mechanic's time, and you earn £12. In those 40 minutes you could sell 30 cups of coffee.
-B: Oh. So it's really a café with a repair shop, and not the other way round.
-T: I'd say so. It changes everything, from the size of the kitchen to the name over the door.
-A: Hmm. We hadn't seen it like that.
-T: Let's look at the location. You've got two possibilities here. Station Road, and the old post office.
-A: Station Road's got more people going past. But the rent's nearly double.
-B: The post office has a yard at the back. In summer we could put tables there. And there's room to store the bikes.
-T: And how many of those 900 cyclists go past it?
-B: All of them. The cycle path goes right by the door.
-T: Then I don't understand why you're hesitating.
-A: No, neither do I, now that you say it. The post office it is.
-T: Good. What do you see as your biggest risk?
-B: The winter. People cycle less, and it's dark and wet.
-A: I think it's staff. Finding somebody who can mend a bike and who's friendly to customers.
-T: The winter you can plan for. You save some money in the summer. But Rosa's right. In a business like yours, one unpleasant person can empty the room.
---- 27
-T: OK, let's talk about some of the ideas in your plan, and I'll tell you what I think. The membership card, for £5 a month.
-A: You'd get one free check of your bike every month, and cheaper coffee.
-T: I like that a lot. It gives you money at the beginning of the month, whatever the weather. Keep it.
-B: Great. And what about evening classes? We'd teach people to mend their own bikes.
-T: Aren't you teaching your customers not to need you?
-B: We don't think so. People who learn to do small things feel more confident, they cycle more, and they come back for the big repairs.
-T: You've convinced me. But put that argument in the plan, because it isn't there now.
-A: OK. Then there's the online shop, for bells and lights and so on.
-T: I'd forget about that. You can't compete with the big websites on price, and it'll take up all of your time.
-A: Fair enough. And renting out bikes to tourists?
-T: That could work. But not in the first year. Get the café running properly, and then think about it.
-B: So we leave it until later. Right.
-T: I'd like to see the new version in two weeks. And I'd like to see the name.
+@@ A business plan for a mobile library
+W=mi:Dr Sandhu, M=er:Callum
+You will hear a business student called Callum discussing his plan for a mobile library with his tutor, Dr Sandhu.
+W: So, Callum, a bus full of books. I've got to admit that I smiled when I read it. And then I read it a second time.
+M: Is that good or bad?
+W: It's good. Most of the plans on my desk are apps for finding other apps. Tell me how you got there.
+M: There used to be one in the valley where I grew up. The council got rid of it in 2016, to save £38,000 a year. And I looked at what happened afterwards. They closed two of the village shops as well, within three years.
+W: And you think that there's a connection?
+M: I thought so to begin with. I put it in the plan. "The end of the library killed the shops."
+W: I noticed that. I put three question marks next to it.
+M: I've taken it out. I talked to one of the shopkeepers, and she said that it was the other way round, if anything. People had started going to town for their shopping, so there were fewer of them about on the day the bus came.
+W: Good. So you went and asked. What did you learn about the customers?
+M: That's what surprised me. I'd thought of old people. But when I stood in the car park with a questionnaire, the ones who were keenest were mothers with small children. They're stuck there all day without a car.
+W: And that changes the plan.
+M: It changes everything. The times, for a start. I'd got it stopping in each village at 11 in the morning. That's when they're having their nap.
+W: The mothers?
+M: The babies! Well, both, probably.
+W: Now let's talk about money. You want people to pay £4 a month. I've got no quarrel with that. What I do quarrel with's page nine. You're assuming that 40 per cent of all the households will join.
+M: That's what they said in the survey. 40 per cent said, "I'd definitely join."
+W: Callum. How many people have told you that they'd definitely come to your birthday party?
+M: Ah.
+W: As a rule of thumb, take what they say and divide it by four. Does it still work then?
+M: Ten per cent. No. Not with the fees alone.
+W: Then you need a second leg to stand on. And I don't mean cakes.
+--- 26
+M: I did have an idea about that, but I wasn't sure whether it was too silly. The bus drives through 11 villages every week in any case. It could take other things along.
+W: Such as?
+M: Medicines. The nearest chemist's is 14 miles away, and they pay someone to deliver. I rang them up. They pay £210 a week for it.
+W: But that's not silly at all! That's the best thing you've told me all morning. It'd cover your petrol and half of a driver. Would you be allowed to do it?
+M: You need a locked box, and there's a one-day course. I've checked.
+W: Then that goes on page one. Now, the bus itself. You've put down 60,000 for a new one.
+M: I've found a second-hand one since then. It used to be a mobile bank. It's got shelves and a ramp for wheelchairs, and it's 19,000.
+W: Has it still got a safe?
+M: It has! You could put the medicines in it.
+W: Callum, I believe that somebody up there's fond of you. And the books? You can't buy 3,000 books.
+M: The town library's throwing out 5,000 this summer. They're delighted if somebody takes them away. But I don't want it to look like a jumble sale. I'd like to choose 1,500, and only good ones.
+W: Quite right. Fewer, but better. And who's going to be the driver?
+M: I'd do it myself for the first year.
+W: I'd think about that very carefully. If you're at the wheel, who's going to talk to the bank? You're the one who's got the ideas. Find somebody who loves driving, and who loves people even more.
+M: There's Mr Pugh. He used to drive the old one. He's 66. He told me that he still wakes up at six on Tuesdays.
+W: Ring him! Today! What else? You'll need to try it out before you ask anybody for money.
+M: I thought that I'd do four weeks in May, with my uncle's van and 200 books. In three villages.
+W: Perfect. And count everything. Not just how many books. How long they stay, and what they talk about. If a banker asks you why anyone should pay for it, tell him about somebody. Not about a percentage.
+M: And when do you need the final version?
+W: By the 9th of June. And Callum, what's it going to be called?
+M: "The Long Way Round".
+W: I'd join.
 == mcq
-Q How did Rosa get the idea for the business? >> There was nowhere to sit, and it was raining
-+ She had an unpleasant experience herself.
-- She had read about a similar café.
-- She used to work in a repair shop.
-Q What does the tutor point out about the business? >> In those 40 minutes you could sell 30 cups of coffee
-+ Coffee would bring in more money than repairs.
-- Repairs should be cheaper.
-- A mechanic would be too expensive.
-Q What does the tutor want the students to change in their plan? >> It changes everything, from the size of the kitchen // Müəllim biznesin əslində kafe olduğunu deyir: bu, mətbəxin ölçüsündən ada qədər hər şeyi dəyişir.
-+ its whole focus
-- its prices
-- its length
-Q What is one advantage of the old post office? >> there's room to store the bikes
-+ It has space outside.
-- It is close to the station.
-- It is a well-known building.
-Q Why does the tutor think that they should choose the post office? >> The cycle path goes right by the door
-+ It is passed by all the cyclists.
-- It is larger than the other place.
-- Its rent will not go up.
-Q The tutor agrees with Rosa that the biggest risk is >> one unpleasant person can empty the room
-+ employing the wrong people.
-- bad weather in winter.
-- a lack of money in the first months.
-== match | What does the tutor say about each idea? Choose FOUR answers from the box.
-membership card = It will provide a regular income. >> It gives you money at the beginning of the month
-evening classes = The reasons for it must be explained. >> put that argument in the plan
-online shop = It should be dropped. >> I'd forget about that
-bike rental = It should be introduced later. >> not in the first year
-x: It will attract the wrong customers.
-x: It is illegal without a licence.
+Q What did Callum learn about the end of the old library bus? >> it was the other way round, if anything // ~ not the cause = the other way round
++ It was not the reason why the shops closed.
+- It saved less money than planned.
+- It was caused by a lack of drivers.
+Q Which group was most interested in Callum's idea? >> the ones who were keenest were mothers with small children // Yaşlıları gözləyirdi. ~ parents = mothers
++ parents of young children
+- elderly people
+- people who work in the town
+Q What does Dr Sandhu criticise about the plan? >> take what they say and divide it by four // ~ unrealistic = 40 per cent
++ The expected number of members is unrealistic.
+- The monthly fee is too high.
+- The survey was too small.
+Q How can Callum improve the income of the project? >> They pay £210 a week for it // Dərmanları da aparacaq. ~ transporting goods = deliver medicines
++ by transporting goods for another business
+- by selling cakes and coffee
+- by asking the council for money
+Q What does Dr Sandhu say about driving the bus? >> If you're at the wheel, who's going to talk to the bank // ~ somebody else = find somebody who loves driving
++ Somebody else should do it.
+- Callum needs more practice.
+- It should be done by volunteers.
+== notes ONE WORD ONLY | Details of the plan
+- A second-hand bus that used to be a mobile [[bank#İçində hələ seyf də var.]] will be bought
+- The town library is giving away books; Callum will only choose [[good@only good ones#5000-dən 1500-ü. Az, amma yaxşı.]] ones
+- Mr Pugh, who knows the job, should be asked to be the [[driver@who's going to be the driver#66 yaşı var, köhnə avtobusu sürüb.]]
+- In May, there will be a trial with a [[van#Əmisinin maşını ilə, üç kənddə.]] in three villages
+- Callum should count how long visitors stay and note what they [[talk/discuss@what they talk about#Bankirə faiz yox, konkret insan haqqında danışmalıdır.]] about
 
-@@ Lecture: a history of bread
-L=fa:Lecturer
+@@ The history of bread
+M=mi:Lecturer
 You will hear part of a lecture about the history of bread.
-L: Good morning. We've been discussing how food shapes societies, and today's example is one that you've probably eaten within the last few hours: bread.
-L: Until recently, the textbooks said that bread came after farming. First people settled down and planted wheat, and then they learned to bake. But in 2018 archaeologists working in the desert in Jordan found some burnt crumbs in an old fireplace. They were 14,000 years old, about 4,000 years older than the first farms. So hunters were making bread from wild plants. It's even been suggested that they liked it so much that it was the reason why they started farming.
-L: That early bread was flat. Bread that rises needs yeast, which is a living thing, and it's in the air all around us. If you leave wet flour in a warm place, it begins to bubble. The Egyptians were probably the first to use this on purpose. They also put bread into the graves of their dead, and thanks to the dry climate, we've still got some of it. In Egypt bread was money, too. The workers who built the pyramids were paid in bread and beer.
-L: In Rome, bread was politics. The government gave free grain to about 200,000 citizens. The emperors knew very well that a hungry city was a dangerous one. There were public bakeries, and in Pompeii one loaf was found with the name of its owner stamped on it, so that nobody could steal it from the oven.
-L: In the Middle Ages, you could tell a person's place in society from the colour of their bread. The rich ate white, and the poor ate brown or black. That's ironic, because the dark bread was a good deal healthier. Bakers weren't popular. They were suspected of cheating, and in England, from 1266, a baker who sold loaves that were too light could be punished in public. To be on the safe side, bakers gave customers 13 for the price of 12, and we still call that "a baker's dozen".
-L: Bread has started revolutions as well. In France in 1789, an ordinary worker was spending almost 90 per cent of his wages on it, after two terrible harvests. When thousands of women marched to the king's palace at Versailles in October, what they were shouting about wasn't freedom. It was the price of a loaf.
-L: Then came the age of machines. Sliced bread was first sold in 1928, in a small town in Missouri. The baker had been told by experts that it would go dry, so he wrapped it in paper. Within five years most of the bread in America was sold in slices. And in 1961, scientists at Chorleywood in England found a way of making a loaf in about three and a half hours, from flour to plastic bag. They did it by mixing the dough very fast and adding extra yeast. It made bread cheap, and it allowed bakers to use British wheat, which had been thought too weak. Most of the bread sold in Britain today is made like that.
-L: The critics say that something was lost. When dough rests for a long time, bacteria break down some of the substances that are hard for us to digest. A fast loaf has no time for that. And so we've come full circle. During the lockdowns of 2020, the shops ran out of yeast, and millions of people learned to do what the Egyptians had done. They mixed flour and water, and they waited.
-== notes ONE WORD ONLY | A history of bread
-## The beginnings
-- 14,000-year-old crumbs were found in a [[fireplace]] in Jordan
-- In Egypt, bread was used as [[money@bread was money]]
-## Rome and the Middle Ages
-- In Pompeii the [[name]] of the owner was put on a loaf
-- The [[colour/color]] of bread showed a person's social class
-- Bakers in England could be punished if their loaves were too [[light]]
-## Bread and politics
-- 1789: French women protested about the [[price]] of bread
+M: Good morning. When the Romans wanted to describe what keeps the people quiet, they said "bread and circuses". When the French got rid of their king, it began with a march of women who were demanding bread. And if you say in English that you're "the breadwinner", nobody thinks of a loaf. It's hard to find another food that's got so much history baked into it.
+M: The oldest crumbs that we know of come from Jordan. They were discovered in a fireplace, and they're about 14,400 years old. That was a sensation, and not because of the recipe. It's 4,000 years older than farming. We'd always thought that people started growing grain, and then they had the idea of making bread out of it. It now looks as if it might have been the other way round. They'd tasted bread, made from wild grasses, and it was such a lot of work to collect them that somebody said, "Couldn't we grow it closer to home?"
+M: To begin with, it was flat. It was the Egyptians who found out, presumably by accident, that if you leave dough standing in a warm place, it begins to live. Wild yeast gets into it from the air. It eats the sugar and gives off gas, and the bread rises. They were so good at it that the Greeks simply called them "the bread eaters". Workers on the pyramids were paid in bread and beer, and that isn't as different as it sounds, since the two are made of more or less the same things.
+M: For thousands of years, you could tell from the colour of a person's bread where he belonged. White flour had to be sieved again and again, half of the grain was lost, and so only the rich could afford it. The poor ate it dark, with bran in it, and in bad years with acorns, peas or even bark. What nobody knew was that the poor were eating the healthier part. It's one of the great ironies of history. The moment that machines made white bread affordable for everybody, around 1880, people began to suffer from a lack of vitamins, and today you pay extra for the brown one.
+M: Bakers were never trusted. In England, there was a law from 1266 that laid down the weight of a loaf, and whoever sold one that was too light could be put in the stocks. As it's impossible to get every loaf exactly right, bakers gave 13 to anybody who'd paid for 12, just to be on the safe side. That's what we call "a baker's dozen". In some towns, each baker had to press his own stamp into the bread, so that one knew whose neck it'd be.
+M: The biggest change came in 1961, from a laboratory in a small English town called Chorleywood. Until then, dough had needed a good three hours of rest. The scientists there discovered that if you beat it very hard at high speed and add some fat and a few chemicals, you can do without that. From flour to a sliced loaf in a bag takes about three and a half hours altogether, and you can use cheap English wheat, instead of importing the expensive kind from Canada. About 80 per cent of the bread in Britain's still made like that. It's soft, it's cheap, and it keeps for a week. What it lacks is time. A lot of people who believe that they can't digest bread do perfectly well with a loaf that's been allowed to rest for a day. It isn't proved yet, but there's some interesting research going on.
+M: Then came the spring of 2020. The whole world was sitting at home, and in the supermarkets there was no yeast to be had. And millions of people did what the Egyptians had done. They mixed flour and water in a jar, put it on the window sill and waited. They gave it a name, and fed it like a pet. A psychologist I know says that it had very little to do with being hungry. When nobody knows what's going to happen next week, it's a great comfort to have something in the house that rises.
+M: I've got one of those jars at home myself. It's called Gerald. For next week, please bring a slice of whatever bread you've got in the house, together with the list of what's in it. We'll be comparing.
+== notes ONE WORD ONLY | The history of bread
+## Origins
+- The oldest bread was found in Jordan and is older than [[farming#4000 il əvvəl. Çörək vəhşi otlardan idi.]]
+- In Egypt, people discovered the effect of [[yeast#Havadan xəmirə düşür.]] on dough
+- Builders of the pyramids received bread and [[beer#~ received = were paid in]] as wages
+## Bread and society
+- The [[colour/color#Ağ çörək varlılar üçün idi.]] of the bread showed whether somebody was rich or poor
+- White bread for everyone led to a lack of [[vitamins/vitamin#Təxminən 1880, maşınlar sayəsində.]]
+- An English law of 1266 fixed the [[weight#Yüngül çörək satan cəzalanırdı. ~ fixed = laid down]] of a loaf
+- In some towns, bread had to carry the baker's [[stamp#Kimin günahkar olduğu bilinsin deyə.]]
 ## Modern bread
-- 1928: sliced bread was wrapped in [[paper]] to keep it fresh
-- 1961: a new method made it possible to use British [[wheat@use British wheat]]
-- Slow bread may be easier to [[digest]]
-- 2020: there was no [[yeast@ran out of yeast]] in the shops, so people went back to an old method
+- The method of 1961 saved time and made it possible to use English [[wheat#Kanadadan bahalı buğda gətirmək lazım olmadı.]]
+- The bread is soft and cheap, but its dough has not had enough [[time/rest@What it lacks is time#~ not enough = lacks]]
+- In 2020, many people baked bread because it was a [[comfort#Aclıqla əlaqəsi az idi.]] to them

@@ -1,185 +1,202 @@
-# L21 | A sports injury, a flower garden, a debate on zoos and the story of the alphabet
-@@ Finding an evening class
-W=he:Adviser, M=fe:Caller
-You will hear a telephone conversation between a man and an adviser at a college about evening classes.
-W: Ridgeway College, course enquiries. Can I help you?
-M: Yes, hello. I'd like to do an evening class, but I'm not sure which one. I just want to do something with my hands. I sit in front of a computer all day.
-W: I know the feeling. Well, we've got woodwork, bicycle repair, and sewing.
-M: Tell me about the woodwork.
-W: It's on Tuesdays, from 7 to 9. It's a 12-week course, and at the end of it you'll have made a small table.
-M: That sounds fantastic. Do I need any experience?
-W: None at all. It's very popular, though. There were 14 places, and there are only 2 left.
-M: And what does it cost?
-W: £185. That includes the wood, but you have to buy safety glasses. They're about £8.
-M: OK. And what about the bicycle repair?
-W: That's shorter. It's 6 weeks, on Thursdays. You bring your own bike and work on that. The fee's £90.
-M: Hmm. I haven't got a bike at the moment. Mine was stolen.
-W: Oh dear. Then perhaps the woodwork would be better.
-M: Yes, I think so. I've always wanted to make a table.
---- 5
-W: Shall I book you a place?
-M: Please.
-W: What's your name?
-M: Patrick Sheldon. S-H-E-L-D-O-N.
-W: And your date of birth? We need it for the insurance.
-M: The 27th of February, 1988.
-W: And what's your occupation?
-M: I'm an accountant.
-W: Thank you. The course begins on the 23rd of September. The workshop isn't in the main building, by the way. It's in Block D, behind the library.
-M: Block D. Is there a car park?
-W: There is, but it's full by 6:30. I'd come by tram if I were you. The stop's right outside, it's called College Green.
-M: That's no problem, I live near a tram stop. What should I wear?
-W: Old clothes, and strong shoes. You can't come into the workshop in sandals. And if you've got long hair, you have to tie it back.
-M: I haven't got much hair at all.
-W: Then that's one less thing to worry about! The teacher's called Mr Obi. He used to build boats.
-M: Really? That's impressive.
-W: He's wonderful. He'll send you an email before the first class, with a list of books. You don't have to buy them. They're all in the library, and as a student you can borrow them.
-M: Do I get a student card?
-W: You do. We need a photo for that, so please send us one. And you get 10 per cent off in the college café.
-M: Great. Now I just have to tell my wife that she's getting a table.
-== table ONE WORD AND/OR A NUMBER | Evening classes at Ridgeway College
-| Course | Day | Length | Cost | Other information |
-| Woodwork | Tuesday | [[12/twelve@It's a 12-week course]] weeks | £185 | students must buy safety [[glasses]] |
-| Bicycle repair | [[Thursday/Thursdays@It's 6 weeks, on Thursdays]] | 6 weeks | £[[90]] | bring your own bike |
-== form ONE WORD AND/OR A NUMBER | Booking form
-| Name | Patrick [[Sheldon]] |
-| Job | [[accountant]] |
-| Start of course | 23 September |
-| Place | Block D, behind the [[library]] |
-| Best way to travel | by [[tram@I'd come by tram]] |
-| Teacher | Mr Obi, who used to build [[boats]] |
-| Student card | send a [[photo/photograph]] to the college |
+# L21 | An appointment with a physiotherapist, a plan of a botanical garden, a debate about zoos and the story of the alphabet | rev2
 
-@@ A tour of a botanical garden
-S=is:Head gardener
-You will hear the head gardener of a botanical garden talking to visitors.
-S: Good morning. Welcome to the Linton Botanical Garden. My name's Margaret Hale, and I've been head gardener here for nine years. I'm going to say a few words, and then you can wander around by yourselves.
-S: The garden was created in 1846. It wasn't meant to be beautiful. It belonged to the medical school, and every plant in it was a medicine, or was thought to be one. Doctors had to be able to recognise them. Now it's part of the university's biology department, and we're open to everybody.
-S: A lot of what we do can't be seen. In the building behind me there's a collection of dried plants, over 300,000 of them. Some were collected by Charles Darwin. Scientists from all over the world use them, because they can tell us how the climate has changed. If a flower was picked in full bloom on the 10th of May in 1850, and now it blooms in April, that's evidence.
-S: The biggest problem that we have at the moment is water. We've had three dry summers in a row. We've stopped watering the grass completely, so please excuse the colour. We collect rain from the roofs, and we've begun to replace some of our old favourites with plants from the Mediterranean, which can manage on very little.
-S: I'm often asked for gardening advice. If I could give you only one piece, it would be this: do less. People cut everything down in autumn because they think it looks tidy. But the dead stems are where the insects spend the winter. Leave them until March. Your garden will thank you, and you'll have more time to sit in it.
---- 15
-S: If you look at the map on the back of your ticket, I'll point out a few things. We're at the entrance, which is on the right-hand side of the map, in the middle. The path goes straight from here to the fountain, in the centre. And from the fountain there are three more paths, going up, down, and to the left.
-S: The glasshouse, with our tropical plants, is what most people want to see first. Go to the fountain, and take the path that goes up. It's at the very end of it, at the top of the map.
-S: The rose garden's at its best this week. From the fountain, go straight on, along the path to the left, until you can't go any further.
-S: For the Japanese garden, take the path that goes down from the fountain. When you get to the end, it's not in front of you, that's the pond. It's in the bottom left-hand corner of the map.
-S: The children's garden is close to the entrance, so you don't have to walk far with little ones. As you come in, it's immediately on your right, above the path.
-S: We've got a plant shop as well. It's in the bottom right-hand corner, below the entrance. Everything there has been grown by our students.
-S: And lastly, the oldest tree in the garden. It's an oak, and it's older than the garden itself. It's in the top left-hand corner. Please don't hug it. I know that people mean well, but it's bad for the roots.
-S: Thank you. Enjoy your morning.
+@@ An appointment with a physiotherapist
+M=al:Receptionist, W=da:Patient
+You will hear a telephone conversation between a woman who has injured herself and the receptionist of a physiotherapy practice.
+M: Moorside Physiotherapy, good morning.
+W: Good morning. I've done something to my shoulder, and my doctor says that I should come and see you.
+M: Then let's see what we can do. Have you been here before?
+W: Yes, but it was a long time ago, with my ankle. It must be seven years.
+M: We only keep the files for five, so I'll have to make a new one. What's your name, please?
+W: Verity Haldane. H, A, L, D, A, N, E.
+M: And how did it happen, with your shoulder? Was it sport?
+W: I wish I could say that. I was painting the ceiling. I'd been at it for four hours, and the next morning I couldn't comb my hair.
+M: That's a classic. We get more of those at Easter than from skiing. When was that?
+W: On Good Friday. So it's been 12 days.
+M: And is it getting any better?
+W: In the daytime, it's bearable. It's at night that it's really bad. I can't sleep on my right side.
+M: So it's the right one. Have you got any tingling in your fingers? Or are they numb?
+W: No, nothing like that.
+M: Good. And what do you do for a living? I'm asking because of the way you move.
+W: I'm a hairdresser.
+M: Oh dear. So you need that arm up in the air all day long.
+W: That's just it. I've had to send everybody to my colleague, and she's beginning to look at me in a certain way.
+M: Then we shouldn't wait too long. Did the doctor give you a prescription?
+W: Yes, for six sessions. And some tablets, but I've stopped taking those, because they upset my stomach.
+M: Please mention that to the therapist. I'll make a note of it as well.
+--- 6
+M: Now, I could offer you something tomorrow at 20 to eight in the morning, with Mr Fenwick, or else on Friday at noon, with Ms Adeyemi.
+W: Is there any difference between them?
+M: They're both excellent. But she's the one who specialises in shoulders. She looks after the swimming team.
+W: Then I'd rather wait for her. Friday at noon.
+M: Very wise. The first session's 45 minutes, because she'll want to have a good look at you. The others are half an hour. Do you know how to get here?
+W: You're next to the cinema, aren't you?
+M: Not any more. We moved last summer. We're in the shopping centre now, on the upper floor, between the optician's and a shop that sells nothing but candles. You'll smell us before you see us.
+W: Ha! And should I bring anything?
+M: The prescription, your insurance card and a towel. And wear something with thin straps, if you've got it, so that she can get at the shoulder. If the doctor's taken an X-ray, bring that along.
+W: He hasn't. He said that it wasn't necessary. How much do I have to pay?
+M: With the prescription, it's £9 a session. You can pay for all six together at the end. And I ought to tell you about our rule. If you can't come, please let us know by six o'clock the evening before. Otherwise, we've got to charge you the full £42, and I hate that conversation.
+W: I'll remember. And is there anything I can do in the meantime? I'm going mad, sitting around.
+M: I'm not a therapist, but there's something that she tells everybody. Don't keep the arm still. Move it as far as it goes without hurting, several times a day. And at night, put a pillow under it, so that it doesn't hang down.
+W: A pillow. That's so simple. My husband wanted to put ice on it.
+M: That's for the first two days. After that, warmth's better. A hot-water bottle, for a quarter of an hour. But don't fall asleep on it.
+W: OK, I'll try that tonight. And do you think that I'll be able to work again next week?
+M: You'll have to ask her. But I can tell you what she'll say. She'll ask you to bring in your scissors and your hairdryer.
+W: My hairdryer? What for?
+M: She likes to see how people stand when they're working. With a violinist, it was the violin. She made him play for ten minutes, and we had the whole waiting room in there.
+W: Then I'd better bring somebody whose hair needs cutting. Are you free on Friday?
+M: I'm bald, madam. But I appreciate the offer.
+== form ONE WORD AND/OR A NUMBER | Moorside Physiotherapy: new patient
+| Surname | [[Haldane#Hərf-hərf: H, A, L, D, A, N, E.]] |
+| Injured part | right [[shoulder#Yeddi il əvvəl ayaq biləyi idi.]] |
+| Cause | painting a [[ceiling#İdman deyil, təmir. Dörd saat tavan boyayıb.]] |
+| Worst time | at [[night@It's at night that it's really bad#Gündüz dözmək olur.]] |
+| Occupation | [[hairdresser#Bütün günü qolu yuxarıda işləyir.]] |
+== notes ONE WORD AND/OR A NUMBER | Information for the patient
+- First appointment: [[Friday@Friday at noon#Sabah da yer var, amma çiyin üzrə mütəxəssis cümə günüdür.]] at noon
+- The practice is in the shopping centre, near a shop for [[candles/candle#İyi əvvəlcədən gəlir.]]
+- She should bring the prescription, her insurance card and a [[towel#Rentgen yoxdur.]]
+- At night, she should use a [[pillow#Qol aşağı sallanmasın deyə.]] to support her arm
+- She will be asked to show how she works, with scissors and a [[hairdryer#Skripkaçı da skripkası ilə gəlmişdi.]]
+
+@@ A plan of a botanical garden
+M=is:Gardener
+You will hear a gardener giving information to visitors at the entrance of a botanical garden.
+M: Good morning, ladies and gentlemen. Is that everybody? My name's Angus Bell, I'm the head gardener here at Lowther, and I've been here for so long that I planted some of the trees that you'll be sitting under.
+M: The garden was laid out in 1761, and the reason wasn't beauty. It belonged to a hospital. In those days, a doctor had to know his plants, because there wasn't anything else. If you took the wrong root, that was that. There's a story that they examined the students by blindfolding them and giving them leaves to smell. I tried that with our apprentices last week. One of them identified the sandwich in my pocket.
+M: You may wonder what a place like this is for nowadays. You can look at plants on a screen, after all. Well, we've got 8,000 different kinds here, and 340 of those no longer exist anywhere else in the wild. There's a little tree from St Helena, not much to look at. The last one on the island died in 2003, from a disease. We'd got a cutting. So if somebody asks what we do all day, I say that we're running an ark, and that it needs watering.
+M: What's giving us the most trouble at present is the weather. It isn't the heat, we could cope with that. It's that nothing comes at its proper time any more. The magnolias were in flower on the 20th of February this year. In my grandfather's notes, and he was the head gardener before me, it says the 11th of April. The flowers are out, and there isn't an insect in sight. We've got his notebooks going back to 1931, all in pencil. He'd have been astonished to learn that they're being used by climate scientists from three countries.
+M: As far as today's concerned, there are a few things that I'd ask of you. You can walk on the grass, please do, that's what it's there for. You can pick up whatever's lying on the ground, seeds and leaves and so on. But you mustn't pick anything, and I say that because last year, a lady wanted a souvenir for her window box and took the only flower of a plant that blooms once in nine years. She was terribly nice about it. I had to go and sit in the shed.
+M: Our café's in the old stables, outside the walls, so you'll need your ticket to get back in. And if you've got any questions about your plants at home, there's a colleague of mine at the information desk until one. Don't bring her the whole plant. A photograph will do. We had a cactus on the desk that took two people to carry.
+--- 16
+M: Right, have you all got a plan? You're standing at the entrance, on the right-hand side of it. The main path goes from here straight across to the other side, and in the middle, where it crosses the second path, there's the fountain. You'll come back to that again and again, so if you lose each other, that's where to meet.
+M: The first thing that you'll see is on your right, just after you've come in, above the path. It's a small building, and people always take it for the toilets. That's the seed bank. There are two million seeds in it, at minus 20 degrees. You can't go in, but there's a window.
+M: The hospital garden, the oldest part, is straight on, past the fountain, right at the other end of the main path. Every plant that's got a red label's poisonous, and every plant that's got a green one's a medicine. You'll notice that a good many of them have got both.
+M: If you turn right at the fountain and go up, you'll come to the palm house at the end of that path. It's the big glass one, from 1852. Leave your coat outside, it's 28 degrees in there, and if you wear glasses, you'll be blind for the first minute. We've got two tortoises in there. They're called Speed and Bump.
+M: If you go down from the fountain instead, you'll get to the pond. Now, most people turn round there. But in the bottom left-hand corner, behind the pond, there's something new. We've given that corner back to nature, no mowing, no cutting, nothing. We call it the Laboratory, and it's the untidiest place in the garden. In four years, 112 species have moved in by themselves. My wife says that it looks like my desk.
+M: And if you've got children, they'll want to climb something. That's allowed in one spot only, and that's the old beech in the top right-hand corner. It came down in the storm of 2013, and we've left it lying there. It's still alive, it's putting out leaves along the trunk. I've seen 30 children on it at once, and it doesn't seem to mind.
+M: That's enough from me. The bell rings at half past five. If you don't hear it, you'll be spending the night with Speed and Bump.
 == mcq
-Q The garden was originally created for >> Doctors had to be able to recognise them
-+ the training of doctors.
-- the pleasure of the public.
-- research in biology.
-Q Why are the dried plants useful to scientists? >> they can tell us how the climate has changed
-+ They give information about changes in the climate.
-- They can be used to make new medicines.
-- They show how Charles Darwin worked.
-Q How has the garden reacted to the dry summers? >> we've begun to replace some of our old favourites with plants from the Mediterranean
-+ It has introduced plants that need less water.
-- It waters the grass only at night.
-- It is closed on very hot days.
-Q What advice does Margaret give to gardeners? >> But the dead stems are where the insects spend the winter
-+ They should not cut down plants in autumn.
-- They should grow more plants for insects.
-- They should tidy their garden in March and in autumn.
+Q Why was the garden originally created? >> It belonged to a hospital // Gözəllik üçün deyil. ~ train doctors = a doctor had to know his plants
++ to help to train doctors
+- to give patients a place to rest
+- to grow food for the poor
+Q Why does Angus call the garden an ark? >> 340 of those no longer exist anywhere else in the wild // ~ disappeared = no longer exist
++ It contains species that have disappeared elsewhere.
+- It was damaged by a flood.
+- It also keeps rare animals.
+Q What problem does Angus describe? >> nothing comes at its proper time any more // İstinin özü problem deyil. ~ too early = 20th of February
++ Some plants flower too early.
+- The summers are too hot for the trees.
+- There is not enough water.
+Q What does he say about his grandfather's notebooks? >> they're being used by climate scientists from three countries // ~ research = climate scientists
++ They have become valuable for research.
+- They are difficult to read.
+- They have been published as a book.
+Q What are visitors not allowed to do? >> But you mustn't pick anything // Ot üstündə gəzmək, yerdəkiləri götürmək olar. ~ cut = pick
++ cut flowers
+- walk on the grass
+- collect seeds from the ground
 == map garden | Label the map below. Choose the correct letter, A-H.
-glasshouse = B >> It's at the very end of it, at the top of the map
-rose garden = D >> along the path to the left, until you can't go any further
-Japanese garden = F >> It's in the bottom left-hand corner of the map
-children's garden = E >> it's immediately on your right, above the path
-plant shop = H >> It's in the bottom right-hand corner, below the entrance
-oldest tree = A >> It's in the top left-hand corner
+seed bank = E >> on your right, just after you've come in, above the path // Girişdən dərhal sonra sağda, cığırın üstündə: E.
+hospital garden = D >> right at the other end of the main path // Fəvvarədən düz, əsas cığırın sonu: D.
+palm house = B >> If you turn right at the fountain and go up // Yuxarı cığırın sonu: B.
+the Laboratory = F >> in the bottom left-hand corner, behind the pond // Aşağı sol künc: F. Gölməçənin özü G-dir.
+tree for climbing = C >> the old beech in the top right-hand corner // Yuxarı sağ künc: C.
+x: A
 
-@@ Preparing for a debate about zoos
-A=em:Freya, B=mi:Jack
-You will hear two students called Freya and Jack preparing for a class debate about zoos.
-A: So, Jack, we've got to argue that zoos should be closed. Is that what you actually believe?
-B: No, not really. I've loved zoos since I was little. But it's a good exercise. You learn more when you have to defend something that you don't agree with.
-A: I'm the other way round. I've always felt uncomfortable in them. OK, what's our best argument?
-B: I thought we'd start with animals that suffer. There are those videos of bears walking in circles.
-A: That's powerful, but the other side will say that those are bad zoos, and that good ones are different. I'd start with something that applies to all of them.
-B: Such as?
-A: Well, zoos say that they exist to save endangered species. But if you look at the animals that they keep, only about one in five belongs to an endangered species. The rest are there because people like to look at them.
-B: That's a really strong point. It uses their own argument against them. Let's open with that.
-A: Then education. They all claim that visitors learn something. Is there any evidence?
-B: There's one big American study that says so. But I read a criticism of it. They'd only asked people if they thought that they'd learned something. They didn't test them.
-A: So it's an opinion, not a result. Brilliant. Can you find the reference?
-B: I've got it here. What about cost? It's incredibly expensive to keep an elephant in Europe. I read that it costs about 50 times more than protecting one in Africa.
-A: Is that figure reliable?
-B: It comes from an organisation that campaigns against zoos.
-A: Then I'd rather not use it. If they ask us where it's from, we'll look silly.
-B: Yes, you're right. Leave it out.
+@@ A debate about zoos
+W=mi:Harriet, M=fa:Joss
+You will hear two students, Harriet and Joss, preparing for a debate about zoos.
+W: So, Joss, on Thursday we've got to argue that zoos should be closed. Are you ready?
+M: I've got a small problem. I had an annual ticket when I was a child.
+W: So did I! That's no bad thing. If you've never liked something, you can't argue against it properly. Where do we start?
+M: With the elephants, I'd say. In the wild, they walk up to 50 kilometres a day. In an average zoo, they've got about as much room as two tennis courts. And they live for half as long.
+W: Careful. I looked that up. The figure about how long they live is from a study of 2008. In many places, it's got better since then. If the others know that, we'll look like fools.
+M: Oh. So what do we say?
+W: The truth. It used to be half as long, it's better today, and it's still less. That's enough. It's stronger, in fact, because nobody can pull it to pieces.
+M: All right. And then they'll come along with the children. "My daughter's never seen a real lion." What do we say to that?
+W: There've been studies on what children learn there. They asked them before and afterwards. About a third had learnt something, and for the majority, it had made no difference. And some knew less than before.
+M: Less?
+W: They'd seen a polar bear walking in circles, and they thought that that was what polar bears do.
+M: That's awful. That's the picture I'd finish with. It isn't only that they don't learn anything. They learn something that's wrong.
+W: That's strong. Yes. Now, the strongest argument on the other side, and we've got to face it, is breeding. There are species that'd be gone without zoos. The Arabian oryx, for instance.
+M: I know. I've been dreading that. What can we say?
+W: We can ask for figures. How many of the species in a zoo are endangered at all? In Europe, it's fewer than a quarter. And how many have been set free successfully? You could count them on your fingers.
+M: So we admit that it's worked, but that it's the exception.
+W: Exactly. And then we say, "If that's what it's for, you don't need giraffes next to the ice-cream stand."
 --- 26
-A: Now we need to think about what the other side will say, and prepare an answer to each point.
-B: OK. They'll definitely mention the Arabian oryx. It was extinct in the wild, and zoos bred it and put it back.
-A: We can't deny that. I think we should just accept it, and say that it's one of a very small number.
-B: Good. If we're honest about that, people will trust us on the rest. Then they'll say that animals live longer in zoos.
-A: That's true for some. But not for elephants. They live about half as long. So we answer with a counter-example.
-B: Right. And they'll say that city children would never see a wild animal without zoos.
-A: Hmm. That's the one that I find hardest. What do you think?
-B: I'd say that there are other ways now. There are films, and there's virtual reality. My little brother knows more about whales than I do, and he's never seen one.
-A: So, we offer an alternative. Good. And jobs? A big zoo employs hundreds of people.
-B: I'd simply say that it's not relevant. We're talking about whether something's right, not about whether it pays.
-A: I like that. And if they ask what would happen to all the animals tomorrow?
-B: That's a trick question. Nobody's saying that we should close them overnight. We should explain what we mean: no new animals, and the old ones live out their lives there.
-A: So we make our position clear. Perfect. Who's speaking first?
-B: You are. You actually believe it.
+M: I like that. But they'll ask us what we want instead. We can't just say "Shut them all down". Where are 800,000 animals supposed to go?
+W: That's right. We'd need a plan. I've sketched something out. Four steps. First, no more animals from the wild, and no more breeding of species that aren't in danger. So the numbers go down by themselves.
+M: Without anybody having to be put to sleep. Good. People would accept that. How long would it take?
+W: With elephants, about 50 years. So that's no revolution, it's a retirement. And second, the ones that are left get more room. If you've only got ten species and not 300, you've got plenty of space.
+M: And which ten?
+W: The ones from your own region. That's my favourite part. A zoo in Scotland would have wild cats, and beavers. Nobody's ever seen a wild cat, and they're practically extinct. Two miles from the entrance!
+M: That's clever. People would come out and look at their own hills in a different way.
+W: That's the idea. Third, the money. A new enclosure for elephants costs about £10 million. If you spent that on a national park in Kenya, you could protect a whole herd for 20 years.
+M: They'll say, "But nobody'd donate if they hadn't seen an elephant."
+W: Then we'll ask them how many people have donated money for dinosaurs. Children know all their names, and nobody's ever seen one.
+M: Harriet, that's brilliant! That's going to bring the house down. And number four?
+W: The keepers. They know more about those animals than any professor. They mustn't lose their jobs. They'd become guides, or researchers. If we leave them out, it'll look as if we'd forgotten them, and they'll be sitting in the audience. Two of them are coming.
+M: Then I'd say that at the very beginning. Who's going to speak first?
+W: You are. And tell them about your annual ticket. Bring it along, if you've still got it.
+M: It's got a photo on it. I'm six, and I've got a penguin on my head.
+W: That's perfect. Nobody'll be able to say that we hate animals. And I'll do the reply at the end, so I'll have to listen like a hawk. Shall we meet once more before Thursday?
+M: Wednesday evening? We could ask your flatmate to play the other side.
+W: She'd love to. She contradicts me all day long for nothing.
 == mcq
-Q What does Jack think about the debate? >> You learn more when you have to defend something that you don't agree with
-+ It is useful to argue against his own opinion.
-- It is difficult to find good arguments.
-- It should be about a different topic.
-Q Why does Freya not want to begin with animals that suffer? >> the other side will say that those are bad zoos
-+ The argument is not true of every zoo.
-- The videos are too shocking.
-- Everybody knows about it already.
-Q Which argument will they begin with? >> only about one in five belongs to an endangered species
-+ Zoos do not do what they claim to do.
-- Zoos are not popular with visitors.
-- Zoos are too small for large animals.
-Q What is the problem with the American study? >> They didn't test them
-+ It only collected people's opinions.
-- It was done a long time ago.
-- It included only a few people.
-Q Why do they decide not to mention the cost of keeping an elephant? >> It comes from an organisation that campaigns against zoos
-+ The source of the information is not neutral.
-- The figure is out of date.
-- It is not connected with their main argument.
-== match | How will the students answer each argument? Choose FIVE answers from the box.
-the Arabian oryx = admit that it is true >> I think we should just accept it
-length of life = mention an animal that does not fit >> So we answer with a counter-example
-city children = suggest something that could replace zoos >> I'd say that there are other ways now
-jobs = say that it is not important for the question >> I'd simply say that it's not relevant
-the animals' future = explain their idea more exactly >> We should explain what we mean
-x: ask the other side for evidence
-x: show a short film
+Q What does Harriet say about the study of 2008? >> In many places, it's got better since then // ~ out of date = it's got better since
++ Its figures are partly out of date.
+- It was not carried out properly.
+- Their opponents have never heard of it.
+Q What do some children learn in zoos? >> they thought that that was what polar bears do // ~ false idea = something that's wrong
++ They get a false idea of how animals behave.
+- They become afraid of wild animals.
+- They remember the names of many species.
+Q How do the students want to answer the argument about breeding? >> So we admit that it's worked, but that it's the exception // ~ rarely = exception
++ They will say that it is only rarely successful.
+- They will say that it has never worked.
+- They will not mention it.
+Q What would be the advantage of showing local animals? >> look at their own hills in a different way // ~ region = own hills
++ People would discover the nature of their own region.
+- They are easier to look after.
+- They need less space than elephants.
+Q Why do the students mention dinosaurs? >> nobody's ever seen one // ~ without seeing = nobody's ever seen
++ People can care about animals without seeing them.
+- Animals have always died out.
+- Children should visit museums instead.
+== notes ONE WORD ONLY | Plan for the debate
+- Suggest that no new animals should be taken from the [[wild@no more animals from the wild#Saylar öz-özünə azalacaq.]]
+- Compare the price of a new enclosure with the cost of a national [[park@a national park in Kenya#10 milyon funt ilə bir sürünü 20 il qorumaq olar.]]
+- Mention the future of the [[keepers#İşlərini itirməməlidirlər, ikisi tamaşaçılar arasında olacaq.]] early in the talk
+- Joss will begin and show his old annual [[ticket#Şəkildə başında pinqvin var.]]
+- Harriet's [[flatmate#Çərşənbə axşamı məşqdə qarşı tərəfi oynayacaq.]] will help them to practise
 
-@@ Lecture: where the alphabet comes from
-L=al:Lecturer
+@@ The story of the alphabet
+W=er:Lecturer
 You will hear part of a lecture about the history of the alphabet.
-L: Good morning. Nearly every alphabet in use today, from English to Arabic, and from Greek to Hindi, can be traced back to a single invention. It was made about 3,800 years ago, and the people who made it were probably workers in a mine who couldn't read.
-L: Let's go back a step. The Egyptians had been writing for more than a thousand years by then. But their system had hundreds of signs. Some stood for whole words, some for groups of sounds. It took years of training, and the few people who could do it, the scribes, had no reason at all to make it easier. Their skill was their power.
-L: In the Sinai Desert the Egyptians had mines, where they dug for a blue stone called turquoise. Many of the workers there came from Canaan, roughly today's Israel and Lebanon. They saw Egyptian writing on the walls of the temple every day. They couldn't understand it, but they liked the idea. And one of them, or a group of them, had a brilliant thought. You don't need a sign for every word. You only need one for every sound, and there aren't very many sounds.
-L: How did they choose the signs? They took the picture of an ox. In their language an ox was called "alef", so the picture stood for the first sound of that word. They took the picture of a house, which was "bet", for the sound B. Alef, bet: alphabet. If you turn a capital A upside down, you can still see the head of the ox with its two horns.
-L: For hundreds of years this was the writing of ordinary people. We find it scratched on rocks, and on tools. It was the Phoenicians who made it successful. They were traders, and their ships went all over the Mediterranean. If you're a merchant, you need something quick and simple for your lists. So, around 1000 BC, the alphabet travelled with the cargo.
-L: Then it came to the Greeks, probably in the eighth century. Now, the Phoenician alphabet had no vowels. In Semitic languages you can manage quite well without them. In Greek you can't. But there were some signs left over for sounds that the Greeks didn't have, such as "alef". So they used these for A, E, I and O. Some scholars have claimed that this made philosophy and democracy possible. That's an exaggeration, but it's true that a child could learn to read in a couple of years.
-L: From the Greeks it went to the Etruscans in Italy, and from them to the Romans. You may have wondered why we've got both C and K, for the same sound. It's because the Etruscans made no difference between the sounds K and G, and so they left the Romans in some confusion. The letter G was added later, by a man who, we're told, had once been a slave, and who opened the first school in Rome that charged a fee.
-L: For most of their history, the Romans wrote everything in capitals, without any spaces between the words. Small letters are the work of monks in the Middle Ages, because they're faster to write and they take up less space, and parchment was expensive. The spaces came from Ireland. For Irish monks, Latin was a foreign language, and they needed all the help they could get.
-L: And the last letter to be added to our alphabet was J. Until the 1500s it was just a decorative form of I. That's why the Latin name for Jupiter is written with an I.
-L: So the next time you write a shopping list, remember that you're using the invention of a few homesick miners, in the middle of a desert.
-== notes ONE WORD ONLY | The history of the alphabet
-## Origins
-- The alphabet was probably invented by people who worked in a [[mine]]
-- Egyptian writing was difficult, and gave scribes [[power]]
-- Each sign stood for one [[sound]]
-- The letter A comes from a picture of an [[ox@the picture of an ox]]
-## How it spread
-- Phoenician [[traders@They were traders]] took it around the Mediterranean
-- The Greeks used some of the signs for [[vowels]]
-- The letter G was added by a man who had been a [[slave]]
-## The Middle Ages and after
-- [[Monks@Small letters are the work of monks]] developed small letters in order to write faster
-- Irish writers introduced [[spaces@The spaces came from Ireland]] between words
-- The last new letter was [[J]]
+W: Good morning. You're all in possession of an extraordinary piece of technology, and most of you learnt to use it before you could tie your shoelaces. With 26 signs, you can write down anything that's ever been said, and a good deal that shouldn't have been. How did we get there?
+W: The first writing was invented by accountants. I'm sorry to have to tell you that. In Mesopotamia, around 3300 BC, somebody had to keep a record of how many sheep went into the temple. They pressed pictures into wet clay, a head, a jug, a sheep. And it took another 700 years until anybody had the idea of using it for a story. So literature's a by-product of bookkeeping.
+W: Those systems were difficult. The Egyptians had about 700 signs, and it took years to learn them all. The writers liked it that way. It was a profession, with a good salary and no heavy lifting. There's a text that was used in the schools for them, and it says, "Be a scribe. It saves you from work."
+W: The revolution came from people who couldn't read. About 1850 BC, there were foreign workers in the Sinai desert, in the turquoise mines. They'd come from Canaan, and they saw the splendid inscriptions of the Egyptians, and they couldn't understand a word. But they had a brilliant idea. They took a picture and used it only for the first sound of the word in their own language. The word for an ox was "alp", so the head of an ox stood for "a". The word for a house was "bet", and so a house stood for "b". Alp, bet. You can hear where that's going. All of a sudden, you needed fewer than 30 signs, and you could learn them in a week.
+W: If you turn a capital A upside down, by the way, you can still see the ox, with its two horns. It's been looking at you all your life.
+W: The Phoenicians, who were traders, took this alphabet with them all round the Mediterranean. It only had consonants. And when the Greeks adopted it, in the eighth century BC, they had some letters left over, for sounds that didn't exist in Greek. So they used them for the vowels. It was a kind of recycling. For the first time, you could write down exactly how something sounded, even if you'd never heard it before. Some scholars think that that's why we've got Homer.
+W: The Romans got it from the Etruscans, and they dropped whatever they didn't need. The letter Z was thrown out in about 300 BC, because it was considered ugly. When they needed it again 200 years later for Greek words, its place had been taken by G. So it had to go to the back of the queue, and that's where it's been standing ever since.
+W: And the small letters? They came much later. Capitals are made for a chisel, for stone. If you've got to copy an entire Bible with a goose feather, you want something that flows. Around the year 800, the emperor Charlemagne, who ruled over half of Europe, was annoyed that every monastery had its own handwriting, and nobody could read what the others had written. So he had a new one introduced, clear and round, with spaces between the words. That's more or less what you're reading today. He himself never properly learnt to write. It's reported that he kept a wax tablet under his pillow, and practised at night, when he couldn't sleep.
+W: Not everybody has an alphabet, of course, and not everybody needs one. Chinese children learn about 3,000 characters, and they aren't any worse at reading than ours are. The most elegant system of all, if you ask me, comes from Korea. King Sejong had it developed in 1443, so that ordinary people could read. The shape of each letter shows you what your tongue's doing when you say it. The nobility were furious. They called it "writing for the morning", because a clever person could learn it before lunch.
+W: Which brings me to my last point. Every time that writing got easier, somebody complained. I'd like you to remember that when you hear people groaning about little yellow faces in text messages. We started out with pictures, and perhaps we're on our way back. For next week, send me a message without a single word in it. I'll try to read it out in class.
+== notes ONE WORD ONLY | The story of the alphabet
+## The first writing
+- It was first used in order to count [[sheep#Məbədə girən qoyunların uçotu. Ədəbiyyat 700 il sonra.]]
+- In Egypt, writing was a well-paid [[profession#Yazıçılar onun çətin olmasını istəyirdi. ~ well-paid = good salary]]
+## The first alphabet
+- It was developed by foreign workers in [[mines/mine@in the turquoise mines#Onlar misirlilərin yazısını oxuya bilmirdi.]] in the Sinai desert
+- The letter A was originally the head of an [[ox#Tərsinə çevirsən, iki buynuzu görünür.]]
+- The Greeks were the first to have letters for [[vowels/vowel#Artıq qalan hərfləri istifadə ediblər.]]
+- The Romans once removed the letter Z because they thought that it was [[ugly#Sonra əlifbanın axırına düşüb.]]
+## Small letters
+- They are easier to write with a [[feather#Böyük hərflər daş üçün idi. ~ easier to write = flows]]
+- Charlemagne wanted all [[monasteries/monastery@every monastery had its own handwriting#Heç kim başqasının yazısını oxuya bilmirdi.]] to use the same handwriting
+## Other systems
+- In the Korean alphabet, the letters show the position of the [[tongue#Hərfi deyəndə dil necə durur.]]
+- The lecturer compares modern messages with the [[pictures/picture@We started out with pictures#Bəlkə də geri qayıdırıq.]] of the earliest writing
