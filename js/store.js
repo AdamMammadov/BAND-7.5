@@ -1,8 +1,8 @@
 import { day, addDays, uid } from './util.js';
 
-const DEF = {
+export const DEF = {
   set: { key: '', key2: '', model: '', theme: 'auto', target: 7.5, exam: '', name: '', newWords: 15, voice: 'en-GB', rate: 1, size: 18 },
-  hist: [], stats: {}, errors: [], cards: {}, notes: [], draft: {}, log: {}, essays: [], talks: [], chat: [], gen: [], tr: {}, seen: {}, read: {}, done: {}, why: {}, heard: {}, level: '', mock: null, plan: {}, gram: {}, voc: {}, vsize: []
+  hist: [], stats: {}, errors: [], cards: {}, notes: [], draft: {}, log: {}, essays: [], talks: [], chat: [], gen: [], tr: {}, seen: {}, read: {}, done: {}, why: {}, heard: {}, level: '', mock: null, plan: {}, gram: {}, voc: {}, vsize: [], rev: {}
 };
 export const S = structuredClone(DEF);
 
@@ -37,7 +37,14 @@ function merge(s) {
 
 let t;
 export const flush = () => { clearTimeout(t); t = 0; localStorage.removeItem('band75-tail'); return db ? req('kv', 'readwrite', o => o.put(structuredClone(S), 'state')).catch(console.warn) : null; };
-export function save() { if (!t) t = setTimeout(flush, 250); }
+let told = () => 0;
+export const onSave = f => (told = f);
+export function save() { told(); if (!t) t = setTimeout(flush, 250); }
+export const kv = {
+  get: k => req('kv', 'readonly', o => o.get(k)),
+  put: (k, v) => req('kv', 'readwrite', o => o.put(v, k)),
+  del: k => req('kv', 'readwrite', o => o.delete(k))
+};
 /* a write to IndexedDB can be cut when the page closes, so the last change also goes to localStorage */
 const bye = () => {
   if (!t) return;
@@ -66,12 +73,14 @@ export function restore(txt) {
   merge(j.state);
   S.set.key ||= key;
   S.set.key2 ||= key2;
+  told();
   flush();
 }
 export function wipe() {
   const { key, key2 } = S.set;
   Object.assign(S, structuredClone(DEF));
   Object.assign(S.set, { key, key2 });
+  told();
   flush();
 }
 

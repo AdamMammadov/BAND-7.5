@@ -1,3 +1,4 @@
+import { linked } from '../sync.js';
 import { $, $$, esc, day, addDays } from '../util.js';
 import { S, save, band, overall, streak, dueCards } from '../store.js';
 import { TAGS } from '../quiz.js';
@@ -81,7 +82,7 @@ export default async function (el) {
   const known = bs.some(Boolean);
   el.innerHTML = `
   <header class="top"><h1>${full ? `Təxmini ümumi balın: ${overall(bs).toFixed(1)}` : known ? 'Davam edək' : 'Haradan başlayaq?'}</h1>
-    <p>${full ? 'Son nəticələrinə əsasən. Rəsmi bal deyil, istiqamət üçündür.' : known ? 'Şkalada hələ görünməyən bölmələrdən bir test həll et, ümumi bal hesablansın.' : 'Əvvəl 30 suallıq səviyyə testini keç, sonra bir reading və bir listening hissəsi həll et. Balların bu şkalada görünəcək.'}</p>
+    <p>${full ? 'Son nəticələrinə əsasən. Rəsmi bal deyil, istiqamət üçündür.' : known ? 'Şkalada hələ görünməyən bölmələrdən bir test həll et, ümumi bal hesablansın.' : 'Əvvəl 30 suallıq səviyyə testini keç, sonra bir reading və bir listening hissəsi həll et. Balların bu şkalada görünəcək.'}</p>${linked() ? '' : `<p><a href="#/settings">${known ? 'Telefonda və planşetdə də buradan davam et' : 'Başqa cihazda işləmisən? Nəticələrini bura gətir'}</a></p>`}
     ${known || S.level ? '' : '<p class="row"><a class="btn" href="#/level">Səviyyə testi</a><a class="btn ghost" href="#/strategy/s-plan">12 həftəlik plan</a></p>'}</header>
   ${ruler()}
   <div class="figs"><div><b>${streak()}</b>gün ardıcıl</div><div><b>${log.min || 0}</b>dəqiqə bu gün</div><div><b>${dueCards().length}</b>söz təkrar gözləyir</div>${left !== null && left >= 0 ? `<div><b>${left}</b>gün imtahana qalıb</div>` : `<div><a href="#/settings">İmtahan tarixini yaz</a></div>`}</div>

@@ -1,8 +1,9 @@
-import { $, $$, icon, esc } from './util.js';
+import { $, $$, icon, esc, toast } from './util.js';
 import { S, load, track } from './store.js';
 import { hide } from './pop.js';
 import { openDock } from './dock.js';
 import { hush } from './speech.js';
+import * as cloud from './sync.js';
 
 const NAV = [
   ['', 'home', 'Bu gün'], ['mock', 'clock', 'Tam imtahan'], null,
@@ -30,10 +31,12 @@ function shell(cur) {
 async function go() {
   const [name = '', ...args] = decodeURIComponent(location.hash.replace(/^#\/?/, '')).split('/');
   const me = ++turn, before = last;
+  if (name === 'sync') { history.replaceState(null, '', '#/settings'); return pair(args[0]); }
   let done;
   last = new Promise(r => (done = r));
   leave?.();
   leave = null;
+  if (cloud.settle()) theme();
   hide();
   hush();
   const cur = name === 'test' || name === 'dictation' ? (args[0]?.startsWith('R') ? 'reading' : args[0]?.startsWith('L') ? 'listening' : '') : name;
@@ -59,6 +62,13 @@ async function go() {
   scrollTo(0, 0);
 }
 export const refresh = go;
+/* opened by the QR code of another device: the code leaves the address bar at once */
+async function pair(token) {
+  let msg;
+  try { await cloud.join(token || ''); theme(); msg = 'Bu cihaz qoşuldu, nəticələrin gəldi'; } catch (e) { msg = e.message; }
+  await go();
+  toast(msg);
+}
 
 export function theme() {
   const t = S.set.theme;
@@ -69,6 +79,8 @@ export function theme() {
 }
 
 await load();
+theme();
+await cloud.start(() => { theme(); go(); });
 theme();
 addEventListener('hashchange', go);
 addEventListener('online', () => shell(location.hash.slice(2).split('/')[0]));

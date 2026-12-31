@@ -51,9 +51,14 @@ Sonra `http://localhost:8000` ünvanını aç. `index.html` faylını birbaşa i
 1. [aistudio.google.com/apikey](https://aistudio.google.com/apikey) ünvanında pulsuz Gemini açarı yarat.
 2. Saytda Ayarlar, AI müəllim bölməsinə yapışdır, "Saxla və yoxla" bas.
 
-Açar yalnız brauzerdə qalır. Onu heç vaxt bu repoya yazma. Pulsuz planda gündəlik limit var, dolanda ertəsi gün açılır.
+Açar brauzerdə, cihazları qoşsan həm də şifrələnmiş nüsxədə qalır. Onu heç vaxt bu repoya yazma. Pulsuz planda gündəlik limit var, dolanda ertəsi gün açılır.
 
-Nəticələr brauzerin yaddaşındadır. Başqa cihaza keçmək üçün Ayarlar bölməsindən ehtiyat nüsxəni yüklə və orada bərpa et.
+Nəticələr brauzerin yaddaşındadır. Bütün cihazlarda eyni olsun deyə Ayarlar bölməsində cihazları qoş:
+
+1. Kompüterdə GitHub-da yalnız "gist" icazəsi olan kod yarat (Ayarlardakı link hazır səhifəni açır) və yapışdır.
+2. Çıxan QR kodu telefonun və planşetin kamerası ilə skan et.
+
+Nəticələr sənin GitHub hesabında gizli gist faylında şifrələnmiş saxlanılır, hər cihaz öz dəyişikliyini ora əlavə edir. Offline işlədiklərin internet gələndə göndərilir. İstəsən, Ayarlardan ehtiyat nüsxəni fayl kimi də yükləyə bilərsən.
 
 ## Dəyişiklik edəndə
 

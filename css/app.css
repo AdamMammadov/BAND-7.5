@@ -337,6 +337,7 @@ html{scroll-padding-bottom:90px}
 @media(max-width:480px){.pies{gap:10px}.rule{margin-top:92px}.q.row{align-items:flex-start}.figs{gap:12px 26px}.figs b{font-size:28px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media print{#side,#tabs,#fab,#dock,.player,button{display:none!important}body{display:block}}
+.qr{background:#fff;width:min(260px,100%);border:1px solid var(--line,#ddd)}.qr svg{display:block;width:100%;height:auto}
 .steps{margin:0 0 16px;padding-left:20px}.steps li{margin:6px 0}
 #km .ok{color:var(--blue-ink)}
 #fresh{position:fixed;left:50%;top:12px;transform:translateX(-50%);z-index:70;box-shadow:0 6px 24px rgba(0,0,0,.25)}
