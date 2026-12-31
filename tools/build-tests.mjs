@@ -2,6 +2,13 @@
    Notes added by enrich (explanations, paraphrase pairs) live in src/notes/*.json and are merged here. */
 import zlib from 'node:zlib';
 import fs from 'node:fs';
+
+/* whole files only: the recorder reads them while this runs */
+function put(f, text) {
+  if (fs.existsSync(f) && fs.readFileSync(f, 'utf8') === text) return;
+  fs.writeFileSync(f + '.tmp', text);
+  fs.renameSync(f + '.tmp', f);
+}
 const root = new URL('../', import.meta.url).pathname;
 const V = { em: 'bf_emma', is: 'bf_isabella', al: 'bf_alice', li: 'bf_lily', ge: 'bm_george', le: 'bm_lewis', da: 'bm_daniel', fa: 'bm_fable', he: 'af_heart', be: 'af_bella', sa: 'af_sarah', ae: 'af_aoede', ko: 'af_kore', no: 'af_nova', mi: 'am_michael', fe: 'am_fenrir', pu: 'am_puck', er: 'am_eric', li2: 'am_liam' };
 const ROM = ['i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x', 'xi'];
@@ -175,7 +182,7 @@ for (const [dir, out, fn] of [['listening', 'l', listening], ['reading', 'r', re
   if (!only.length || only.includes(t.id)) for (const p of problems) { console.log('ERR', p); process.exitCode = 1; }
   if (dir === 'listening') t = ready(t);
   if (!t) continue;
-  fs.writeFileSync(`${root}data/${out}/${t.id}.json`, JSON.stringify(t));
+  put(`${root}data/${out}/${t.id}.json`, JSON.stringify(t));
   const tags = p => [...new Set(p.groups.map(g => g.tag))];
   const min = t.skill === 'listening' && Math.round((t.parts.reduce((s, p, i) => { const { v = 1, t: x } = JSON.parse(fs.readFileSync(`${root}audio/t/${t.id}-${i + 1}.json`)); return s + (x.at(-1)[1] + 31) / [0.9, 1.12, 1][v - 1]; }, 0) + 45 + 3 * 70 + 120) / 60);
   index.push({ id: t.id, title: t.title, skill: t.skill, kind: 'full', level: t.level, ...(t.hard ? { hard: true } : {}), ...(t.rev ? { rev: t.rev } : {}), ...(min ? { min } : {}), parts: t.parts.map(p => ({ title: p.title, words: p.words, tags: tags(p), n: p.groups.reduce((s, g) => s + (g.t === 'gap' ? Object.keys(g.a).length : g.t === 'multi' ? 2 : g.items.length), 0) })) });
@@ -195,10 +202,10 @@ function ready(t) {
     return t;
   }
   fs.mkdirSync(`${root}next`, { recursive: true });
-  fs.writeFileSync(next, JSON.stringify(t));
+  put(next, JSON.stringify(t));
   wait.push(t.id);
   try { const old = JSON.parse(fs.readFileSync(now)); return old.parts.every((p, i) => fs.existsSync(mp3(i + 1))) ? old : null; } catch { return null; }
 }
-fs.writeFileSync(`${root}data/bank.json`, JSON.stringify(index));
+put(`${root}data/bank.json`, JSON.stringify(index));
 if (wait.length) console.log('no audio yet:', wait.join(' '));
 console.log(index.length, 'tests,', index.reduce((s, t) => s + t.parts.length, 0), 'parts');

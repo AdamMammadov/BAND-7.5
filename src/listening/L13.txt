@@ -1,199 +1,203 @@
-# L13 | Moving abroad, a theatre tour, a robotics group and the story of maps
-@@ Opening a gym membership
-M=pu:Trainer, W=sa:Customer
-You will hear a conversation between a woman and an employee at a gym about joining.
-M: Hi, welcome to Peak Gym. Can I help you?
-W: Yes, I'm thinking about joining, but I've got a few questions first.
-M: Sure. Take a seat. Have you been a member of a gym before?
-W: Yes, in Canada. I moved here in January, for my work. I'm a nurse at the children's hospital.
-M: Oh, great. Then you'll be glad to hear that hospital staff get 15 per cent off.
-W: Really? Nobody told me that. That's good news.
-M: You just need to show your staff card. Now, let me tell you about the memberships. There are three types. The first is called Basic. It's £25 a month, and you can come any time before 4 in the afternoon, from Monday to Friday.
-W: That might not work. I'm often on the day shift.
-M: Then there's Standard, which is £38. With that one you can come at any time, and it includes the swimming pool.
-W: And the third?
-M: That's Premium, at £52. You get everything in Standard, plus all the classes, and one massage a month.
-W: A massage! That's tempting. But I don't think I'd have time for classes. Let's say Standard.
-M: Good choice. Most people take that one.
+# L13 | Sending belongings abroad, behind the scenes of a theatre, a robot for a competition and the story of maps | rev2
+
+@@ Sending belongings abroad
+W=li:Agent, M=le:Customer
+You will hear a telephone conversation between a man who is moving to another country and an agent of a shipping company.
+W: Longhaul Shipping, Danuta speaking.
+M: Hello. I'm moving to New Zealand, and I'd like to know what it'd cost to send some of my things over there.
+W: Then you've got a long way to go. Whereabouts in New Zealand?
+M: Wellington, to start with. I've got a job at the hospital there. I'm a radiographer.
+W: How exciting. And when are you leaving?
+M: I fly out on the 3rd of September. But I shan't have a flat to begin with, so there's no hurry.
+W: That's good, because by sea, it takes between ten and 12 weeks. If we picked your things up in the middle of August, you'd have them by the beginning of November.
+M: That'd suit me perfectly. I'd rather they came too late than too early.
+W: How much have you got? Are we talking about a whole household?
+M: No, no. I'm selling the furniture. It's nine boxes at the moment. Then there's my bike, and a painting that I couldn't bear to leave behind.
+W: So nine boxes and two extra pieces. Is the painting valuable?
+M: It's by my sister. She'd say it was.
+W: Then we'd build a wooden crate for it. That's £55 extra, but I wouldn't risk it otherwise. And what's in the boxes, roughly? I need that for customs.
+M: Books, mainly. Clothes, kitchen things. And a tent.
+W: Aha. The tent. And the bike. Now you're going to think that I'm pulling your leg, but they've got to be clean. And I mean spotless. If there's any soil on the tyres or on the tent pegs, they'll take it apart at the border, and you'll pay for it.
+M: Soil? Seriously?
+W: They're terrified of anything that might harm their plants. We had a customer whose football boots cost him 200 dollars.
+M: I'll get out the toothbrush, then. My bike's been through every puddle in Wales.
+W: And could I take your name?
+M: It's Gareth Bevington. B, E, V, I, N, G, T, O, N.
 --- 6
-M: I'll fill in the form with you. What's your name?
-W: It's Megan Doyle. D-O-Y-L-E.
-M: And your address, Megan?
-W: 9 Quarry Lane.
-M: Is that Q-U-A-R-R-Y?
-W: That's it.
-M: And could I have the name of someone we can call in an emergency?
-W: Yes. My sister, Alice. Her number's 07700 946 281.
-M: 946 281. Thanks. Do you have any injuries, or any health problems?
-W: I hurt my knee last year, skiing. It's a lot better, but I have to be careful when I run.
-M: OK, I'll write that down. Your left knee or your right one?
-W: The left. 
-M: And what would you like to achieve? Do you want to lose weight, or get stronger?
-W: Neither, really. My problem's sleep. When you work shifts it's a mess. My doctor said that regular exercise would help me to sleep better.
-M: She's right. We hear that a lot. So I'll write "better sleep" as your goal. Now, the first session with a trainer is free. When would you like to do that?
-W: I'm off on Friday. Is there anything in the morning?
-M: 10:15?
-W: Perfect.
-M: That'll be with Hassan. He's very good with injuries. Please bring a towel, and your own water bottle. We don't sell plastic ones any more.
-W: Fine. And is there a joining fee?
-M: There is normally, it's £30, but we're not charging it this month. You just pay the first month today.
-W: Lovely. And if I want to leave?
-M: You need to tell us 30 days before, in writing. An email's fine.
-W: Great. Where do I sign?
-== notes ONE WORD AND/OR A NUMBER | Peak Gym: types of membership
-- Customer's job: [[nurse]]
-- Hospital staff receive a discount of [[15/fifteen]]%
-- Basic: £25 a month; use before [[4/four@any time before 4]] pm on weekdays
-- Standard: £38 a month; includes use of the [[pool]]
-- Premium: £52 a month; includes classes and a [[massage]] every month
-== form ONE WORD AND/OR A NUMBER | New member
-| Name | Megan [[Doyle]] |
-| Address | 9 [[Quarry]] Lane |
-| Injury | left [[knee]] |
-| Goal | better [[sleep@I'll write "better sleep"]] |
-| First session | Friday at 10:15; bring a [[towel]] and a water bottle |
+W: So, for what you've described, that'd come to about one and a half cubic metres. By sea, it's £620, with the crate it'd be 675. By air, you'd have it in a week, but then we're talking about 2,900.
+M: By sea, please. I'm not that fond of my saucepans. Does the price include everything? Collecting it from here, and delivering it to the door over there?
+W: It's collected from your home, that's included. At the other end, it goes to our warehouse in Wellington. If you want it brought to your flat, that's another 90 dollars, and you pay that over there.
+M: I'll be able to borrow a van. What about insurance?
+W: It's three per cent of the value. So if you say that it's all worth £4,000, that'd be 120. You'd have to make a list, with a price for every item. And please put what it'd cost to replace it, and not what you paid for it in 1995.
+M: That's a good tip. And what's not allowed? Can I pack anything I want?
+W: No food, no plants, nothing made of untreated wood. No batteries, that's important, they've caused fires on ships. So take them out of everything, out of torches and toys. And medicines have to go in your hand luggage.
+M: I've got some honey from my father's bees. I was going to take that as a present.
+W: I'm so sorry. That's right at the top of the list. They'd take that away from you, whether it's in a box or in your pocket.
+M: What a shame. He'll have to come and visit me without it. And do I pack the boxes myself?
+W: You can, but don't close them. When our driver comes, he's got to have a quick look inside, and then he seals them in front of you. And don't make them too heavy. Twenty-five kilos, not more. That's about 30 books.
+M: Then I'll need more than nine boxes, I'm afraid.
+W: Everybody does. We've got special ones, double thickness. I can send you a dozen for £36. The ones from the supermarket collapse if they get damp.
+M: Yes, let's do that. When would I have to decide?
+W: The ship leaves Southampton on the 19th of August. So I'd need your signature by the 5th, and the driver'd come on the 14th or 15th.
+M: The 14th's my leaving party. The 15th would be better.
+W: The 15th, then. In the afternoon, I should think.
+M: Definitely in the afternoon.
+W: And one last piece of advice. Write your new telephone number on every box, inside as well as outside. And take a photograph of each one before it's closed. In November, you won't have the faintest idea what's in which.
+M: I don't even know now. Thanks very much, Danuta.
+== form ONE WORD AND/OR A NUMBER | Longhaul Shipping: enquiry
+| Destination | Wellington, New Zealand |
+| Customer's place of work | [[hospital#Rentgen mütəxəssisidir.]] |
+| To be sent | [[9/nine@It's nine boxes at the moment#Üstəlik velosiped və rəsm.]] boxes, bicycle and a [[painting/picture#Bacısı çəkib, taxta qutuda gedəcək.]] |
+| Warning | tent and bicycle must be free of [[soil/earth#Bitkilərə zərər verə bilər deyə sərhəddə yoxlayırlar. ~ free of = clean]] |
+| Name | Gareth [[Bevington#Hərf-hərf: B, E, V, I, N, G, T, O, N.]] |
+== notes ONE WORD AND/OR A NUMBER | Details
+- For the insurance, the customer needs a [[list#Hər əşya üçün yenisinin qiyməti ilə.]] with prices
+- Do not pack any food, plants or [[batteries/battery#Gəmidə yanğına səbəb olub.]]
+- His present, some [[honey#Atasının arılarından.]], cannot be taken to New Zealand
+- Maximum weight of a box: [[25/twenty-five@Twenty-five kilos, not more#Təxminən 30 kitab.]] kilos
+- The driver will collect everything on [[15th/15/the 15th@The 15th, then#Ayın 14-də vida gecəsi var.]] August
 
-@@ A tour of a theatre
-S=al:Tour guide
-You will hear a guide talking to a group of visitors at the beginning of a tour of a theatre.
-S: Good afternoon. Welcome to the Alexandra Theatre. My name's Frances, and I've worked here for 22 years, first as an actor, then in the box office, and now as your guide.
-S: The theatre was built in 1897. What's unusual is who paid for it. Most theatres of that time were built by rich businessmen. This one was paid for by the workers of the local shoe factory. Each family gave a penny a week for six years. That's why, if you look up, you'll see boots and shoes in the decoration on the ceiling.
-S: It's had its difficult moments. In 1941 a bomb fell in the street outside, but all we lost was a few windows. The real disaster was in 1963, when a cleaner found that the roof was full of insects, which had eaten most of the wood. The theatre was closed for five years.
-S: You'll notice as we walk round that the seats in the cheapest part, right at the top, are very close together, and that there's a separate entrance for them at the side. In those days, people who had bought expensive tickets didn't want to meet the others. We don't use that entrance any more, but we've kept it, to show how things were.
-S: People always ask about the ghost. I've never seen one myself. The story is that an actor who died here in 1911 walks around at night. In fact, it was the manager who invented it, in the 1920s, because he couldn't sell enough tickets. And it worked.
-S: A question I like better is what makes the sound so good. An engineer came to measure it a few years ago. He thought it would be the shape of the walls. But it turned out to be something under your feet. There's an empty space below the floor, and it works just like the body of a violin.
+@@ Behind the scenes of a theatre
+M=fa:Technician
+You will hear the technical manager of a theatre welcoming visitors on an open day.
+M: Hello, everyone. Can you all find a place to stand? Careful with that rope, please, there's a cloud hanging on the end of it. My name's Barnaby Croft, I'm the technical manager here at the Alhambra, and that means that if you ever notice me, I've done something wrong.
+M: We do this twice a year, and it's the only time that the audience gets to see the back of the scenery. I used to be afraid that it'd spoil the magic. But it's the other way round. If you know that the storm's made by two students shaking a sheet of metal, you listen to it quite differently.
+M: The house was opened in 1898, and it's got the best acoustics in the north. For a long time, people put that down to the architect's genius. Then, in 2004, we had to take up the floor of the stalls, and underneath it we found about 600 empty wine bottles, all lying in sand, with their necks pointing the same way. Some experts from the university were here for weeks. They say that it can't possibly make any difference. We put every single one back.
+M: What people often want to know's how a play gets on to the stage. Well, you probably imagine that it begins with the actors. When the actors have their first rehearsal, we've been at it for four months. The designer's built a model by then, one to 25, with little people in it, and we've sat round it and argued. She wants a staircase that turns. I say that it weighs two tons. She says, "Can't you make it lighter?" And then we find a way. Those arguments are the best part of the job.
+M: Now, the money. A ticket costs £28 on average, and it'd have to be 61 if we didn't get any support. The city gives us some, and it's a bit less each year. So we've had to find other ways. We used to throw the scenery away after the last performance. Now we hire it out. A theatre in Denmark's got our forest at the moment, and our castle's in a film. It brings in enough to pay for three apprentices. And there's a waiting list for the wedding dress from Act Four, but I'd better not go into that.
+M: You're allowed to go nearly everywhere today. There's just one thing I'd ask of you, and actors are deadly serious about it. Don't whistle. It isn't only superstition. In the old days, the men who pulled the ropes were sailors, and they gave each other signals by whistling. If you whistled for fun, you might have had a sandbag on your head. We've got headsets now, but if you do it today, you'll still have to go outside, turn round three times and ask to be let in again.
 --- 16
-S: Let me tell you what we'll be seeing today. There are five stops.
-S: First, the stage. You'll be able to stand on it and look out at 900 empty seats, and I promise you'll feel nervous. Please don't touch any of the ropes at the side, though. They hold up some very heavy things.
-S: Then we'll go down to the costume store. There are about 4,000 costumes there. A few of them are out for you to try on, and that's when I'd get your phone ready, because everyone wants a picture.
-S: After that it's the workshop, where the scenery's made. They're building a ship at the moment, for the show at Christmas. It's noisy in there and there's dust in the air, so if you've got asthma you might prefer to wait outside.
-S: Next come the dressing rooms. We can only look at one of them, because the others are being used. The mirrors have got signatures on them. Every actor who's played a leading role here has written their name, and there are some very famous ones. See how many you can find.
-S: And we finish in the old bar. It's been closed to the public since 1970, and it looks exactly as it did then. The menu's still on the wall, and you could have dinner for the price of a chocolate bar. That's where you'll get your tea and cake.
-S: The tour takes about an hour and a half. There's no lift, I'm afraid, and there are quite a lot of stairs. Is everybody happy with that? Then follow me.
+M: You can go round by yourselves, and there's someone in every place who'll answer your questions. Let me tell you what you'll find.
+M: Up on the fourth floor's the costume store. There are 7,000 pieces in there, and every one's been worn by at least three different people. If you look inside a collar, you'll see the names, one under the other, some of them quite famous. Mrs Abara'll show you. Please don't try anything on, the older ones are held together by hope.
+M: On the same floor, at the end of the corridor, is the wig room. I'd recommend that to anyone with patience. It takes six weeks to make a single wig, every hair's knotted in by hand, and Yvette will let you try to do one. I managed four hairs in ten minutes, and then I needed a lie-down.
+M: Down in the basement's the workshop. I've got to be strict about that. You'll need a helmet, and children under ten can't go in, not even on somebody's shoulders. They're building a ship at the moment. It's going to sink every evening from the 12th of October, and twice on Saturdays.
+M: Then there's the lighting box, right at the back of the auditorium. It's tiny, so it's four people at a time. But if you've got children with you, that's the one they'll remember. Kwame lets them press a button, and it's evening. Then they press another one, and it's snowing.
+M: And if you've had enough of stairs, go to the green room. That's where the actors sit when they're waiting. It isn't green, and nobody knows why it's called that. There's coffee in there, and two of the actors'll be reading from the new play at three. They haven't quite learnt it yet, so you'll be hearing something that's never been heard before. And possibly never will be again.
+M: Right, off you go. The exits are there and there. And if anybody finds a small brown dog, he isn't lost. He's in Act Two.
 == mcq
-Q Who paid for the theatre to be built? >> paid for by the workers of the local shoe factory
-+ ordinary working people
-- a group of businessmen
-- the owner of a shoe factory
-Q Why did the theatre have to close in 1963? >> the roof was full of insects
-+ The roof had been damaged by insects.
-- It had been hit by a bomb.
-- There was a fire in the building.
-Q Why was there a separate entrance at the side? >> people who had bought expensive tickets didn't want to meet the others
-+ to keep rich and poor visitors apart
-- to let actors enter without being seen
-- to help people to get to their seats faster
-Q The story about a ghost was started by >> it was the manager who invented it
-+ a manager who wanted to attract visitors.
-- an actor who had seen something strange.
-- a guide who enjoyed telling stories.
-Q The sound in the theatre is good because of >> There's an empty space below the floor
-+ the space under the floor.
-- the shape of the walls.
-- the height of the ceiling.
-== match | What information does the guide give about each part of the tour? Choose FIVE answers from the box.
-stage = There is something that visitors must not touch. >> Please don't touch any of the ropes
-costume store = It is a good place to take photographs. >> that's when I'd get your phone ready
-workshop = It is not suitable for people with a health problem. >> if you've got asthma you might prefer to wait outside
-dressing rooms = Visitors can look for famous names. >> Every actor who's played a leading role here has written their name
-old bar = Refreshments are served there. >> That's where you'll get your tea and cake
-x: Visitors have to pay extra to see it.
-x: It was built more recently than the rest.
+Q Why does Barnaby like open days? >> you listen to it quite differently // Əvvəl "sehr itər" deyə qorxurdu. ~ experience more intensely = listen quite differently
++ People experience the theatre in a new way afterwards.
+- The theatre can sell more tickets.
+- He can find new apprentices.
+Q What was found under the floor in 2004? >> we found about 600 empty wine bottles // Akustikaya təsir edib-etmədiyi mübahisəlidir. ~ unclear purpose = experts say it can't make a difference
++ objects that may have been meant to improve the sound
+- plans drawn by the architect
+- remains of an older theatre
+Q What does Barnaby enjoy most in his work? >> Those arguments are the best part of the job // ~ discussions = arguments
++ the discussions about technical problems
+- the first rehearsal with the actors
+- the building of small models
+Q How does the theatre earn extra money? >> Now we hire it out // Əvvəl dekorasiyanı atırdılar. ~ lending = hire out
++ by lending old scenery to others
+- by raising the price of tickets
+- by offering training courses
+Q Why was whistling dangerous in the past? >> they gave each other signals by whistling // Kəndirləri dənizçilər çəkirdi. ~ misunderstood = took it for a signal
++ It could be misunderstood by the workers.
+- It could disturb the actors.
+- It could make the audience afraid.
+== match | What does Barnaby say about each place? Choose FIVE answers from the box.
+the costume store = Visitors can see who used the objects before. >> you'll see the names, one under the other // Yaxalığın içində. ~ who used = worn by
+the wig room = Visitors can try the work themselves. >> Yvette will let you try to do one // ~ try the work = try to do one
+the workshop = Not everybody is allowed to go in. >> children under ten can't go in // ~ not everybody = children under ten can't
+the lighting box = It is particularly suitable for families. >> that's the one they'll remember // ~ families = children with you
+the green room = Visitors can listen to a performance there. >> two of the actors'll be reading from the new play // ~ performance = reading
+x: It has recently been modernised.
+x: You must book a place in advance.
 
-@@ A robotics project
-A=is:Priya, B=fa:Callum, T=mi:Dr Voss
-You will hear two engineering students called Priya and Callum talking to their tutor about a robot that they are building.
-T: Hello, you two. So, how's the robot coming along?
-A: It's walking! Well, sort of. It took eight steps yesterday before it fell over.
-T: Eight's not bad. Remind me what it's supposed to do.
-B: It carries things for elderly people at home. A cup of tea, or a plate, from the kitchen to the living room.
-T: And why legs? I'd have thought that wheels would be a lot simpler.
-A: They would be. That's what we designed at first. But then we visited some elderly people in their homes. There were carpets, and steps between the rooms, and a cat. Wheels just wouldn't work.
-T: Good. That's what visits are for. What else did you learn from them?
-B: We thought that they'd want it to talk. We'd already spent a week on the voice. But they weren't interested. What they really cared about was that it should be easy to switch off. One lady said, "I don't want to argue with it".
-T: I love that. So a big red button.
-A: Yes, on the top, where everyone can see it.
-T: Now, you've had some trouble with the battery, I hear.
-B: It only lasts 25 minutes. We could use a bigger one, but it would add 2 kilos, and then the legs aren't strong enough.
-A: So we've decided that it'll go back to a charging point by itself after every job. Then it doesn't matter that the battery's small.
-T: That's a neat solution. And the cost? You had a limit of £300.
-B: We're at £280. The motors were the most expensive part. We saved a lot by printing the body on the 3D printer.
-T: Excellent. So what worries you most now?
-A: For me it's hot drinks. If it spills tea on somebody, that's serious.
-B: Whereas I think that's easy to fix. We'll give it a cup with a lid. I'm worried about whether people would actually trust it.
-A: Hmm. That's true. If they don't trust it, they won't use it, however good it is.
-T: I think Callum's right there. That's the real question. And you can't answer it in the lab.
---- 27
-T: So let's talk about the next four weeks. What have you got to do?
-A: First of all, the walking. It has to be able to cross a carpet. Dr Ito's group has solved that for their own robot, so we're going to ask them how they did it.
-T: Good, don't invent it twice. And the camera?
-B: The camera works in bright light, but not in the evening. The simplest thing would be to buy a better one. It's only £15.
-T: Do that. And you'll need to test it with real users. When will that be?
-A: We'd planned to do it in the last week.
-T: That's much too late. If something's wrong, you'll have no time to change it. Do it as early as you can, even if it isn't perfect.
-B: OK. We'll do it next week, then.
-T: And the report?
-A: We've got a lot of notes, but we haven't started writing.
-T: Share it out. One of you does the design, the other does the testing, and then you swap and correct each other's work.
-B: That makes sense. Thanks, Doctor Voss.
-T: And send me a film of it when it gets to 20 steps.
+@@ A robot for a competition
+W=is:Amara, M=mi:Felix
+You will hear two engineering students, Amara and Felix, discussing a robot that they are building for a competition.
+W: Felix, is that burnt plastic I can smell?
+M: That was the second motor. It's all right, we've got a third.
+W: We've got five weeks, that's what we've got. Come and sit down, and let's think about this calmly. What went wrong on Saturday?
+M: Everything worked in the lab. It found the cup, it picked it up, it put it down on the table. And then we got to the care home, and it stood in the corridor like a frightened horse.
+W: It was the carpet. The sensors couldn't cope with the pattern, they took it for steps.
+M: That's what I thought. But I looked at the data last night. The carpet slowed it down. What stopped it was the light. There's a window at the end of the corridor, and at four in the afternoon, the sun comes straight in. It was blind.
+W: Of course. And we'd only ever tested it in a room without windows.
+M: So that's lesson number one. I'd move the whole thing out of the lab. Straight away.
+W: Agreed. But you know what struck me? It wasn't the robot at all. It was Mrs Hollander. Do you remember? The lady in the blue cardigan. We'd built a machine that brings her a cup of tea. And she said, "But then nobody'd come."
+M: I haven't been able to get that out of my head either.
+W: It's the high point of her morning. Somebody comes in with the tea and says something about the weather. And we'd have taken it away from her.
+M: So what do we do? Throw it all away and start again?
+W: No. We ask the other question. We never asked the staff what they'd like to get rid of. I rang the manager this morning. Guess what she said. The laundry trolley. They push it for two hours every day, it weighs 90 kilos, and three of them have got bad backs.
+M: A trolley. That's easier than a cup of tea! It doesn't need an arm.
+W: That's what I'm saying. And if it does that, they've got more time for the tea.
+M: I like that. I really do. But the judges will want to see something impressive. A robot that pushes a trolley isn't going to make anybody gasp.
+W: Then we'll have to tell them the story. I'd start with Mrs Hollander.
+--- 26
+M: OK. So let's divide things up, or we'll both be working on the same screw again. What have we got to do?
+W: Number one, the arm. It comes off. That saves us 11 kilos.
+M: It hurts, though. I spent my whole Christmas holidays on that arm.
+W: We'll frame it. Number two, the wheels. The ones we've got are for smooth floors. For the carpet, we'd need bigger ones, with rubber on them.
+M: My uncle repairs wheelchairs. I'll ask him, he's got a cellar full of them.
+W: Brilliant. Then the camera. If it's blinded by the sun, could we give it something like sunglasses?
+M: Actually, that's not as silly as it sounds. There's a filter. It costs £12. But I'd sooner add a second system that doesn't need any light at all. With sound, like a bat.
+W: Would it be ready in five weeks?
+M: If I didn't have to do anything else.
+W: Then you do that, and I'll do the rest. Next point, the voice. At the moment, it says, "Please step aside." In your voice.
+M: What's wrong with my voice?
+W: Nothing. But two of the ladies jumped out of their skins. The nurse suggested a bell. Quite a soft one, like on a bicycle. Everybody understands that.
+M: OK, a bell. And a big red button, so that anyone can stop it. That's in the rules in any case.
+W: Then the test. I've asked whether we can come back on the 22nd. And I'd like to go there without the robot first.
+M: Without it? What for?
+W: To push the trolley. Both of us, for a whole morning. I want to know which door sticks and where they stop to talk.
+M: You're right. We should've done that in October.
+W: We didn't know what we were building in October. And then there's the report. Four pages, by the 2nd of April. And a name. It hasn't got a name yet.
+M: I've been calling it Kevin.
+W: I know. The lady in the kitchen's called Kevin's mother now, she's very fond of him. But I thought that we could let the residents choose. They could vote on it.
+M: Mrs Hollander's going to win that. Whatever she suggests.
+W: I'm counting on it.
 == mcq
-Q Why did the students decide that the robot should have legs? >> There were carpets, and steps between the rooms, and a cat
-+ They saw what people's homes were really like.
-- Their tutor advised them to do it.
-- Legs were cheaper than wheels.
-Q What was most important to the elderly people? >> it should be easy to switch off
-+ being able to stop the robot easily
-- being able to talk to the robot
-- the robot's appearance
-== multi
-Q Which TWO things do the students say about building the robot? >> it'll go back to a charging point by itself after every job
-+ It will be able to charge itself after each task. >> it'll go back to a charging point by itself after every job
-+ They made part of it with a printer. >> We saved a lot by printing the body on the 3D printer
-- They have decided to use a bigger battery.
-- They have spent more than they were allowed to.
-- The motors were cheaper than they had expected.
-== mcq
-Q What does Priya worry about most at first? >> For me it's hot drinks
-+ safety
-- weight
-- noise
-Q What do they all agree is the most important question? >> If they don't trust it, they won't use it
-+ whether people will have confidence in the robot
-- whether the robot can be produced in large numbers
-- whether the robot can work in a laboratory
-== match | What do the speakers decide to do about each of the following? Choose FOUR answers from the box.
-walking on carpets = get advice from other people >> we're going to ask them how they did it
-camera = replace it >> The simplest thing would be to buy a better one
-tests with users = do them sooner >> Do it as early as you can
-report = divide the work >> Share it out
-x: ask for more money
-x: leave it until the end
+Q Why did the robot stop in the care home? >> What stopped it was the light // Xalça yalnız yavaşladıb. ~ sunlight = the sun comes straight in
++ It was affected by the sunlight.
+- It could not move on the carpet.
+- Its battery was empty.
+Q What was the problem with the robot's original task? >> But then nobody'd come // ~ contact with people = somebody comes in with the tea
++ It would have reduced the residents' contact with people.
+- It was too dangerous for old people.
+- It took longer than a nurse needs.
+Q How did Amara find a new task for the robot? >> I rang the manager this morning // ~ speaking to = rang
++ by speaking to somebody who works in the home
+- by watching the residents
+- by reading the rules of the competition
+Q What is Felix worried about? >> isn't going to make anybody gasp // ~ not find it exciting = not gasp
++ The judges may not find the new idea exciting.
+- There is not enough time to change the robot.
+- Another team might have the same idea.
+Q Why do the students want to push the trolley themselves? >> I want to know which door sticks and where they stop to talk // ~ daily routine = a whole morning
++ to understand the daily routine better
+- to compare their speed with the robot's
+- to give the staff a free morning
+== notes ONE WORD ONLY | Changes to the robot
+- Remove the [[arm#11 kilo yüngülləşir. Felix bütün bayramı ona sərf etmişdi.]]
+- Get larger [[wheels#Əmisi əlil arabaları təmir edir.]] from Felix's uncle
+- Add a second system which uses [[sound#Yarasa kimi, işığa ehtiyacı yoxdur.]] instead of light
+- Replace the voice with a [[bell#Velosiped zəngi kimi yumşaq. İki xanım səsdən qorxmuşdu.]]
+- Let the residents vote on a [[name#Hələlik "Kevin" deyirlər.]] for it
 
-@@ Lecture: what maps leave out
-L=ge:Lecturer
-You will hear part of a lecture about maps.
-L: Good morning. I want to begin with a sentence that you'll hear a lot in this course: every map is a lie. That doesn't mean that mapmakers are dishonest. It means that nobody can put a round world on a flat piece of paper without changing something, and that somebody has to decide what to leave out.
-L: Let's take the oldest world map that we have. It's from Babylon, it's about 2,600 years old, and it's made of clay. It fits in your hand. Babylon is in the centre, and around it there's a circle, which is the sea. Beyond that there are some triangles, which stand for regions that nobody had visited. So already we see two things that are true of many maps. People put themselves in the middle, and they fill the unknown with their imagination.
-L: In medieval Europe, maps had a religious purpose. The great map in Hereford Cathedral, from about 1300, has Jerusalem in the centre, and east is at the top, because that's where Paradise was supposed to be. It would've been useless for finding your way. Travellers used lists of towns instead. The map was for telling stories.
-L: For sailors, things were different. In 1569, Gerardus Mercator solved their biggest problem. On his map, if you draw a straight line between two harbours, you can follow it with a compass. The price of that was size. The further you go from the equator, the bigger things look. Greenland seems to be as large as Africa, when in fact Africa is 14 times larger. Mercator never meant his map to be used in classrooms, but that's where it ended up, and generations of children grew up with the wrong idea of the world.
-L: Now, what about leaving things out? My favourite example is the map of the London Underground, which was drawn in 1931 by Harry Beck. He wasn't a mapmaker at all. He was an engineer, who worked with electrical circuits. He realised that when you're under the ground, you don't care about distance, or about what's above you. You only want to know where to change trains. So he used only straight lines, and he made the centre bigger than it really is. His managers thought that it was too strange, and they printed just a few hundred copies as an experiment. The public loved it, and it's been copied all over the world.
-L: Maps can also be used as a weapon. During the Cold War, the Soviet Union printed false maps for its own citizens. Rivers and roads were moved by several kilometres, so that a spy who bought one would get lost. And at the same time it was making secret maps of foreign cities, which showed how wide each road was, and how much weight a bridge could carry.
-L: Mapmakers have also used mistakes to protect their work. They'd invent a small street, or even a whole village. If it appeared on another company's map, they knew that it had been copied. In the 1930s, one company put an invented place called Agloe on a map of New York State. Twenty years later, there it was on a rival's map. But when they complained, the rival said that the place was real. And it was. Somebody had seen the name on the first map and had opened a shop there, called the Agloe General Store.
-L: And today? The map on your phone puts you in the centre, just like the one from Babylon. It shows you the way, but it also decides which restaurants you'll see, and which you won't. So the old questions are still the right ones. Who made this map? What did they want? And what have they left out?
-== notes ONE WORD ONLY | What maps leave out
+@@ The story of maps
+M=pu:Lecturer
+You will hear part of a lecture about the history of maps.
+M: Good afternoon. I've got a question for you. What does a perfect map look like? The writer Jorge Luis Borges described an empire in which the mapmakers became so exact that in the end their map was as big as the empire itself. Later generations found it useless and left it in the desert. That's the secret of every map. It has to leave things out, and what's left out tells you a good deal about the person who drew it.
+M: The oldest one that we've got of the entire world's a clay tablet from Babylon, about 2,600 years old, no bigger than your hand. In the middle, there's Babylon. Around it, there's a ring of ocean, and beyond that there are a few triangles, for the places that no one'd been to. On one of them it says, "Where the sun is not seen." You may smile at that. But take a look at the map in any European classroom, and see what's in the middle there.
+M: In the Middle Ages, maps weren't meant to help you find your way. If you wanted to go to Rome, you asked for the names of the villages. The large world map in Hereford Cathedral, made of the skin of a single calf, shows you what a Christian ought to know. East's at the top, because that's where paradise was thought to be. That's where our word "orientation" comes from, by the way. Jerusalem's in the centre, and the British Isles are squeezed in at the edge, like someone who's arrived late for a party.
+M: The Arab geographers were far ahead at that time. Al-Idrisi, who worked at the court of the king of Sicily, spent 15 years interviewing travellers. He only believed something if several of them had told him the same thing independently of one another. In 1154, he presented his map, engraved on a disc of silver that weighed as much as two men. To us, it looks as if it was upside down, since he had south at the top.
+M: The most influential map of all was drawn in 1569 by Gerard Mercator, who came from Flanders. The earth's a ball, and paper's flat, and that's a problem, as you'll know if you've ever tried to press the peel of an orange on to a table. Something's got to give. Mercator decided that the angles should be right. A sailor could draw a straight line with a ruler and follow it with his compass, and for that, he was worshipped. The price of it was the size. The further you get from the equator, the more everything's blown up. Greenland looks as big as Africa. In reality, you could fit it in 14 times.
+M: Has that shaped the way we see the world? People have been quarrelling about it since the 1970s, when a German historian proposed another map on which the areas are correct, and the continents look like wet washing on a line. I've got both of them hanging in my office. Neither's true. Each of them's true about something.
+M: Maps have also been used for lying. In the Soviet Union, whole cities were missing, and roads and rivers were moved by a few miles, to confuse the enemy. The people who were confused were mostly Russian hikers. And mapmakers have always put in small mistakes on purpose, a street that doesn't exist, so that they'd be able to prove it if someone copied their work. In the 1930s, an American company invented a place called Agloe in the state of New York. A few years later, there was a shop there. The owner had looked at the map, seen that the place was called Agloe, and painted the name above his door. So the mistake had turned into a fact.
+M: And today, we carry in our pockets a map that's better than anything an admiral ever had. The curious thing about it is where it puts the centre. It isn't Babylon, and it isn't Jerusalem. It's a small blue dot, and that's you. There's never been a map that flatters its reader so much. Researchers have found, however, that people who follow it have a much poorer idea afterwards of where they've been. So I've got a task for you. Draw me the way from your front door to this room, from memory, without looking anything up. Don't worry about the scale. I'm interested in what you leave out.
+== notes ONE WORD ONLY | The story of maps
 ## Early maps
-- The oldest world map is made of [[clay]]; the sea is shown as a [[circle]]
-- The Hereford map: Jerusalem is in the centre, and [[east@east is at the top]] is at the top
-- Medieval travellers used [[lists]] of towns to find their way
-## Mercator (1569)
-- Useful for sailors, but it shows the wrong [[size@The price of that was size]] of countries
-## The London Underground map
-- Harry Beck was trained as an [[engineer]]
-- He did not show real distances, only straight lines
-## Maps and secrets
-- The Soviet Union printed false maps in order to confuse any [[spy]]
-- An invented village helped companies to discover if a map had been [[copied]]
-- In the 1950s there really was a [[shop]] in Agloe
-## Today
-- A phone map also chooses which [[restaurants]] to show
+- The oldest world map is a piece of [[clay#Babildən, əl boyda.]] from Babylon
+- The Hereford map was not made for travellers; it was drawn on the [[skin#Bir buzov dərisi.]] of an animal
+- It shows the [[east#Cənnətin orada olduğu düşünülürdü. "Orientation" sözü buradandır.]] at the top
+- Al-Idrisi collected information by interviewing [[travellers/travelers#Bir neçəsi eyni şeyi deyəndə inanırdı.]] and made a map of silver
+## Mercator
+- His map was especially useful for [[sailors/sailor@A sailor could draw a straight line#Kompasla düz xətt üzrə gedə bilirdilər.]]
+- Its disadvantage: far from the [[equator#Qrenlandiya Afrika boyda görünür.]], everything appears too large
+## False information
+- In the Soviet Union, some [[cities/towns@whole cities were missing#Düşməni çaşdırmaq üçün.]] were not shown on maps
+- Companies include mistakes in order to find out if their work has been [[copied@if someone copied their work#Mövcud olmayan küçə kimi.]]
+- The invented place Agloe became real when somebody opened a [[shop/store#Xəritədəki adı qapısının üstünə yazıb.]] there
+## Digital maps
+- People who follow a digital map remember less about their way; the lecturer asks the students to draw a route from [[memory#Heç nəyə baxmadan.]]
