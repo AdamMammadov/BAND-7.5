@@ -1,0 +1,191 @@
+# L02 | An evening course in Italian, a sports centre reopens, a presentation on hospital design and trees in the city | rev2
+
+@@ Enrolling on an evening course
+M=ge:Receptionist, W=ae:Caller
+You will hear a telephone conversation between a woman and a receptionist at a college of further education.
+M: Bridgeford College, enquiries, good afternoon.
+W: Hello there. I'd like to ask about your evening classes in Italian. I was on your website, but it kept sending me round in circles.
+M: You're not the first to say that. Have you done any Italian before, or would you be starting from scratch?
+W: Somewhere in between. I did a year at school, about 20 years ago, and I've picked up odds and ends on holiday. I can order a meal, but I can't tell anyone what I think of it.
+M: Then Beginners would bore you, and Intermediate would probably frighten you. There's a course called Refresher, which is meant for exactly that. We've got one on Mondays and one on Thursdays.
+W: Monday's my choir night, so it'd have to be the Thursday. What time does it start?
+M: It used to be seven, but the teacher's got a long journey home, so this term it's been moved forward to half past six. It goes on until half past eight, with a short break.
+W: Half past six. That's a bit of a rush from work, but I'll manage. And when does the term begin?
+M: The college opens again on the 11th of September, but evening classes don't start until the week after, so the first one for you would be on the 21st.
+W: The 21st. And how many are there in a class? I was in one once where there were 25 of us, and you could go a whole evening without opening your mouth.
+M: We cap it at 14, and at the moment there are nine names on the list for Thursday. Shall I add yours while there's still room?
+W: Yes, please do. It's Alison Whitcombe. That's W, H, I, T, C, O, M, B, E.
+M: And a number where we can reach you during the day?
+W: I'll give you my mobile, 07700 900 461. If it's urgent, send me a message, because I'm a dentist, and I can't very well pick up with my hands in someone's mouth.
+M: No, quite. I'll make a note of that.
+--- 6
+W: So how much is it for the term?
+M: The full fee's £168 for 12 weeks. There are various reductions, though. Are you over 60, or a student, by any chance?
+W: Neither, sadly.
+M: Do you live within the city boundary? Residents get 15 per cent off.
+W: I'm just outside, in Elmsworth. But I do work in the city, if that's any use.
+M: Hmm, I'm afraid it goes by where you live. There's one other thing. If you've brought someone new along, you both get £20 off. It's to do with an anniversary we're having.
+W: Well, a colleague of mine's been saying that she might join me. I'll have a word with her. And are books included?
+M: They aren't, no. You'll need the coursebook, which is called Avanti. It's £24 in the bookshop. But whatever you do, don't get it second-hand on the internet, because there's a new edition out, and all the page numbers are different. The teacher gets quite desperate.
+W: I'll bear that in mind. What's the teacher like, by the way?
+M: Signora Bellini? People adore her. She used to sing in the opera chorus in Verona, and she makes the class sing from time to time, to help with the pronunciation. Some people find that alarming.
+W: As I said, I'm in a choir. I can't wait. Is there any kind of exam at the end?
+M: It's entirely voluntary. If you've been to at least three quarters of the lessons, you get a certificate anyway. Employers sometimes ask for one if they're contributing to the fee.
+W: Mine won't be. And which building is it in? I vaguely remember the old one on Castle Street, with the terrible stairs.
+M: That was sold two years ago, and it's flats now. We're in the new building beside the river. Your class would be on the second floor, in room 216. But for the first evening, we ask everybody to come to the library at six, because there's a short test, so that the teachers can see whether you're in the right group.
+W: A test? You didn't mention that before.
+M: It's only ten minutes, and you can't fail it. If it turns out that you're better than you think, we simply move you.
+W: There's no danger of that. Is there any parking?
+M: There is, underneath the building. After six it's free, but you need a code for the barrier, and it changes every month. You'll find it in the email that I'm about to send you.
+W: Wonderful. And if I have to miss a week? I'm away for part of October.
+M: Then it's a good idea to let her know beforehand, and she'll send you the exercises. We don't refund single lessons, I'm afraid. But if you fall seriously ill, or your job takes you elsewhere, you can have a credit note for the remaining weeks.
+W: That seems reasonable. So what do I have to do now?
+M: Nothing at all until you get my email. There's a link in it for the payment. Your place is reserved for five days, and after that it goes to the next person.
+W: Five days. I'd better do it this evening, then, before I forget. Thank you so much.
+M: Not at all. Or, as Signora Bellini would say, a presto.
+== form ONE WORD AND/OR A NUMBER | Bridgeford College: enrolment
+| Course | Italian, level: [[Refresher#Beginners asan, Intermediate çətin olardı.]] |
+| Day and time | Thursday, from [[6.30/6:30/half past six/18.30/18:30@this term it's been moved forward to half past six#Əvvəl yeddidə başlayırdı.]] p.m. |
+| First lesson | September [[21st/21/the 21st@the first one for you would be on the 21st#11-i kollecin açılış günüdür.]] |
+| Name | Alison [[Whitcombe#Hərf-hərf: W, H, I, T, C, O, M, B, E.]] |
+| Occupation | [[dentist#Gündüz zəng qəbul edə bilmir, mesaj yazmaq lazımdır.]] |
+== notes ONE WORD AND/OR A NUMBER | Further information
+- Alison could save £[[20@you both get £20 off#15 faiz yalnız şəhərdə yaşayanlara aiddir.]] if a colleague joins, too
+- She must buy the latest [[edition#Köhnəsində səhifə nömrələri fərqlidir. ~ latest = new]] of the coursebook
+- To improve their pronunciation, students sometimes have to [[sing@she makes the class sing#Müəllim opera xorunda oxuyub.]]
+- Before the first lesson, there is a test in the [[library#Saat altıda. 216-cı otaq dərs otağıdır.]]
+- Alison will be sent a [[code@you need a code for the barrier#Hər ay dəyişir, e-poçtla gələcək.]] for the car park
+
+@@ A sports centre reopens
+M=da:Manager
+You will hear the manager of a sports centre speaking to local residents at the reopening of the building.
+M: Good morning, and what a wonderful turnout. For anyone who doesn't know me, my name's Gareth Pugh, and I've been running the Riverside Centre for 11 years, the last two of them from a container in the car park. So forgive me if I get a little emotional about having a door.
+M: I know there's been a good deal of gossip about why it took so long. It wasn't the money, whatever you may have read, and it wasn't the builders either, who were excellent. When they took up the floor of the old sports hall, they came across the foundations of a Roman bathhouse. As you can imagine, everything stopped. For seven months, the only people who got any exercise here were archaeologists with little brushes. We've put a glass panel in the floor of the entrance, so that you can see part of it. I rather like the fact that people were already sweating on this spot 1,800 years ago.
+M: Now, what's different? The first thing you'll notice is how much lighter it is, and we're all very proud of the climbing wall. But if you ask me what's going to make the biggest difference, it's something you can't see. The old centre used as much energy as 300 family homes, most of it to heat the pool. Now the warm water from the showers is used to heat it instead. That's cut our bills by almost half, and it's the only reason why we've been able to leave the entry prices exactly where they were in 2019.
+M: There's also been a certain amount of disappointment, and I'd sooner talk about it than have you whispering in the changing rooms. The squash courts have gone. I played there myself for 20 years. But on an average day, they were in use for 50 minutes. We asked 2,000 people in the area what they wanted instead, and the answer surprised me. It wasn't more machines, and it wasn't yoga. It was somewhere they could sit down with other people afterwards without having to buy anything. So where the squash courts used to be, there's now a large room with sofas, a kettle and a view of the river, and nobody's going to try and sell you a smoothie.
+M: Something else has changed as well, and that's the way you book. I'm aware that not everyone's fond of the app. My own father refuses to have a telephone that's cleverer than he is. So you can still ring us up, and you can still come to the desk. But whichever way you do it, if you've booked a class and don't turn up, and you haven't cancelled by nine that morning, there'll be a charge of £3 from now on. In the last year before we closed, one place in four was booked and then left empty, while others were standing outside.
+--- 16
+M: Let me say a few words about our trainers, because you'll be seeing a lot of them, and it's worth knowing who does what. They're waving at you from the balcony.
+M: On the far left, that's Ingrid. She's in charge of the pool. She swam for Norway, and it's quite something to watch her. But what I really admire is what she does on Tuesday evenings, when she teaches adults who've never learnt to swim. The oldest was 83. She says that it's never the water that's the problem, it's something that happened when they were six. So if you know anybody who always has an excuse on the beach, send them to her.
+M: Next to her is Yusuf, who runs the gym. You might be a little intimidated by the size of him. He started out as a physiotherapist at the hospital, and he's the person to see if you've had an operation, or if there's something in your back that isn't quite right. He won't let you anywhere near the weights until he's had a proper look at how you move.
+M: Then there's Carla with the red hair. Carla does the early classes, from half past six in the morning, before people go to work. I've no idea how she does it. She's got three small children, and she's always in a good mood. A word of warning, though. She's so popular that her classes are usually full by the Sunday evening, so you'll have to be quick.
+M: The tall gentleman is Winston. You may remember him from the climbing club. He's going to be looking after the wall, and he's also planning to take groups out to real rocks, in the national park, one weekend a month. You don't have to be an expert for that, but he'd like you to have been on the wall at least five times.
+M: And last but not least, Penny. Penny's only with us until the summer, since she's finishing her degree in sports science. She's doing something we've never had before. She's visiting people who can't come to us, in their own homes, and doing exercises with them on a kitchen chair. If you've got a neighbour who hasn't been outside for a while, have a word with her today. She'd rather be asked one time too many.
+M: Right, I've been told to keep it short, and I haven't. The mayor's going to cut the ribbon in ten minutes, provided that somebody finds the scissors. Please don't all rush to the climbing wall at once.
+== mcq
+Q Why did the building work take longer than planned? >> they came across the foundations of a Roman bathhouse // Pul və fəhlələr səbəb deyil, bunu açıq rədd edir. ~ discovery = came across
++ because of an archaeological discovery
+- because of a lack of money
+- because of mistakes made by the builders
+Q What does Gareth consider the most important improvement? >> it's something you can't see // Divar və işıq gözə görünən yeniliklərdir. ~ less energy = cut our bills by almost half
++ The centre now needs less energy.
+- There is a new climbing wall.
+- The building has become brighter.
+Q What did local people say they wanted most? >> without having to buy anything // ~ meet = sit down with other people
++ a place to meet other people
+- a greater number of machines
+- a café with healthy drinks
+Q What does Gareth say about booking? >> You can still ring us up // "App" məcburi deyil. ~ different ways = ring us up, come to the desk
++ It can still be done in different ways.
+- It is only possible with a telephone app.
+- It must be done one day in advance.
+Q Why has the £3 charge been introduced? >> one place in four was booked and then left empty // ~ unused = left empty
++ Too many places remained unused.
+- The trainers have to be paid more.
+- The new app was expensive.
+== match | What does Gareth say about each trainer? Choose FIVE answers from the box.
+Ingrid = helps people to overcome a fear >> it's something that happened when they were six // ~ fear = always has an excuse on the beach
+Yusuf = has medical experience >> He started out as a physiotherapist at the hospital // ~ medical experience = physiotherapist
+Carla = must be booked well in advance >> her classes are usually full by the Sunday evening // ~ in advance = you'll have to be quick
+Winston = organises trips to another place >> take groups out to real rocks, in the national park // ~ trips = one weekend a month
+Penny = goes to see people at home >> visiting people who can't come to us // ~ goes to see = visiting
+x: only works with children
+x: is new to the town
+
+@@ A presentation on hospital design
+W=no:Leila, M=fa:Marcus
+You will hear two architecture students, Leila and Marcus, preparing a presentation on the design of hospitals.
+M: Leila, have you seen the time? We've got the room till four, and we've still got to decide what we're actually going to say.
+W: I know, I know. Let's go back to the visit, then, while it's still fresh. What stayed with you most from St Margaret's?
+M: You'll laugh, but it was the floor. The colour of it. You could tell which department you were in without looking at a single sign.
+W: I noticed that as well, but I'd seen it before, in Rotterdam. No, what I hadn't come across anywhere was that every corridor ended in a window. In most hospitals, you get to the end and there's a cupboard, or a door that says "No entry".
+M: True. There was always something to walk towards. The architect said that people get lost less if they can see out, didn't she? And now that you mention it, I never once looked at the map.
+W: So we'd both put that in. And what about the entrance hall? Everyone was raving about it.
+M: Hmm. It's impressive, all that glass. But I timed it, you know. From the front door to the nearest chair it was 48 metres. If I'd just broken my foot, I wouldn't be thinking about the beautiful roof.
+W: Ha! And the noise. There's a café in there, and there are lifts, and it all echoes. I had to ask the receptionist to repeat herself twice. Imagine you're 80, and you've forgotten your hearing aid.
+M: So it photographs well, but it doesn't work.
+W: Precisely. I think we can say so quite openly. She did ask us to be critical.
+M: Now, the study by Ulrich from 1984. Do we need that? Everybody quotes it.
+W: Everybody quotes it because it's so good. Patients who could see trees from their bed went home almost a day earlier than the ones who were looking at a brick wall, and they needed fewer painkillers. I'd leave it in, but I wouldn't make a big thing of it.
+M: What bothers me is that it was only 46 people, all from one hospital, and all of them had had the same operation. And then architects write as if it'd been proved for all time.
+W: Has nobody repeated it?
+M: They have, and most of them come out in the same direction, but the effect's a lot smaller. I'd mention that in one sentence. It makes us look careful.
+W: Fine by me. One sentence.
+--- 25
+W: Then there are the other examples. We've got six buildings, and we can't possibly show them all in the same detail. Shall we just go through them quickly and say what each one's good for?
+M: OK. I'll take notes. First, the Paimio Sanatorium in Finland.
+W: From 1933. That's the one where Aalto designed the washbasins so that the water doesn't make a sound, because there were always two people to a room. For me, it shows how a tiny detail can change someone's day. Everything's been thought through from the point of view of a person lying down.
+M: Lovely. Then the children's hospital in Zurich.
+W: I've got mixed feelings about that. It's very beautiful, and each room looks like a little wooden house. But it cost a fortune. I don't think that any ordinary town could afford to copy it.
+M: I'll put that down. What about the clinic in Rwanda, Butaro?
+W: Oh, I love that one. They had the walls built by people from the village, out of the volcanic stone that was lying about in the fields. The farmers had always considered it a nuisance. So the money stayed in the area, and 4,000 people learnt something.
+M: And the big one in Birmingham?
+W: That's the opposite. Three towers, 1,200 beds. The thing is that the wards are round, with the nurses in the middle. So they can see every patient, and they hardly have to walk.
+M: I read something about that. Didn't they find that it was a problem at night? You're in the middle of it all, and you never get away from the light.
+W: It may well be, but the nurses swear by it. It was planned for the staff, and it shows. OK, next, the Maggie's Centres.
+M: Those aren't really hospitals, are they? They're for people with cancer, but there's no treatment there. You can go in and have a cup of tea, and there's a kitchen table, and nobody's wearing a uniform.
+W: Which is just why I'd include them. They make you ask what a hospital leaves out. No reception desk, no signs, no clocks.
+M: Right. And the last one's the old one in Milan, the Ospedale Maggiore. From the 15th century.
+W: You're the history person. What's so special about it?
+M: It had toilets with running water between every two beds. In 1456! And then it was forgotten, and for 400 years nobody built anything as clean. It's the best proof that things don't automatically get better with time.
+W: That's a wonderful ending, actually. Let's finish with that. And let's not read it out from cards this time.
+M: Agreed. So who's going to tell Dr Pym that we're doing seven minutes on washbasins?
+== multi
+Q Which TWO features of St Margaret's Hospital do the students want to praise? >> every corridor ended in a window // Döşəmənin rəngi də xoşa gəlib, giriş zalı isə tənqid olunur. ~ easy to find your way = never once looked at the map
++ the view at the end of the corridors >> every corridor ended in a window
++ the use of colour to show where you are >> You could tell which department you were in
+- the size of the entrance hall
+- the quality of the signs
+- the café for visitors
+== multi
+Q Which TWO weaknesses of the study from 1984 does Marcus mention? >> it was only 46 people, all from one hospital // Təkrar araşdırmalarda təsir daha kiçikdir. ~ small = only 46 people
++ The number of patients was small. >> it was only 46 people, all from one hospital
++ The patients had all been treated for the same thing. >> all of them had had the same operation
+- It was paid for by architects.
+- It has never been repeated.
+- It did not include any painkillers.
+== match | What do the students say about each building? Choose SIX answers from the box.
+Paimio Sanatorium = It pays attention to small things. >> it shows how a tiny detail can change someone's day // ~ small things = tiny detail
+children's hospital in Zurich = It would be too expensive for most places. >> I don't think that any ordinary town could afford to copy it // ~ too expensive = cost a fortune
+Butaro clinic = The local population benefited from its construction. >> So the money stayed in the area // Divarları kənd əhalisi tikib. ~ local = from the village
+hospital in Birmingham = It was designed to suit the people who work there. >> It was planned for the staff, and it shows // ~ people who work there = staff
+Maggie's Centres = They show what other hospitals lack. >> They make you ask what a hospital leaves out // ~ lack = leaves out
+Ospedale Maggiore = It was far ahead of its time. >> for 400 years nobody built anything as clean // ~ ahead of its time = in 1456
+x: It has been closed because of technical problems.
+x: It is mainly known for its garden.
+
+@@ Trees in the city
+W=li:Lecturer
+You will hear part of a lecture about trees in cities.
+W: Good afternoon. I'd like you to imagine that you've been asked to design a machine for a hot city street. It should cool the air by several degrees, filter out dust, soak up rainwater, reduce noise and lift people's spirits. It should run for 80 years on sunlight, and it should become more valuable the older it gets. You'd be laughed out of the office. And yet we've got one, and we treat it, on the whole, abominably. The average street tree in a big city lives for between 13 and 20 years. In a forest, the same tree would reach 200.
+W: How does it do all this? Shade's the obvious part, but it isn't the whole story. A large tree draws several hundred litres of water a day out of the ground and lets it evaporate through its leaves, and that takes heat out of the air, rather like sweat does on your skin. On a summer afternoon, a street with old trees can be anything up to ten degrees cooler at the surface than one without. That isn't merely a question of comfort. Heat kills more people in Europe than any other kind of weather, and it tends to kill the ones who live in the wrong districts.
+W: Because trees, you see, aren't fairly distributed. If you lay a map of incomes over a map of trees, they match with depressing accuracy. In a number of American cities, one can even trace it back to the 1930s, when the banks drew red lines round certain areas and refused to lend money there. Today, those same areas have got far fewer trees, and they're on average about two and a half degrees hotter. A decision taken in an office 90 years ago can be measured with a thermometer.
+W: So why don't we simply plant more? We do. Politicians love planting trees, it makes for a charming photograph. What one sees rather less often is a photograph of the same tree three years later. In some places, up to a third of them are dead by then, mostly for want of water. A young tree needs regular watering for at least its first three summers, and that costs more than the tree itself. So the announcement that a city's planted 10,000 trees tells you next to nothing. What you'd want to know is how many are still there.
+W: The real problem lies underground. We think of roots as going down deep, but most of them are in the top metre of soil, and they spread out well beyond the crown. Under a pavement, the earth's been pressed as hard as concrete, so that the slabs don't sink. There are no air pockets in it, and roots need oxygen. So the tree sits in its little square hole like a plant in a pot that's much too small. In Stockholm, they found an elegant answer to that. They laid a thick bed of large stones under the pavement, and washed soil into the gaps. The stones carry the weight, and the roots grow in between. Some old trees that'd been given up for lost recovered within a few years.
+W: Then there's the choice of species. For over a century, cities planted avenues of one and the same kind, because it looked so splendid. In North America, that was the elm. Then came a fungus, carried by a beetle, that had arrived in a shipment of timber, and within a few decades, tens of millions of them were gone, whole streets from one end to the other. And what did people plant instead? The ash. Row upon row of it. At the moment, it's being destroyed by another insect. The rule that foresters go by today is that no species should make up more than a tenth of the total. It looks a little untidy, but untidiness is a kind of insurance.
+W: I'd also like to mention that not everybody's grateful. In Detroit, a charity offered people a free tree in front of their house, and a quarter of them said no. The organisers were baffled. They assumed that these people didn't know enough about the environment. When a researcher finally went and asked them, it turned out that they knew perfectly well. But they'd seen the city cut down thousands of trees in the past without a word of explanation, and they were certain that they'd be left to deal with the leaves by themselves. What they objected to wasn't the tree. It was that they hadn't been asked.
+W: So here's what I'd suggest. If you want to know whether a city's serious about its trees, don't count the ones it plants. Look at three other things: whether there's a budget for looking after them, how much soil they're given, and whether anybody's spoken to the neighbours. In next week's seminar we'll go outside and measure. Bring something warm, and a tape measure.
+== notes ONE WORD ONLY | Trees in the city
+## Benefits
+- Trees cool the air when water evaporates from their [[leaves/leaf#Dərinin tərləməsi kimi. ~ water evaporates = lets it evaporate]]
+- In Europe, no other type of weather causes as many deaths as [[heat@Heat kills more people in Europe#~ causes deaths = kills]]
+## Distribution
+- Districts with few trees are often those where people have low [[incomes/income#İki xəritə üst-üstə düşür.]]
+- In the USA, this goes back to decisions made by [[banks#1930-cu illərdə qırmızı xətlər çəkiblər.]]
+## Problems
+- Many young trees die because they do not get enough [[water@mostly for want of water#~ not enough = for want of]]
+- In hard ground, the roots cannot get any [[oxygen#Torpaq beton kimi sıxılıb. ~ cannot get = no air pockets]]
+- In Stockholm, the soil is protected from pressure by a layer of [[stones@They laid a thick bed of large stones#~ layer = bed]]
+- American elms were killed by a [[fungus#Onu böcək yayıb. Böcək özü öldürmür.]] that arrived with imported wood
+- Today, no more than a tenth of a city's trees should belong to the same [[species#Yeknəsəqlik risklidir.]]
+- In Detroit, some people refused a tree because they had not been [[asked#Səbəb biliksizlik deyildi. ~ refused = said no]]

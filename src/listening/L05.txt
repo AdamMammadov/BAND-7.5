@@ -1,184 +1,205 @@
-# L05 | Bike hire, a volunteer fire service, food waste and bridges
-@@ Hiring bikes for a family trip
-W=no:Assistant, M=ge:Customer
-You will hear a telephone conversation between a customer and an assistant at a bicycle hire company.
-W: Lakeside Cycles, Jenny speaking. How can I help?
-M: Hello. We're coming to the area on holiday next week, and I'd like to hire some bikes for the family.
-W: Lovely. How many of you are there?
-M: Four. My wife and I, and two children. Our son's 14, so he'll need an adult bike, and our daughter's 6.
-W: OK. So three adult bikes and one child's. Which day were you thinking of?
-M: We arrive on Sunday, and we thought Tuesday would be good, but I've just looked at the weather forecast and it's going to rain all day. So could we make it Wednesday?
-W: Wednesday it is. That's a good choice, it's quieter too. Can I take your name?
-M: Yes, it's Alan Pearce. That's P-E-A-R-C-E.
-W: And where will you be staying, Mr Pearce?
-M: At a campsite called Hillview. It's near Ashby.
-W: Oh yes, I know it. We can deliver the bikes there if you like. It's £10 for the four.
-M: No, it's all right, we've got a car. We'll come and collect them.
-W: Fine. You'll find us behind the railway station. Some people drive past, because they're looking for a shop, but we're in a big blue barn.
-M: A blue barn. Right. What time do you open?
-W: At 9 o'clock. On a busy day I'd say come early, but on a Wednesday any time is fine.
+# L05 | Hiring bicycles for a family, joining a volunteer fire service, a project on food waste and the story of bridges | rev2
+
+@@ Hiring bicycles for a family
+W=da:Assistant, M=al:Customer
+You will hear a telephone conversation between a man and an assistant in a bicycle hire shop.
+W: Two Wheels, good morning, Jenny speaking.
+M: Good morning. We're coming to the lakes next month, and I'd like to hire some bikes for the family. Do we need to book, or can we just turn up?
+W: In August? I'd definitely book. Last Tuesday, I had to send 11 people away. When are you here?
+M: We arrive on the 8th and leave on the 15th. But we wouldn't want them for the entire week. My knees aren't what they were. I was thinking of three days, from the 11th.
+W: From the 11th to the 13th, then. Let me tell you, if you take them for four days, it's the same price as three. It's an offer we've got on in the summer.
+M: Oh. Well, in that case, why not? Until the 14th, then.
+W: Lovely. And how many of you are there?
+M: Two adults and three children. Though the eldest's 16 and taller than me, so she'd need an adult one.
+W: So three adult bikes. How tall are you, roughly? I need it for the frame.
+M: I'm one metre 78, my wife's one 65, and Freya's one 81.
+W: Goodness. And the younger ones?
+M: Toby's ten. He's a confident rider. And then there's Martha, who's four. She can ride without stabilisers, but only for about as long as she can go without an ice cream.
+W: For that age, most parents take a trailer. It's got a seat belt and a rain cover, and it hooks on behind one of the big bikes. Or there's a child seat, but at four, she might be a bit heavy for that. What does she weigh?
+M: About 19 kilos, I'd say.
+W: Then it'd be the trailer. The seats only go up to 18.
+M: OK, let's do that. I expect I'll be the one who's pulling it.
+W: It's always the fathers. Would you like an electric bike for that? You'll be glad of it on the road up to the pass.
+M: How much more is it?
+W: An ordinary one's £22 a day, and the electric one's £38. The trailer's 15, and the child's bike's 14.
+M: Hmm. Just the one, then. For me, for medical reasons.
+W: I'll put "knees" in the notes. And could I have a name for the booking?
+M: Yes, it's Laurence Meacham. M, E, A, C, H, A, M.
 --- 6
-M: And what does it cost?
-W: Adult bikes are £22 a day, and children's are £12.50.
-M: OK. And is there a discount for families?
-W: There is, but only if you hire for two days or more. Sorry about that.
-M: Never mind. Are helmets included?
-W: They are, and so is a lock for each bike. You can also take a repair kit. That's free as well, but you need to ask for it at the desk.
-M: I'll remember that. Do you need a deposit?
-W: No, we don't ask for money, but we do need to see some identification. A passport is fine, or a driving licence.
-M: I'll bring my driving licence. Now, could you recommend a route? Nothing too difficult. My daughter only learned to ride last year.
-W: Well, most visitors go all the way round the lake, but that's 26 kilometres, and there are some steep hills on the north side. For a six-year-old I'd suggest the old railway line. It's completely flat, and it's only 11 kilometres there and back.
-M: That sounds much better. Is there anything to see?
-W: Yes, you go through a tunnel, which children love, and about halfway there's a farm where they make their own ice cream. And if you go as far as the end, you come to a small museum about the railway. It's closed in winter, but it's open at the moment.
-M: Great. Could we get lunch anywhere?
-W: There's a pub, but it doesn't open at lunchtime during the week. I'd take a picnic. There are tables next to the river, just after the tunnel.
-M: Good idea. And when do we have to bring the bikes back?
-W: By half past five, please. If you're going to be late, just ring us. The number's on the lock.
-M: Brilliant. Thank you very much for your help.
-W: You're welcome, Mr Pearce. We'll see you on Wednesday.
-== form ONE WORD AND/OR A NUMBER | Lakeside Cycles: booking form
-| Number of bikes | 3 adult, 1 child's |
-| Day | [[Wednesday@could we make it Wednesday]] |
-| Name | Alan [[Pearce@it's Alan Pearce]] |
-| Staying at | [[Hillview]] campsite, near Ashby |
-| Delivery | not needed, as the family is travelling by [[car]] |
-| Collection point | blue [[barn@we're in a big blue barn]] behind the station |
-== notes ONE WORD AND/OR A NUMBER | Information for the customer
-- Adult bike: £22 a day; child's bike: £[[12.50/12.5]] a day
-- Helmets and locks are included
-- Free on request: a repair [[kit]]
-- Bring a passport or driving [[licence/license]]
-- Best route for the family: the old railway line, [[11/eleven]] kilometres in total
-- Have a picnic at the tables by the [[river]]
+W: Thank you. Now, helmets and locks come free with the bikes. We don't include lights, because you aren't supposed to be out after dark. But I'd recommend that you take a repair kit. It's £5, and you get that back if you haven't opened it.
+M: Yes, please. I can mend a puncture. At least, I could in 1995.
+W: There's a phone number on the frame if you get stuck. If it's our fault, we'll come and fetch you free of charge, as far as Kelwick. If you've ridden into a tree, it's £25.
+M: That's fair. And is there anywhere you'd suggest going, with a four-year-old in tow?
+W: The nicest one's the old railway line along the shore. It's completely flat and there aren't any cars. It's 14 kilometres to Sallow Bridge, and there's a farm on the way, about half-way, where they sell their own ice cream.
+M: You've just made one person very happy.
+W: What I wouldn't do is the ring round the lake, whatever it says in the brochure. It looks lovely on the map, but there's a stretch of two miles on the main road, with lorries from the quarry.
+M: I'll cross that off, then. Thank you. Now, where exactly are you? We're staying at a campsite in Penholt.
+W: We're beside the ferry landing. You could leave the car in Penholt and come over by boat, it only takes 20 minutes. And on the way back you can take the bikes on board. They charge a pound each for them.
+M: That sounds much more fun than driving. When do you open?
+W: At nine. But if you could be here by half past eight on the first day, I'll let you in at the side door, and we'll have everything adjusted before the crowd arrives.
+M: That's kind of you. We'll do our best. And what do I need to bring?
+W: Some form of identification, a passport or a driving licence. We make a copy, and you get it straight back. And we take a deposit of £100 on a credit card. I'm afraid we can't do that in cash.
+M: That's no problem. And if it's pouring with rain?
+W: If you ring us before eight in the morning, you can put it off for a day, and that doesn't cost you anything. If you'd like to give up altogether, you'd get half back. But I should say that it rains here most days, for about an hour. We don't call that weather.
+M: We're from Manchester. We'll feel at home.
+W: Then you'll be fine. I'll send you a confirmation. Could you just check the heights when you get it? Last week, somebody'd written down their shoe size.
+== form ONE WORD AND/OR A NUMBER | Two Wheels: booking
+| Last day of hire | [[14th/14/the 14th@Until the 14th, then#Üç gün istəyirdi, amma dörd gün eyni qiymətədir.]] August |
+| Adult bicycles | [[3/three@So three adult bikes#16 yaşlı qızı da böyük velosiped sürür.]] (one of them electric) |
+| For Martha (aged four) | a [[trailer#Oturacaq 18 kiloya qədərdir, o isə 19 kilodur.]] with a rain cover |
+| Price of the electric bicycle | £[[38@the electric one's £38#22 adi velosipedin qiymətidir.]] per day |
+| Name | Laurence [[Meacham#Hərf-hərf: M, E, A, C, H, A, M.]] |
+== notes ONE WORD AND/OR A NUMBER | Advice from the shop
+- Not included in the price: a repair kit and [[lights#Dəbilqə və kilid pulsuzdur.]]
+- Best route: along the old [[railway@the old railway line along the shore#Düzdür, maşın yoxdur.]], with ice cream at a [[farm#Yolun yarısında.]] on the way
+- Avoid the route round the lake because of the [[lorries#Karxanadan gələn yük maşınları.]] on the main road
+- Come to the shop by [[ferry/boat@come over by boat#Cəmi 20 dəqiqə çəkir.]] from Penholt
 
 @@ Joining a volunteer fire service
-S=fa:Fire officer
-You will hear a fire officer talking to people who are interested in becoming volunteer firefighters.
-S: Good evening. It's great to see so many of you. I'm Martin Shaw, and I'm in charge of the volunteer fire station here in Kelsey. I'm going to tell you what the job involves, what we're looking for, and then how the training works.
-S: Let me start with a surprise. When people hear the word firefighter, they think of burning buildings. But last year we were called out 212 times, and only 40 of those calls were fires. The largest group, by a long way, was traffic accidents, because we've got the motorway so near. After that came floods, and there've been more of those every winter.
-S: So who can join? You have to be at least 18, but there's no upper limit. Our oldest member is 61. You need to be reasonably fit, although you don't have to be an athlete. What we can't be flexible about is where you live or work. You must be able to reach the station within five minutes, because the engine doesn't wait. I've had to turn down some excellent people for that reason.
-S: People always ask me what sort of person makes a good firefighter. Strength is useful, and courage too, of course. But if you ask me for one thing, I'd say it's the ability to listen. When there's smoke and noise all around you, someone who hears an instruction and follows it is worth ten heroes.
-S: How much time does it take? We train every Monday evening, and we ask you to be on call for about 50 hours a week. That sounds a lot, but most of the time you're simply at home or at work with a pager in your pocket. On average, our people are called out twice a week.
-S: And is it paid? The word volunteer is a bit misleading. You don't get a salary, but you do get a fixed sum every year, and then an amount for each call. Nobody does it for the money, I can promise you. When I ask our members why they stay, it isn't the excitement either. They talk about the friendships they've made.
+M=le:Officer
+You will hear a fire officer talking to people who are thinking of joining the volunteer fire service in their area.
+M: Good evening, and thanks for coming. I'm Station Officer Graham Tully. Before I start, I should warn you that if this goes off, I'll be out of that door in the middle of a sentence, and Sheila over there will finish it for me. She's heard it often enough.
+M: Let me tell you why you've had a leaflet through your door. Most people think that when they ring 999, a crew that's paid to sit there and wait jumps into the engine. In the big cities, that's how it is. Out here, it's your plumber, your son's maths teacher and the lady from the post office. There are 14 of us at Hallow Cross. There ought to be 20. And it isn't that people no longer care. In fact, I get a lot of enquiries. The trouble is that hardly anybody works in the village these days. At two in the morning, I've got all the volunteers I could wish for. At two in the afternoon, there've been days when I couldn't put a crew together, and the engine from Barford had to come. That's 17 minutes instead of six.
+M: So if you work from home, or on a farm, or you do shifts, you're worth your weight in gold.
+M: Now, what do we do all day? Not what you'd think. Last year, we were called out 163 times, and 29 of those were fires. The biggest group, by some distance, was road accidents. Then came floods, and then what we call "special services", which is a nice way of saying that somebody's got their head stuck in a gate. If you're only in it for the flames, you're going to be bored.
+M: People often ask me how fit you have to be. There's a test, and I won't pretend that it's nothing, but it isn't the Olympics. We've got a grandmother of 58 who passes it every year. What we can't do anything about is a fear of heights, or of small spaces. That comes out on the first evening, and there's no shame in it. If it's not for you, there's plenty to be done on the ground, from the radio to the paperwork, and I've never yet met anyone who fought over the paperwork.
+M: As for the training, you do two weeks at the college to begin with, and for that your employer has to let you go. By law, that is, and they get the money back from the county, though many of them have no idea. After that, it's Tuesday evenings. And you've got to live or work within five minutes of the station. I'm sorry to be so strict about that. We've had people offer to drive over from Barford, and I've had to say no.
+M: You don't do it for the money. You get a small sum for each call, which just about covers the washing. What you do get is a kind of skill that you can't buy. I used to be a shy sort of person. After you've talked to someone through the window of an overturned car for 40 minutes, about their dog, a meeting with the bank doesn't frighten you any more.
 --- 16
-S: Right. If you do decide to apply, here's what happens next. It takes about three months from start to finish.
-S: The first step is an online form. It's quite short. You'll need the names of two people who know you well, and I'd advise you to ask them first.
-S: Once we've got your form, we'll invite you to an evening at the station. This isn't an interview. You'll try on the equipment, and you'll climb a ladder, 13 metres high. Some people discover at that point that they don't like heights, and that's exactly why we do it.
-S: If you're still keen, you'll have a medical examination. It's done by our own doctor, not by yours, and it's free. She'll check your eyesight and your hearing, and in particular your lungs.
-S: After that comes the interview. That's with me and one of my colleagues. It lasts about half an hour. We won't ask you technical questions. What we want to know is how your family feels about it, because when that pager goes off in the middle of dinner, they're affected too.
-S: And then the training itself. You'll start with a two-week course at the national centre in Norbury. Your employer has to give you the time off, and we'll send them a letter to explain that. When you've finished, you'll get your uniform, and you can ride on the engine from that day. For the first six months, though, you'll always be with an experienced partner.
-S: OK, I've talked for long enough. Let's go and have a look at the engine, and I'll take your questions there.
+M: I've asked a few of the team to come along tonight, so that you can talk to them over a cup of tea. Let me tell you who they are, and then you can pick the person who's most useful to you.
+M: That's Sheila, by the urn. She runs the post office, as most of you know. She joined 19 years ago, and at that time there wasn't a single woman in the whole of the district. They hadn't even got boots in her size. If you're wondering whether you'd be accepted, talk to her. She'll tell you some stories, not all of them flattering to me.
+M: Next to her's Dominic, he's the maths teacher. He's got three children under seven. I know that a lot of you are worried about what it does to family life when that thing beeps in the middle of a birthday party. He and his wife have worked out a system, and she's here as well, so you can hear both versions.
+M: The young man with the beard is Kofi. He only finished his training in March, so if you'd like to know what the two weeks at the college are really like, and what the food's like, he's your man. It's all still fresh in his mind.
+M: Then there's Ruth, who's got the sawmill. She isn't a firefighter herself. But four of her workers are, and that means that now and again half her business runs out of the door. If you've got a boss who's going to need persuading, ask her how she deals with it. She's even offered to ring people up.
+M: And over by the window's Bernard. Bernard retired from the service last year after 41 years. He's the one to go to if there's something you don't quite like to ask. There are things that you see in this job that don't leave you when you take your boots off. We used to say nothing about it and go to the pub. Now there's a group, he runs it, and in my opinion it's the best thing that's happened to us in all my time.
+M: Right. The forms are on the table next to the biscuits. Nobody signs anything tonight. Sleep on it, talk to your family, and if you still want to, come along on Tuesday and let us frighten you properly.
 == mcq
-Q Most of the calls that the station received last year were to >> The largest group, by a long way, was traffic accidents
-+ road accidents.
-- fires.
-- floods.
-Q Which condition must every volunteer meet? >> You must be able to reach the station within five minutes
-+ They must be close to the station.
-- They must be under 61 years of age.
-- They must pass a sports test.
-Q What does the speaker think is the most important quality in a firefighter? >> I'd say it's the ability to listen
-+ paying attention to instructions
-- physical strength
-- being brave
-== multi
-Q Which TWO things does the speaker say about life as a volunteer? >> our people are called out twice a week
-+ Calls come twice a week on average. >> our people are called out twice a week
-+ Volunteers receive some money. >> you do get a fixed sum every year, and then an amount for each call
-- The training takes place at weekends.
-- Volunteers wait at the station while they are on call.
-- Most of them stay because the job is exciting.
-== flow ONE WORD ONLY | How to become a volunteer firefighter
-- Complete an online form and give the names of two people
-- Attend an evening at the station, where you climb a [[ladder]]
-- Have a medical examination, which includes a check of your eyes, ears and [[lungs]]
-- Have an interview, with questions about how your [[family]] feels
-- Attend a two-week course; the fire service sends a [[letter]] to your employer
-- Receive your [[uniform]] and begin work with an experienced partner
+Q What is the main problem at Hallow Cross? >> hardly anybody works in the village these days // Maraqlanan çoxdur, gecə adam çatır. ~ during the day = at two in the afternoon
++ Too few volunteers are available during the day.
+- Too few people are interested in joining.
+- The nearest fire engine is out of date.
+Q What did the fire service deal with most often last year? >> The biggest group, by some distance, was road accidents // 163 çağırışdan yalnız 29-u yanğındır.
++ traffic accidents
+- fires
+- floods
+Q Who can not be used in the rescue team itself? >> What we can't do anything about is a fear of heights // Yaş problem deyil: 58 yaşlı nənə də var. ~ particular fears = heights, small spaces
++ people with particular fears
+- people over a certain age
+- people who are not especially fit
+Q What does Graham say about employers? >> many of them have no idea // Pul geri qaytarılır, amma çoxu bilmir. ~ unaware = have no idea
++ They are often unaware of the rules.
+- They have to pay for the training.
+- They usually refuse to let people go.
+Q What does Graham feel he has gained personally? >> I used to be a shy sort of person // ~ confidence = doesn't frighten you any more
++ greater confidence
+- useful business contacts
+- a higher income
+== match | What can visitors talk about with each member of the team? Choose FIVE answers from the box.
+Sheila = being different from the rest of the group >> there wasn't a single woman in the whole of the district // ~ different = not a single woman
+Dominic = the effect on life at home >> what it does to family life // ~ life at home = family life
+Kofi = the course for beginners >> what the two weeks at the college are really like // ~ course for beginners = two weeks at the college
+Ruth = how to convince an employer >> If you've got a boss who's going to need persuading // ~ convince an employer = persuade a boss
+Bernard = dealing with upsetting experiences >> things that you see in this job that don't leave you // ~ upsetting experiences = things that don't leave you
+x: how the equipment works
+x: the history of the station
 
-@@ A project on food waste in student kitchens
-A=li:Megan, B=fe:Daniel
-You will hear two students called Megan and Daniel discussing a project about food waste.
-A: So, Daniel, we've got the results of our food waste project. Shall we go through them before we write anything?
-B: Good idea. I must say, I enjoyed this more than I thought I would. Going through other people's rubbish isn't everybody's idea of fun.
-A: No! But it was the right decision not to use a questionnaire. When people are asked how much food they throw away, they always say less than the truth.
-B: Yes, not because they're lying, they just don't notice. So weighing the bins was the only way to get honest figures.
-A: Do you think 20 kitchens was enough?
-B: I do. I know Doctor Finch would have preferred 50, but we'd have needed another month. What I would change is the time of year. We did it in the last two weeks of term, when everyone was clearing out their fridge.
-A: That's true. The numbers are probably higher than normal because of that. We'll have to say so in the report.
-B: Now, what do you make of the difference between the first-year students and the others? The first-years wasted almost twice as much.
-A: Well, you'd think it was because they can't cook. But when I talked to them, that wasn't it. They were buying food as if they were still living in a family. Big bags of potatoes, whole chickens.
-B: Right, so they buy too much, because that's how their parents shop. Interesting.
-A: And did you notice that hardly anybody looks at the dates on packets?
-B: I noticed the opposite, actually. They look, but they don't understand them. Half of the students I spoke to thought that "best before" meant that the food was dangerous after that date.
-A: Oh yes, you're right, I had the same. So they throw away things that are perfectly good.
-B: I think that should be our main message. If people understood those two dates, "best before" and "use by", they'd waste a lot less.
---- 25
-A: OK. Let's talk about the types of food, because we've got some nice figures there. What about bread?
-B: That was the biggest category by weight. More than a quarter of everything.
-A: Yes, and what was strange was that most of it wasn't even mouldy. It was just a bit dry. They could have made toast.
-B: Mmm. And salad?
-A: Salad in bags. Those are the worst. In nearly every kitchen we found a bag that had never been opened.
-B: I suppose people buy them because they want to eat well, and then they order a pizza. What about milk?
-A: Less than I'd expected. And that's because in most kitchens people share it. If five people use the same bottle, it never goes bad.
-B: That's a good example to put in the recommendations. Then meat. There was very little of that.
-A: Of course, it's expensive. If you've spent £6 on something, you're going to eat it.
-B: Or freeze it. And rice and pasta?
-A: That's a different sort of problem. It isn't old food, it's leftovers. People have no idea how much to cook for one person, so they make a huge pan of it.
-B: I do that myself. And the last one was fruit.
-A: Mainly bananas. The funny thing is that the fruit bowl was often on top of the fridge, which is the warmest place in the kitchen. So everything went brown in two days.
-B: So if they'd just moved the bowl, it would have been fine.
-A: Exactly. Right, shall we divide up the writing?
+@@ A project on food waste
+W=fa:Grace, M=ge:Dr Hollis
+You will hear a student called Grace talking to her tutor, Dr Hollis, about her project on food waste.
+M: Hello, Grace. Do sit down. Move the plant, it's been dead for some time. So, how's the food waste coming along?
+W: It's coming along, but not in the direction I'd planned.
+M: That's usually a good sign. Tell me.
+W: Well, I went into it thinking of supermarkets. I'd imagined myself climbing into bins at midnight. And then I looked at the figures, and shops only account for about 12 per cent. By far the largest part's thrown away at home. In ordinary kitchens.
+M: And how did that make you feel?
+W: Caught out, frankly. I'd got half a cucumber in the fridge that had turned into soup.
+M: Ha! So what did you do?
+W: I found 20 households who agreed to keep everything they threw away for two weeks. Not the peelings, just what could've been eaten. And I went round every three days with a pair of scales.
+M: That's rather a brave thing to ask of people.
+W: I thought they'd say no. But they were curious themselves. The trouble was something else. In the first few days, there was hardly anything in the bags. They'd started eating up their leftovers, because they knew I was coming.
+M: Of course. You weigh something, and it gets lighter. So can you use the results at all?
+W: I've left out the first week. By the second one, they'd got used to me. One lady even apologised to me for a yoghurt.
+M: That's a decent solution. But do say so in the text, or somebody'll ask why there are only seven days. And what turned out to be the main reason for it all? People buying too much?
+W: That's what they all said beforehand. But when I asked about every single item, it was hardly ever that. It was that something had come up. They'd bought fish for Thursday, and then a friend rang, and they went out.
+M: So it isn't greed, it's life.
+W: Yes! It's the people with the busiest week who throw most away. And I was surprised to find that the ones who planned very carefully weren't any better. If you've got a plan for every evening, and one of them falls through, the whole thing collapses.
+M: That's interesting. That goes against practically every leaflet I've ever seen. "Make a list and stick to it."
+W: That's what I'd like to write about. But I'm a bit nervous. It's only 20 families.
+M: You needn't claim that it's true of everyone. Say what you saw, and say that it'd be worth looking into. Just don't use the word "proves".
+W: I've used it four times.
+M: I know. I've underlined it four times.
+--- 26
+W: And then there's the second half, the experiment. I'd like to try something out with the same families, to see whether it changes anything.
+M: What did you have in mind?
+W: I've got a few ideas, and I can only do one of them. The first was an app that tells you when things are about to go off.
+M: There are dozens of those. How many of your families would type in every tomato?
+W: None. I asked. The second was a course. How to cook with leftovers.
+M: That'd be nice for the ones who come. But I'd be willing to bet they're the ones who don't need it.
+W: That's what I was afraid of. And the third one's almost embarrassingly simple. I'd give them a box. A transparent one, with a red lid, and it goes on the middle shelf of the fridge, at eye level. Anything that has to be eaten soon goes in there. That's it.
+M: I like it. I like it very much. Where did you get that from?
+W: From my grandfather. He was a sailor, and on the ship there was one shelf that everybody could help themselves from, and it was always empty by the evening.
+M: Then put that in, by all means. So how would it work in practice? Take me through it.
+W: Half the families get the box, and the other half don't. I'd do that by drawing lots, so that nobody can say I'd picked the tidy ones.
+M: Good. And then?
+W: Then I wait. I don't go near them for a month. After that, I go back with my scales, for one week, without telling them beforehand which week it's going to be.
+M: They'd have to agree to that in advance, though. You can't simply turn up on people's doorsteps. You'll need a signature. And have a word with the ethics office. It takes them about three weeks to answer an email.
+W: OK, that's the first thing I'll do. And at the end, I'd like to talk to every family for half an hour, because the figures won't tell me why.
+M: Absolutely. Record it, if they'll let you, you can't weigh food and take notes at the same time. And when do you hope to be finished?
+W: By Easter?
+M: Think again. Three weeks for the ethics people, one month's waiting, then the interviews. I'd say the end of May. And do something nice for the families when it's all over. A meal, for example.
+W: That's a lovely idea. Out of leftovers?
+M: I was rather hoping you'd say that.
 == mcq
-Q Why did the students decide not to use a questionnaire? >> they always say less than the truth
-+ People's answers would not be accurate.
-- People would refuse to answer.
-- It would take too long to prepare.
-Q What does Daniel think was wrong with the project? >> What I would change is the time of year
-+ It was done at an unsuitable time.
-- It included too few kitchens.
-- It lasted only two weeks.
-Q Why did first-year students waste more food? >> They were buying food as if they were still living in a family
-+ They bought larger quantities than they needed.
-- They did not know how to cook.
-- They often ate in restaurants.
-Q What do the students want their main message to be? >> If people understood those two dates
-+ People need to understand the dates on packaging.
-- People should stop buying food in packets.
-- Food companies should remove dates from packets.
-== match | What do the students say about each of the following types of food? Choose SIX answers from the box.
-bread = It was still possible to eat most of it. >> most of it wasn't even mouldy
-salad = It was often thrown away unopened. >> we found a bag that had never been opened
-milk = Sharing it prevented waste. >> in most kitchens people share it
-meat = Its price made people careful. >> it's expensive
-rice and pasta = People prepared too much of it. >> People have no idea how much to cook for one person
-fruit = It was kept in the wrong place. >> the fruit bowl was often on top of the fridge
-x: It was usually bought by parents.
-x: It was the most dangerous to eat.
+Q What made Grace change her plan? >> By far the largest part's thrown away at home // Mağazaların payı 12 faizdir. ~ private households = ordinary kitchens
++ She learnt that most waste comes from private households.
+- The supermarkets refused to work with her.
+- Another student had chosen the same topic.
+Q Why did Grace not use the results of the first week? >> They'd started eating up their leftovers, because they knew I was coming // ~ changed their behaviour = started eating up
++ The participants had changed their behaviour.
+- The scales were not accurate.
+- Some bags had got lost.
+Q According to Grace's results, what was the main reason for food waste? >> It was that something had come up // Çox almaq yox, planın dəyişməsi. ~ unexpected events = something had come up
++ unexpected events
+- buying too much
+- keeping food in the wrong place
+Q What surprised Grace about people who planned their meals carefully? >> the ones who planned very carefully weren't any better // ~ no less = weren't any better
++ They threw away no less than others.
+- They spent more money than others.
+- They enjoyed cooking less than others.
+Q What does Dr Hollis criticise in Grace's text? >> Just don't use the word "proves" // ~ too certain = proves
++ It sounds too certain.
+- It is too long.
+- It contains spelling mistakes.
+== flow ONE WORD ONLY | Grace's experiment
+- Give half of the families a transparent [[box#Qırmızı qapaqlı, soyuducunun orta rəfində.]] for food that must be eaten soon
+- Wait for a [[month@I don't go near them for a month#~ wait = don't go near]] before the next visit
+- Weigh the waste again for one [[week@with my scales, for one week#Hansı həftə olduğunu ailələr bilmir.]] without warning
+- Important before the start: get a [[signature#Evlərə xəbərsiz getmək olmaz, əvvəlcədən razılıq lazımdır.]] from each participant and contact the ethics office
+- Hold interviews and finally invite the families to a [[meal@A meal, for example#Qalıqlardan bişiriləcək.]]
 
-@@ Lecture: why bridges fail
-L=da:Lecturer
-You will hear part of a lecture about bridge engineering.
-L: Good afternoon. In this lecture I want to talk about failure, because engineers have learned more from bridges that fell down than from bridges that stayed up.
-L: Let's begin in Scotland, with the Tay Bridge. When it opened in 1878 it was the longest railway bridge in the world, and its designer, Thomas Bouch, was knighted by Queen Victoria. Eighteen months later, during a storm, the central part collapsed while a train was crossing it, and everybody on board was killed. The inquiry found that Bouch had not allowed for the force of the wind. He'd asked for advice about it, and he'd been told that it wasn't important. The inquiry also found that the iron was of poor quality. The workers had filled holes in the metal with a mixture of wax and soot, so that nobody would notice.
-L: The result of this disaster was that British engineers became extremely careful. When a bridge was built over the Forth, a few years later, it was made about ten times stronger than it needed to be. It's still in use, and it's a wonderful sight, but it used an enormous quantity of steel.
-L: Now let's move to the United States, in 1940. By this time engineers understood wind much better, or they thought they did. Bridges were becoming longer, lighter and more elegant. The Tacoma Narrows Bridge, near Seattle, was so light that it moved up and down even in a gentle breeze. The local people gave it a nickname, Galloping Gertie, and drivers came from miles away just for the thrill of crossing it. Four months after it opened, in a wind of only 68 kilometres an hour, it began to twist, and then it broke up and fell into the water. The only victim was a dog, which had been left in a car.
-L: What went wrong this time? The bridge was strong enough for a much greater wind. The problem was its shape. It had solid sides, like a wall, and the wind couldn't pass through. So the air pushed the bridge first one way and then the other, and every movement made the next one bigger. Since then, a model of every long bridge has been tested in a wind tunnel before building begins. And modern bridges have either open sides, or a deck that's shaped like the wing of an aircraft.
-L: My third example is much more recent, and nobody was hurt. In June 2000 the Millennium Footbridge was opened in London. On the first day, around 90,000 people walked across it, and it started to move from side to side. It wasn't dangerous, but people had to hold on to the rail, and two days later the bridge was closed. It turned out that when a bridge moves slightly, people change the way they walk in order to keep their balance. Without knowing it, they begin to step at the same time. And that makes the movement worse. Now, engineers had known for a long time about soldiers marching over bridges. But nobody had expected this from an ordinary crowd. The problem was solved by adding 91 dampers, which work rather like the shock absorbers in a car. It took almost two years, and it cost £5 million.
-L: So what do these cases have in common? The American engineer Henry Petroski noticed that there's been a major bridge failure about every 30 years. And he suggested that this is about the length of an engineer's career. A new design is used with great care at first. Then it becomes normal, and each new bridge is a little bolder than the last. The people who remember the original dangers have retired. In other words, Petroski says, the real cause isn't a lack of knowledge but success, because success makes people confident.
-L: Today, there's a new tool that may help to break this pattern. Many large bridges now have sensors, which measure every movement and send the information to a computer. So a bridge can tell us that it's getting tired, long before anybody can see a crack.
-== notes ONE WORD ONLY | Learning from bridge failures
-## The Tay Bridge, Scotland (1879)
-- The designer did not take the [[wind]] into account
-- Holes in the metal were hidden with soot and [[wax]]
-- As a result, the Forth Bridge was built with far more [[steel]] than necessary
-## Tacoma Narrows, USA (1940)
-- People travelled there for the [[thrill]] of driving across
-- Only one victim: a [[dog]]
-- Cause: the [[shape]] of the bridge
-- Today a [[model]] of each long bridge is tested first
-## Millennium Footbridge, London (2000)
-- People tried to keep their [[balance]] and so walked in step
-## Conclusions
-- Petroski: failures happen because of earlier [[success@isn't a lack of knowledge but success]]
-- Bridges can now be monitored by means of [[sensors]]
+@@ The story of bridges
+W=pu:Lecturer
+You will hear part of a lecture about the history of bridges.
+W: Good afternoon. A bridge is a rather curious object. We only notice it when it isn't there. You drove or walked over at least one on your way here, and I doubt whether any of you could describe it. So for the next hour, I'd like you to be grateful to it.
+W: The first bridges were presents from nature, a tree that'd fallen the right way. The oldest one that you can still find on a map is in Turkey, over the river Meles in Izmir. It's been in use for about 2,850 years, and there are buses on it. What it owes its long life to is a single idea, the arch. A stone's very bad at being pulled and extraordinarily good at being pressed. In an arch, every stone presses on its neighbour, and so the whole thing's kept up by its own weight. The more you load on to it, the firmer it gets.
+W: The Romans took that idea as far as it would go, and they had something else besides, a kind of cement made with volcanic ash which set hard under water. They also had a very persuasive form of quality control. It's said that when the wooden frame was taken away, the engineer had to stand underneath.
+W: After Rome fell, a good deal of that knowledge was lost, and for centuries, building bridges became the business of the church. It was regarded as a good deed, like looking after the sick. In the south of France, there was even said to be a brotherhood of monks who did nothing else. Many medieval bridges had a chapel in the middle, and houses and shops on either side. Old London Bridge had about 140 of them at one time, and they brought in the rent that paid for the repairs. It was so narrow and so crowded that it could take an hour to get across.
+W: The next leap came with iron. The first iron bridge was put up in Shropshire in 1779, and it's a charming thing, because the builders had never worked with the material before. So they put it together the way a carpenter would, with the same joints that you'd use for a wooden cupboard. It's got far more iron in it than it needs, and that's precisely why it's still standing.
+W: Then the railways arrived, and suddenly bridges had to carry loads that nobody had any experience of. In Britain and America in the 19th century, about one bridge in four collapsed at some time or other. The most notorious case was the one over the Tay in Scotland. On a December night in 1879, it fell into the river in a storm, with a train on it, and everybody on board was killed. The designer had simply never allowed for the force of the wind. When he was asked about it at the inquiry, he said he hadn't given it any special attention.
+W: And that's really the red thread in this story. Engineers learn from what falls down. The most famous film in every engineering course was shot in 1940 by the owner of a camera shop. It shows the Tacoma bridge in America, which had been open for four months, and was as slim and elegant as a ribbon. In a moderate breeze, it began to twist like a snake, and after an hour, it tore itself apart. The only victim was a dog that had refused to leave a car. Since then, a model of every large bridge has been tested in a wind tunnel.
+W: There's one bridge that I particularly like, though, and it can't be found in any of the textbooks. In the north-east of India, in one of the wettest places on earth, wood rots within a few years, and iron rusts. So the people there grow their bridges. They guide the roots of a rubber tree across the river, along the hollow trunk of a palm. It takes about 15 years until you can walk over it. After that, it gets stronger with every year, and some of them are said to be 500 years old. The person who plants one knows perfectly well that he's doing it for his children.
+W: I'd like to compare that with our own habits. In Europe and North America, most of the bridges we drive over were built in the three decades after 1950, from concrete, and they were meant to last for about 80 years. You can do the sums. Tens of thousands of them are due for replacement at roughly the same time, and what does a politician prefer to be photographed with, a new opera house or a repaired bridge? Quite.
+W: So next time you go across one, take a look at it. Better still, take a look underneath. We'll continue on Thursday with tunnels, which have the advantage that they can't fall down. They've got other ways of disappointing you.
+== notes ONE WORD ONLY | The story of bridges
+## Early bridges
+- An arch is held up by its own [[weight#Daş sıxılmaya çox davamlıdır. ~ held up = kept up]]
+- The Romans used a special [[cement#Vulkan külü ilə, su altında bərkiyirdi.]] which became hard under water
+- In the Middle Ages, bridges were often the work of the [[church#Xeyirxah iş sayılırdı. ~ work = business]]
+- The repairs of Old London Bridge were paid for with the [[rent#140-a yaxın ev və mağaza var idi.]] from houses and shops
+## New materials and accidents
+- The first iron bridge was put together like something made by a [[carpenter#Taxta şkaf kimi birləşdirilib.]]
+- The Tay bridge fell because its designer had ignored the [[wind@the force of the wind#~ ignored = never allowed for]]
+- The end of the Tacoma bridge was recorded on [[film#1940, kamera mağazasının sahibi çəkib. ~ recorded = shot]]
+## Other solutions
+- In north-east India, bridges are formed from the [[roots#Kauçuk ağacının kökləri, 15 il çəkir.]] of trees
+- Many modern bridges were made of [[concrete#1950-dən sonrakı otuz ildə, 80 il ömürlə.]] and must soon be replaced
+- Next lecture: the construction of [[tunnels#Cümə axşamı.]]

@@ -22,7 +22,7 @@ function renew(list) {
 const light = t => ({ ...t, parts: t.parts.map(p => ({ title: p.title, tags: [...new Set(p.groups.map(g => g.tag || g.t))], n: p.groups.reduce((s, g) => s + count(g), 0) })) });
 
 /* list of every test without the texts; byId loads one test in full */
-export const tests = async () => [...(await old()).map(light), ...await bank(), ...S.gen.filter(g => g.parts).map(light)];
+export const tests = async () => { const b = await bank(); return [...(await old()).filter(t => !b.some(x => x.id === t.id.replace(/^L([12])$/, 'L0$1'))).map(light), ...b, ...S.gen.filter(g => g.parts).map(light)]; };
 export async function byId(id) {
   const list = await bank().catch(() => []), now = id.replace(/^L([12])$/, 'L0$1');
   if (list.some(t => t.id === now)) id = now;

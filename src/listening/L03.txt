@@ -1,197 +1,203 @@
-# L03 | Pottery, a food market, river plastic and clocks
+# L03 | A pottery course, an indoor food market, a project on river plastic and the history of measuring time | rev2
+
 @@ Booking a pottery course
-W=em:Receptionist, M=mi:Caller
-You will hear a telephone conversation between a man and the receptionist of a craft centre about a pottery course.
-W: Good afternoon, Harbour Craft Centre, Nadia speaking.
-M: Hi there. I saw a poster in the library about your evening pottery classes, and I'd like to know a bit more before I sign up.
-W: Of course. Have you done any pottery before?
-M: Not since school, so I suppose I'm a beginner.
-W: That's fine. Our beginners' course used to run on Mondays, but the teacher has changed her hours, so from this term it's on Thursdays. It starts at 6:45 in the evening and lasts two hours.
-M: Thursday's good for me. And how long is the course?
-W: It's 8 weeks altogether. There was a 10-week version last year, but people found it hard to come to every session.
-M: Right. And which room is it in? I've only ever been to the café.
-W: The pottery studio is in the basement, next to the photography room. Don't go to the first floor, that's where all the painting classes are.
-M: Got it. What do I need to bring? Clay?
-W: No, clay is included, and so are the tools. The one thing we ask everybody to bring is an apron, because the glazes don't wash out of clothes. Some people bring a towel too, but we've got plenty of those.
-M: Fine. And who teaches it?
-W: Her name's Marta Kowal. That's K-O-W-A-L. She's a professional potter and she has her own shop in the old town.
-M: Oh, I think I've walked past it.
+W=al:Studio manager, M=ge:Caller
+You will hear a telephone conversation between the manager of a pottery studio and a man who wants to book a course.
+W: Kiln Lane Pottery, Harriet speaking.
+M: Oh, hello. I was given one of your vouchers for my birthday, and I'm ringing to find out what I can actually do with it.
+W: How lovely. There should be a reference on the back. Could you read it out to me?
+M: Hang on, I need my glasses. It says KL, and then 5073. Or is that a 6 at the end? No, it's a three.
+W: 5073. Yes, here it is. That was bought in March, and it's worth £85. And your name's Julian?
+M: That's right. Julian Ashdown. A, S, H, D, O, W, N, all one word.
+W: Now, there are basically three things you could do with that. There's a one-day introduction, which is £70. There's a weekend, which is £150, so you'd have to pay the difference. Or there's the evening course, which runs for eight weeks and costs £210.
+M: The weekend sounds tempting. I'm not sure I'd have the stamina for eight weeks.
+W: That's what most people go for. We do one every month. The next one's on the 9th and 10th of October, but there's a waiting list for that already. After that, there's the 13th and 14th of November.
+M: I'm away on the 13th. Is there anything in December?
+W: We don't run any in December, because the kilns are full of Christmas orders. The next one would be the 22nd and 23rd of January.
+M: January's fine. It'll give me something to look forward to. Put me down for that.
+W: I will. Have you ever worked with clay before?
+M: Not since I was about seven. I made an ashtray for my grandmother, and she didn't even smoke. But I do work with my hands, I'm a baker.
+W: Oh, then you'll be miles ahead of the others. It's the same feeling, really, you'll see. Though I wouldn't recommend tasting it. And is there anything we should know about, health-wise? Some people have trouble with their wrists.
+M: My wrists are all right. It's my skin that's the problem. I've got an allergy to latex, so if you use gloves for anything, I'd need a different kind.
+W: We do for the glazing. I'll make sure we've got some of the other sort in.
 --- 6
-W: Shall I tell you about the prices?
-M: Yes, please.
-W: The full price is £160. If you're a student or you're over 65, it's £120.
-M: I'm a student, actually. I'm at the university.
-W: Then it's £120 for you. You'll need to show your student card at the first class. There's also a small charge for firing, which means baking the pots in the kiln. That's £2 per item, and you pay the teacher directly.
-M: OK. So if I make 10 bowls, that's another £20.
-W: Exactly. Most people only keep their best three or four, though.
-M: And can I pay by card now, over the phone?
-W: I'm afraid not. You can do it online, or come in and pay at the desk. We hold a place for 3 days without payment, and after that it goes to the next person on the list.
-M: I'll do it online tonight then. Could you hold a place for me?
-W: Sure. What's your name?
-M: It's Oliver Brandt. B-R-A-N-D-T.
-W: Thank you. And an email address?
-M: It's o brandt 92 at quickmail dot com.
-W: Lovely. Now, one more thing. At the end of the course there's a small exhibition in the entrance hall, and your family and friends are welcome to come.
-M: That sounds nice. When is that?
-W: It's on the 14th of December. It was going to be the 7th, but there's a concert in the building that night.
-M: Great. And is there somewhere to leave a bike? I don't drive.
-W: Yes, there are racks behind the building. The gate's locked in the evening, but I'll send you the code by text message. You just need to give us your mobile number when you book.
-M: Perfect. And what if I miss a class?
-W: We can't give refunds for single classes, but you're welcome to come to the open workshop on Saturday mornings instead. There's no teacher there, only a technician, but you can use all the equipment.
-M: That's really helpful. Thanks very much.
-W: You're welcome. See you on Thursday.
-== notes ONE WORD AND/OR A NUMBER | Harbour Craft Centre: beginners' pottery course
-- Day: [[Thursday/Thursdays@from this term it's on Thursdays]]
-- Starts at: [[6:45/6.45/18:45@It starts at 6:45]] pm
-- Length of course: [[8/eight]] weeks
-- Place: the studio in the [[basement]]
-- Students must bring an [[apron]]
-== table ONE WORD AND/OR A NUMBER | Booking details
-| Student price | £[[120@it's £120 for you]] |
-| Extra charge | £[[2@That's £2 per item]] for each item that is fired |
-| A place is held for | [[3/three@hold a place for 3 days]] days without payment |
-| Exhibition | on 14 [[December@14th of December]] in the entrance hall |
-| If you miss a class | go to the open workshop on [[Saturday@open workshop on Saturday]] mornings |
+M: So what do we do over the two days?
+W: On the Saturday, you'll be making things by hand, without a wheel. We start everybody off with a bowl, a simple one, and then you'd make a jug or whatever you fancy. On the Sunday, you get to try the wheel. That's what everyone's waiting for, and it's always a disaster, but you'll laugh a lot.
+M: And I can take it all home with me?
+W: Not straight away. It has to dry for about a week, and then it's fired twice. You can collect your pieces about four weeks later. We keep them for three months, and after that, they go to a charity shop. You wouldn't believe how many people never come back for them.
+M: And could you post them? I live over in Harwick, it's an hour each way.
+W: I'm afraid we gave that up. They arrived as a puzzle. But we've got a stall on the market in Harwick on the last Saturday of the month. If you let us know a few days beforehand, we'll bring them along.
+M: That'd be perfect. What should I bring with me? Do I need an apron?
+W: We've got those. What you do need is an old towel, for your lap, because it's wet work. And keep your fingernails short, that's really important, or you'll leave marks in everything. And leave your rings at home. We had to take a kiln apart once.
+M: Right, no jewellery. And is there anywhere to eat?
+W: Lunch is included on both days. It's soup and bread, and everyone eats at the long table in the workshop. If there's anything you don't eat, let me know now, and I'll tell the cook.
+M: I eat everything except mushrooms.
+W: No mushrooms. Got it. Now, as the voucher's for 85, there'd still be £65 to pay. You can do that by card now, or in cash when you come.
+M: I'll do it when I come, if that's all right with you. And if I have to cancel?
+W: If you tell us three weeks ahead, you can simply switch to another date. If it's later than that, I'd ask you to find somebody to take your place. We only have eight people on a weekend, so one empty wheel makes quite a difference to us.
+M: That's fair. And how do I find you? I've had a look at the map, and it seems to show you in the middle of a field.
+W: It isn't wrong! We're in the old railway station. There hasn't been a train since 1964, but people still know it by that name. If you're coming by car, turn left after the church, and don't trust your phone, because it'll send you over a bridge that isn't there any more.
+M: Left after the church. And if I took the bus?
+W: The number 12 from Harwick stops at the pub, and from there it's about ten minutes along the old railway line. It's a nice walk, but take a torch in January, because there's no lighting, and it's pitch dark by the time we finish.
+M: I'll come by car, then. Thank you, Harriet, you've been a great help.
+W: Not at all. See you in January, and happy birthday, whenever it was.
+== form ONE WORD AND/OR A NUMBER | Kiln Lane Pottery: booking
+| Voucher number | KL [[5073#Əvvəl 6 sanır, sonra 3 olduğunu deyir.]] |
+| Customer | Julian [[Ashdown#Hərf-hərf: A, S, H, D, O, W, N.]] |
+| Course | weekend, starting on 22nd [[January#Noyabrda səfərdədir, dekabrda kurs olmur.]] |
+| Occupation | [[baker#Əlləri ilə işləyir, ona görə qabaqda olacaq.]] |
+| Health | allergic to [[latex#Biləkləri yaxşıdır, problem dəridədir. ~ allergic = allergy]] |
+== notes ONE WORD AND/OR A NUMBER | Information for participants
+- Finished pieces can be collected after about four weeks, or at the [[market#Poçtla göndərmirlər, qırılırdı.]] in Harwick
+- Each participant should bring an old [[towel#Önlük orada verilir. ~ bring = what you do need]]
+- It is important to have short [[fingernails/nails#Uzun olsa, gildə iz qalır.]]
+- Julian does not eat [[mushrooms#~ does not eat = everything except]]
+- The studio is in a former [[station@We're in the old railway station#1964-dən bəri qatar yoxdur. ~ former = old]]
 
-@@ A new indoor food market
-S=al:Market manager
-You will hear the manager of a new indoor food market talking to local people before it opens.
-S: Good evening, and thank you all for coming out on such a wet night. My name's Rachel Dunn and I manage the Tannery Market, which opens three weeks from now. I know that many of you live in the streets around it, so I'd like to explain what we're doing and what it will mean for you.
-S: First, a word about the building. You probably know it as the old tannery, because leather was produced here until the 1960s, and that's where we got the name. But in more recent years it was used as a bus garage, and it was the bus company that sold it to us. Someone told me last week that it had been a cinema, but I'm afraid that was the building next door.
-S: Now, why a food market? The council's first plan for this site was to build flats. When that fell through because of the cost, they asked residents what they wanted. A swimming pool was mentioned a lot, but the space is simply too small. What came out clearly was that people were tired of driving to the edge of town for fresh food. So here we are.
-S: We've got room for 34 stalls. We had more than 90 applications, and choosing wasn't easy. We didn't just pick the cheapest traders, or the ones who offered us the highest rent. The rule we used was that everything on sale has to be produced within 50 kilometres of here. That's why you won't find any bananas, for example.
-S: People have asked about opening hours. We'll be open from Tuesday to Sunday. On most days we close at 6, but on Fridays we stay open until 10, with live music and hot food. I know some of you are worried about noise, so I want to be clear that the music will finish at 9, an hour before we close.
-S: And what about cars? We've got only 20 parking spaces, and they're for the traders and for disabled visitors. We're asking everybody else to walk, cycle or take the bus. If you spend more than £10, we'll give you back the price of your bus ticket. Just show it at the information desk.
+@@ An indoor food market
+W=he:Speaker
+You will hear a woman talking to local people about a new indoor food market that is going to open in their town.
+W: Good evening, and thank you for giving up your Tuesday. I'm Naomi Fletcher, and I'm one of the four people who've been foolish enough to take on the old tram depot. I can see some faces here that I last saw at a rather heated meeting in the spring, so I'm particularly pleased that you've come.
+W: Let me begin with what this isn't. It isn't a shopping centre, and it isn't one of those places where you pay £14 for a sandwich under a very nice lamp. I've been to several of those, and I noticed that the people who live round about were never in them. What we'd like is somewhere you'd go twice a week with a shopping bag. So we've made one rule that's caused us no end of trouble with the bank: at least half of the stalls have to sell things that you take home and cook.
+W: How did we end up here? It started with my butcher. When Mr Dodd retired in 2018, there wasn't a single independent food shop left between the station and the ring road. I asked him why nobody was taking over, and I expected him to say the supermarkets. He said it was the rent. You can't pay £40,000 a year with sausages. That stayed with me. So what we're doing is actually quite simple. We rent the whole building from the council for 25 years, and we divide it up into 32 stalls, some of them no bigger than a garage. A stall costs £90 a week, and you can give it up again with a month's notice.
+W: And that's had an effect that I hadn't foreseen. I'd imagined that we'd get experienced traders who'd been driven out of the centre. A few of those have come, and I'm delighted. But two thirds of the applications were from people who've never run a shop in their lives. There's a former accountant who makes cheese, and there are three sisters from Eritrea who've been cooking for weddings out of their own kitchen. For them it's a way of finding out whether it works without having to risk their house.
+W: Now to what worried many of you in the spring, and I've got the minutes here, so I won't pretend that it was only one or two. Parking came up, of course. But the thing that was mentioned most often was the smell, and I'll admit that I'd rather laughed about it beforehand. Then a lady from Tram Street invited me into her bedroom, opened the window and pointed at our ventilation shaft. It was three metres away. So that's been moved to the other side, above the railway, and it's cost us as much as six stalls bring in in a year. I'd like to thank her. It was the best cup of tea I've ever had, and by a long way the most expensive.
+W: We're opening on the 4th of May. It was supposed to be March, but the floor has turned out to be a good deal more interesting than we'd thought. There are still tram rails in it, and we've decided to leave them there. So please don't come in high heels.
 --- 16
-S: Now, I'd like to tell you about some of the people you'll meet in the market, because they all have interesting stories.
-S: Let me start with the bakery. It's run by two brothers who used to be engineers. They bake through the night, and what makes them special is that they'll teach you how to do it. There's a class every Sunday morning, and children are welcome.
-S: Then there's the cheese stall. The owner, Mrs Hartley, has been making cheese for 40 years, and she's won more prizes than I can count. The latest was a gold medal at the national show in September.
-S: The fish stall is something new for us. We're a long way from the sea, but these fish come from a farm in Coldbrook, just up the river. The family who run it will deliver to your home on the same day if you order before noon. They're the only traders here who do that, for the moment.
-S: Next, the fruit and vegetable stall. You may know the couple who run it, because they've had a shop in Mill Street for years. The reason I wanted them here is what they do in the evening. Anything they haven't sold goes to the homeless shelter, so nothing is thrown away.
-S: And finally, the coffee bar. It's quite small, only five or six tables. It's run by a charity that trains young people who've been out of work. So when you buy a coffee, you're helping someone to get their first job.
-S: Right. If there are any questions, I'll do my best to answer them.
+W: I'd like to show you the plan now, so that you know your way about. You'll find it on your chairs. The main entrance is at the bottom, in the middle.
+W: As you come in, the information desk's straight in front of you. If you go to the left from there, along the front wall, the whole of that side's for fruit and vegetables. We've put them next to the big windows, not because it looks pretty, but because people want to see what they're buying in daylight. The farmers told us that. Nobody trusts a tomato under a lamp.
+W: On the right-hand side of the entrance, it's fish and meat. That's where the drains are, from the days when they washed the trams, so we didn't have much choice. You won't be able to buy live lobsters, by the way. We had a vote on it.
+W: In the middle of the hall, there's a ring of small stalls that change every month. We call it the Turntable, because that's what used to be there. It's meant for people who'd like to try something out for four weeks before they commit themselves. If any of you has got an aunt whose chutney the world should know about, there's a form at the desk.
+W: Along the back wall, there are long tables and benches. You can buy something to eat anywhere in the hall and sit down there, and you can also bring your own sandwiches. Nobody will send you away. I know people who've said that this is commercial suicide, but I've noticed that somebody who sits down for half an hour rarely goes home with an empty bag.
+W: In the gallery upstairs, there's a teaching kitchen. The college is going to use it in the mornings, for young people who are training to be cooks. In the evenings, it's for everybody. We'll be showing people how to do things that our grandmothers could do in their sleep, like filleting a fish or making bread without a machine. It costs £10, and you get to eat the result.
+W: And last of all, right at the end on the left, where the tram drivers had their changing rooms, there's a cold store, and it belongs to the food bank. Every evening, whatever the traders haven't sold goes in there, and at eight o'clock it's collected. That was one of the conditions in the contract, and not one of them has complained. One of them even told me that he's sleeping better because of it.
+W: So that's the plan. I'll stop there, because I can see that some of you have got questions, and at least one of you has got a list.
 == mcq
-Q Before it was bought for the market, the building was >> in more recent years it was used as a bus garage
-+ a bus garage.
-- a cinema.
-- a leather factory.
-Q The council decided on a market because >> people were tired of driving to the edge of town for fresh food
-+ local people wanted to buy fresh food nearby.
-- it was cheaper than building a swimming pool.
-- the site was not suitable for flats.
-Q How were the stallholders chosen? >> everything on sale has to be produced within 50 kilometres of here
-+ by where their products come from
-- by how much rent they could pay
-- by how low their prices were
-== multi
-Q Which TWO things does Rachel say about visiting the market? >> the music will finish at 9, an hour before we close
-+ The music will end before the market closes. >> the music will finish at 9, an hour before we close
-+ People who come by bus can get their fare back. >> we'll give you back the price of your bus ticket
-- It will be open every day of the week.
-- There will be free parking for all customers.
-- It will close at 10 pm on most evenings.
-== match | What does the speaker say about each of the following traders? Choose FIVE answers from the box.
-bakery = offers lessons >> they'll teach you how to do it
-cheese stall = has received awards >> she's won more prizes than I can count
-fish stall = brings orders to customers >> deliver to your home on the same day
-fruit and vegetable stall = gives away unsold food >> Anything they haven't sold goes to the homeless shelter
-coffee bar = helps people to find work >> trains young people who've been out of work
-x: has the lowest prices
-x: is open every evening
+Q What is special about the plan for the market? >> at least half of the stalls have to sell things that you take home and cook // ~ ingredients = things that you take home and cook
++ Many of the stalls must sell ingredients for cooking at home.
+- The prices will be lower than in the supermarkets.
+- It will only be open twice a week.
+Q What was the main problem of the butcher, Mr Dodd's shop? >> He said it was the rent // Naomi supermarket cavabını gözləyirdi. ~ too much for the premises = the rent
++ It cost too much to rent.
+- It could not compete with supermarkets.
+- It was in the wrong part of town.
+Q What surprised Naomi about the applications? >> two thirds of the applications were from people who've never run a shop // ~ beginners = never run a shop
++ Most of them came from beginners.
+- Most of them came from traders in the centre.
+- There were fewer of them than expected.
+Q What changed Naomi's opinion about the smell? >> a lady from Tram Street invited me into her bedroom // Əvvəl buna gülürdü. ~ visit = invited me
++ a visit to a neighbour's home
+- a report by an expert
+- a complaint in the newspaper
+Q What does Naomi say about the floor? >> There are still tram rails in it, and we've decided to leave them there // ~ kept = leave them there
++ Parts of its history will be kept.
+- It will have to be replaced later.
+- It has caused an accident.
+== match | What does Naomi say about each part of the market? Choose FIVE answers from the box.
+the area with fruit and vegetables = Its position was suggested by the producers. >> The farmers told us that // Pəncərə yanı: gün işığında baxmaq üçün. ~ producers = farmers
+the Turntable = The sellers there will change regularly. >> there's a ring of small stalls that change every month // ~ regularly = every month
+the long tables = You do not have to buy anything there. >> you can also bring your own sandwiches // ~ do not have to buy = nobody will send you away
+the kitchen upstairs = Traditional skills will be taught there. >> things that our grandmothers could do in their sleep // ~ traditional = our grandmothers
+the cold store = It helps people in need. >> it belongs to the food bank // ~ people in need = food bank
+x: It is where you pay for your shopping.
+x: It will open later than the rest.
 
-@@ Students discuss a project on plastic in rivers
-A=is:Hannah, B=da:Leo, T=ge:Dr Marsh
-You will hear two students called Hannah and Leo talking to their tutor about a project on plastic waste in a river.
-T: Hannah, Leo, come in. So you've finished collecting your data from the River Arle. How did it go?
-A: Well, we got there in the end. We took samples from six places, from the hills right down to the harbour.
-T: And I see from your notes that you began a month later than you'd planned. What happened? Was the equipment late?
-B: No, the nets arrived on time. It was the river itself. There'd been so much rain that it wasn't safe to go in. The landowners had given us permission months before, so that wasn't an issue either.
-T: Very sensible. Now, what surprised you most?
-A: I expected the harbour to be the worst, with all the boats. But the highest figure came from just below the industrial estate, in the middle of the city.
-B: Actually, Hannah, we checked that again, remember? The number of pieces was highest at the estate, but by weight the worst place was the village of Combe, because of all the farm plastic.
-A: Oh yes, you're right. It was the farm waste that shocked us. Neither of us had thought of the countryside as a source.
-T: That's a really useful finding. And how did you identify the types of plastic?
-B: We'd intended to send everything to a lab, but they wanted £15 for each sample. Then one of the technicians here showed us how to use the scanner in the chemistry department, so we did it ourselves.
-A: It took ages, but at least we learned something.
-T: Good. Now, I've read your first draft. What did you think was the weakest part?
-A: I'm not happy with the introduction. It's too long.
-B: I thought that was OK. For me it's the maps. They're so small that you can't see where the sites are.
-T: I'd agree with Leo there. The introduction does its job. And the writing in general is clear. But nobody will understand your results without decent maps.
+@@ A project on plastic in a river
+W=sa:Nina, M=mi:Oliver
+You will hear two students, Nina and Oliver, talking about their project on plastic in a river.
+M: You look exhausted, Nina. Were you out on the river again?
+W: Since six this morning. I've counted 1,914 pieces of plastic, and I never want to see a bottle top again.
+M: Well, that's the last sample, isn't it? So we can start thinking about what it all means. What did you make of the results from the upper bridge?
+W: They threw me, to be honest. I'd taken it for granted that there'd be next to nothing up there. It's all fields. And then it turned out that we had more small pieces there than in the city centre.
+M: I had to check the figures twice. I thought I'd mixed up the labels. But then I looked at them under the microscope, and nearly all of them were blue or orange threads.
+W: From string? What farmers tie up their hay with?
+M: That's my guess. It breaks down in the sun, and the rain washes it into the ditches. It isn't litter in the usual sense at all. Nobody's thrown anything away.
+W: That's a nice point for the introduction. Everybody thinks of picnics and plastic bags. And how many bags did we have, in the end?
+M: Out of nearly 12,000 pieces? 31.
+W: You're joking. After all the fuss about them!
+M: Or because of the fuss. Since they started charging for them, they've practically disappeared. In 2013, there was a similar study of this river, and they'd found over 400.
+W: So that's a success story. We ought to say that somewhere. It's always doom and gloom.
+M: Agreed. Now, the part that I'm less happy with is the method. We dragged the net along the surface.
+W: As everyone does.
+M: As everyone does, but it only catches what floats. About half of all plastics are heavier than water. They sink. So whatever we say about how much there is, it's going to be too low, and we've no idea by how much.
+W: Could we have done it differently?
+M: We'd have needed a pump, and somebody who knows how to use it. No, I'd just spell it out. And there's the weather. It hadn't rained for five weeks when we started. After heavy rain, we might've got ten times as much.
 --- 26
-T: Let's look at what's left to do. You've got four weeks. Leo, you mentioned interviews.
-B: Yes, we'd like to talk to a few of the farmers near Combe. We've already written to the farmers' union to ask for contacts, so we just have to wait for an answer.
-T: Fine. And the statistics?
-A: That's the part I'm nervous about. I've tried three different tests and I'm still not sure I've chosen the right one.
-T: Then don't guess. Doctor Osman runs a drop-in session on Wednesdays. Take your figures to her before you go any further.
-A: OK, I'll do that this week.
-T: What about the photographs? You must have hundreds.
-B: About 400. I was going to put 30 of them in the report.
-T: Oh, that's far too many. Pick five or six that really show something, and leave the rest out.
-B: Right.
-T: And the section on the law, about who's responsible for cleaning the river?
-A: We've written two pages on that. We weren't sure whether it belongs in a science report.
-T: I think it's interesting, but it interrupts your results. Why not move it to the end, after the discussion?
-A: As a sort of appendix? Yes, that would work.
-T: And finally, your presentation to the department. Have you started?
-B: Not yet. We thought we'd do it once the report's finished.
-T: Actually, I'd do it the other way round. When you have to explain your work in ten minutes, you find out what really matters. So start the slides now, and the report will be easier to finish.
-A: That's a good point. We'll make a start this weekend.
-T: Excellent. Come and see me again in a fortnight.
+W: OK. Shall we go through what Professor Lang wrote on the draft? I printed it out, but I can't read half of it.
+M: Let's see. "The title promises too much." We called it "How Plastic Reaches the Sea". Well, he's got a point. We never went anywhere near the sea.
+W: It sounds good, though. What about "What a River Carries"?
+M: I like that. It's modest, and it still makes you want to read it. What's next? "Table 3: what for?" That's yours, I think.
+W: That's the one with the brands. I'd written down what was printed on the bottles, wherever one could read it. I thought it'd be interesting to see whose they were.
+M: It is interesting. But there are 40 names in it, and I can see what he means. It looks as if we were accusing somebody, and we haven't got anything to say about it in the text.
+W: I'm not cutting it. It took me a whole weekend.
+M: Then put it in the appendix, and refer to it in one sentence.
+W: All right. I can live with that. And then he's written something in red. "You say nothing about people." I don't know what he's getting at.
+M: I think I do. We describe the plastic as if it'd fallen from the sky. Who's clearing it up, for instance? There's that group of volunteers that goes out every month. The rowing club.
+W: They've been doing it for 15 years! And they weigh everything. They must have figures that go back much further than ours.
+M: That'd be gold. Do you know anyone there?
+W: My landlord. He's the one with the loud voice. I'll ask him tonight.
+M: Brilliant. Then we'd have a line going back to 2010 at least. That's worth more than all our little threads.
+W: And we could end with them, instead of with a list of recommendations that nobody'll ever read. Those always sound so preachy.
+M: You mean, simply describe what they do, and leave it at that? I like it. But he did say in the seminar that he wanted to see some recommendations.
+W: One, then. One that follows from what we've found. The string. There's a kind that's made of natural fibre, my uncle uses it. It rots within a year, and it costs hardly any more.
+M: Perfect. That's short, it's concrete, and nobody's going to have heard it before. So I'll rewrite the section on the method, and you talk to your landlord.
+W: And when are we meeting to practise the talk? It's on the 17th.
+M: Thursday afternoon? In the library, in one of the small rooms. I'll book one.
+W: Not in the library. I need to be able to speak properly, and they always knock on the wall. Let's go to the boathouse. Then I can ask about the figures at the same time.
+M: The boathouse it is. Bring biscuits.
 == mcq
-Q Why did the students start collecting data later than planned? >> There'd been so much rain that it wasn't safe to go in
-+ The conditions in the river were dangerous.
-- Their equipment was not delivered on time.
-- They were waiting for permission from landowners.
-Q Which place had the greatest weight of plastic? >> by weight the worst place was the village of Combe
-+ a village in a farming area
-- the harbour
-- an industrial area in the city
-Q What was the students' general reaction to their findings? >> Neither of us had thought of the countryside as a source
-+ They were surprised that farms were a source of plastic.
-- They were pleased that the harbour was clean.
-- They were disappointed that they had so few samples.
-Q How did the students identify the types of plastic? >> use the scanner in the chemistry department
-+ They used equipment at the university.
-- They paid a laboratory to do it.
-- They asked a technician to do it for them.
-Q What does the tutor think is the weakest part of the draft? >> nobody will understand your results without decent maps
-+ the maps
-- the introduction
-- the style of writing
-== match | What should the students do about each of the following? Choose FIVE answers from the box.
-interviews = wait for a reply >> we just have to wait for an answer
-statistics = ask a specialist for help >> Take your figures to her before you go any further
-photographs = reduce the number >> Pick five or six that really show something
-section on the law = put it in a different place >> Why not move it to the end
-presentation = begin work on it immediately >> So start the slides now
-x: check the spelling
-x: write a longer version
+Q What surprised the students about the upper bridge? >> we had more small pieces there than in the city centre // Tarlalardır, heç nə gözləmirdilər. ~ polluted = small pieces
++ The water there contained more small pieces than in the city.
+- There was hardly any plastic there.
+- The labels had been mixed up.
+Q According to Oliver, where do the coloured threads come from? >> What farmers tie up their hay with // Oliver təsdiqləyir: "That's my guess". ~ agriculture = farmers
++ from agriculture
+- from clothing
+- from fishing nets
+Q What do the students say about plastic bags? >> Since they started charging for them, they've practically disappeared // 31 ədəd, 2013-də 400-dən çox idi. ~ payment = charging
++ Their number has fallen because people have to pay for them.
+- They are still the main problem.
+- They were not counted in the study.
+Q What is the main weakness of the method? >> it only catches what floats // Batan plastik sayılmır. ~ part = about half
++ Part of the plastic was not caught.
+- The net was damaged.
+- The samples were taken in only one place.
+Q What do they decide about the title? >> We never went anywhere near the sea // ~ modest = less promising
++ It must be changed because it is misleading.
+- It should be made shorter.
+- It should mention the professor's name.
+== flow ONE WORD ONLY | Changes to the draft
+- Move the table with the names of the [[brands#Butulkaların üstündə yazılan adlar. ~ names = printed on the bottles]] to the appendix
+- Ask the rowing [[club@The rowing club#15 ildir çayı təmizləyir, hər şeyi çəkirlər.]] for its records from earlier years
+- Finish with a single recommendation: use [[string@One that follows from what we've found. The string.#Təbii lifdən olanı bir ilə çürüyür.]] made of natural fibre
+- Oliver will write the section on the [[method#~ write again = rewrite]] again
+- Practise the talk in the [[boathouse#Kitabxana yox: orada səs salmaq olmur.]]
 
-@@ Lecture: how clocks changed working life
-L=ge:Lecturer
-You will hear part of a lecture about the history of time and work.
-L: Good morning, everyone. Today I'd like to look at how the measurement of time changed the way people work, and I'll be concentrating on Britain between about 1700 and 1900.
-L: Let's begin with the world before clocks were common. For most people who worked on the land, the length of the working day depended on the season. In summer they might work for 14 hours, and in winter for only 8. Work was organised by task and not by the hour. You milked the cows, you repaired a wall, and when it was finished, you stopped. If people needed a signal, it usually came from the church, whose bell could be heard across the fields.
-L: Then came the factories. A cotton mill was an expensive investment. The machines were driven by a single source of power, at first a water wheel, and later steam, and they could only run if everybody was in place at the same moment. So the owners needed something new from their workers, and that was punctuality. People who arrived even five minutes late found the gate locked, and they lost half a day's wages.
-L: How did workers know what time it was? Very few of them owned a watch. In the early mills, that caused a good deal of anger. There are reports from the 1830s of managers who secretly changed the factory clock, so that the working day became longer. And workers who brought their own watches to check could lose their jobs.
-L: In the towns, a new occupation appeared, the knocker-up. For a few pence a week, this person walked the streets before dawn and woke people by tapping on their bedroom window with a long stick. Some used a pipe to shoot dried peas at the glass instead. Remarkably, there were still a few knockers-up in the north of England in the 1950s.
-L: The next great change came with the railway. Until the 1840s, every town in Britain kept its own local time, based on the position of the sun. When it was noon in London, it was about ten minutes to twelve in Bristol. Nobody cared, as long as the fastest thing on the road was a horse. But it was impossible to print a railway timetable with dozens of different local times. So the railway companies began to use London time at all their stations, and it was sent along the line every morning by telegraph.
-L: Many towns resisted. In some places the clock on the town hall was given two minute hands, one for local time and one for railway time. It was not until 1880 that a single national time became law.
-L: What was the effect of all this on people's lives? The historian E P Thompson argued in a famous article of 1967 that the clock created a new idea, that time is a kind of money. It could be saved, wasted, or spent. Before the factories, he said, there was no sharp line between work and life. Afterwards, the day was divided into the employer's time and your own. One result was the invention of leisure as we know it. Saturday afternoon became free in many trades during the 1850s, and that in turn made organised sport possible. Football matches traditionally kicked off at three o'clock because the factories closed at one.
-L: Not all historians accept Thompson's picture. More recent research shows that clocks were found in many villages long before the first factory, and that farmers used them for markets and meetings. The critics say that Thompson was right about discipline, but that he exaggerated how relaxed life had been before.
-L: And what about today? In some ways, we seem to be moving back. A growing number of people are paid for a completed project and not for their hours, and they work from home. You might say that we're returning to the task. But there's one important difference. The farm worker's day ended when it got dark. Ours can be extended for ever by a phone. In next week's lecture, we'll look at how some countries are trying to deal with that.
-== notes ONE WORD ONLY | Time and work in Britain, 1700-1900
-## Before factories
-- The length of the working day depended on the [[season]]
-- People heard the time from the [[church]] bell
-## The factories
-- Machines needed everybody to be present, so owners demanded [[punctuality]]
-- Managers sometimes changed the clock, which caused [[anger]]
-- "Knockers-up" woke workers by hitting the [[window]] with a stick
-## The railways
-- Local times made it impossible to produce a [[timetable]]
-- London time was sent to stations by [[telegraph]]
-## The effects
-- E P Thompson: people began to think of time as [[money]]
-- Free Saturday afternoons made organised [[sport]] possible
-- Critics: Thompson was right about [[discipline]], but life before was not so relaxed
+@@ How people have measured time
+M=pu:Lecturer
+You will hear part of a lecture about the history of measuring time.
+M: Good afternoon. I'd like to begin by asking you to do something rather uncomfortable, which is to put your phones away and tell me what time it is. Go on, have a guess. For most of human history, that's all there was, a guess, and nobody felt that anything was missing. Today I want to look at how measuring time turned from a hobby of priests into something that can cost you your job.
+M: The first clocks used shadows. The Egyptians put up tall stone pillars around 1500 BC and divided the daylight into 12 parts. We're still living with that decision. But their hours weren't like ours. There were always 12 of them between sunrise and sunset, so in summer they were long, and in winter they were short. That seems absurd to us, but if you work in the fields, it's extremely practical. And it went on like that in Europe until well into the 14th century.
+M: Shadows are of no use at night, of course, or in Scotland. So people measured time with water dripping out of a vessel. In Athens, they had such clocks in the law courts, to stop the lawyers from talking for ever, and we know that they'd put a piece of wax in the hole when the witnesses were being heard. In China, they burned incense that had a different smell for every hour, so that you could tell the time in the dark, with your nose. I think that's the most civilised clock that's ever been invented.
+M: The mechanical clock comes from the monasteries, and it had neither a face nor hands. What the monks needed was something that would wake them up to pray, at two in the morning, and so it simply rang a bell. The English word "clock" goes back to the word for "bell". The first ones were wildly inaccurate, they lost a quarter of an hour a day, and somebody had to correct them by the sun.
+M: What happened next is a question of power. As soon as there was a clock on the tower of the town hall, the merchants could say when work began. In the cloth towns of Flanders, there were riots about it. The weavers suspected that the clock was being put forward in the morning and back again in the evening, and they were quite often right. In some towns it was forbidden, on pain of death, to ring the bell without permission.
+M: The great leap in accuracy came from the sea. If you want to know how far east or west you are, you've got to know what time it is at home. An error of one minute puts you 28 kilometres off course. In 1707, four British warships ran on to the rocks because of that, and nearly 2,000 men drowned. The government offered a prize of £20,000, which would be millions today. All the scholars were staring at the moon. The man who solved it was John Harrison, a carpenter from Yorkshire, who'd taught himself how to build clocks. His fourth attempt looked like a large pocket watch. On the voyage to Jamaica, which took 81 days, it lost five seconds. He was nearly 80 before he'd been paid in full, because the scholars on the committee couldn't bring themselves to believe that it hadn't been done with stars.
+M: In the factories of the 19th century, time finally became something that one sells. There are reports of mills in which the workers weren't allowed to bring a watch with them, since they might've noticed that the manager's clock ran slowly in the afternoon. And at the same time, a cheap watch was the first thing that a young worker bought with his own money. It was a tool of defence, if you like.
+M: And today? The best atomic clocks would be out by less than one second in 15 billion years, which is longer than the universe has existed. You may ask who needs that. You do. Your phone finds out where you are by comparing the time signals of several satellites. If their clocks were wrong by a thousandth of a second, you'd be shown a street 300 kilometres away. So it's the old problem of the sailors, all over again.
+M: What strikes me about this story is that we've never measured time as accurately as we do now, and that nobody's ever complained so much about not having any. I don't think that that's a coincidence, and it's what I'd like you to write about. Two pages, please. By Friday, at noon. And I do mean noon.
+== notes ONE WORD ONLY | How people have measured time
+## Early clocks
+- The Egyptians used the shadows of stone [[pillars@put up tall stone pillars#Gündüzü 12 hissəyə bölürdülər. ~ used the shadows = the first clocks used shadows]], and their hours were longer in summer
+- In Athens, water clocks limited the speeches of [[lawyers#Məhkəmədə. Şahid danışanda deşik mumla bağlanırdı. ~ limited = stop from talking for ever]]
+- In China, people could recognise the hour by a particular [[smell#Hər saatın ətri fərqli idi. ~ recognise = tell the time with your nose]]
+## Mechanical clocks
+- The first ones had no hands, but woke the monks with a [[bell@it simply rang a bell#"Clock" sözü də buradan gəlir.]]
+- In Flanders, clocks led to protests among the [[weavers#Saatın qabağa və geri çəkildiyindən şübhələnirdilər. ~ protests = riots]]
+## At sea
+- After an accident in 1707, a large [[prize#20 000 funt. ~ large = millions today]] was offered for a solution
+- The problem was solved by a man who had been a [[carpenter#John Harrison. Alimlər isə Aya baxırdı.]]
+## Industry and today
+- Some factory workers were forbidden to bring a [[watch@the workers weren't allowed to bring a watch with them#~ forbidden = weren't allowed]] to work
+- Workers saw their own timepiece as a means of [[defence/defense#~ means = tool]]
+- Phones compare the signals of several [[satellites#Saniyənin mində biri səhv 300 km deməkdir.]] to find a position
+- The lecturer thinks that accurate clocks and the feeling of having no time are connected

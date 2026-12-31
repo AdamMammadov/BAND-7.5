@@ -33,11 +33,15 @@ def sentences(t):
 
 
 def items():
+    for f in sorted(glob.glob(str(ROOT / "next" / "L??.json"))):
+        try: t = json.loads(Path(f).read_text())
+        except (ValueError, FileNotFoundError): continue
+        for i, part in enumerate(t["parts"], 1): yield f"{t['id']}-{i}", part, EXAM
     for f in sorted(glob.glob(str(ROOT / "data" / "l" / "*.json")), key=lambda f: ("L34" > Path(f).stem, f)) + sorted(glob.glob(str(ROOT / "data" / "pod" / "*.json"))):
         t = json.loads(Path(f).read_text())
-        if re.match(r"L\d", t["id"]) and not t.get("rev"): continue
+        if re.match(r"L\d", t["id"]): continue
         for i, part in enumerate(t["parts"], 1):
-            yield f"{t['id']}-{i}", part, EXAM if t.get("rev") else PACE.get((t.get("level") or "")[:2], 172)
+            yield f"{t['id']}-{i}", part, PACE.get((t.get("level") or "")[:2], 172)
     js = "Promise.all(['-levels'].map(n=>import('./data/listening'+n+'.js'))).then(m=>console.log(JSON.stringify(m.flatMap(x=>Object.values(x).flat()))))"
     for t in json.loads(subprocess.run(["node", "-e", js], cwd=ROOT, capture_output=True, text=True, check=True).stdout):
         for i, part in enumerate(t["parts"], 1):
@@ -69,9 +73,14 @@ def build(tts, part, pace, out):
     return times
 
 
+def paths(k):
+    if re.match(r"L\d", k): return ROOT / "next" / f"{k}.mp3", ROOT / "next" / f"{k}.json"
+    return ROOT / "audio" / f"{k}.mp3", ROOT / "audio" / "t" / f"{k}.json"
+
+
 def fresh(k, part):
-    t = ROOT / "audio" / "t" / f"{k}.json"
-    if not (t.exists() and (ROOT / "audio" / f"{k}.mp3").exists()): return False
+    mp3, t = paths(k)
+    if not (t.exists() and mp3.exists()): return False
     j = json.loads(t.read_text())
     return j.get("v", 1) > 1 and j.get("h") == zlib.crc32(part["script"].encode())
 
@@ -87,8 +96,9 @@ def main():
             if "--watch" not in sys.argv: break
             time.sleep(20); continue
         k, p, pace = todo[0]; t0 = time.time()
-        t = build(tts, p, pace, ROOT / "audio" / f"{k}.mp3")
-        (ROOT / "audio" / "t" / f"{k}.json").write_text(json.dumps(dict(v=VERSION, h=zlib.crc32(p["script"].encode()), t=t), separators=(",", ":")))
+        mp3, times = paths(k)
+        t = build(tts, p, pace, mp3)
+        times.write_text(json.dumps(dict(v=VERSION, h=zlib.crc32(p["script"].encode()), t=t), separators=(",", ":")))
         print(k, round(t[-1][1]), "s audio", round(time.time() - t0), "s work", flush=True)
 
 

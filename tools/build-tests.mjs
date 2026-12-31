@@ -1,5 +1,6 @@
 /* Turns the plain-text test sources in src/ into data/l/*.json and data/r/*.json.
    Notes added by enrich (explanations, paraphrase pairs) live in src/notes/*.json and are merged here. */
+import zlib from 'node:zlib';
 import fs from 'node:fs';
 const root = new URL('../', import.meta.url).pathname;
 const V = { em: 'bf_emma', is: 'bf_isabella', al: 'bf_alice', li: 'bf_lily', ge: 'bm_george', le: 'bm_lewis', da: 'bm_daniel', fa: 'bm_fable', he: 'af_heart', be: 'af_bella', sa: 'af_sarah', ae: 'af_aoede', ko: 'af_kore', no: 'af_nova', mi: 'am_michael', fe: 'am_fenrir', pu: 'am_puck', er: 'am_eric', li2: 'am_liam' };
@@ -172,12 +173,31 @@ for (const [dir, out, fn] of [['listening', 'l', listening], ['reading', 'r', re
   let t;
   try { t = fn(fs.readFileSync(`${root}src/${dir}/${f}`, 'utf8')); } catch (e) { console.log(f, 'CRASH', e.stack.split('\n').slice(0, 3).join(' ')); process.exitCode = 1; continue; }
   if (!only.length || only.includes(t.id)) for (const p of problems) { console.log('ERR', p); process.exitCode = 1; }
+  if (dir === 'listening') t = ready(t);
+  if (!t) continue;
   fs.writeFileSync(`${root}data/${out}/${t.id}.json`, JSON.stringify(t));
-  /* a listening test is listed once all its recordings exist */
-  if (dir === 'listening' && !t.parts.every((p, i) => fs.existsSync(`${root}audio/${t.id}-${i + 1}.mp3`))) { wait.push(t.id); continue; }
   const tags = p => [...new Set(p.groups.map(g => g.tag))];
   const min = t.skill === 'listening' && Math.round((t.parts.reduce((s, p, i) => { const { v = 1, t: x } = JSON.parse(fs.readFileSync(`${root}audio/t/${t.id}-${i + 1}.json`)); return s + (x.at(-1)[1] + 31) / [0.9, 1.12, 1][v - 1]; }, 0) + 45 + 3 * 70 + 120) / 60);
   index.push({ id: t.id, title: t.title, skill: t.skill, kind: 'full', level: t.level, ...(t.hard ? { hard: true } : {}), ...(t.rev ? { rev: t.rev } : {}), ...(min ? { min } : {}), parts: t.parts.map(p => ({ title: p.title, words: p.words, tags: tags(p), n: p.groups.reduce((s, g) => s + (g.t === 'gap' ? Object.keys(g.a).length : g.t === 'multi' ? 2 : g.items.length), 0) })) });
+}
+
+/* A listening test is published together with its recordings. Until all four parts of a new
+   script are recorded, it waits in next/ and the earlier version of the test stays in place. */
+function ready(t) {
+  const now = `${root}data/l/${t.id}.json`, next = `${root}next/${t.id}.json`, all = f => t.parts.every((p, i) => f(p, i + 1));
+  const fits = (mp3, json) => (p, i) => { try { const j = JSON.parse(fs.readFileSync(json(i))); return fs.existsSync(mp3(i)) && (!t.rev || j.h === zlib.crc32(p.script)); } catch { return false; } };
+  const mp3 = i => `${root}audio/${t.id}-${i}.mp3`, times = i => `${root}audio/t/${t.id}-${i}.json`, mp3n = i => `${root}next/${t.id}-${i}.mp3`, timesn = i => `${root}next/${t.id}-${i}.json`;
+  if (all(fits(mp3, times))) return t;
+  if (t.rev && all(fits(mp3n, timesn))) {
+    t.parts.forEach((p, i) => { fs.renameSync(mp3n(i + 1), mp3(i + 1)); fs.renameSync(timesn(i + 1), times(i + 1)); });
+    fs.rmSync(next, { force: true });
+    console.log('published', t.id);
+    return t;
+  }
+  fs.mkdirSync(`${root}next`, { recursive: true });
+  fs.writeFileSync(next, JSON.stringify(t));
+  wait.push(t.id);
+  try { const old = JSON.parse(fs.readFileSync(now)); return old.parts.every((p, i) => fs.existsSync(mp3(i + 1))) ? old : null; } catch { return null; }
 }
 fs.writeFileSync(`${root}data/bank.json`, JSON.stringify(index));
 if (wait.length) console.log('no audio yet:', wait.join(' '));

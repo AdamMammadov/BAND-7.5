@@ -3,3 +3,4 @@ node_modules/
 .DS_Store
 audio/*.wav
 audio/*.tmp.mp3
+next/
