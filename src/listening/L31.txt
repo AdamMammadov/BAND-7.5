@@ -1,196 +1,194 @@
-# L31 | A storage room, mountain rescue, teaching children about money and coral gardens
+# L31 | Renting a storage room, a mountain rescue team, teaching children about money and gardens of coral | rev2
+
 @@ Renting a storage room
-W=em:Assistant, M=er:Customer
-You will hear a man asking about renting a storage room.
-W: Safe Space Storage, good morning. Megan speaking.
-M: Hi, Megan. I'm going to work abroad for a while, and I need somewhere to put my things.
-W: No problem. How long will you be away?
-M: Nine months. From the middle of October.
-W: And what would you like to store? I'm asking because it helps me to choose the right size.
-M: It isn't much. There's a bed, a desk, some boxes of books, and my drums.
-W: Drums? Lucky neighbours!
-M: That's what they said, too.
-W: So that would fit into our 50 square foot room. That's about the size of a garden shed. There's a smaller one, but you wouldn't get the bed in.
-M: And what does the 50 cost?
-W: It's £92 a month. But if you pay for six months or more in advance, you get 10 percent off.
-M: That's good. I'll do that. Is it heated? I'm worried about the drums. They don't like the cold.
-W: It isn't heated, but it's dry, and it never freezes. What we'd advise you to do is to put a blanket over them, and not plastic. Under plastic they'd get wet.
-M: I didn't know that. Thanks.
-W: What's your name, please?
-M: Eric Lindqvist. That's L-I-N-D-Q-V-I-S-T.
-W: That's unusual. Is it Swedish?
-M: My grandfather was. Nobody's ever spelt it right the first time.
-W: L-I-N-D-Q-V-I-S-T. And your email address?
-M: It's eric at bluedoor dot net. Blue door, all one word.
---- 7
-W: Let me tell you a few things about the place. We're open every day from 7 in the morning until 10 at night. You'll get a code for the gate, and you bring your own lock for the door.
-M: Can I buy one from you?
-W: Yes, for £8. But any good one will do.
-M: And what if I need something while I'm away? Could my sister get in?
-W: Of course, if you put her name on the contract. Without that, we can't let her in, even if she's got the key.
-M: Good to know. Her name's Ingrid. I'll write it down.
-W: There are some things that you can't keep here. No food, nothing that can burn, like paint or petrol, and no plants.
-M: That's fine. Oh, I've got a little heater that works with gas. For camping.
-W: The heater's all right, but not the bottle. That'll have to go somewhere else.
-M: OK. And is it insured?
-W: You've got to have insurance. You can get it from us, for £4 a week, or perhaps you've already got one for your flat. Many of those cover storage as well. I'd look at that first.
-M: I will. And how do I get everything up there? Is there a lift?
-W: There's a big one, and we've got trolleys at the entrance. If you come on a weekday, you can borrow our van for free, for two hours. At the weekend it's always gone by nine.
-M: That's fantastic. So I'll come on a Wednesday.
-W: Do you want to come and see the room first?
-M: Yes, I'd like that. Could I come this afternoon, at about half past four?
-W: That's fine. We're on the ring road, just behind the bakery. You'll smell it.
-== form ONE WORD AND/OR A NUMBER | Safe Space Storage
-| Length of time | [[9/nine@Nine months. From the middle of October#Oktyabrın ortasından doqquz ay.]] months |
-| Items | bed, desk, books and [[drums#"some boxes of books, and my drums".]] |
-| Size of room | [[50#Kiçiyinə çarpayı sığmır: 50 kvadrat fut.]] square feet |
-| Price | £[[92#50 kvadrat futluq otağın aylıq qiyməti. 10% endirim altı ay qabaqcadan ödəyəndədir.]] a month, less for six months or more |
-| Advice | cover the instruments with a [[blanket#Plastik altında nəmlənər: "a blanket over them, and not plastic". ~ cover = put over]] |
-| Name | Eric [[Lindqvist#Hərf-hərf: L-I-N-D-Q-V-I-S-T, "q" və "v" ilə.]] |
-== notes ONE WORD ONLY | Rules and services
-- To get in, you need a code and your own [[lock#"you bring your own lock for the door".]]
-- Another person can get in if the name is on the [[contract#Açar kifayət deyil: "if you put her name on the contract".]]
-- Not allowed: food, plants and anything that can [[burn#Boya, benzin, qaz balonu: "nothing that can burn".]]
-- On weekdays customers can use a [[van#"you can borrow our van for free, for two hours". ~ use = borrow]] without paying
+M=er:Employee, W=fe:Customer
+You will hear a telephone conversation between a woman who needs a storage room and an employee of a storage company.
+M: Attic Self Storage, Declan speaking. What can I do for you?
+W: Hello. I need somewhere to put my things for a few months. I'm going abroad, for work.
+M: Somewhere nice?
+W: Iceland. In the winter.
+M: Well, you won't need your deckchair, then. What have you got?
+W: The contents of a small flat. A bed, a desk, a wardrobe that can be taken apart, two bicycles, and about 20 boxes. Most of them are books.
+M: Then I'd say, five square metres. That's what most people take for a one-bedroom flat. The next size up's eight, but you'd be paying for air.
+W: Five, then. And what does that cost?
+M: It's £68 a month, and if you pay for six months in advance, you only pay for five. How long do you need it for?
+W: From the 1st of October until the end of March. That's exactly six.
+M: That works out nicely. So it's £340 instead of 408.
+W: Oh, that's good. Is it dry? I've got my grandfather's cello.
+M: A cello? Then I'd take a room on the second floor. They're a bit dearer, but the temperature's always the same, 18 degrees, all the year round. On the ground floor, it gets damp in the autumn. How much is it worth, if I may ask?
+W: To me, or to somebody else?
+M: That's a good answer. Let me put it like this. Everything's insured for up to £2,000. If it's worth more than that, you'd have to tell me.
+W: It's been valued at 5,500.
+M: Then it's another £7 a month. I'd do it. Nothing's happened here in 12 years, but I'd sleep better.
+W: So would I. Let's do that.
+M: May I take your name?
+W: It's Sunniva Thackeray. That's T, H, A, C, K, E, R, A, Y.
+--- 6
+M: Thackeray. And now for a few practical things. You get a code for the main door, and you can come at any time, day or night. For the room itself, you need a padlock. You can bring your own, or you can buy one from us for £12.
+W: I've got one from my bicycle. Is that all right?
+M: As long as you remember the number. You'd be surprised. I've got a pair of bolt cutters here, and I use them once a week.
+W: Ha! And how do I get everything up to the second floor?
+M: There's a big lift, and there are trolleys that you can borrow. Could I give you a few tips about packing? People thank me for it afterwards.
+W: Please do.
+M: Books in small boxes. Never in big ones, the bottom falls out. Put what's heavy at the back, and leave a path down the middle, so that you can get at everything. Take the desk's legs off. And don't wrap the mattress in plastic. Everybody does that, and it goes mouldy. An old sheet's much better.
+W: A sheet. I'd never have thought of that. And is there anything that I'm not allowed to put in there?
+M: Food, petrol, anything that's alive. We had a tortoise in here once. The gentleman thought that it was hibernating anyway.
+W: And was it?
+M: It was. It was in better shape than he was when he'd got my bill. Oh, and please write a list of what's in every box, and stick it on the side, not on the top. If they're standing on top of each other, you can't read the top.
+W: On the side. That's so obvious that I'd have got it wrong. When could I come and have a look?
+M: Any day but Sunday, between nine and six. If you came on Thursday, I'd be here myself. My colleague's very nice, but he'll try to sell you eight square metres.
+W: Then I'll come on Thursday. And how do I find you?
+M: We're on the Millbrook estate, behind the garden centre. Look for the yellow tower. It used to be a biscuit factory, and on wet days, you can still smell the ginger.
+W: That'll be nice for the cello. What do I need to bring?
+M: Your passport or your driving licence, and a second telephone number. Somebody who can come, if anything's the matter and you're sitting on a volcano.
+W: I'll give you my aunt's number. She'll come, whether anything's the matter or not.
+== form ONE WORD AND/OR A NUMBER | Attic Self Storage: contract
+| Size of the room | [[5/five@Then I'd say, five square metres#Səkkiz böyükdür, hava üçün pul verərdi.]] square metres |
+| Price for six months | £[[340@So it's £340 instead of 408#Altı ay qabaqcadan ödəsən, beşini ödəyirsən.]] |
+| Valuable item | a [[cello#Babasından qalıb, 5500 funta qiymətləndirilib.]], extra insurance needed |
+| Location | on the [[second/2nd@I'd take a room on the second floor#Birinci mərtəbə payızda rütubətli olur.]] floor |
+| Name | Sunniva [[Thackeray#Hərf-hərf: T, H, A, C, K, E, R, A, Y.]] |
+== notes ONE WORD AND/OR A NUMBER | Tips for packing
+- The customer will use the [[padlock/lock@you need a padlock#Velosipedinin qıfılı.]] from her bicycle
+- Pack [[books/book#Böyük qutunun dibi düşür.]] in small boxes only
+- Protect the mattress with an old [[sheet#Plastikdə kif atır.]] instead of plastic
+- Fasten a [[list#Yanına yapışdır, üstünə yox. ~ fasten = stick]] to the side of every box
+- The building used to be a factory for [[biscuits/biscuit@It used to be a biscuit factory#Sarı qülləni axtar.]]
 
 @@ A mountain rescue team
-S=ge:Speaker
-You will hear a member of a mountain rescue team giving a talk to a walking club.
-S: Good evening, and thanks for the invitation. I'm Hamish Ross, and I've been with the Glen Arden Mountain Rescue Team for 22 years. In that time I've been out on more than 600 calls. I've met a lot of nice people on the worst day of their lives.
-S: People think that we're looking for climbers who've fallen off a rock. That's what they show on television. In reality, more than half of our calls are to walkers, and what's happened is nearly always the same thing. They've slipped on the way down. Not on the way up. On the way down you're tired, you're thinking about your dinner, and your legs aren't listening to you. Two thirds of all accidents happen after two o'clock in the afternoon.
-S: The other big change in my time has been the phone. It's saved a lot of lives, I won't deny it. But it's also brought us a new kind of customer. They walk up a mountain with a map on a screen, in the cold, and the battery's dead by lunchtime. We had two young men last winter who called us because they'd lost their way. And the last thing they said was, "We've only got one percent." We found them after nine hours. They'd been 300 metres from the road.
-S: So, please. Take a paper map, and learn how to use it. I don't mind if you've got a phone as well.
-S: I'm often asked whether we send people a bill. In some countries they do. We don't, and I hope that we never will. If people had to pay, they'd wait too long before they called us. I'd much rather come out for a twisted ankle at three in the afternoon than for the same person at midnight, when he's been lying in the rain for nine hours.
---- 14
-S: Now, I'd like to show you what I've got in my rucksack, and why.
-S: This is the most important thing I own, and it cost £4. It's a whistle. You can shout for ten minutes, and then your voice is gone. With this you can go on all night. Six blasts, then wait a minute, then six again. Everyone in the mountains knows what that means.
-S: This orange thing's a survival bag. It's just a big plastic bag that you climb into. It isn't comfortable, but it stops the wind, and it's the wind that kills you, not the cold. If there are two of you, get in together.
-S: A head torch. You'll say, "But I'll be back by five." Everybody we've ever fetched in the dark said that. And I like the kind that you wear on your head, because you'll need both hands.
-S: Spare gloves. Everyone brings one pair. They take one off to open a sandwich, there's a bit of wind, and it's halfway to Norway. I've seen people lose fingers because of that.
-S: And finally, chocolate. That's not a joke. When you're cold, your body burns twice as much energy, and if you don't eat, you can't think. Most of the bad decisions that I've seen were made by hungry people. I always take more than I need, and I've never once brought any home.
-S: So, that's it. Learn to read a map, turn round when the weather does, and tell somebody where you're going. Any questions?
+W=da:Speaker
+You will hear a member of a mountain rescue team talking to a group of walkers.
+W: Good evening. I'm glad to see so many of you here in the warm. My name's Hazel Muir, I'm a vet by profession, and I've been with the mountain rescue here in Glenorrin for 17 years. If I should have to leave in the middle of a sentence, help yourselves to the biscuits.
+W: Last year, we were called out 91 times. I'm going to tell you something that may surprise you. Most accidents don't happen on the way up, and they don't happen in a storm, and they don't happen to beginners. They happen on the way down, in the afternoon, in fine weather. You've been to the top, you've had your sandwich, and you're thinking about your beer. And there's a stone lying there that's no different from the 10,000 stones before it.
+W: What else do we see? Far too often, people who've been following their phone. It shows you a line, and the line goes to the top. It doesn't tell you that there's a cliff. We had a couple last October who'd been led straight up a waterfall. I'm not against those things, I've got one myself. But the battery lasts for half as long in the cold. So please have a map with you, on paper, and learn to read it before you need it. You can do that in your kitchen.
+W: Then there's the question of when to call us. I'd like to say this very clearly, since it costs lives. People ring too late. They're embarrassed. They say, "We didn't want to bother you." There was a man who'd sat for five hours with a broken ankle, until it got dark, because he thought that it wasn't bad enough. In the daylight, it'd have taken us 40 minutes. In the dark, there were 22 of us out there, till four in the morning. It doesn't cost you anything. Nobody's going to laugh at you. Call when you start to wonder whether you should call.
+W: And if you haven't got a signal? You may not know this, but you can text the emergency services as well. A text will often get through when a call doesn't. But you've got to register for that beforehand. It takes two minutes. I'd be very happy if you all did it right now, before I go on. I mean it. I'll wait.
+W: Wonderful. I always enjoy that silence. You know, in 17 years, I've often been asked if I don't get angry with people. In trainers, in the snow. I used to. And then I once had to be fetched myself. I'd slipped, 300 metres from my own front door, with the rubbish bag in my hand. My own team carried me into the house. They've never let me forget it. Since then, I haven't asked anyone, "What were you thinking of?"
+--- 16
+W: I've brought a few things with me. They're lying on the table here, and I'd like to say something about each of them. These are the five things that I'd never go up without.
+W: This orange thing's a bivvy bag. It's nothing but a big plastic sack, it costs £4, and it weighs less than an apple. You get into it, and it keeps the wind off. A girl spent a night in one of those in February, at minus 11. She came into the hut the next morning and asked what there was for breakfast.
+W: The whistle. You can't shout for longer than about ten minutes, and then your voice has gone. You can whistle all night. Six times, then wait a minute, then another six. Some rucksacks have got one built into the strap. Have a look when you get home. Half of you'll find that you've been carrying one around for years.
+W: A head torch. Even if you're only going out for two hours, and even in the summer. Please don't take the one in your phone. You need your hands. And put the batteries in the wrong way round while you're walking, so that it doesn't switch itself on in your bag. I learnt that the hard way.
+W: The flask. It isn't really about the tea. When you're cold and frightened, you make stupid decisions, very quickly. If you've got to unscrew something, and pour it out, and blow on it, that takes four minutes. In those four minutes, most people have an idea. I'd say that this has saved more lives than the helicopter.
+W: And this last one's a pencil with a bit of paper. You leave it on the kitchen table, at home. Where you're going, which way, and when you'll be back. That's the most important thing that I've got here, and it's the only one that you don't take with you. If nobody knows that you're missing, we don't go out.
+W: That's my phone. Excuse me a moment. It's all right, it's only a cow.
 == mcq
-Q What does Hamish say about most accidents? >> They've slipped on the way down // Televiziyada dırmaşanlar göstərilir, real isə enişdə sürüşən piyadalardır. ~ coming down = on the way down
-+ They happen when people are coming down.
-- They happen to climbers.
-- They happen in the morning.
-Q What does the story of the two young men show? >> the battery's dead by lunchtime // Telefon soyuqda tez sönür. ~ cannot rely on a phone = the battery's dead
-+ You cannot rely on a phone.
-- You should call for help earlier.
-- You should stay near the road.
-Q Why does Hamish not want people to pay for a rescue? >> they'd wait too long before they called us // ~ delay asking for help = wait too long
-+ They would delay asking for help.
-- They would complain about the service.
-- They would stop going to the mountains.
+Q When do most accidents happen? >> They happen on the way down, in the afternoon, in fine weather // ~ return = on the way down
++ on the return journey in good weather
+- on the way up in a storm
+- early in the morning
+Q What does Hazel say about phones? >> It doesn't tell you that there's a cliff // Batareya soyuqda yarı müddət gedir. ~ rely on = follow
++ People should not rely on them alone.
+- People should leave them at home.
+- They work better than maps in the mountains.
+Q What mistake do many people make when something has happened? >> People ring too late // ~ wait too long = ring too late
++ They wait too long before they call.
+- They try to walk on alone.
+- They call the wrong number.
+Q What does Hazel ask her audience to do immediately? >> But you've got to register for that beforehand // ~ service = text the emergency services
++ register for a service on their phones
+- write down a telephone number
+- pay for a rescue insurance
+Q How did Hazel's attitude to careless walkers change? >> And then I once had to be fetched myself // Öz evindən 300 metr aralı. ~ understanding = haven't asked "What were you thinking of?"
++ An accident of her own made her more understanding.
+- She has become stricter in the course of time.
+- Her colleagues asked her to be more friendly.
+== match | What does Hazel say about each object? Choose FIVE answers from the box.
+the bivvy bag = It is cheap and light, but it can save a life. >> it costs £4, and it weighs less than an apple // ~ cheap and light = £4, less than an apple
+the whistle = Many people have one without knowing it. >> you've been carrying one around for years // ~ without knowing = have a look when you get home
+the head torch = You should prevent it from being used by accident. >> so that it doesn't switch itself on in your bag // ~ by accident = switch itself on
+the flask = It gives you time to think. >> In those four minutes, most people have an idea // ~ time to think = have an idea
+the pencil and paper = It should be used before you leave. >> You leave it on the kitchen table, at home // ~ before you leave = at home
+x: It has to be replaced every year.
+x: It is only necessary in winter.
+
+@@ Teaching children about money
+W=sa:Nadia, M=ko:Finn
+You will hear two students, Nadia and Finn, talking about a project on teaching children about money.
+M: Nadia, I've got a question for you. When did you first notice that you hadn't got any money?
+W: On my second day at university. I'd spent the whole of the month's money on a rug. Why?
+M: Because that's precisely what our project's about. "Should schools teach children about money?" I've been reading for a week, and I've got more doubts than before.
+W: Really? I'd have thought that it was an open-and-shut case.
+M: So had I. But in the United States, there are states in which it's been compulsory for years, and others where it isn't. And somebody compared how people were managing at the age of 30. In most studies, there's hardly a difference.
+W: None at all? Why's that?
+M: They'd learnt how to work out compound interest at 15, and by the time that they needed it, they'd forgotten it. It's like learning to swim on a chair.
+W: So it's too early.
+M: Or it's the wrong thing. Then I found something from Uganda and from Brazil. There, they let them do it. They opened real accounts, with tiny amounts of money, and they had to decide on things in class. And that lasted.
+W: So they've got to have something to lose.
+M: Exactly. And there was something else that surprised me. The parents of those children had begun to save as well.
+W: The parents! Because of the homework?
+M: They'd asked them questions at supper. "How much have we got?" Imagine that.
+W: At our house, that would've been worse than swearing. I didn't know what my parents earned until I had to fill in a form.
+M: There we are. I think that's the core of it. It isn't arithmetic. It's that nobody talks about it.
+W: I'd go along with that. But isn't there a danger? If you tell children that they've only got to learn how to handle money, then it's their own fault if they're poor.
+M: That's a really important point. Somebody who's got £12 left at the end of the week often budgets better than somebody who's got 1,200. They know the price of everything.
+W: My grandmother could tell you what butter cost in every shop in town. She didn't need a workshop. She needed more money.
+M: Put that in, just like that.
+--- 25
+W: OK. So we've got to try something out ourselves. The school in Hanbury's given us an afternoon with 24 ten-year-olds. I'd thought of different stations. What have you got?
+M: I've got six ideas, and you can tell me whether they're any good. The first's the sweet shop. Everybody gets a sweet, and if they don't eat it by the end, they get three.
+W: The old marshmallow experiment. I'd be careful with how we explain that. It was shown later on that it's got a lot to do with whether children have learnt that promises are kept.
+M: Good point. We'll tell them that we really will bring them. Number two, the shopping basket. They've got £15, and they've got to cook for four people. With real leaflets from the supermarket.
+W: I like that. There's no right answer, and they'll be shouting at each other within two minutes.
+M: That's the plan. Three, the advertisement. They're shown a film with a toy in it, and then they're given the toy.
+W: And they'll see that it can't fly.
+M: Right. That'll be a bitter moment, but a useful one. Four, the wish list. Everybody writes down what they want most of all. Then we put it in an envelope, and they get it back four weeks later.
+W: Oh, and half of them won't want it any more! That's really clever. The teacher would have to do that, though.
+M: I've asked her, she's happy to. Five, "What does it cost?" You see things from everyday life, and you guess. A light that's been left on overnight. A dog.
+W: A dog! They'll be amazed. So will their parents.
+M: And number six is something that I'm not so sure about. Each of them gets £2, real ones. They can keep it, or they can put it into a pot together, and then the class can decide what to do with it.
+W: Why aren't you sure?
+M: Because nobody'll put anything in.
+W: Finn, I bet you that they will. Children aren't economists. That's the most exciting one of them all.
+M: £48. Who's going to pay for that?
+W: We are. I'll sell my rug.
 == multi
-Q Which TWO things does Hamish recommend at the end of his talk? >> Learn to read a map, turn round when the weather does, and tell somebody where you're going // Üç məsləhət: xəritə, hava dəyişəndə qayıtmaq, kiməsə yerini demək. ~ go back = turn round
-+ Go back if the weather changes. >> turn round when the weather does
-+ Let another person know your route. >> tell somebody where you're going
-- Never walk alone.
-- Start before sunrise.
-- Buy a more expensive phone.
-== match | Why does Hamish carry each object? Choose FIVE answers from the box.
-whistle = It is less tiring than another method. >> You can shout for ten minutes, and then your voice is gone. With this you can go on all night // ~ another method = shout
-survival bag = It protects you from the most dangerous thing. >> it stops the wind, and it's the wind that kills you // ~ protects = stops
-head torch = It leaves your hands free. >> because you'll need both hands // ~ hands free = need both hands
-spare gloves = The first ones are easily lost. >> there's a bit of wind, and it's halfway to Norway // Külək aparır. ~ lost = halfway to Norway
-chocolate = It helps you to think clearly. >> if you don't eat, you can't think // ~ think clearly = can't think (əksi)
-x: It is the lightest one that he could find.
-x: The law requires it.
+Q Which TWO things did Finn find out from his reading? >> In most studies, there's hardly a difference // ~ little effect = hardly a difference
++ Lessons about money often have little effect. >> In most studies, there's hardly a difference
++ Projects with real money can influence the whole family. >> The parents of those children had begun to save as well
+- Young children learn more slowly than older ones.
+- Most schools do not have the right teachers.
+- Children in rich countries save more.
+== multi
+Q Which TWO opinions do the students share? >> It's that nobody talks about it // ~ taboo = worse than swearing
++ Money is a subject that people avoid. >> It's that nobody talks about it
++ Poor people often handle money carefully. >> often budgets better than somebody who's got 1,200
+- Parents should give their children more pocket money.
+- Schools should teach more mathematics.
+- Children should earn their own money.
+== match | What do the students say about each activity? Choose SIX answers from the box.
+the sweet shop = The result depends on whether children trust adults. >> whether children have learnt that promises are kept // ~ trust = promises are kept
+the shopping basket = It will lead to lively discussions. >> they'll be shouting at each other within two minutes // ~ lively = shouting
+the advertisement = The children will be disappointed. >> That'll be a bitter moment, but a useful one // ~ disappointed = bitter
+the wish list = It can only be finished later. >> they get it back four weeks later // ~ later = four weeks
+What does it cost? = It will also surprise adults. >> So will their parents // ~ adults = parents
+the pot = The students disagree about how it will end. >> Because nobody'll put anything in // Nadia: "I bet you that they will." ~ disagree = I bet you
+x: It needs special equipment.
+x: It is too difficult for this age group.
 
-@@ A project about children and money
-A=he:Chloe, B=da:Ben, T=is:Dr Farrow
-You will hear two education students called Chloe and Ben talking to their tutor about teaching children about money.
-T: Hello, both of you. You were going to develop three lessons about money for ten-year-olds. How far have you got?
-A: We've written all three, and we tried out the first one last week, in a primary school.
-T: Already! And how was it?
-B: It was a disaster, to be honest. We'd made a lovely presentation about banks. What a bank is, what interest is. And after five minutes they were looking out of the window.
-T: Why do you think that was?
-A: We'd started with the bank, and not with them. None of them has ever needed a bank. What they do know is what it's like to want something that they can't have.
-T: That's exactly the point. So what did you do?
-A: I just asked them, "What have you bought that you were sorry about afterwards?" And every single hand went up.
-B: It was amazing. One boy had spent all his birthday money on a robot, and it broke on the same day. They wanted to talk about it for half an hour.
-T: So you've got your new beginning.
-A: We have. We've thrown the presentation away.
-T: Good for you. That takes courage. Now, I read your essay about pocket money, and I was a bit surprised. You say that children who have to work for their pocket money don't learn more about money than the others.
-B: That's what the studies say. We'd expected the opposite. My parents paid me for washing the car, and I thought it was good for me.
-A: What seems to matter is whether the parents talk about it. If you just get the money, or just earn it, and nobody ever says a word, you learn nothing.
-T: That's interesting. In many families it's easier to talk about death than about money.
-B: In mine, too. I only found out what my father earned when he retired.
-T: Then that's something for your third lesson. Give the children a question which they've got to ask at home.
-A: Oh, that's nice. But we've got to be careful. Some families haven't got much, and I don't want any child to feel ashamed.
-T: You're quite right. So what kind of question would be safe?
-B: "What did a bar of chocolate cost when you were ten?" Everybody can answer that.
-T: Perfect. And it leads you straight to why prices go up.
---- 27
-T: Let's look at your second lesson, the market. Tell me how it works.
-B: Each group gets 20 pounds. Not real money, of course.
-A: We'd thought about using real coins, but the school didn't allow it.
-B: With that they buy what they need for making something, paper, or beads, or string. Then they make it, and they've got to decide what it should cost. And then they sell it to the other groups.
-T: And what do you want them to find out?
-A: That most of them will make a loss, the first time. They always forget to count the material.
-T: So they have to have a second chance. Otherwise they'll only remember that they failed.
-B: That's a good point. We've got 90 minutes. If we make the first round shorter, we can do two.
-T: And what happens to the money at the end? Children always ask that.
-A: They can save it, spend it, or give some of it away. We've got three glass jars. We thought we'd let each group decide.
-T: I love the jars. They can see it grow. And how will you know whether they've learnt anything?
-B: We'd planned a test.
-T: At ten, a test about money? I'd do something else. Go back in a month, and ask them what they remember.
-A: Then we'd see what really stayed in their heads.
-T: Exactly. And it costs you nothing but a bus ticket.
-== mcq
-Q Why did the first lesson not work, according to Chloe? >> We'd started with the bank, and not with them // Uşaqlara bank heç vaxt lazım olmayıb. ~ experience = with them
-+ It did not begin with the children's own experience.
-- The children already knew about banks.
-- The presentation was too long.
-Q How did the students solve the problem? >> And every single hand went up // Peşman olduqları alışı soruşublar.
-+ They asked the children about a mistake.
-- They showed them a robot.
-- They let them go outside.
-Q What do the studies say about pocket money? >> What seems to matter is whether the parents talk about it // Qazanmaq və ya sadəcə almaq yox, söhbət vacibdir. ~ conversation = talk about it
-+ Conversation about money is what helps children.
-- Children should earn their money.
-- Children should not get money too early.
-Q What does Ben say about his own family? >> I only found out what my father earned when he retired // ~ not open = only found out ... when he retired
-+ They were not open about money.
-- They did not have much money.
-- They did not give him any pocket money.
-Q What worries Chloe about the homework question? >> I don't want any child to feel ashamed // ~ embarrassed = ashamed
-+ Some children could be embarrassed.
-- Some parents will not have time.
-- Some children will forget to ask.
-Q Why does Dr Farrow like Ben's question? >> And it leads you straight to why prices go up // Şokoladın qiyməti növbəti mövzuya, qiymət artımına aparır. ~ introduces another topic = leads you straight to
-+ It introduces another topic.
-- It makes children laugh.
-- It is easy to check.
-== notes ONE WORD ONLY | Lesson 2: the market
-- Each group makes something and has to decide on a price; most groups will make a [[loss#"most of them will make a loss, the first time": material pulunu saymırlar.]] at first
-- They should get a second [[chance#Yoxsa yalnız uğursuzluğu xatırlayarlar: "they have to have a second chance".]]
-- At the end the money is divided between three glass [[jars#Saxla, xərclə, ver: hər biri üçün bir şüşə qab.]]
-- Instead of a test, the students will return after a [[month#"Go back in a month, and ask them what they remember". ~ return = go back]]
-
-@@ Lecture: gardens of coral
-L=be:Lecturer
-You will hear part of a lecture about restoring coral reefs.
-L: Good afternoon. Coral reefs cover less than one percent of the floor of the ocean, but a quarter of all the fish in the sea depend on them. They protect the coast from storms, and they feed half a billion people. Since the 1950s we've lost about half of them. Today I'd like to talk about people who are trying to bring them back, and about whether that makes sense.
-L: First, what's a coral? It looks like a plant, and it feels like a stone, but it's an animal, or rather thousands of tiny animals, which live together. They build a skeleton of chalk, and they live on the outside of it. And inside their skin there are even smaller plants, called algae. The algae give the coral its colour, and about 90 percent of its food. In return they've got a safe place to live. It's a perfect partnership, as long as nobody turns up the heating.
-L: If the water's just one degree too warm for a few weeks, the coral gets stressed, and it throws the algae out. It turns white. That's what we call bleaching. It isn't dead at that point. It's starving. If the water cools down in time, the algae come back. If not, it dies.
-L: Now, how do you repair a reef? The most common method's a bit like gardening. Divers break small pieces off a healthy coral, about as long as your finger, and hang them on a kind of tree that's made of plastic pipes. It stands in the open water, where there's plenty of light, and where snails can't reach them. After six to nine months they're as big as a football. Then they're taken to the reef, and fixed to the rock with cement. A good diver can plant about a hundred in one dive.
-L: A second discovery was an accident. In 2006 a scientist in Florida called David Vaughan was cleaning a tank, and he broke a coral by mistake. It fell into pieces no bigger than a fingernail. He thought that he'd killed it. Two weeks later, every one of them had grown to the size of a coin. It turned out that a coral which has been broken tries to heal, and it grows up to 40 times as fast as normal. So now they're cut up on purpose, with a saw.
-L: A third idea has to do with sound. A healthy reef's a noisy place. The shrimps make a cracking sound, and the fish grunt. A dead reef's silent. Young fish and young corals drift in the open sea, and they choose a home by listening. So a team in Australia put loudspeakers on dead reefs, and they played the sounds of a healthy one. Twice as many fish came, and what's more, they stayed.
-L: So is that the solution? I'd like to be honest with you. All of the projects in the world together have restored an area about the size of a small town. The Great Barrier Reef alone is as large as Italy. And if you plant new corals in water that's getting warmer every year, they'll simply die again. In 2023 the sea off Florida was as warm as a hot bath, and corals that had been planted over many years were lost within two weeks. Volunteers worked day and night, and carried what they could into tanks on land.
-L: That's why some scientists have changed their aim. They don't plant whatever grows fastest any more. They look for the corals that survived the heat, and they breed from those. They're not trying to bring back the old reef. They're buying time, 20 or 30 years, until we've stopped heating up the sea. As one of them said to me, "I'm not a gardener. I'm a nurse."
-== notes ONE WORD ONLY | Restoring coral reefs
-## What is coral?
-- Many tiny animals which build a skeleton of [[chalk#"a skeleton of chalk": bitki kimi görünür, daş kimi hiss olunur, amma heyvandır.]]
-- Algae in their skin give them [[colour/color#"The algae give the coral its colour".]] and food
-- When the water is too warm, the coral turns [[white#Yosunları atır və ağarır: bleaching.]]
-## Methods
-- Pieces of coral grow on a "tree" that is made of plastic [[pipes#"a kind of tree that's made of plastic pipes".]]
-- They are fixed to the reef with [[cement#"fixed to the rock with cement".]]
-- An accident showed that broken corals grow faster; today they are cut with a [[saw#"cut up on purpose, with a saw". ~ today = now]]
-- Fish return to a dead reef if they hear the [[sounds/sound@they played the sounds of a healthy one#Dinamiklə sağlam rifin səsi verilib, iki dəfə çox balıq gəlib.]] of a healthy one
-## Limits
-- The restored area is only as large as a small [[town#Great Barrier Reef isə İtaliya boydadır.]]
-- 2023, Florida: corals were saved by moving them into [[tanks@carried what they could into tanks on land#Könüllülər qurtara bildiklərini qurudakı çənlərə daşıyıb.]]
-- Scientists now breed from corals that have survived the [[heat@They look for the corals that survived the heat#Məqsəd köhnə rifi qaytarmaq deyil, vaxt qazanmaqdır.]]
+@@ Gardens of coral
+M=is:Lecturer
+You will hear part of a lecture about coral reefs.
+M: Good afternoon. Let me begin with a riddle. What is an animal, a plant and a stone, all at the same time, and can be seen from space? You've got it on the screen behind me, so I won't keep you waiting. It's a coral reef.
+M: The animal's a polyp, a relation of the jellyfish, and it's about the size of a grain of rice. It's got a mouth, and tentacles round it, and that's more or less it. In its skin, there are tiny algae living. They do what plants do. They turn sunlight into sugar, and they hand over 90 per cent of it, as a kind of rent. In return, they get somewhere safe to live. And the stone, that's the skeleton of lime that the polyp builds underneath itself. It grows by a few millimetres or centimetres a year. The Great Barrier Reef's 2,300 kilometres long, and it was built by something without a brain.
+M: Reefs cover less than one per cent of the sea floor, and yet about a quarter of all the species in the sea live there. How does that go together? The water around them's as good as empty. That's why it's so clear, by the way. When you see turquoise water on a postcard, you're looking at a desert. Charles Darwin was already wondering about that. The answer's that nothing's wasted there. What one leaves behind, the next one eats. Sponges play a large part in that, they suck in what's been dissolved in the water, and turn it into food for others. It's a city with perfect recycling.
+M: Once a year, there's an event that you ought to see before you die. In the Great Barrier Reef, a few nights after the full moon in November, millions of corals release their eggs at the same time, within a few minutes. It looks like snow that's falling upwards. How do they agree on it, without eyes? They've got a protein that reacts to moonlight. The fish have a feast, but there's so much of it that enough's left over.
+M: Now to the bad news. If the water's only one or two degrees too warm for a few weeks, the partnership breaks down. The algae start to produce poison, and the polyp throws them out. Without them, it's transparent, and you see the white skeleton. That's called bleaching. It isn't dead yet at that point. It's starving. If the water cools down in time, the algae come back. But if it happens every other year, there's no time to recover. Since the 1950s, the world's lost about half of its living reefs. And it isn't only the fish that suffer from that. A reef breaks the waves, and takes away up to 97 per cent of their force. There are some 200 million people living behind them.
+M: What can be done? Some of it sounds like something out of a children's book. On an island in Indonesia, they've put down thousands of iron frames, in the form of stars, and tied broken pieces of coral on to them. In four years, the living part went up from ten to more than 50 per cent. In Australia, they played sounds under water. A healthy reef's a noisy place, it crackles like a frying pan, from all the shrimps. They put loudspeakers next to a dead one and played it the noise of a living one. Twice as many young fish came. They'd been listening for somewhere to live.
+M: And in the laboratory, people are breeding corals that can stand more heat. A biologist called Ruth Gates started that in Hawaii. She called it a "gym for corals". She was heavily criticised for it. Some said that you mustn't play God. She said that we'd been doing that for 200 years, only badly.
+M: I don't want to fool you. All of that's first aid. As long as the oceans go on getting warmer, we're watering plants in a burning house. But I'd like to tell you about a dive that I did in the spring, off a small island that I'm not going to name. The reef there had been declared dead in 2016. It had been white from one end to the other. I went down, and it was full of colour. In between the ruins, everywhere, there were new ones, no larger than a coin. I had to come up, because I'd got water in my mask. It wasn't from the sea.
+== notes ONE WORD ONLY | Gardens of coral
+## What is a coral?
+- The polyp is related to the [[jellyfish#Düyü dənəsi boydadır.]]
+- The algae in its skin produce [[sugar#90 faizini "kirayə" kimi verirlər.]] and pass on most of it
+- The lecturer compares the clear water around a reef with a [[desert#Su təmizdir, çünki demək olar boşdur.]]
+- [[Sponges/sponge@Sponges play a large part in that#Suda həll olanı sorub yemə çevirirlər.]] help to turn waste into food
+## Reproduction
+- Corals release their eggs at the same time, a few nights after the full [[moon#Noyabrda. Zülal işığa reaksiya verir.]]
+## Bleaching
+- If the water becomes too warm, the algae produce [[poison#Polip onları qovur.]]
+- Without reefs, people on the coast would be less protected from [[waves/wave#Qüvvəsinin 97 faizini alır.]]
+## Help for the reefs
+- In Indonesia, pieces of coral have been tied to frames made of [[iron#Ulduz formasında.]]
+- In Australia, young fish were attracted by the [[noise/sounds/sound@played it the noise of a living one#Sağlam rif tava kimi cızıldayır.]] of a healthy reef
+- In Hawaii, corals are bred that can survive higher [[heat@corals that can stand more heat#"Mərcanlar üçün idman zalı".]]

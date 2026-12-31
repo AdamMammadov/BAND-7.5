@@ -1,185 +1,197 @@
-# L32 | A student bank account, a toy museum, second-hand clothes and bridges
-@@ Opening a bank account
-W=ko:Adviser, M=mi:Student
-You will hear a new student asking an adviser about opening a bank account.
-W: Good morning. Is it Mr Osei? Come and sit down. My name's Joanna.
-M: Thanks. I've just started at the university, and I'd like to open an account.
-W: Congratulations. What are you studying?
-M: Architecture. It's a long course.
-W: Seven years, isn't it? My nephew did it. Well, we've got two accounts for students. The first one's called Student Plus. It's free, and you can borrow up to £500 without paying any interest.
-M: And the other one?
-W: That's the Student Saver. You can't borrow anything, but you get a railcard. It gives you a third off every train ticket, for four years.
-M: My parents live in Newcastle, so I'd use that every month. And I'd rather not borrow money, if I can help it.
-W: Then that's the one for you. Let me fill in the form. Your first name?
-M: It's Kwame. K-W-A-M-E.
-W: And your surname's O-S-E-I?
+# L32 | Opening a student account, a museum of toys, a project on second-hand clothes and the history of tea | rev2
+
+@@ Opening a student account
+W=al:Adviser, M=ae:Student
+You will hear a conversation in a bank between a student who would like to open an account and an adviser.
+W: Good morning. Do sit down. What can I do for you?
+M: I'm starting at the university here in three weeks, and I'd like to open a student account. I've got one at home, but that's a children's account. It's got a dinosaur on the card.
+W: We can improve on that. Have you got your passport with you?
+M: Yes, here you are. And the letter from the university.
+W: Thank you. So it's Idris Farrow. Is that F, A, double R, O, W?
 M: That's right.
-W: Date of birth?
-M: The 23rd of August 2007.
-W: And your address here in the city?
-M: I'm in a hall of residence. Ashdown House, room 418.
-W: And the postcode?
-M: It's LS6 4BD.
-W: Good. And is there a phone number?
-M: 07700 900 652.
---- 7
-W: Now, what I need from you is some proof of who you are. A passport or a driving licence.
-M: I've got my passport with me.
-W: Lovely. And I need something that shows that you're really a student here. Your student card isn't enough, I'm afraid.
-M: Really? What do you need, then?
-W: A letter from the university, with your name, your course and your address on it. You can download it. Just look for "bank letter" on their website.
-M: I'll do that tonight.
-W: Then you can send it to me, or bring it in. As soon as we've got it, it takes about five days. The card will come in the post, and the number for it will come separately, two days later.
-M: Is there an app?
-W: There is, and it's quite good. There's one thing in it that I'd really recommend for a student. You can set a limit for each week. If you've spent more than that, it sends you a message.
-M: My mother used to do that.
-W: The app's a bit more polite. Now, a word about safety. Nobody from this bank will ever phone you and ask for your password. If someone does, put the phone down.
-M: OK.
-W: And be careful with offers to earn easy money. We've had students who were asked by a stranger to let some money go through their account, and to keep a part of it. That's a crime, and you can go to prison for it.
-M: I had no idea. Thanks for telling me.
-W: And one nice thing at the end. If you open the account before the end of September, you get a present. You can choose between a rucksack and a coffee machine.
-M: I don't drink coffee. I'll take the rucksack.
-W: That's what everyone says. We've got a cellar full of coffee machines.
-== form ONE WORD AND/OR A NUMBER | New student account
-| Course | [[architecture#"What are you studying? Architecture".]] |
-| Type of account | Student [[Saver#Borc istəmir, amma qatar kartı lazımdır, ona görə ikinci hesabı seçir.]] |
-| First name | [[Kwame#Hərf-hərf: K-W-A-M-E.]] |
-| Date of birth | 23rd [[August#Doğum tarixi: 23 avqust 2007.]] 2007 |
-| Address | Ashdown House, room [[418#Yataqxana otağının nömrəsi.]] |
-| Postcode | LS6 [[4BD#Poçt kodu: LS6 4BD.]] |
-== notes ONE WORD ONLY | What Kwame should know
-- He must bring his passport and a [[letter#Tələbə kartı kifayət deyil: "A letter from the university".]] from the university
-- In the app he can set a [[limit#"You can set a limit for each week".]] for every week
-- The bank never asks for a [[password#"Nobody from this bank will ever phone you and ask for your password".]] on the phone
-- As a present, he chooses a [[rucksack#Qəhvə içmir: "I'll take the rucksack".]]
+W: And what are you going to be studying?
+M: Marine biology.
+W: Lovely. My son wanted to do that until he found out that he gets seasick. Now, your address. Is it going to be the one in the passport?
+M: No, I'll be in the hall of residence. It's Calder House, room 214.
+W: 214. And the postcode's YO10 5DD, I know that one by heart. How are you going to be paying money into it?
+M: My student loan comes three times a year. And I've got a job at weekends, in a garden centre. That's about £80 a week.
+W: That's good. Then let me tell you what you get. The account doesn't cost anything for as long as you're studying, and for one year after that. You can overdraw it by up to £1,500 without paying any interest. In the first year, it's 500.
+M: So if I've got nothing left, I can go on spending 500.
+W: You can. My advice would be to act as if you didn't know that. It isn't your money, it's only got your name on it.
+M: My mother said exactly the same thing.
+W: We've all got the same script. And as a welcome present, you can choose one of three things. There's a railcard for four years, there's a voucher for books worth £60, and there are headphones.
+M: The railcard. My girlfriend lives in Leeds.
+W: Then you'll have got your money's worth out of it by Christmas.
+--- 6
+W: Now for your card. It'll come by post in about five working days, and the PIN comes in a separate letter, two days later. Please don't write it down. And don't take your birthday.
+M: I wouldn't.
+W: You'd be the first. What we've also got's an app. You can see there what you're spending on what. There's one function that I'd recommend to every student. You can set up "pots". One's for the rent, one's for food, and so on. The money's still there, but you don't see it when you're standing in the pub.
+M: That's not bad. Does it do that by itself?
+W: If you tell it to. On the day when your loan comes in, it takes the rent for the whole term, and puts it to one side. We've noticed that people who do that are far less likely to come to me in tears in February.
+M: Does that happen a lot?
+W: Every February. I've got a box of tissues in the drawer. And there's something that I've got to speak to you about seriously. Somebody may get in touch with you, on social media, usually, and offer you money if you let them use your account. "It's only for a few days." It sounds harmless.
+M: And what is it?
+W: It's money laundering. They pay in £3,000, you pass it on, and you can keep 200. If it comes out, you won't get an account at any bank for six years. No mobile phone contract, either, and no mortgage. We had 11 cases last year, and nine of them were students.
+M: Good grief. I had a message like that in the summer. I thought it was a joke.
+W: Did you answer it?
+M: I sent back a picture of a frog.
+W: That's the best answer that I've ever heard. And we'll never call you and ask for your PIN. If somebody says that he's from the bank, and that you've got to move your money quickly, hang up. Then ring the number that's on the back of your card. Quick's always wrong.
+M: "Quick's always wrong." I'll remember that.
+W: Then I only need your signature, here and here. And would you like to come to our evening for new students? It's on the 8th of October, at six. There's pizza, and somebody explains how to do a tax return.
+M: You had me at pizza.
+W: That's how we do it. And what shall I do with the dinosaur?
+M: Could I keep that? Just as a souvenir.
+W: I'll have to cut it in half. But I'll go round the dinosaur.
+== form ONE WORD AND/OR A NUMBER | Student account
+| Name | Idris [[Farrow#İki R ilə: F, A, R, R, O, W.]] |
+| Subject | Marine [[biology#Məsləhətçinin oğlunu dəniz tutur.]] |
+| Address | Calder House, room [[214@room 214#Pasportdakı ünvan yox, yataqxana.]] |
+| Job | at weekends in a [[garden#Həftədə təxminən 80 funt.]] centre |
+| Welcome present | a [[railcard#Kitab talonu və qulaqlıq da vardı. Sevgilisi Lidsdədir.]] |
+== notes ONE WORD AND/OR A NUMBER | Information
+- The PIN will arrive in a separate [[letter#Kartdan iki gün sonra.]]
+- The app can keep the money for the [[rent#Kredit gələn gün ayırır. "Pul qalır, amma görmürsən."]] separate from the rest
+- Anyone who lets others use their account may be refused an account for [[6/six@at any bank for six years#Çirkli pulların yuyulmasıdır.]] years
+- If you get a suspicious call, ring the number on the back of the [[card#Bank heç vaxt PIN soruşmur.]]
+- Evening for new students: 8th October, with free food and advice about [[tax#Pizza da olacaq. ~ advice = somebody explains]]
 
-@@ The toy museum
-S=he:Guide
+@@ A museum of toys
+M=ge:Guide
 You will hear a guide welcoming visitors to a toy museum.
-S: Good morning, everybody, and welcome to the Museum of Toys. My name's Rosie. I'm going to tell you a little about the place, and then you're free to look round.
-S: The collection was started by a lady called Edith Marlow, who was a doctor in this town for 40 years. People think that she must have had a lot of toys as a child. It was just the opposite. She was one of seven, and she had one wooden horse, which she had to share. She began to buy toys when she was 60, and she couldn't stop. When she died, there were 9,000 of them, and there was only one chair left to sit on.
-S: She left it all to the town, but on one condition, and I love her for it. Children must be allowed to play. So in every room there's a red box, and what's in the red box is for you. Everything that's behind glass is just for looking at. And please don't take anything from one room to another. We spent three weeks last year looking for a policeman.
-S: The museum's paid for by the town, but that isn't enough, so we depend on our visitors. It's free to come in, as you know. If you'd like to help us, don't put money in the box at the door. Buy something in the shop instead, because then we get the whole amount.
-S: I'd also like to mention our repair café. On the first Sunday of every month, you can bring a broken toy, and our volunteers will try to mend it. They're mostly retired engineers, and they're very serious about it. Last month they spent four hours on a talking bear. It talks again now. Its owner told me that she'd forgotten how annoying it was.
---- 15
-S: So, what can you see in the rooms?
-S: Room 1 has the dolls. The oldest one's from about 1750. What I'd like you to notice is their faces. Until the end of the nineteenth century, dolls looked like adults. They were ladies. The idea that a doll could be a baby is quite new.
-S: Room 2 is trains. Now, there's a big model railway in the middle, and it's the one thing that everybody wants to see. It runs only twice a day, at 11 and at 3, because the engines are nearly a hundred years old. So be there on time.
-S: Room 3 is my favourite. It's toys which children made themselves. There's a car from a sardine tin, and a football that's made of banana leaves. Nothing in there cost a penny, and it's the room where people stay longest.
-S: Room 4 is board games. You'll see that many of them were meant to teach you something. There's one from 1840 where you lose your turn if you've been lazy, and go to prison if you've told a lie. I wouldn't have enjoyed it. If you'd like to play, ask the lady at the desk, and she'll give you one.
-S: Room 5 is the electronic toys, from the 1970s until today. I've got to warn you, it's noisy. The parents usually enjoy it more than the children. I've seen a man of fifty with tears in his eyes in front of a computer game.
-S: And Room 6 is closed, I'm afraid. We found some water coming through the ceiling on Friday. The teddy bears are all right. They're sitting in my office, and they're looking at me.
-S: That's all from me. The café closes at four, and the scones are usually gone by two. Enjoy yourselves.
+M: Good morning, and welcome to the Museum of Toys. My name's Alec Strand, and I ought to say right at the start that you may touch almost everything here. I've worked in other museums. I spent 11 years saying "Please don't touch". I had to get used to it, too.
+M: The collection was started by a doctor, Edith Wareham. She had a practice for children in this house from 1931. The children were afraid of her, or of her needles. So she put a wooden duck on her desk. You could only have it if you came in by yourself. After a year, she had 40 toys, and they'd nearly all been brought by the patients. When she died in 1979, there were 9,000 of them. She'd never bought a single one. Each of them's got a little label on it, with the name of the child, the year, and what was wrong with them. "Tom, 1938, measles." That's what makes them so special. You could see older and more valuable things elsewhere.
+M: I'm often asked what the oldest thing here is. It's a stone ball from Egypt, and it's about 4,000 years old. But what I'd like to show you is something else. If you look at the toys from the last hundred years, there's one that hasn't changed at all. The doll's changed its figure, the car's changed its shape, there's a new hero every five years. It's the ball. And if you ask me what'll still be here in a hundred years, I'd put my money on that and on the cardboard box.
+M: Something that keeps us busy is how much toys tell us about grown-ups. In that cabinet over there, you'll find a kitchen from 1955. On the box, there's a girl, and it says, "Just like Mummy". And next to it, there's a chemistry set with a boy on it. In fact, in the 1920s, they used to be for everyone. It was the shops that started to separate them, since you can sell twice as much if a brother and a sister can't share. I didn't make that up. We've got the letter from the sales department.
+M: People also ask me if children these days still know how to play. I've been watching them for nine years. I can put your minds at rest. We put a tablet and a pile of blocks in a room once, for a week. On the first day, there was a queue for the tablet. From the third day on, nobody was using it. The parents were. What's changed isn't the children. It's the time that they've got. We asked about that. In the 1970s, a child played out of doors, without any grown-ups, for about ten hours a week. Now it's less than two.
+--- 16
+M: You can go round by yourselves. There are five rooms, and I'll say a few words about each.
+M: The waiting room, that's where you're standing at the moment. We've left it just as it was, with the little chairs and the scales. The duck's on the desk. It's lost its head three times. If you go in by yourself, you may hold it. That still applies, for grown-ups as well.
+M: The railway room's on the first floor. There are 80 metres of track, and it's looked after by a club of retired gentlemen. They come on Tuesdays and on Saturdays, and they're a little strict. If you're lucky, one of them'll let you drive. You've got to say "Permission to depart". Don't laugh. They don't.
+M: Then there's the hospital. People send us their broken teddy bears, from all over the country. Mrs Tan's got a waiting list of eight months. She gives them a form to fill in, with the name, the age and the accident. Last week, there was a letter from a man of 91. He asked whether the ear could be left as it was. His sister had bitten it off, in 1940.
+M: The room at the end of the corridor's dark, and it's meant to be. It's got toys in it that children made for themselves, in the war, or in camps, out of tins and bones and rags. There's a chess set made of bread. We don't let groups of school children in there without having talked to them first. Take your time in there. Most people come out of it rather quiet.
+M: And under the roof, there's the attic. There's nothing on show in there. There are boxes, blankets, string and clothes pegs. That's all. It's by far the most popular room that we've got. We've had to put up a sign that says that parents have to be out by six. The children go without any trouble.
+M: So, who'd like to go in to the doctor first? By yourself, please.
 == mcq
-Q What does Rosie say about Edith Marlow's childhood? >> she had one wooden horse, which she had to share // Çox oyuncağı olduğunu düşünürlər, əslində əksinədir. ~ very few = one
-+ She had very few toys.
-- She collected toys with her family.
-- She was often ill.
-Q What was the condition when the town received the collection? >> Children must be allowed to play // ~ touch and use = play
-+ Visitors should be able to use some toys.
-- The museum should be free.
-- Nothing should be moved.
-Q What is the best way of helping the museum? >> Buy something in the shop instead // Qapıdakı qutuya pul yox, dükandan alış.
-+ buying from the shop
-- putting money in the box
-- working as a volunteer
-Q What is the repair café? >> our volunteers will try to mend it // ~ get old toys fixed = mend
-+ an event where people can get broken toys fixed
-- a course where people learn to make toys
-- a place where old toys are sold
-== match | What does Rosie say about each room? Choose SIX answers from the box.
-Room 1 = The objects show a change in ideas. >> The idea that a doll could be a baby is quite new // Əvvəl kuklalar böyük qadın kimi idi.
-Room 2 = Visitors should come at certain times. >> It runs only twice a day, at 11 and at 3 // ~ certain times = at 11 and at 3
-Room 3 = People spend the most time there. >> it's the room where people stay longest // ~ spend the most time = stay longest
-Room 4 = Visitors can borrow something. >> ask the lady at the desk, and she'll give you one // ~ borrow = she'll give you one
-Room 5 = Adults like it better than children. >> The parents usually enjoy it more than the children // ~ adults = parents
-Room 6 = It cannot be visited because of damage. >> We found some water coming through the ceiling // ~ damage = water coming through the ceiling
-x: It has the most valuable objects.
-x: It will be moved to another building.
+Q Why did Edith Wareham put a toy on her desk? >> The children were afraid of her, or of her needles // ~ fear = afraid
++ to help children to overcome their fear
+- to start a collection
+- to keep children quiet while they waited
+Q What makes the collection unusual? >> Each of them's got a little label on it // ~ personal story = name, year, illness
++ There is a personal story behind each toy.
+- It contains the oldest toys in the country.
+- It is particularly valuable.
+Q According to Alec, which toy has not changed? >> It's the ball // Kukla və maşın dəyişib.
++ the ball
+- the doll
+- the toy car
+Q Why were toys for boys and girls separated? >> you can sell twice as much if a brother and a sister can't share // ~ profit = sell twice as much
++ Shops wanted to increase their profit.
+- Parents had asked for it.
+- Children liked different colours.
+Q What does Alec say about children today? >> What's changed isn't the children. It's the time that they've got // Həftədə on saat yox, iki saatdan az. ~ less time = less than two hours
++ They have less time to play freely.
+- They prefer electronic toys.
+- They have forgotten how to play.
+== match | What does Alec say about each room? Choose FIVE answers from the box.
+the waiting room = An old rule still has to be followed there. >> That still applies, for grown-ups as well // ~ old rule = go in by yourself
+the railway room = The people in charge take their hobby very seriously. >> Don't laugh. They don't // ~ seriously = strict
+the hospital = People have to be patient. >> Mrs Tan's got a waiting list of eight months // ~ patient = waiting list
+the dark room = Some visitors have to be prepared before they go in. >> without having talked to them first // ~ prepared = talked to
+the attic = Adults find it hard to leave. >> We've had to put up a sign that says that parents have to be out by six // Uşaqlar problemsiz çıxır. ~ hard to leave = sign for parents
+x: It is only open on Saturdays.
+x: Visitors have to pay extra there.
 
-@@ A project about second-hand clothes
-A=sa:Nina, B=fe:Oscar
-You will hear two business students called Nina and Oscar discussing a project about second-hand clothes.
-A: Right, Oscar. Second-hand clothes. We've got to hand in the plan on Monday. Have you read the report from the consultants?
-B: I have. The market's growing three times as fast as the market for new clothes. That's amazing.
-A: And did you look at the reasons? I'd thought that people did it for the environment.
-B: So had I. But that came third. The first reason was price. And the second one surprised me. People like looking for things. They said that it was like hunting for treasure.
-A: That's true for me. I once found a designer coat for £12, and I still tell everyone about it. I'm telling you now.
-B: So people buy the story, as well as the coat.
-A: That's a nice sentence. Write it down. Now, is it really good for the environment? That's what I'd like our project to look at.
-B: I thought that was obvious.
-A: It's only good if you buy the old coat instead of a new one. If you buy it as well as a new one, there's no difference. And there's a study which says that people who sell their old clothes on the internet buy more new ones afterwards, because they've got money, and because they don't feel guilty.
-B: Oh no. That's me. I sold two jackets last month, and bought three.
-A: You're our first example.
---- 23
-B: So how are we going to find out what people really do? I'd planned a questionnaire.
-A: I'm not sure about that. If you ask people whether they buy too many clothes, nobody will say yes.
-B: What about interviews?
-A: That's the same problem. I'd rather look at something that they can't change. What if we asked 20 students to count the clothes in their wardrobe? And then they write down everything that comes in or goes out for two months.
-B: A wardrobe diary. I like it. But will they do it for two months?
-A: We've got to make it easy. A photograph with the phone's enough.
-B: And shall we visit some shops, too? There are five charity shops on Mill Street.
-A: Yes, but I'd only talk to the managers. I'd like to know what happens to the things that nobody buys.
-B: I can tell you that. I worked in one last summer. Only about a third's sold in the shop. The rest's sold by weight, and a lot of it goes to Ghana, or Kenya.
-A: And what happens there?
-B: Some of it's sold at the market. There are thousands of people who live from that. But the quality's getting worse every year, so a lot of it ends up on the beach.
-A: That's a part of the story which nobody tells in the shop. We've got to have that in.
-B: I could ask my old boss for the figures. She owes me a favour.
-A: Good. Then I'll look for the students. I'll put a notice in the gym, not in the fashion department. Otherwise we'll only get people who love clothes.
-B: That's clever. What shall we give them? A voucher?
-A: Not for clothes!
-B: For the cinema, then. And who's going to write the plan?
-A: I'll do the first version tonight, and you can make it shorter. You're good at that.
-B: I'll take that as a compliment.
+@@ A project on second-hand clothes
+W=li:Dr Ferris, M=le:Kit
+You will hear a student called Kit discussing his project on second-hand clothes with his tutor, Dr Ferris.
+W: Kit, good morning. Nice jacket.
+M: £4. It belonged to a postman.
+W: So you're living your subject. Good. What's happened since we last spoke?
+M: I've followed 100 pieces. I put a small transmitter in each of them, took them to charity shops and put them in those containers in the street. And then I sat in front of my computer for three months.
+W: And where did they get to?
+M: That's what I didn't expect. In the shops, only 14 of the 50 were sold. The rest went to a sorting firm. And from the containers, not a single one was given to anybody in need in this town. It says "Help people near you" on the side.
+W: So is that a lie?
+M: I rang them up. They were very open about it. They sell them by the kilo, and the money goes to a shelter. So people near here are getting help. Just not with trousers.
+W: That's a big difference. You should be fair to them there.
+M: I will. I thought at first that I'd caught them out. The interesting part starts after that. 31 of my things turned up in Ghana, in Accra. There's a market there, and 15 million pieces arrive every week.
+W: Fifteen million?
+M: Every week. People there have got a name for them. "Dead white man's clothes". Because they couldn't imagine that somebody'd give away something like that if he was still alive.
+W: That's quite something. And is it good for them or bad for them?
+M: That's what I've been arguing about with myself. About 30,000 people live from that market. I talked to a trader on the phone. She buys a bale for about 200 dollars, without being able to look inside. If there's good quality in it, she feeds her family for a month. If there isn't, she's in debt. And it's been getting worse for years. She said, "You used to send us clothes. Now you send us rubbish."
+W: Because of the cheap fashion.
+M: Yes. About 40 per cent can't be sold at all. It ends up on the beach.
+--- 26
+W: You've got more than enough material there. How will you present it?
+M: I've got the exhibition in the foyer, on the 5th of May. I'd like to hang up a washing line. All the way across the room. With all 100 of them, or a photograph if I haven't got them any more. And each of them's got a label, like in a shop. Only it doesn't say what it costs, it says where it's been.
+W: That's a marvellous idea. People will go looking for their own.
+M: That's what I'm hoping. And at the end, there'd be a pile. As big as what's thrown away in our town in one hour. I worked it out. It's 340 kilos.
+W: Where are you going to get that from?
+M: The sorting firm's lending it to me. They were quite enthusiastic about it.
+W: You see? It pays to be fair. And what are people supposed to do when they've seen that? I'd go home and feel dreadful.
+M: That's what I'm still not sure about. I don't want to wag my finger at them.
+W: What do you do yourself?
+M: I count. Before I buy something, I ask myself if I'm going to wear it 30 times. If I'm honest, the answer's usually no.
+W: Then put that on a mirror! At the exit. "Will you wear it 30 times?" And they see themselves.
+M: Oh, that's good. That's really good. And I'd thought of a table with a sewing machine. My grandmother'd come. She'd show people how to sew on a button. You'd be surprised how many people can't.
+W: Kit, I can't.
+M: Then you'll be the first in the queue. And I'd like to give the trader a voice. She's sent me a recording. Four minutes, in which she opens a bale. You can hear her laughing, and then you can hear that she's stopped laughing.
+W: Put that in the middle, with headphones. That's stronger than any figure. Has she agreed to that?
+M: She wants to be paid for it. The same as an expert from here.
+W: She's right, too. I'll see to that, there's a fund. And send me your text for the labels by the 14th of April. Short sentences, please. Nobody reads more than 20 words when he's standing up.
+M: Can I put a label on my jacket as well?
+W: What would it say?
+M: "18 years of rain, and one dog."
 == mcq
-Q According to the report, what is the most important reason for buying second-hand clothes? >> The first reason was price // Ətraf mühit üçüncü yerdədir, axtarış həzzi ikinci. ~ cheaper = price
-+ They are cheaper.
-- They are better for the environment.
-- It is exciting to look for them.
-Q What does Nina say about selling clothes online? >> buy more new ones afterwards // ~ encourages = buy more afterwards
-+ It can encourage people to buy more.
-- It is a good way of saving money.
-- It takes a lot of time.
-Q Why does Nina not want to use a questionnaire? >> nobody will say yes // ~ honest = nobody will say yes
-+ People would not give honest answers.
-- It would take too long.
-- Nobody would fill it in.
-Q What will the students in the study have to do? >> write down everything that comes in or goes out for two months // ~ record = write down
-+ keep a record of their clothes
-- take part in an interview
-- stop buying clothes for two months
-Q What does Oscar say about clothes that are sent to Africa? >> the quality's getting worse every year // ~ no longer as good = getting worse
-+ They are no longer as good as they were.
-- They are not wanted at the markets.
-- They are given away for nothing.
-== notes ONE WORD ONLY | Plan of the project
-- Students record new clothes by taking a [[photograph@A photograph with the phone's enough#İki ay davam etmək üçün asan olmalıdır.]]
-- Oscar asks his former [[boss#"I could ask my old boss for the figures". ~ former = old]] for figures
-- Nina puts a notice in the [[gym#Moda fakültəsində yox, çünki orada yalnız paltar sevənlər olar.]] to find students
-- The students receive a voucher for the [[cinema#Paltar üçün yox, kino üçün: "For the cinema, then".]]
-- Nina writes the plan and Oscar makes it [[shorter#"you can make it shorter. You're good at that".]]
+Q What did Kit discover about the containers? >> They sell them by the kilo, and the money goes to a shelter // ~ indirectly = not with trousers
++ They help local people only indirectly.
+- They belong to a dishonest company.
+- Their contents are given to people in the town.
+Q What does Dr Ferris ask Kit to do? >> You should be fair to them there // ~ describe correctly = fair
++ to describe the work of the organisation fairly
+- to visit the organisation again
+- to use more transmitters
+Q What does the expression "dead white man's clothes" show? >> they couldn't imagine that somebody'd give away something like that // ~ surprise = couldn't imagine
++ people's surprise at what others give away
+- people's anger about the bad quality
+- people's fear of illnesses
+Q What is the problem for the trader? >> without being able to look inside // ~ risk = in debt
++ She does not know the quality of what she buys.
+- She has to pay high taxes.
+- She does not have enough customers.
+Q What does Dr Ferris say about Kit's grandmother's activity? >> Kit, I can't // Düymə tikməyi bacarmır. ~ lacks the skill = can't
++ She herself lacks this skill.
+- It would take up too much room.
+- It would not interest students.
+== notes ONE WORD ONLY | The exhibition
+- Clothes or photographs will hang on a [[washing@I'd like to hang up a washing line#Otağın bu başından o başına.]] line across the room
+- Each piece has a [[label#Qiyməti yox, harada olduğunu göstərir.]] which tells its story
+- The [[pile#340 kilo, bir saatın tullantısı. Çeşidləmə firması borc verir.]] shows how much is thrown away in one hour
+- At the exit, a [[mirror#"Bunu 30 dəfə geyəcəksən?"]] asks visitors a question
+- In the middle, visitors can listen to a [[recording#Tacir bağlamanı açır, əvvəl gülür, sonra susur. ~ listen = headphones]] of the trader
 
-@@ Lecture: why bridges fall down
-L=ge:Lecturer
-You will hear part of an engineering lecture about bridges.
-L: Good morning. There are about three million bridges in the world, and nearly all of them do their job without any thanks. We only talk about a bridge when it falls down. I think that's unfair, but it's also useful, because engineers have learnt more from the ones that fell than from the ones that stood.
-L: Let's begin with the oldest type, the beam. It's a tree across a stream. When you stand on it, the top's squeezed, and the bottom's stretched. Stone's very strong when you squeeze it, and very weak when you stretch it. So a flat stone bridge can't be longer than about five metres, or it cracks at the bottom. The Romans found the way round that. They used the arch. In an arch everything's squeezed, and nothing's stretched. That's why hundreds of Roman bridges are still standing, and some of them are still used by lorries.
-L: Then came iron. It was the first material that was good at both. In the nineteenth century, engineers were building railways as fast as they could, and they often guessed. The worst accident in Britain happened on the 28th of December 1879. The bridge over the River Tay in Scotland was just 19 months old. That evening there was a storm, and the middle part fell into the river, with a train on it. About 75 people died. The engineer, Thomas Bouch, had asked how strong the wind could be, and he'd been told not to worry about it. After that, every bridge in the country had to be designed for the wind.
-L: But the wind had another surprise for us. In 1940 a beautiful, slim bridge was opened at Tacoma, on the west coast of America. From the first day, it moved. People called it "Galloping Gertie", and they came from far away to drive across it, for fun. Four months later, in a wind which wasn't even very strong, the road began to twist, more and more, and after an hour it broke. The only victim was a dog, which was too frightened to leave a car. It wasn't the force of the wind that had done it. It was the rhythm. The bridge and the wind had begun to dance together. Since then, a model of every long bridge has been tested in a wind tunnel.
-L: And sometimes it's people who make the rhythm. In London, in the year 2000, a new bridge for pedestrians was opened over the Thames. On the first day, 90,000 people walked across it, and it began to swing from side to side. When the ground moves under you, you put your feet further apart, and you walk in step with it, without noticing. That makes it worse. It was closed after two days, and it took nearly two years, and 5 million pounds, to put in the dampers which keep it still. They're a bit like the shock absorbers in a car.
-L: What's the greatest danger today? It isn't wind, and it isn't trains. The most common reason why bridges fall is water. A river that's in flood takes away the sand around the foot of the bridge, and you can't see that from above. The second reason's simply age. Many bridges were built in the 1960s, for 50 years, and for half as much traffic. Salt from the road gets into the concrete, and the steel inside begins to rust. In Genoa, in 2018, that cost 43 lives.
-L: So the most important tool for a bridge engineer isn't a computer. It's a hammer. You walk along the bridge, and you knock on it, and you listen. Good concrete rings. Bad concrete sounds dull. Next week we'll go out and do it ourselves, so please bring boots.
-== notes ONE WORD ONLY | What engineers have learnt from bridges
-## Early bridges
-- Flat bridges of stone must be short, because stone is weak when it is [[stretched@very weak when you stretch it. So a flat stone bridge#Daş sıxılmağa davamlıdır, dartılmağa yox.]]
-- Roman bridges have lasted because of the shape of the [[arch#"They used the arch": hər şey sıxılır, heç nə dartılmır.]]
-## Two disasters
-- 1879, Tay Bridge: the engineer had not thought about the [[wind#"he'd been told not to worry about it" küləyə aiddir.]]
-- 1940, Tacoma: the only one who died was a [[dog#"The only victim was a dog". ~ the only one who died = the only victim]]
-- The problem was not the force but the [[rhythm#Güc yox, ritm: körpü və külək birlikdə yellənib.]] of the wind
-- Today a [[model#Hər uzun körpünün modeli külək tunelində yoxlanır.]] of a long bridge is tested first
-## Modern problems
-- London, 2000: the bridge moved from side to side because people walked in [[step#"you walk in step with it": addımlar körpünün ritminə uyğunlaşır.]]
-- Today most bridges are destroyed by [[water#"The most common reason why bridges fall is water".]]
-- In older bridges, [[salt#Yoldakı duz betona keçir və polad paslanır.]] makes the steel rust
-- Engineers check concrete by using a [[hammer#Yaxşı beton cingildəyir, pis beton boğuq səs verir.]] and listening
+@@ The history of tea
+W=pu:Lecturer
+You will hear part of a lecture about the history of tea.
+W: Good afternoon. I see that about half of you've brought a cup with you. That's very suitable. After water, it's the most widely drunk liquid in the world, and there's hardly another plant that's caused so much trouble. It's led to two wars, one revolution and an act of industrial espionage. And nearly everything that you've got in your cup, whether it's green, black, white or yellow, comes from one and the same bush, Camellia sinensis. What makes the difference is only what's done to the leaves after they've been picked.
+W: According to the legend, it was discovered in the year 2737 BC by a Chinese emperor. He was having some water boiled, and a leaf blew into it. It's charming, and there's no evidence for it whatsoever. The oldest tea that's ever been found was lying in the grave of an emperor from the second century BC. To begin with, it was a medicine, and it was a kind of soup. They cooked it with salt, onions and orange peel. It was Buddhist monks who spread it, because it kept them awake while they were meditating.
+W: All over the world, there are basically only two words for it. Either it's something like "tea", or it's something like "chai". Both are Chinese. In the north, and along the Silk Road, they said "cha". In the harbours of the south-east, they said "te". So you can tell from the word how it got to a country. If it came by land, it's "chai", in Russia, in Persia, in India. If it came by sea, on Dutch ships, it's "tea". The language has kept the bill of delivery.
+W: In England, it became known through a Portuguese princess, Catherine of Braganza, who married the king in 1662. She'd asked for a cup of it when she got off the ship, and there wasn't any. They offered her beer. Soon, everyone at court wanted to drink what the queen was drinking. It was so expensive that the box was kept locked, and the lady of the house wore the key round her neck. By around 1800, even the poorest were drinking it. Some historians believe that it made a great difference to health in the cities, though nobody knew that at the time. You had to boil the water.
+W: But China only wanted to be paid in silver, and Britain was running out of it. What the British did about that was one of the darkest chapters in their history. They had opium grown in India, and smuggled it into China, against the law. When the emperor had 1,200 tons of it destroyed, they sent warships. China lost Hong Kong. So two countries went to war so that one of them could have its breakfast.
+W: At the same time, they wanted to become independent of China. In 1848, the East India Company sent out a Scottish gardener, Robert Fortune. He shaved his head, put on Chinese clothes, and claimed that he came from a distant province. It's hard to believe that anybody was taken in by it. He managed to get 20,000 plants out of the country, in small glass cases, and he found out that green tea and black tea come from the same bush. Nobody in Europe had known that. Most of his plants died in India, though. What did well was a kind that had been growing wild in Assam all the time. The people there had known about it for centuries. No one had asked them.
+W: The tea bag, finally, was a misunderstanding. A merchant in New York, Thomas Sullivan, sent out samples in small silk bags, around 1908. He'd thought that people would open them. They hung them in the pot, just as they were, and then complained that the material was too fine. In Britain, it was looked down on for decades. In 1968, only three per cent of the tea was made with bags. Today, it's 96.
+W: One last thing. In many places, it's never been about the drink. In Japan, a tea ceremony can take four hours. You go in through a door that's so low that everybody's got to bend down, and the samurai had to leave his sword outside. Inside, everyone was equal. And in the Sahara, you're given three glasses. The first is bitter, like life. The second's strong, like love. And the third's gentle, like death. It's thought very rude to go after the second one.
+W: So I'd ask you to stay in your seats. I'm nearly done.
+== notes ONE WORD ONLY | The history of tea
+## Origins
+- All kinds of tea are made from the [[leaves/leaf#Yaşıl, qara, ağ: hamısı bir kolun.]] of the same bush
+- At first, tea was used as a [[medicine#Duz, soğan və portağal qabığı ilə bişirirdilər.]]
+- [[Monks/monk@It was Buddhist monks who spread it#Meditasiya zamanı oyaq saxlayırdı.]] drank it in order to stay awake
+- Countries which received it by [[land#Dəniz yolu ilə gələnlərdə "tea" deyilir.]] use a word like "chai"
+## Tea in Britain
+- In rich houses, the lady kept the [[key#Boynunda gəzdirirdi. Çay çox baha idi.]] to the tea box
+- Tea may have improved people's [[health#Çünki su qaynadılırdı.]] in the cities
+- China would only accept [[silver#Britaniya sonra tiryək qaçaqmalçılığına keçib.]] as payment
+- Robert Fortune took plants out of China in cases made of [[glass#Keçəl olub çinli paltarı geyinmişdi.]]
+## Customs
+- The first tea bags were samples made of [[silk#Adam açacaqlarını düşünürdü.]]
+- Before a Japanese tea ceremony, a samurai had to put down his [[sword#İçəridə hamı bərabər idi.]]
