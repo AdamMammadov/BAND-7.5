@@ -1,7 +1,9 @@
 # Opinion | edu
 Some people think that schools should teach practical skills such as cooking and managing money instead of academic subjects such as history. To what extent do you agree or disagree?
+
 # Opinion | edu
 Exams are the best way to measure what students have learned. To what extent do you agree or disagree?
+
 # Opinion | edu
 Some people believe that children should start learning a foreign language in primary school rather than in secondary school. Do the advantages of this outweigh the disadvantages?
 = In many countries pupils now meet a foreign language at the age of six or seven, whereas their parents had to wait until they were eleven. Although this change creates some practical difficulties, I believe that its benefits are clearly greater.
@@ -16,6 +18,7 @@ In conclusion, learning a language at primary school gives children more time, b
 
 # Discussion | edu
 Some people think that children should be allowed to decide which subjects they study at school. Others believe that this should be decided by teachers and parents. Discuss both these views and give your own opinion.
+
 # Discussion | edu
 Some people believe that students learn better when they compete with each other, while others think that they learn more by working together. Discuss both views and give your own opinion.
 = Whether classrooms should be places of competition or of cooperation is an old question. Both have their supporters, but I am convinced that cooperation should be the rule and competition the exception.
@@ -27,6 +30,7 @@ In conclusion, competition can sharpen the talents of a few, but cooperation hel
 * Konkret detal: "In a class of thirty there may be five of them".
 * "However, competition has a serious weakness, which is that...": abzasın topic sentence-i.
 * Collocation: brings out the best in people, badly shaken, sharpen the talents.
+
 # Two-part | edu
 In many countries, fewer and fewer young people want to become teachers. Why is this? What can be done to make the profession more attractive?
 = In a growing number of countries, schools are struggling to find enough teachers, as many graduates prefer to work elsewhere. This essay will examine why the profession has lost its appeal and suggest how it could be regained.
@@ -37,10 +41,13 @@ In conclusion, young people are staying away from teaching not only because it i
 * "Yet salaries do not explain everything, for...": fikri dərinləşdirir, sadalamır.
 * Həllər konkretdir: kim (governments, schools) nə etməlidir.
 * "has never been a lack of people who...": yadda qalan sonluq, yeni fikir yoxdur.
+
 # Opinion | edu
 University students should be required to do some unpaid work in their community as part of their studies. To what extent do you agree or disagree?
+
 # Advantages | edu
 More and more students take a year off between school and university in order to work or travel. Do the advantages of this outweigh the disadvantages?
+
 # Advantages | edu
 Nowadays it is possible to complete a whole university course online. Do the advantages of this development outweigh the disadvantages?
 = It is now possible to obtain a degree without ever entering a lecture hall. Although studying in this way has some obvious drawbacks, I believe that for a large number of people its advantages are considerably greater.
@@ -52,12 +59,16 @@ For these reasons I am convinced that online degrees do far more good than harm.
 * Mənfi tərəf birinci və qısa, müsbət tərəf iki abzas: mövqeyə uyğun çəki.
 * Konkret insanlar: a nurse with two children, a young man in a village.
 * "none of this can be downloaded": sadə sözlərlə güclü cümlə.
+
 # Problem | edu
 In some countries many children leave school without being able to read well. What problems does this cause? What measures could be taken to solve them?
+
 # Opinion | edu
 The main purpose of a university is to prepare students for employment. To what extent do you agree or disagree?
+
 # Discussion | edu
 Some people think that boys and girls should be educated in separate schools. Others believe that mixed schools are better. Discuss both these views and give your own opinion.
+
 # Opinion | tech
 Mobile phones should be completely forbidden in schools. To what extent do you agree or disagree?
 = Few questions divide teachers and pupils as sharply as that of the mobile phone. In my opinion phones should be put away during the whole school day, including breaks, but I would not support a ban without any exceptions.
@@ -68,6 +79,7 @@ To sum up, I largely agree that phones have no place in schools, since they harm
 * "To what extent": cavab "largely agree", istisna ilə. Yarımçıq mövqe yox, dəqiq mövqe.
 * Hər abzasda bir fikir: diqqət, fasilələr, istisnalar.
 * "find themselves acting as policemen instead": canlı, amma rəsmi üsluba uyğun.
+
 # Opinion | tech
 Artificial intelligence will do more harm than good to society. To what extent do you agree or disagree?
 = Artificial intelligence has moved from science fiction into everyday life within a few years, and with it has come the fear that it will damage society more than it will help it. I do not share this view, although I think that the outcome depends on how the technology is controlled.
@@ -79,12 +91,16 @@ In conclusion, artificial intelligence carries real risks, but they are risks th
 * Analogiya: "as the example of medicines shows", arqumenti gücləndirir.
 * Hedging: may, is likely to, not necessarily.
 * "set against", "keep pace with", "carries real risks": dəqiq collocation-lar.
+
 # Discussion | tech
 Some people think that the internet has brought people closer together, while others believe that it has made them more lonely. Discuss both these views and give your own opinion.
+
 # Two-part | tech
 Many people read the news only on social media. Why do they prefer it? Is this a positive or a negative development?
+
 # Advantages | tech
 In some shops and restaurants customers can no longer pay with cash. Do the advantages of a society without cash outweigh the disadvantages?
+
 # Opinion | tech
 Parents should limit the time that their children spend in front of a screen. To what extent do you agree or disagree?
 = The sight of a child of three who is staring at a tablet in a restaurant has become so ordinary that hardly anybody notices it. I agree that parents should set limits on screen time, although I think that the number of hours is less important than what the child does with them.
@@ -99,8 +115,10 @@ To sum up, I largely agree that children need limits, because they cannot be exp
 
 # Problem | tech
 Personal information that people put on the internet is often misused. What problems does this cause, and how can they be solved?
+
 # Discussion | tech
 Some people believe that machines will soon replace teachers in the classroom, while others think that this will never happen. Discuss both views and give your own opinion.
+
 # Opinion | tech
 Governments should spend money on exploring space only when they have solved the problems on Earth. To what extent do you agree or disagree?
 = Every time a rocket is launched, somebody points out how many hospitals could have been built with the money. It is an understandable reaction, but I disagree with the idea that space research should wait until all problems on Earth have been solved.
@@ -112,8 +130,10 @@ In conclusion, governments do not have to choose between looking up and looking 
 * İkinci şərt cümləsi: "if our ancestors had postponed..., they would hardly have left" (3rd conditional).
 * "I accept, however, that...": güzəşt abzası mövqeni zəiflətmir.
 * Söz oyunu "looking up / looking after": təbii, artıq bəzək deyil.
+
 # Opinion | env
 Air travel should be made much more expensive in order to protect the environment. To what extent do you agree or disagree?
+
 # Problem | env
 Plastic waste is found today in every ocean of the world. What are the causes of this problem? What can governments and individuals do about it?
 = Bags, bottles and tiny pieces of plastic can now be found on the most remote beaches and even at the bottom of the deepest seas. This essay will look at the reasons for this and at what can be done by governments and by ordinary people.
@@ -125,6 +145,7 @@ In conclusion, plastic reaches the sea because it is cheap to produce and nobody
 * Konkret nümunə: Ireland 2002; rəqəmdən əmin deyilsənsə "considerably" yaz.
 * "It is a mistake, though, to...": tənqidi düşüncə göstərir.
 * Səbəb-nəticə dili: Because, As a result, Once..., will follow.
+
 # Opinion | env
 Individuals can do nothing to improve the environment. Only governments and large companies can make a difference. To what extent do you agree or disagree?
 = It is often claimed that the efforts of ordinary people are pointless in the face of environmental problems, and that only those with real power can change anything. I agree that governments and companies carry the main responsibility, but I do not accept that individuals can do nothing.
@@ -135,10 +156,13 @@ To sum up, it is true that individuals cannot solve environmental problems by th
 * "partly agree" mövqeyi iki aydın hissəyə bölünür: agree that..., but do not accept that...
 * Eyni nümunə (ozone) iki dəfə, iki fərqli bucaqdan: mətn bağlanır.
 * "do not act in a vacuum", "out of the hands of": idiomatik, rəsmi üsluba uyğun.
+
 # Discussion | env
 Some people think that wild animals have no place in the modern world and that trying to save them is a waste of money. Others disagree. Discuss both these views and give your own opinion.
+
 # Two-part | env
 In many cities the air is becoming more and more polluted. What are the causes of this? What should be done about it?
+
 # Advantages | env
 Some cities do not allow private cars in the centre. Do the advantages of this policy outweigh the disadvantages?
 = A growing number of cities have closed their centres to private cars. While this causes inconvenience to some people, I believe that the benefits are clearly greater, provided that there is good public transport.
@@ -150,8 +174,10 @@ In conclusion, although closing a city centre to cars demands some adjustment, t
 * Əks arqumentlər üçün ayrıca cavab abzası var: "most of them can be answered".
 * "no longer stuck in traffic": participle ilə yığcam cümlə.
 * "this in turn makes it easier": səbəb-nəticə zənciri.
+
 # Opinion | env
 Zoos are cruel and should be closed. To what extent do you agree or disagree?
+
 # Problem | env
 In many parts of the world there is a shortage of clean water. What problems does this cause? What solutions can you suggest?
 = Water comes out of the tap so easily in rich countries that it is difficult to imagine life without it. For hundreds of millions of people, however, clean water is scarce. This essay will describe the consequences of the shortage and propose some ways of dealing with it.
@@ -165,8 +191,10 @@ In conclusion, a lack of clean water damages health, education and even peace. W
 
 # Opinion | env
 The best way to reduce the amount of rubbish is to make households pay for what they throw away. To what extent do you agree or disagree?
+
 # Discussion | env
 Some people believe that nuclear power is the best way to produce clean energy. Others think that it is too dangerous. Discuss both these views and give your own opinion.
+
 # Opinion | health
 The government should put a high tax on unhealthy food and drinks. To what extent do you agree or disagree?
 = As rates of obesity and diabetes rise in many countries, it has been suggested that food and drinks which contain a lot of sugar or fat should be heavily taxed. I agree with this proposal in principle, but I believe that it will work only as part of a wider plan.
@@ -178,10 +206,13 @@ In conclusion, a tax on unhealthy products is a useful tool, provided that the i
 * Əks fikirlərin ikisi də cavablandırılıb: azadlıq və ədalət.
 * Dəqiq istinad (Mexico 2014, Britain) var; imtahanda rəqəmsiz yazmaq da olar.
 * "hardly a free one": "one" təkrarın qarşısını alır.
+
 # Two-part | health
 In many countries people live longer than ever before. What effects does this have on society? How can governments prepare for it?
+
 # Discussion | health
 Some people think that the best way to improve public health is to build more sports facilities. Others believe that this has little effect and that other measures are needed. Discuss both views and give your own opinion.
+
 # Problem | health
 More and more people suffer from stress. What are the reasons for this, and what can be done about it?
 = Doctors in many countries report that more and more of their patients complain of stress. In my view this is mainly a result of the way in which we work and communicate, and both employers and individuals can do something about it.
@@ -195,8 +226,10 @@ In conclusion, constant availability, financial insecurity and comparison with o
 
 # Opinion | health
 Doctors should be allowed to refuse treatment to patients whose illness is caused by their own behaviour, such as smoking. To what extent do you agree or disagree?
+
 # Advantages | health
 Many people today take part in dangerous sports such as climbing and parachuting. Do the advantages of these activities outweigh the disadvantages?
+
 # Opinion | health
 Preventing illness is more important than treating it, and governments should spend more on prevention. To what extent do you agree or disagree?
 = Hospitals receive the greater part of the money that is spent on health, while campaigns that keep people out of hospital have to be content with very little. I believe that this balance should change, although treatment can never be neglected.
@@ -211,8 +244,10 @@ In conclusion, I agree that preventing illness is better than treating it, since
 
 # Two-part | health
 In many cities people take less exercise than they used to. What are the causes of this? What can be done to encourage them to be more active?
+
 # Opinion | work
 Employees should have the right to work from home whenever they wish. To what extent do you agree or disagree?
+
 # Advantages | work
 In some countries people work only four days a week for the same pay. Do the advantages of this outweigh the disadvantages?
 = Several companies, and even some governments, have tested a working week of four days without any reduction in pay. In my opinion the benefits of this idea outweigh its drawbacks, at least in those sectors where work is not measured in hours of presence.
@@ -223,10 +258,13 @@ In conclusion, although a four-day week cannot be introduced everywhere at once,
 * Mövqe məhdudiyyətlidir: "at least in those sectors where...". Bu, düşünülmüş fikir göstərir.
 * Tarixi müqayisə (free Saturday) əks arqumenti cavablandırır.
 * "not merely pleasant for them": əsas fikri bir addım irəli aparır.
+
 # Discussion | work
 Some people believe that success in life comes from hard work, while others think that money and luck are more important. Discuss both these views and give your own opinion.
+
 # Opinion | work
 Job satisfaction is more important than a high salary. To what extent do you agree or disagree?
+
 # Two-part | work
 In many countries people have to work until a much older age than before. Why is this happening? Is it a positive or a negative development?
 = Not long ago many people could look forward to retiring at sixty or even earlier. In a growing number of countries this has become a dream, and employees are told that they will work until sixty-seven or longer. The reasons are mostly financial, and I regard the change as acceptable on one condition.
@@ -240,6 +278,7 @@ In conclusion, people have to work longer because they live longer and because t
 
 # Discussion | work
 Some people think that young people should follow the career that their parents have chosen for them. Others believe that they should decide for themselves. Discuss both these views and give your own opinion.
+
 # Problem | work
 In many countries young people with a university degree cannot find a job. What are the reasons for this? What can be done to solve the problem?
 = It is a bitter experience to spend years at university and then to find that nobody seems to need one's degree. This essay will discuss why so many graduates are unemployed and what steps could improve their situation.
@@ -251,10 +290,13 @@ In conclusion, unemployment among graduates results from a gap between what is t
 * "many would think twice": idiom, yerində və sadə.
 * "for their part", "as well", "Finally": bağlayıcılar az, amma dəqiq.
 * "a gap between what is taught and what is needed": nəticədə bütün essenin xülasəsi.
+
 # Opinion | work
 Men and women should have the same amount of paid leave when they have a child. To what extent do you agree or disagree?
+
 # Advantages | work
 Some companies allow customers and employees from all over the world to work together only by video. Do the advantages of this outweigh the disadvantages?
+
 # Opinion | work
 It is better for a country if people start working as early as possible than if they spend many years studying. To what extent do you agree or disagree?
 = Young people today often remain students until the age of twenty-five or later, and some politicians complain that the economy loses years of their work. I disagree with the idea that an early start is generally better for a country, even though I accept that not everybody belongs at university.
@@ -269,8 +311,10 @@ To sum up, I do not believe that an early start benefits a country as a whole. W
 
 # Discussion | society
 Some people think that older people should live with their families, while others believe that they are better cared for in special homes. Discuss both these views and give your own opinion.
+
 # Opinion | society
 Rich countries should help poor countries by giving them practical assistance instead of money. To what extent do you agree or disagree?
+
 # Two-part | society
 In many countries people have fewer children than in the past. Why is this happening? Is it a positive or a negative development?
 = In a large number of countries the average family now has fewer than two children. There are several explanations for this, and although the trend brings some difficulties, I regard it on the whole as a positive one.
@@ -282,14 +326,19 @@ In conclusion, families have become smaller because life has changed and because
 * "another pair of hands": idiom kontekstdə.
 * "which was denied to their grandmothers": relative clause fikri genişləndirir.
 * Sonluq mövqeni təkrar edir, amma yeni sözlərlə.
+
 # Discussion | society
 Some people believe that famous people such as actors and footballers earn too much money. Others think that they deserve it. Discuss both views and give your own opinion.
+
 # Opinion | society
 People today are less willing to help their neighbours than in the past. To what extent do you agree or disagree?
+
 # Problem | society
 In many big cities there are not enough homes that ordinary people can afford. What problems does this cause? What can be done?
+
 # Two-part | society
 More and more people live alone today. What are the reasons for this? Is it a positive or a negative development?
+
 # Discussion | society
 Some people think that the government should pay for museums and theatres, while others believe that this money should be spent on more important things. Discuss both these views and give your own opinion.
 = When public money is short, culture is usually the first area in which savings are proposed. Some people find this reasonable, whereas others consider museums and theatres to be as necessary as roads. My own view is that they should continue to receive support, although on certain conditions.
@@ -300,8 +349,10 @@ In conclusion, both sides raise important points. Culture deserves to be support
 * "Those who are against it argue...", "they say": başqasının fikrini aydın ayırır.
 * Cleaner/lawyer nümunəsi sonda qayıdır: mətn birliyi.
 * "in a real sense", "on certain conditions": mövqenin dəqiqliyi.
+
 # Opinion | society
 It is the responsibility of the state, and not of parents, to look after small children while their parents are working. To what extent do you agree or disagree?
+
 # Opinion | society
 Everyone should be obliged to vote in elections. To what extent do you agree or disagree?
 = In Australia a citizen who stays at home on election day has to pay a fine, whereas in most other democracies voting is a free choice. Although a duty to vote has some real advantages, I am on the whole opposed to it.
@@ -316,6 +367,7 @@ In conclusion, compulsory voting raises the number of voters but not necessarily
 
 # Advantages | society
 In many countries people move from the countryside to big cities. Do the advantages of this development outweigh the disadvantages?
+
 # Opinion | crime
 Longer prison sentences are the best way to reduce crime. To what extent do you agree or disagree?
 = Whenever a serious crime is reported, there are calls for tougher punishment. Although I accept that dangerous criminals must be kept away from society, I do not believe that longer sentences are the best way to make a country safer.
@@ -327,10 +379,28 @@ In conclusion, long sentences satisfy our sense of justice, but they do little t
 * "is not X but Y" quruluşu: əsas arqumenti kəskinləşdirir.
 * Mövzu lüğəti: burglar, offence, sentence, deter, behind bars, commit.
 * Nəticədə üç söz: prevention, detection and training = üç əsas fikir.
+
 # Discussion | crime
 Some people think that young criminals should be punished in the same way as adults. Others disagree. Discuss both these views and give your own opinion.
+= When teenagers commit serious crimes, there are often calls for them to face the same penalties as adults. While I can understand this reaction, I believe that young offenders should be treated differently.
+Those who are in favour of equal punishment usually argue from the point of view of the victims. For somebody who has been robbed or injured, it makes no difference whether the person responsible was 16 or 36. They also point out that teenagers know perfectly well that stealing and violence are wrong. If the consequences are too mild, it is claimed, young people will not take the law seriously, and older criminals may even use them deliberately because they have little to fear.
+On the other hand, there are good reasons why most legal systems make a distinction. The part of the brain that controls impulses is not fully developed until the early twenties, so adolescents tend to act without considering the results, particularly in a group. This also means that they are more capable of change than adults. A 15-year-old who is sent to an ordinary prison will spend his most important years among experienced criminals and will probably come out with new contacts rather than new prospects. If he has to face his victim, repair the damage and finish his education instead, there is a realistic chance that he will never offend again.
+In my view, therefore, the aim should not be the same punishment but the same seriousness. Young offenders must experience a clear and rapid response to what they have done. For exceptionally violent crimes, this may well include being locked up, although it should be in a separate institution with teachers and psychologists.
+To sum up, age does not excuse a crime, but it should influence the way in which society reacts to it. Treating teenagers like adults may satisfy our sense of justice for a moment, yet it is likely to produce more crime in the long term.
+* Öz mövqeyin girişdə, üçüncü abzasda və nəticədə eynidir. Mövqe dəyişsə, Task Response 6-dan yuxarı qalxmır.
+* Əks tərəfin arqumentləri "it is claimed", "they point out" ilə verilib: bunun sənin fikrin olmadığı aydındır.
+* "not the same punishment but the same seriousness": qısa, yadda qalan formul essenin mərkəzidir.
+
 # Two-part | crime
 In some countries crime among young people is increasing. What are the causes? What solutions can you suggest?
+= Although overall crime rates have been falling in many places, some countries report that more and more offences are being committed by young people. There are several explanations for this trend, and I believe that prevention is the most promising answer to it.
+One major cause is a lack of prospects. In areas where unemployment is high and schools are poor, many teenagers see no legal way to achieve the lifestyle that they are shown in advertisements and on social media every day. Selling drugs or stolen goods can appear to be a quick alternative. A second factor is the absence of adults. When parents work long hours and youth clubs have been closed to save money, young people spend their afternoons and evenings on the street, where older members of a gang may offer them the recognition that they do not get elsewhere. The internet has added a further dimension, since fraud can now be committed from a bedroom, and it may hardly feel like a crime at all.
+As far as solutions are concerned, the first step should be to give young people somewhere to go and something to do. Sports clubs, workshops and well-staffed youth centres are not expensive in comparison with prisons. Secondly, schools should cooperate more closely with local companies, so that pupils who are not academically successful can see a realistic route into a job. Finally, when a teenager does break the law, the reaction must come quickly. A few weeks of cleaning up a park straight after the offence will teach a 14-year-old far more than a court case a year later.
+In conclusion, young people mostly turn to crime because they lack opportunities, supervision and a sense of belonging. Governments that invest in these three areas will not eliminate the problem altogether, but they can certainly prevent many teenagers from ever becoming criminals.
+* Səbəb və həll bir-birinə uyğundur: perspektiv yoxdur, iş yolu; nəzarət yoxdur, klublar.
+* Ayrıca cümlə ilə nəticə də yoxdur, konkret misal var: "A few weeks of cleaning up a park".
+* "does break the law": vurğu üçün do/does, C1 səviyyəli qrammatika.
+
 # Opinion | crime
 Cameras in public places make cities safer and should be installed everywhere. To what extent do you agree or disagree?
 = Cameras now watch over stations, squares and shopping streets in almost every large city. I accept that they are useful in certain places, but I do not agree that they should be installed everywhere.
@@ -345,8 +415,18 @@ In conclusion, cameras are a sensible tool in car parks, stations and other plac
 
 # Discussion | crime
 Some people think that criminals should be sent to prison, while others believe that unpaid work in the community is a better punishment. Discuss both views and give your own opinion.
+= Prison is regarded by many people as the natural punishment for a crime, whereas others would prefer to see offenders do unpaid work for the community. In my opinion, both have their place, but the second option should be used far more often than it is today.
+The strongest argument for prison is safety. While dangerous criminals are behind bars, they are unable to harm anybody, and this is something that no other form of punishment can guarantee. It is also said to act as a deterrent, since most people are frightened of losing their freedom. Moreover, victims of violent crimes might feel that they have not been taken seriously if the person who attacked them was merely told to sweep the streets.
+However, the majority of offenders are not dangerous. For somebody who has stolen from a shop or damaged a bus stop, a short prison sentence often does more harm than good. Prisoners lose their job, their home and sometimes their family, and after a few months they are released with fewer chances than before. It is hardly surprising that so many of them return. Community service, in contrast, allows people to keep their job, and it costs the taxpayer only a fraction of a place in prison. Above all, it gives something back. A young man who has to repair the playground that he destroyed sees what he has done and may even feel a certain pride when it is finished.
+For these reasons, I am convinced that the decision should depend on the risk that a person represents. Prison ought to be reserved for those who are a threat to others, while everyone else should make up for the damage that they have caused.
+In conclusion, locking people up is sometimes unavoidable, but it is expensive and rarely changes anyone for the better. For less serious crimes, useful work is not a soft option but the more intelligent one.
+* Hər iki tərəf ən güclü arqumenti ilə təqdim olunub, zəif arqumentlə yox.
+* "The decision should depend on the risk": iki fikri birləşdirən meyar təklif etmək yüksək balın əlamətidir.
+* Paraphrase zənciri: "sent to prison", "behind bars", "losing their freedom", "locking people up".
+
 # Opinion | culture
 Countries should limit the number of foreign films and TV series in order to protect their own culture. To what extent do you agree or disagree?
+
 # Discussion | culture
 Some people believe that everyone in the world should speak the same language. Others think that every language should be protected. Discuss both these views and give your own opinion.
 = Of the roughly seven thousand languages that are spoken today, about half may disappear in this century. While some people see this as a step towards a world without misunderstandings, others regard it as a tragedy. I belong to the second group, though I see no conflict between protecting languages and sharing one.
@@ -358,8 +438,17 @@ In conclusion, a common language is useful as a second one, but it would be a gr
 * "What is more", "This last hope, however": əvvəlki cümləyə bağlanan keçidlər.
 * "it would be a great loss if it became the only one": 2nd conditional.
 * Sonuncu cümlə emosional, amma dəqiq: "the words in which our grandparents talked to us".
+
 # Two-part | culture
 In many countries traditional festivals have lost their original meaning, and people now only want to enjoy themselves. Why has this happened? Is it a positive or a negative development?
+= Festivals that once had a religious or historical significance are today often little more than an opportunity to eat, drink and go shopping. This essay will look at the reasons for this change and argue that it is not entirely negative.
+The main reason is that the conditions from which these festivals grew no longer exist. Many of them marked the end of the harvest or the return of the light after a long winter, and they mattered deeply to people whose survival depended on nature. For somebody who works in an office and buys strawberries in January, they are much harder to relate to. A second reason is commerce. Companies discovered long ago that people spend more when they are celebrating, and so shops are full of decorations weeks in advance, while the story behind them is hardly ever mentioned. In addition, families have become smaller and more scattered, and there may be no grandparents nearby to explain what a particular custom means.
+It would be easy to describe this simply as a loss, and to some extent it is. If nobody knows why a festival is celebrated, it becomes interchangeable, and a part of a country's memory disappears. Nevertheless, I do not think that enjoyment is something to look down on. In an age in which everyone is busy and many people live alone, a day on which the whole family sits down at one table is valuable in itself. Furthermore, festivals that have become less religious are often more open, and neighbours of different backgrounds can celebrate them together.
+In conclusion, traditional festivals have changed because our way of life has changed and because there is money to be made from them. I regard this as a mixed development, but on balance a festival that people enjoy without understanding it completely is better than one that is understood perfectly and celebrated by no one.
+* İki suala iki abzas: "Why" və "positive or negative". Hər ikisi girişdə də adlandırılıb.
+* "strawberries in January": bir konkret detal ümumi cümlələrdən daha inandırıcıdır.
+* Son cümlə mövqeyi yeni sözlərlə deyir, girişi təkrarlamır.
+
 # Opinion | culture
 Tourism destroys the culture and traditions of the places that people visit. To what extent do you agree or disagree?
 = It is a familiar picture: a dance that was once performed at harvest time is now repeated every evening at seven for people with cameras. Critics conclude from this that tourism destroys local culture. I agree that this can happen, but I believe that in many cases tourism does as much to preserve traditions as to damage them.
@@ -370,12 +459,31 @@ To sum up, tourism is neither the enemy nor the saviour of tradition. Whether it
 * Balanslı mövqe var, amma "it depends" izah olunub: nədən asılıdır.
 * "a stage without actors": metafora, bir dənə və yerində.
 * Paralel cümlələr: "Where local people decide... Where everything is run...".
+
 # Discussion | culture
 Some people think that when they move to another country they should follow the customs of that country. Others believe that they should keep their own. Discuss both these views and give your own opinion.
+
 # Opinion | culture
 Old buildings in cities should be protected, even if this means that fewer modern homes can be built. To what extent do you agree or disagree?
+= As cities grow and rents rise, the question of what to do with historic buildings has become increasingly controversial. I largely agree that they should be protected, although I do not think that this principle can apply to every old house.
+The most obvious reason is that a historic building cannot be replaced. If a block of flats turns out to be a mistake, it can be pulled down and built again, but once a house from the seventeenth century has gone, it has gone for ever. Such buildings show us how earlier generations lived and worked, and they give a city a character of its own. It is no coincidence that people who visit Prague or Bukhara spend their time in the old quarters and not in the suburbs, which could be anywhere in the world. Tourism of this kind creates thousands of jobs, so protection also makes sense economically.
+It is true that people need affordable places to live, and this need is more urgent than the wish for beautiful streets. However, the two aims are rarely in direct conflict. In most cities, there are empty offices, car parks and former industrial sites on which new homes could be built without a single historic house being touched. In addition, old buildings do not have to become museums. With modern heating and good insulation, they can be turned into comfortable flats, and this usually causes less pollution than demolishing them and starting again.
+Having said that, age alone is not a sufficient reason. If a building has no particular value and is in such bad condition that it is dangerous, it should be possible to replace it.
+In conclusion, I believe that buildings of real historical importance deserve protection even when this makes construction more difficult. Cities should look for space elsewhere before they destroy something that no architect will ever be able to bring back.
+* "largely agree, although": tam razı olmadığını girişdə deyir, sonra ayrıca abzasda izah edir.
+* Əks arqument ("people need affordable places to live") qəbul olunur, sonra "However" ilə cavablanır.
+* "without a single historic house being touched": without + passive gerund, nadir və dəqiq quruluş.
+
 # Advantages | culture
 Every year more people travel to other countries to live and work there. Do the advantages of this outweigh the disadvantages?
+= Every year, millions of people leave their home country in order to live and work abroad. This development undoubtedly brings a number of difficulties, but in my view the advantages for all concerned are greater.
+The most serious drawback affects the countries that people leave. It is often the youngest and best educated who go, and a poor country that has paid for the training of a doctor may lose her to a richer one just when she is beginning to be useful. For the migrants themselves, the first years are frequently marked by loneliness, problems with the language and work that is far below their qualifications. In the countries that receive them, rapid immigration can also put pressure on schools and housing, and this sometimes leads to tensions.
+These problems have to be taken seriously, but they are outweighed by considerable benefits. Individuals can earn several times as much as they would at home and often gain experience that they could not have acquired there. Many of them support their families, and in some countries the money that is sent home is worth more than all foreign aid. Others return after a few years with new skills and contacts and start businesses of their own. The host countries profit as well. In much of Europe, the population is ageing, and hospitals, building sites and restaurants would have to close without staff from abroad. Finally, people who live and work side by side with colleagues from other cultures usually lose their prejudices faster than any campaign could achieve.
+In conclusion, although migration can be painful for those who go and costly for those who stay behind, it creates opportunities that would not exist otherwise. If governments help newcomers to learn the language and recognise their qualifications quickly, the advantages will clearly outweigh the disadvantages.
+* "Outweigh" sualında balans göstərilir: mənfilər bir abzas, müsbətlər daha uzun abzas, nəticə açıqdır.
+* Üç tərəf ardıcıl nəzərdən keçirilir: gedənlər, gedilən ölkə, qalan ölkə. Bu, məntiqi plan verir.
+* "would have to close without staff": şərt cümləsi if olmadan.
+
 # Opinion | culture
 Learning about art and music at school is as important as learning mathematics. To what extent do you agree or disagree?
 = When schools have to save money, the music room is usually closed long before the mathematics classroom. Many people find this natural. In my opinion art and music deserve much more respect than they receive, even if I hesitate to call them equally important in every respect.
@@ -390,8 +498,17 @@ To conclude, I agree that art and music are an essential part of education and s
 
 # Two-part | culture
 Fewer young people read books for pleasure than in the past. Why is this? What can be done to change it?
+= Surveys in many countries show that teenagers and young adults read far fewer books for pleasure than earlier generations did. The main cause is competition from digital media, but adults can do a great deal to reverse the trend.
+There is little doubt that the smartphone plays the central role. A book requires patience, as it may take 30 pages before the story becomes exciting, while a short video offers a reward within seconds. Those who are used to constant stimulation find it difficult to concentrate on a long text, and the less they read, the more tiring it becomes. School is partly responsible as well. If the only books that pupils know are classics that they have to analyse for an exam, they will hardly associate literature with fun. Last but not least, many children never see their parents with a book in their hands and therefore do not regard reading as something that adults do voluntarily.
+What can be done about this? The most effective measure is probably the simplest one, which is to read aloud to children from an early age, because those who have come to love stories before they can read will later look for them on their own. Schools could set aside 20 minutes a day in which everybody, including the teachers, reads whatever they like, and this should include comics and fantasy novels. Libraries, for their part, have to be places where young people enjoy spending time. Some have already introduced longer opening hours, comfortable corners and clubs in which members recommend books to each other. Even social media can be helpful, since videos about books have turned a number of forgotten novels into bestsellers.
+To conclude, young people read less because other forms of entertainment are easier and because they rarely experience reading as a pleasure. If families and schools can change the latter, there is every chance that books will survive the competition.
+* Problemin üç səbəbi var, həllər də məhz bu səbəblərə cavabdır: ailə, məktəb, kitabxana.
+* "the less they read, the more tiring it becomes": the ... the ... müqayisə quruluşu.
+* "the latter" əvvəlki cümlədə sayılan ikincisinə işarə edir, təkrarın qarşısını alır.
+
 # Opinion | media
 Newspapers publish too much bad news. They should concentrate on positive stories. To what extent do you agree or disagree?
+
 # Discussion | media
 Some people think that advertising is useful for customers, while others believe that it makes people buy things that they do not need. Discuss both these views and give your own opinion.
 = Advertising surrounds us from the moment we look at our phones in the morning. Some regard it as helpful information, whereas others accuse it of creating needs that did not exist before. In my opinion both descriptions are correct, but the second applies to the greater part of modern advertising.
@@ -402,14 +519,33 @@ In conclusion, although advertising can inform us, it more often persuades us to
 * "both descriptions are correct, but the second...": iki fikrə münasibət bir cümlədə.
 * Canlı nümunələr: a car on an empty road, a perfume promises love.
 * "tell a promise from a fact", "do without": phrasal/idiom, formal üsluba uyğun.
+
 # Opinion | media
 It is wrong for journalists to report on the private lives of famous people. To what extent do you agree or disagree?
+
 # Two-part | media
 Many people do not trust the news any more. Why is this so? What can be done to restore their trust?
+= Trust in newspapers and television news has declined noticeably in recent years. In my view, this is a result of both technological change and mistakes made by the media themselves, and it will take considerable effort to win people back.
+One reason is the sheer quantity of information available. On social media, a report that has been carefully researched appears next to a rumour that somebody has invented, and at first glance they look the same. People who have been deceived a few times may end up believing nothing at all. Another reason is that traditional media are under financial pressure. As they compete for clicks, headlines are often more dramatic than the facts justify, and stories are published before they have been checked properly. Furthermore, in some countries, newspapers and channels belong to politicians or wealthy businesspeople, so readers suspect, not without reason, that they are only being told one side of the story.
+To restore confidence, journalists need to be more open about how they work. They should name their sources wherever possible, make a clear distinction between facts and opinions, and correct mistakes in a visible place rather than in small print at the bottom of the page. Laws should also oblige media companies to state who owns them. At the same time, the public has to become more critical in a constructive way. If pupils learned at school how to check where a picture comes from or who is behind a website, they would be able to tell reliable information from propaganda, instead of distrusting everything equally.
+In conclusion, people have lost faith in the news because false reports spread easily and because some media have put profit or politics before accuracy. Trust can only be regained slowly, through transparency on the part of journalists and better education on the part of their audience.
+* "both ... and ..." girişdə iki səbəb qrupunu elan edir, nəticə də eyni ikiliyi saxlayır.
+* "not without reason" ehtiyatlı mövqe bildirir, kəskin ümumiləşdirmədən qaçır.
+* "tell X from Y", "at first glance", "in small print": təbii kollokasiyalar Lexical Resource üçün.
+
 # Opinion | media
 Advertising that is aimed at children should be forbidden. To what extent do you agree or disagree?
+
 # Advantages | media
 Many people today watch films at home instead of going to the cinema. Do the advantages of this outweigh the disadvantages?
+= Thanks to streaming services and large television screens, more and more people prefer to watch films in their own living room. Although something is certainly lost when cinemas are empty, I believe that this change brings more advantages than disadvantages.
+The main argument against watching films at home is the quality of the experience. In a cinema, the picture is enormous, the sound comes from all sides, and nobody is tempted to answer the phone in the middle of an important scene. Laughing or being frightened together with 200 strangers is also something that a sofa cannot offer. There are economic consequences as well. If cinemas have to close, jobs disappear, and town centres become a little emptier in the evening.
+Nevertheless, the benefits are considerable. Firstly, watching at home is much cheaper. A family of four may have to pay more for a single evening at the cinema than for several months of a streaming service, which means that people on low incomes now have access to a far greater choice of films. Secondly, it is practical. Parents of small children, people with disabilities and those who live in rural areas used to be more or less excluded from this form of culture, whereas today they can start a film whenever it suits them. Finally, the variety has improved. Cinemas have to concentrate on titles that attract large audiences, while online one can find documentaries, old classics and productions from countries whose films were previously almost impossible to see, often with subtitles that help viewers to learn a language.
+In conclusion, the cinema remains the best place for certain films, and it would be a pity if it disappeared. On the whole, however, the fact that films have become cheaper, more convenient and more varied for millions of people outweighs these disadvantages.
+* Mövqe girişdə birbaşa deyilir ("more advantages than disadvantages"), examiner axtarmalı deyil.
+* Firstly, Secondly, Finally yalnız bir abzasda işlədilib. Hər cümləni bağlayıcı ilə başlamaq Coherence balını salır.
+* "whereas today", "used to be": keçmiş və indini qarşılaşdıran qrammatika.
+
 # Opinion | city
 The best way to solve traffic problems is to build more and wider roads. To what extent do you agree or disagree?
 = Anyone who sits in a traffic jam every morning is likely to believe that the solution is a wider road. This view is understandable, but I disagree with it almost completely, because experience shows that new roads rarely solve the problem for long.
@@ -421,12 +557,31 @@ In conclusion, widening roads treats the symptom and makes the illness worse. Ci
 * "almost completely": dərəcə dəqiq göstərilib, istisna abzası onu əsaslandırır.
 * Səbəb-nəticə zənciri aydındır: faster, more drivers, full again.
 * Metafora sonda: "treats the symptom and makes the illness worse".
+
 # Problem | city
 Traffic jams are a serious problem in most big cities. What problems do they cause? How can they be solved?
+= In large cities all over the world, drivers spend a significant part of their lives in traffic jams. These do not merely cost time, but also damage people's health and the economy. Fortunately, there are measures which have been proved to work.
+The most obvious problem is the waste of time. Somebody who loses 40 minutes a day on the way to work spends the equivalent of about 20 working days a year behind the wheel. For companies this means delays in deliveries and employees who arrive tired and irritated. Secondly, engines that are running while cars are standing still produce harmful gases, and it has been shown that people who live next to busy roads suffer more frequently from asthma and heart disease. Finally, traffic jams can even be a matter of life and death if ambulances and fire engines are unable to get through.
+Building more roads might seem to be the logical answer, but experience shows that new lanes attract new cars and are soon just as crowded as the old ones. It is more effective to give people a genuine alternative. Buses should have lanes of their own, so that they are faster than private cars, and trains must be frequent, clean and affordable. In addition, some cities, among them Stockholm and London, charge drivers a fee for entering the centre, which has reduced traffic there and provides money for public transport. Employers could contribute as well by allowing staff to work from home or to start at different times, because roads are usually only overcrowded for a few hours each day.
+In conclusion, traffic jams waste time, harm people's health and can put lives at risk. The solution is not to make more room for cars, but to make sure that fewer people need to use them.
+* 40 dəqiqə × təxminən 230 iş günü = 153 saat, yəni 8 saatlıq 19-20 iş günü. Rəqəm versən, məntiqli olmalıdır.
+* Gözlənilən həll (yeni yollar) əvvəlcə rədd edilir, sonra daha yaxşısı təklif olunur: dərin düşüncə göstərir.
+* Real misal (Stockholm, London) qısa verilib, uydurma statistika yoxdur.
+
 # Discussion | city
 Some people prefer to live in a flat in the city, while others want a house in the countryside. Discuss both views and give your own opinion.
+= Where to live is one of the most important decisions that people make, and opinions differ as to whether a flat in the city or a house in the country is preferable. In my opinion, the answer depends mainly on the stage of life that a person has reached.
+Those who favour the city point to its convenience. Shops, doctors, schools and cultural events are often within walking distance, and thanks to public transport it is possible to manage without a car. The labour market is another decisive factor, since the majority of well-paid jobs are to be found in urban areas. Young people in particular appreciate the fact that they can meet friends spontaneously and that there is always something going on. The price for this, however, is less space, more noise and rents that can swallow up half of a person's income.
+A house in the countryside offers precisely what is missing in the city. Children can play outside without supervision, the air is cleaner, and there is room for a garden or a workshop. Many people also value the fact that neighbours know and help one another. On the other hand, daily life requires more planning. If the nearest supermarket is ten kilometres away and the bus runs three times a day, every family needs at least one car, and old people who can no longer drive may become isolated.
+Personally, I would choose the city at the moment, because I am studying and benefit from everything that it offers. I can easily imagine, however, that my priorities will change if I have children one day, especially as working from home is making long journeys to the office less necessary.
+In conclusion, neither way of life is better in itself. The city suits people who need opportunities and variety, whereas the countryside is ideal for those who are looking for space and peace.
+* "The answer depends on the stage of life": hər iki tərəfi birləşdirən, amma aydın mövqe.
+* Hər abzas bir üstünlüklə başlayır və bir çatışmazlıqla bitir, yəni balanslıdır.
+* Şəxsi misal ("I am studying") Task 2-də icazəlidir, sual "give your own opinion" deyir.
+
 # Opinion | city
 Public transport should be free for everyone. To what extent do you agree or disagree?
+
 # Advantages | city
 In many cities more and more very tall buildings are being built. Do the advantages of this outweigh the disadvantages?
 = The skylines of cities from Dubai to London have been transformed by towers of forty, sixty or even a hundred floors. This way of building has obvious attractions, but in my view its disadvantages are greater when it comes to homes.
@@ -441,18 +596,32 @@ In conclusion, very tall buildings save land and may suit business districts. Fo
 
 # Two-part | city
 In many cities green areas are disappearing. Why is this happening? What effects does it have on the people who live there?
+= Parks, gardens and small woods are vanishing from many cities, and concrete is taking their place. This is mainly the result of a growing demand for space, and it has serious effects on the health and well-being of residents.
+The principal reason is population growth. As people move to the cities in search of work, more homes, roads and schools are required, and a piece of open land in a good location is extremely valuable. For a city council that is short of money, it is tempting to sell it to a developer. What is more, the value of a park does not appear in any budget. The income from selling it can be calculated precisely, whereas the benefit to the people who sit there on a summer evening cannot. Private gardens are disappearing too, because many owners cover them with stone in order to have less work or an additional parking space.
+The consequences are felt by everyone who lives there. To begin with, cities become hotter. Trees provide shade and cool the air, and during a heatwave the temperature in a park can be several degrees lower than in the surrounding streets, which may be vital for old people. Without soil that can absorb the water, heavy rain also leads to floods more quickly. The psychological effects should not be underestimated either. Studies have repeatedly found that people who live near green areas suffer less from stress, and for families in small flats, the local park is often the only place where children can run around and where neighbours meet without having to spend money.
+In conclusion, green areas are being sacrificed because land is scarce and because their true value is overlooked. Residents pay for this with their health and with a loss of community, so cities would be well advised to protect what is left.
+* Sual həll istəmir, ona görə həll yalnız bir yarımcümlədə ("would be well advised") var. Artıq hissə yazmaq vaxt itkisidir.
+* "What is more", "To begin with", "either": bağlayıcılar cümlənin müxtəlif yerlərindədir.
+* "should not be underestimated", "is overlooked": passiv akademik ton verir.
+
 # Opinion | city
 Large shopping centres outside the city are better for people than small shops in the centre. To what extent do you agree or disagree?
+
 # Opinion | sport
 International sports events such as the Olympic Games are a waste of money. To what extent do you agree or disagree?
+
 # Discussion | sport
 Some people believe that competitive sport is good for children, while others think that it does more harm than good. Discuss both these views and give your own opinion.
+
 # Two-part | sport
 More people today watch sport than take part in it. Why is this? Is it a positive or a negative development?
+
 # Opinion | food
 People should eat less meat in order to protect their health and the environment. To what extent do you agree or disagree?
+
 # Two-part | food
 In many countries large amounts of food are thrown away. Why does this happen? What can be done to reduce the waste?
+
 # Advantages | food
 Many kinds of food are now transported over very long distances before they are eaten. Do the advantages of this outweigh the disadvantages?
 = A supermarket in Norway may sell beans from Kenya, grapes from Chile and lamb from New Zealand on the same day. This global trade in food brings undeniable benefits, but some of its forms are hard to justify. On balance I believe that the advantages are slightly greater.
@@ -467,18 +636,25 @@ To sum up, transporting food over long distances offers variety, security and in
 
 # Opinion | food
 Fast food restaurants should not be allowed near schools. To what extent do you agree or disagree?
+
 # Opinion | family
 Parents are the best teachers. To what extent do you agree or disagree?
+
 # Discussion | family
 Some people think that children should have to help with the housework from an early age. Others believe that they should have time to play. Discuss both these views and give your own opinion.
+
 # Two-part | family
 In many families both parents work and spend little time with their children. What effects does this have? What can be done about it?
+
 # Opinion | family
 Friends have more influence on young people than their parents. To what extent do you agree or disagree?
+
 # Discussion | science
 Some people think that scientific research should be paid for by private companies. Others believe that governments should pay for it. Discuss both these views and give your own opinion.
+
 # Opinion | science
 It is wrong to use animals in experiments. To what extent do you agree or disagree?
+
 # Opinion | science
 Scientists should be free to study whatever they want, without any limits set by governments. To what extent do you agree or disagree?
 = Research has given us both antibiotics and the atomic bomb, so it is hardly surprising that people disagree about how free scientists should be. I believe that they should have a wide choice of questions, but that society is entitled to set limits on their methods and on some very dangerous projects.
@@ -493,8 +669,10 @@ In conclusion, I agree with the statement only in part. Scientists should be fre
 
 # Opinion | money
 Shopping has become the favourite free-time activity of many young people. Is this a positive or a negative development?
+
 # Discussion | money
 Some people think that people should save money for the future, while others believe that they should enjoy it now. Discuss both views and give your own opinion.
+
 # Opinion | money
 The gap between rich and poor is the greatest problem of our time. To what extent do you agree or disagree?
 = The news regularly reports that a handful of billionaires own as much as half of humanity. Such inequality is certainly alarming. Whether it is the greatest problem of our time, however, seems doubtful to me, because at least one other danger is even more fundamental.
@@ -509,8 +687,10 @@ In conclusion, I agree that the gap between rich and poor is one of the most ser
 
 # Two-part | money
 Many young people today leave school without knowing how to manage their money. Why is this a problem? What can be done about it?
+
 # Opinion | life
 People have more things today than in the past, but they are not happier. To what extent do you agree or disagree?
+
 # Discussion | life
 Some people like to do the same things every day, while others prefer change. Discuss both these views and give your own opinion.
 = Some people eat the same breakfast for forty years and are perfectly content, whereas others become restless if two weekends in a row look alike. Both ways of life have their merits, but I believe that a stable routine with some room for change is the most satisfying.
@@ -525,192 +705,320 @@ To conclude, routine provides strength and change provides growth. A person who 
 
 # Two-part | life
 Many people today feel that they never have enough time. Why is this? What can they do about it?
+
 # Opinion | life
 The qualities that a person needs to become a success cannot be learned at a university. To what extent do you agree or disagree?
 
 # Opinion | edu
 Homework should be abolished for children in primary school. To what extent do you agree or disagree?
+
 # Opinion | edu
 Teachers should be paid according to how well their students do in examinations. To what extent do you agree or disagree?
+
 # Discussion | edu
 Some people think that history is the most important school subject, while others believe that science and technology matter more in the modern world. Discuss both these views and give your own opinion.
+
 # Discussion | edu
 Some people believe that pupils should be taught in classes according to their ability. Others think that pupils of different abilities should learn together. Discuss both these views and give your own opinion.
+
 # Advantages | edu
 In some countries parents teach their children at home instead of sending them to school. Do the advantages of this outweigh the disadvantages?
+= While school attendance is taken for granted by most families, a growing number of parents in some countries prefer to educate their children themselves. Despite certain benefits, I am of the opinion that the disadvantages of this approach predominate.
+The greatest advantage of home schooling is that lessons can be adapted to the individual child. In a class of 30, a teacher has to aim at the average, with the result that some pupils are bored and others are left behind. At home, a girl who loves mathematics can move ahead as fast as she likes and spend more time on the subjects that she finds difficult. It may also be the best solution for children who are seriously ill or who have been bullied, and for families who move from place to place.
+However, there are important aspects of education that a family can hardly provide. School is where children learn to get on with people whom they have not chosen, to work in a team and to accept that others hold different views. Those who spend most of their time with their parents may find this much harder later on. There is also the question of quality. Few parents are able to teach physics, literature and a foreign language equally well, and most homes do not have a laboratory or an orchestra. Finally, one parent usually has to give up work, so this is an option only for families that can afford it. It should not be forgotten, either, that teachers are often the first people to notice when a child is being neglected.
+In conclusion, teaching at home can be the right choice in particular circumstances, and it should therefore be permitted under supervision. For the great majority of children, though, what they would lose, namely contact with others and qualified teaching, is worth more than the freedom that they would gain.
+* Mövqe "predominate" ilə verilib: "outweigh" sözünün paraphrase-i.
+* Güzəşt nəticədə də var ("can be the right choice in particular circumstances"), amma qərar aydındır.
+* "people whom they have not chosen", "what they would lose": relative və nominal clause-lar.
+
 # Advantages | edu
 An increasing number of students choose to study at a university in a foreign country. Do the advantages of this development outweigh the disadvantages?
+= Studying abroad was once a privilege of the rich, but today it is an option for millions of young people. In spite of the costs and risks that are involved, I am convinced that the benefits are considerably greater.
+Admittedly, there are drawbacks. Tuition fees and living expenses in popular destinations can be so high that families go into debt. Many students also underestimate how demanding it is to follow lectures in a foreign language while dealing with official forms, a different climate and homesickness, and some give up in their first year. From the perspective of their home countries, there is the danger that the most talented graduates will not return.
+On the other hand, students who go abroad acquire far more than a degree. By living in another country, they learn to speak its language in a way that is almost impossible to achieve in a classroom. They have to find a room, manage their money and make friends without any help, and this makes them independent and resilient. These are exactly the qualities that employers claim to be looking for. In addition, students can choose a university which is a leader in their field and use equipment that may not be available at home. I know a young engineer who spent two years at a laboratory in the Netherlands and now applies what she learned there to water supply in her own country. Her example also shows that those who leave are not necessarily lost. Even those who stay abroad often work with companies or universities at home and create connections from which both sides profit.
+In conclusion, a degree from a foreign university requires money, courage and hard work. Nevertheless, given the language skills, the maturity and the professional knowledge that students gain, I believe that the advantages of this trend clearly outweigh its disadvantages.
+* "Admittedly" ilə başlayan abzas qarşı tərəfi verir, "On the other hand" isə əsas mövqeyi.
+* Şəxsi misal konkret və qısadır: kim, harada, nəticə nə oldu.
+* "from which both sides profit", "given the language skills": akademik quruluşlar.
+
 # Problem | edu
 In many schools the behaviour of pupils has become worse. What are the causes of this? What can teachers and parents do about it?
+= Teachers in many countries complain that it has become more difficult to maintain order in the classroom. The reasons for this can be found both in families and in schools, and the problem can only be solved if the two work together.
+One important cause is that children are given fewer clear limits at home. Many parents are under pressure at work and, when they finally have time for their family, they want to avoid arguments. As a result, some children are not used to hearing the word "no", and they react badly when a teacher says it. The influence of digital media should also be mentioned. Pupils who have been playing games until midnight are tired and restless the next day. Schools themselves are not without blame, however. In classes of more than 30, teachers can hardly give anybody individual attention, and those who feel that they are not noticed may discover that misbehaving is the easiest way of being seen.
+Parents can make a difference by agreeing on a few simple rules, for example about bedtime and the use of phones, and above all by sticking to them. It is equally important that they do not automatically take their child's side when there is a conflict at school, but first listen to the teacher. Teachers, for their part, should explain rules on the first day and apply them fairly to everyone. Involving pupils in drawing them up has proved successful in many places, because people are more willing to follow rules that they have helped to make. Praise is also a powerful tool. If good behaviour is noticed, there is less need to attract attention by other means.
+In conclusion, pupils behave badly mainly because they lack limits, sleep and attention. None of these problems is impossible to solve, provided that parents and teachers see each other as partners rather than as opponents.
+* Sual "teachers and parents" deyir: həll abzası hər ikisi üçün ayrıca addımlar verir.
+* "Schools themselves are not without blame": litotes, səviyyəli və ehtiyatlı ton.
+* Nəticədə üç söz (limits, sleep, attention) bütün səbəbləri toplayır.
+
 # Problem | edu
 Many students find it difficult to concentrate during long lessons or lectures. What are the reasons for this? What can be done to help them?
+= Most people who have ever sat through a 90-minute lecture will remember the moment when their thoughts began to wander. This is a common problem for which there are several reasons, but it can be reduced with fairly simple means.
+To begin with, the human brain is not designed to listen passively for long periods. Attention usually declines after 15 or 20 minutes, and if a lecturer simply reads out slides, even motivated students will stop following. A second reason is the constant presence of phones and laptops. A single message is enough to interrupt a train of thought, and it can take several minutes to find one's way back. Finally, many students arrive in poor condition. Those who have a job in the evening, sleep for five hours and skip breakfast can hardly be expected to understand complicated theories at eight in the morning.
+The most effective solution lies in the way in which lessons are organised. If teachers interrupt their talk every quarter of an hour for a question, a short discussion or a practical exercise, students become active again and also remember more. Lectures that merely pass on information could be recorded, so that everybody can watch them at their own speed, and the time in class could be used for solving problems together. Institutions might also consider starting later, since research suggests that teenagers in particular learn better when they are allowed to sleep longer. The students themselves bear some responsibility too. Leaving the phone in a bag and taking notes by hand costs nothing and makes a noticeable difference.
+In conclusion, students lose concentration because lessons are too passive, distractions are always within reach, and many of them are simply tired. Shorter, more varied teaching combined with better habits would help far more than telling them to pay attention.
+* Giriş sualı təkrar etmir, tanış vəziyyətlə başlayır, sonra iki sualı da elan edir.
+* "can hardly be expected to understand": passiv + modal, ehtiyatlı arqument.
+* Həll iki tərəfə bölünüb: təşkilat və tələbənin özü.
+
 # Two-part | edu
 In some countries more and more adults return to education after the age of forty. Why do they do this? Is it a positive or a negative development?
+
 # Two-part | edu
 Some students choose subjects at university that are unlikely to lead to a well-paid job. Why do they do so? Should they be encouraged to choose differently?
+
 # Opinion | edu
 Every student should learn how to write computer programs. To what extent do you agree or disagree?
+
 # Opinion | edu
 University education should be available only to those students who achieve the best results. To what extent do you agree or disagree?
+
 # Opinion | tech
 People rely too much on their phones to remember things and to find their way. To what extent do you agree or disagree?
+
 # Opinion | tech
 Social media companies should be held responsible for false information that is spread by their users. To what extent do you agree or disagree?
+
 # Discussion | tech
 Some people think that cars without drivers will make roads safer, while others are afraid of them. Discuss both these views and give your own opinion.
+
 # Discussion | tech
 Some people believe that children should learn to use computers as early as possible. Others think that this can harm them. Discuss both these views and give your own opinion.
+
 # Advantages | tech
 Many people now use programs that translate languages instead of learning a language themselves. Do the advantages of this outweigh the disadvantages?
+
 # Advantages | tech
 In many shops, machines have replaced the people who used to work at the till. Do the advantages of this development outweigh the disadvantages?
+
 # Problem | tech
 Many older people find it hard to use modern technology, although more and more services are available only online. What problems does this cause? How can they be solved?
+= Booking a train ticket, paying a bill or making an appointment at the doctor's is now often possible only on the internet. For many older people, this is a considerable obstacle, and society has to make sure that they are not left behind.
+The first consequence is a loss of independence. People who have managed their own affairs all their lives suddenly have to ask their children to transfer money or to fill in a form. This can be humiliating, and those who have no relatives nearby may miss out on benefits to which they are entitled. Secondly, it can be expensive, because the cheapest tickets and offers are frequently available only through an app. There is also the danger of fraud. Criminals deliberately target older users who are not familiar with false emails and fake websites, and some victims have lost all their savings. Finally, as bank branches and ticket offices close, everyday conversations disappear, and for somebody who lives alone these may have been the only ones of the day.
+The most important principle should be that essential services always remain accessible in another way as well, be it by telephone or at a counter. This is not a matter of nostalgia but of equal rights. In addition, free courses ought to be offered in libraries and community centres. Such courses work particularly well when school pupils act as teachers, since both generations benefit and there is no need to be embarrassed about simple questions. Companies also have a duty to design programs that are easier to use, with larger letters, fewer steps and no unnecessary changes. This would, incidentally, be appreciated by customers of all ages.
+In conclusion, the shift to online services threatens to exclude many older people and makes them dependent on others. If alternatives are preserved, training is provided and technology becomes simpler, they will be able to take part in modern life without having to give up their independence.
+* "benefits to which they are entitled", "be it by telephone or at a counter": formal qrammatika, səhvsiz işlənib.
+* Problemlər dörd müxtəlif sahədəndir: müstəqillik, pul, təhlükəsizlik, ünsiyyət.
+* Nəticədə üç həll bir If cümləsində toplanıb.
+
 # Two-part | tech
 Many people replace their phones and other devices although they still work. Why do they do this? What effects does it have?
+
 # Two-part | tech
 More and more people work with artificial intelligence every day. In what ways does it change the way people work? Is this a positive or a negative development?
+
 # Opinion | env
 Governments should forbid the sale of cars that run on petrol. To what extent do you agree or disagree?
+
 # Opinion | env
 It is more important to protect farmland than to protect forests. To what extent do you agree or disagree?
+
 # Discussion | env
 Some people think that environmental problems should be solved by all countries together, while others believe that each country should solve its own. Discuss both these views and give your own opinion.
+
 # Discussion | env
 Some people believe that economic growth is the only way to end poverty. Others think that growth damages the environment and should be stopped. Discuss both these views and give your own opinion.
+
 # Advantages | env
 Some countries have built large wind farms in the countryside and off the coast. Do the advantages of this outweigh the disadvantages?
+
 # Problem | env
 Many species of insects and birds are disappearing from the countryside. What are the causes of this? What can be done to protect them?
+
 # Problem | env
 In some regions floods and droughts have become more frequent. What problems do they cause for the people who live there? How can governments prepare for them?
+
 # Two-part | env
 Many people say that they care about the environment but do not change the way they live. Why is this the case? What could persuade them to act differently?
+
 # Opinion | health
 All children should be taught at school how to cook healthy meals. To what extent do you agree or disagree?
+
 # Opinion | health
 Smoking should be forbidden in all public places, including streets and parks. To what extent do you agree or disagree?
+
 # Discussion | health
 Some people think that modern medicine is always the best treatment, while others trust traditional methods. Discuss both these views and give your own opinion.
+
 # Discussion | health
 Some people believe that health care should be free for everyone. Others think that people should pay for it themselves. Discuss both these views and give your own opinion.
+
 # Advantages | health
 More and more people speak to a doctor by video instead of visiting a surgery. Do the advantages of this outweigh the disadvantages?
+
 # Problem | health
 Many people sleep less than doctors recommend. What are the causes of this? What can be done to improve the situation?
+
 # Problem | health
 In many countries there are not enough doctors and nurses in rural areas. What problems does this cause? How can they be solved?
+
 # Two-part | health
 Many people look for information about their health on the internet before they see a doctor. Why do they do this? Is it a positive or a negative development?
+
 # Opinion | work
 Companies should not be allowed to contact their employees outside working hours. To what extent do you agree or disagree?
+
 # Opinion | work
 The best managers are those who have done every job in the company themselves. To what extent do you agree or disagree?
+
 # Opinion | work
 Employers should not look at the social media pages of people who apply for a job. To what extent do you agree or disagree?
+
 # Discussion | work
 Some people think that it is better to work for a large company, while others prefer a small one. Discuss both these views and give your own opinion.
+
 # Discussion | work
 Some people believe that experience is more important than qualifications when somebody is chosen for a job. Others disagree. Discuss both these views and give your own opinion.
+
 # Advantages | work
 Many people today start their own business instead of working for somebody else. Do the advantages of this outweigh the disadvantages?
+
 # Advantages | work
 In some offices people no longer have a desk of their own and sit in a different place every day. Do the advantages of this outweigh the disadvantages?
+
 # Problem | work
 Many employees are not satisfied with their jobs. What are the reasons for this? What can employers do about it?
+
 # Two-part | work
 In the past many people had one job for their whole life. Today they change jobs several times. Why has this happened? What are the effects on individuals and on companies?
+
 # Opinion | society
 People should be judged by what they do for others and not by how much they own. To what extent do you agree or disagree?
+
 # Opinion | society
 A country should be measured by the way it treats its poorest people. To what extent do you agree or disagree?
+
 # Opinion | society
 Young people today have an easier life than their grandparents had. To what extent do you agree or disagree?
+
 # Discussion | society
 Some people think that it is good for a country to have people from many different cultures, while others believe that this causes problems. Discuss both these views and give your own opinion.
+
 # Discussion | society
 Some people think that giving money to charity is the best way to help others. Others believe that it is better to give one's time. Discuss both these views and give your own opinion.
+
 # Advantages | society
 In some countries young people have to do a year of service for the community after school. Do the advantages of this outweigh the disadvantages?
+
 # Advantages | society
 In many countries the number of young people is larger than the number of old people. Do the advantages of this situation outweigh the disadvantages?
+
 # Problem | society
 Many older people feel lonely. What are the causes of this? What can be done to help them?
+
 # Problem | society
 In some countries young people take little interest in politics. What problems does this cause? What can be done to change it?
+
 # Two-part | society
 In many countries women now have the same jobs as men. What changes has this brought to families? Is this a positive or a negative development?
+
 # Two-part | society
 Many people admire famous people and want to be like them. Why is this so? Are famous people good models for the young?
+
 # Opinion | crime
 People who drive too fast should lose their licence for life. To what extent do you agree or disagree?
+
 # Opinion | crime
 The police should not carry guns. To what extent do you agree or disagree?
+
 # Discussion | crime
 Some people believe that crime is the result of poverty, while others think that some people are simply bad by nature. Discuss both these views and give your own opinion.
+
 # Problem | crime
 Many people who are released from prison commit another crime. What are the reasons for this? What can be done to prevent it?
+
 # Two-part | crime
 More and more crimes are committed over the internet. Why is this happening? What can people do to protect themselves?
+
 # Advantages | crime
 Some countries let citizens report small offences, such as illegal parking, with an app on their phone. Do the advantages of this outweigh the disadvantages?
+
 # Opinion | culture
 Museums should return works of art to the countries from which they were taken. To what extent do you agree or disagree?
+
 # Opinion | culture
 The best way to understand another culture is to learn its language. To what extent do you agree or disagree?
+
 # Discussion | culture
 Some people think that clothes say a lot about a person. Others believe that one should never judge people by what they wear. Discuss both these views and give your own opinion.
+
 # Discussion | culture
 Some people think that artists should have complete freedom, while others believe that there must be limits. Discuss both these views and give your own opinion.
+
 # Advantages | culture
 Because of international trade, people in different countries now buy the same products and wear the same clothes. Do the advantages of this outweigh the disadvantages?
+
 # Problem | culture
 Many traditional crafts are disappearing. What are the causes of this? What can be done to keep them alive?
+
 # Two-part | culture
 More and more people travel alone. Why do they choose to do so? Is this a positive or a negative development?
+
 # Opinion | media
 Printed newspapers have no future. To what extent do you agree or disagree?
+
 # Discussion | media
 Some people believe that television has a bad influence on children, while others think that children can learn a great deal from it. Discuss both these views and give your own opinion.
+
 # Advantages | media
 Today anyone can publish a video that is seen by millions of people. Do the advantages of this outweigh the disadvantages?
+
 # Two-part | media
 Many people spend several hours a day playing computer games. Why are these games so popular? What effects can they have?
+
 # Opinion | city
 Cities should close their streets to traffic on one day every week. To what extent do you agree or disagree?
+
 # Discussion | city
 Some people think that governments should invest in new railways, while others believe that the money should be spent on roads. Discuss both these views and give your own opinion.
+
 # Advantages | city
 Some governments are building completely new cities in order to take pressure off the capital. Do the advantages of this outweigh the disadvantages?
+
 # Problem | city
 Noise is a serious problem in many towns. What are the main causes of it? What can be done to reduce it?
+
 # Two-part | city
 In many cities famous sights are overcrowded with tourists. What problems does this cause for the inhabitants? What could be done about it?
+
 # Opinion | sport
 Sports lessons should be as long as lessons in mathematics. To what extent do you agree or disagree?
+
 # Discussion | sport
 Some people think that dangerous sports should be forbidden, while others believe that everyone should be free to choose. Discuss both these views and give your own opinion.
+
 # Opinion | food
 People who produce food should earn more than people who sell it. To what extent do you agree or disagree?
+
 # Two-part | food
 In many countries fewer people cook at home, and more people order meals. Why is this happening? What effects does it have on families and on health?
+
 # Discussion | food
 Some people think that new kinds of food produced in laboratories can solve the problem of hunger. Others are against them. Discuss both these views and give your own opinion.
+
 # Opinion | family
 Grandparents play a less important part in family life than in the past. To what extent do you agree or disagree?
+
 # Two-part | family
 Many young adults continue to live with their parents until the age of thirty. What are the reasons for this? What effects does it have?
+
 # Opinion | science
 Space tourism should not be allowed because it is of no use to society. To what extent do you agree or disagree?
+
 # Advantages | science
 Scientists can now change the genes of plants and animals. Do the advantages of this outweigh the disadvantages?
+
 # Opinion | money
 Lending money to a friend is always a mistake. To what extent do you agree or disagree?
+
 # Advantages | money
 Many people today buy things on credit and pay for them later. Do the advantages of this outweigh the disadvantages?
+
 # Discussion | life
 Some people believe that it is better to accept a bad situation, such as an unsatisfactory job. Others think that one should always try to change it. Discuss both these views and give your own opinion.
+
 # Discussion | life
 Some people like to plan their lives carefully, while others prefer to let things happen. Discuss both these views and give your own opinion.
+
 # Opinion | life
 The most important decisions in life should be made quickly. To what extent do you agree or disagree?

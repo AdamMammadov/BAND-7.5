@@ -19,6 +19,13 @@ x: 2000, 2004, 2008, 2012, 2016, 2020, 2024
 Bus: 210, 198, 185, 176, 168, 74, 131
 Metro: 120, 134, 156, 181, 205, 88, 214
 Tram: 35, 38, 37, 52, 66, 31, 79
+= The line graph illustrates how many people travelled by bus, metro and tram each year in one city from 2000 to 2024.
+Overall, the metro replaced the bus as the most popular form of public transport, while the tram remained in last place in spite of strong growth. All three saw a dramatic but temporary collapse in 2020.
+At the beginning of the period, buses carried 210 million passengers, more than at any later point and far more than the metro, with 120 million. Over the next 16 years, however, the figure for buses fell gradually to 168 million, whereas that for the metro climbed to 205 million, overtaking buses at some point between 2008 and 2012. The tram, which had started at only 35 million, stagnated until 2008 and then almost doubled to 66 million by 2016.
+In 2020, passenger numbers on each system were less than half of what they had been four years earlier. The subsequent recovery was uneven. Both the metro and the tram reached new peaks of 214 and 79 million respectively in 2024, but the bus regained only part of its passengers and ended the period at 131 million, well below its original level.
+* Overview üç xəttin hamısını və 2020-dəki ortaq düşüşü deyir, rəqəm yazmır.
+* Kəsişmə nöqtəsi dəqiq bilinmir, ona görə "at some point between 2008 and 2012" yazılıb: təxmini rəqəm uydurmaqdan yaxşıdır.
+* "respectively" iki rəqəmi iki addım cümlə yazmadan verir, amma ardıcıllıq eyni olmalıdır.
 
 # line | kg | Fish and meat eaten per person
 The graph below shows how much of four kinds of food the average person in one country ate each year from 1980 to 2020.
@@ -42,6 +49,13 @@ Brazil: 46, 65, 81, 87, 91
 China: 16, 19, 36, 61, 76
 Egypt: 38, 44, 43, 43, 50
 Kenya: 7, 16, 20, 28, 38
+= The line graph shows what proportion of the population lived in urban areas in Brazil, China, Egypt and Kenya between 1960 and 2020, and gives projections for 2040.
+Overall, all four countries have become more urban, a trend that is set to continue. Brazil has had the highest figures throughout, but it is China that has changed most, while Egypt has seen hardly any movement.
+In 1960, just under half of all Brazilians, 46%, were living in cities. This figure rose rapidly to 81% in 2000, after which growth slowed down, and it is expected to level off at around 90% by 2040. In Egypt, which was in second place at the start with 38%, the proportion went up to 44% in 1980 but then remained virtually unchanged for four decades. It is forecast to reach only 50%.
+The two countries with the smallest urban populations developed very differently. In China, the share barely moved from 16% during the first 20 years, but it then more than tripled to 61% in 2020, passing Egypt on the way, and it is predicted to hit 76%. Kenya started from a mere 7% and grew steadily to 28%. Although this is likely to rise to 38% by 2040, Kenya will still be the least urbanised of the four.
+* Proqnoz üçün keçmiş zaman yox, "is expected to", "is forecast to", "is predicted to" işlədilib.
+* Ölkələr oxşarlığa görə iki abzasa bölünüb: yuxarıdan başlayanlar və aşağıdan başlayanlar.
+* "a mere 7%", "barely moved" rəqəmə münasibət bildirir, amma şəxsi fikir deyil.
 
 # line | hours | Average working week
 The graph below shows the average number of hours worked per week by full-time employees in four countries between 1970 and 2020.
@@ -64,6 +78,14 @@ The line graph below shows the proportion of men and women who smoked in one cou
 x: 1960, 1970, 1980, 1990, 2000, 2010, 2020
 Men: 61, 55, 46, 35, 29, 22, 15
 Women: 28, 36, 38, 31, 26, 19, 13
+= The line graph compares the percentages of men and women who were smokers in one country over a period of 60 years, beginning in 1960.
+Overall, smoking became far less common in both groups. It was always more widespread among men, but the difference between the sexes, which had been very large at first, had practically disappeared by 2020.
+In 1960, no fewer than 61% of men smoked, compared with 28% of women. The figure for men then declined without interruption. The steepest fall came between 1970 and 1990, when it dropped by 20 percentage points to 35%, and by the end of the period it stood at only 15%, about a quarter of what it had originally been.
+The pattern for women was different in the early years. While men were giving up, the proportion of female smokers actually increased, reaching a peak of 38% in 1980. It was only after this that it began to go down, falling to 26% in 2000 and to 13% in 2020.
+As a result, the gap between men and women narrowed from 33 percentage points in 1960 to 8 points in 1980, and finally to a mere 2 points.
+* Əsas fikir iki xəttin arasındakı fərqdir, ona görə son abzas məhz fərqi hesablayır.
+* "percentage points" faizlərin fərqi üçün düzgün termindir: 55%-dən 35%-ə düşüş 20 percentage points-dir, 20% deyil.
+* "It was only after this that..." cleft quruluşu qrammatik müxtəlifliyi göstərir.
 
 # line | thousand | Visitors to three museums
 The line graph below shows the number of visitors to three museums in one city each month in 2023.
@@ -184,6 +206,13 @@ The bar chart below compares how teenagers in one country spent their free time 
 x: Meeting friends, Watching TV, Playing sport, Reading, Computer games
 1995: 34, 31, 17, 12, 6
 2025: 22, 14, 15, 7, 42
+= The bar chart compares how teenagers in one country divided their leisure time between five activities in 1995 and in 2025.
+Overall, the most striking change is that computer games went from being the least popular pastime to by far the most popular one. All of the other activities lost ground, although sport did so only marginally.
+In 1995, teenagers spent about a third of their free time, 34%, with their friends, and almost as much, 31%, in front of the television. Sport and reading followed at some distance with 17% and 12% respectively, while a mere 6% was devoted to computer games.
+Thirty years later, the picture was completely different. The share of gaming had increased sevenfold to 42%, which was almost twice as high as that of meeting friends, now in second place with 22%. Television suffered the sharpest fall, dropping by more than half to 14%, and it was even overtaken by sport, which had remained fairly stable at 15%. Reading, which had never been particularly popular, declined to only 7% and thus became the activity on which teenagers spent the least time.
+* İki il iki ayrı abzasda verilib, amma ikinci abzas daim birinci ilə müqayisə edir.
+* "lost ground", "at some distance", "suffered the sharpest fall": eyni "decreased" sözünü təkrar etmir.
+* Overview ən böyük dəyişikliyi birinci deyir, istisnanı (sport) da qeyd edir.
 
 # bar | € billion | Government spending
 The bar chart below shows how much the government of one country spent on five areas in 2000, 2010 and 2020.
@@ -205,11 +234,26 @@ The bar chart below shows the percentage of men and women in six professions in 
 x: Nursing, Teaching, Law, Medicine, Engineering, Police
 Women: 89, 72, 51, 48, 16, 31
 Men: 11, 28, 49, 52, 84, 69
+= The bar chart gives information about the proportions of men and women working in six different professions in one country in 2021.
+Overall, the professions fall into three groups. Two of them, nursing and teaching, were dominated by women, and another two, engineering and the police, by men, while the legal and medical professions were almost perfectly balanced.
+The imbalance was greatest in nursing, where women made up 89% of the workforce and only about one employee in nine was male. Teaching showed a similar, though less extreme, pattern, with nearly three quarters of the positions, 72%, held by women.
+The opposite was true of engineering and the police. No more than 16% of engineers were women, which means that men outnumbered them by more than five to one. In the police force, women were somewhat better represented and accounted for 31% of all officers, but this was still less than half of the figure for men, at 69%.
+In the two remaining professions, there was hardly any difference between the sexes. Women had a slight majority in law, with 51% as against 49%, whereas in medicine it was men who were marginally ahead, with 52%.
+* Altı peşə üç qrupa bölünüb: qruplaşdırma Task Achievement balını ən çox qaldıran şeydir.
+* "one employee in nine", "five to one": faizi başqa formada demək paraphrase sayılır.
+* Zaman yoxdur (yalnız 2021), ona görə artıb-azalma sözləri işlədilməyib.
 
 # bar | litres | Water needed to produce food
 The bar chart below shows how many litres of water are needed to produce one kilogram of six kinds of food.
 x: Beef, Cheese, Rice, Eggs, Bread, Potatoes
 Water: 15400, 5000, 2500, 3300, 1600, 290
+= The bar chart shows how much water it takes to produce one kilogram of six different kinds of food.
+Overall, there are enormous differences between the products. Beef requires by far the largest amount of water, while potatoes need the least, and in general food that comes from animals uses considerably more water than food that comes from plants.
+Producing a single kilogram of beef consumes 15,400 litres of water. This is roughly three times as much as is needed for cheese, which comes second with 5,000 litres, and it is more than the figures for all the other five products put together. Eggs, the third animal product in the chart, take up 3,300 litres.
+The plant-based foods are all found at the lower end of the scale. Rice is the thirstiest of them, at 2,500 litres per kilogram, which is not far below the figure for eggs. Bread requires about 1,600 litres. Potatoes stand out as exceptionally economical, since only 290 litres are necessary to grow one kilogram. In other words, the water that goes into one kilogram of beef would be enough for more than 50 kilograms of potatoes.
+* Rəqəmlər deyil, qrup (heyvan mənşəli və bitki mənşəli) overview-nun əsasıdır.
+* Hesablanmış müqayisələr: "three times as much", "put together", "more than 50 kilograms". Beşinin cəmi 12 690 litrdir, yəni cümlə doğrudur.
+* Ümumi fakt olduğu üçün mətn indiki zamandadır.
 
 # bar | % | Sources of news by age
 The chart below shows the main source of news of people in four age groups in 2024.
@@ -317,6 +361,13 @@ The pie charts below show how couples in one country had first met in 1990 and i
 x: Friends, Work, School, Internet, Other
 1990: 35, 20, 21, 1, 23
 2020: 20, 11, 9, 41, 19
+= The two pie charts illustrate how couples in one country got to know each other in 1990 and in 2020.
+Overall, the internet, which had played virtually no role in 1990, was by far the most common way of meeting a partner 30 years later. All the traditional ways became considerably less important over the same period.
+In 1990, most relationships began in people's immediate surroundings. Just over a third of couples, 35%, had been introduced by friends, and school and work accounted for roughly a fifth each, at 21% and 20%. Taken together, these three categories made up more than three quarters of the total. Only one couple in a hundred had met online.
+By 2020, the share of the internet had soared to 41%, which was more than the figures for friends, work and school combined. Meeting through friends was still in second place, but its share had fallen to 20%. The decline was even more marked for the other two: the proportion of couples who had met at work almost halved to 11%, while that for school dropped by more than half to 9%. Other ways of meeting saw only a minor decrease, from 23% to 19%.
+* "more than the figures for ... combined": 20 + 11 + 9 = 40, internet 41. Belə müqayisəni özün hesablamalısan.
+* "had met" (Past Perfect): görüş sorğudan əvvəl olub.
+* Pie chart-ı dilim-dilim yox, qrup-qrup təsvir edir.
 
 # pie | % | Languages on the internet
 The pie charts below compare the languages of websites with the native languages of internet users in 2021.
@@ -330,12 +381,26 @@ x: Paper, Food, Plastic, Glass, Other
 Offices: 58, 12, 16, 4, 10
 Schools: 41, 29, 17, 2, 11
 Restaurants: 9, 55, 14, 16, 6
+= The three pie charts compare the composition of the waste produced by offices, schools and restaurants in a particular city.
+Overall, paper is the main type of waste in offices and schools, whereas restaurants throw away mostly food. Plastic is the only material whose share is similar in all three places.
+Paper makes up well over half of the waste in offices, at 58%, and it is also the largest category in schools, although the figure there is lower, at 41%. In restaurants, by contrast, it accounts for less than a tenth. The reverse is true of food waste. It represents 55% of everything that restaurants throw away, compared with 29% in schools and only 12% in offices.
+There are also clear differences with regard to glass. While it plays hardly any role in schools and offices, where it amounts to 2% and 4% respectively, it is the second largest category in restaurants, with 16%. The proportion of plastic, on the other hand, is fairly constant and ranges from 14% in restaurants to 17% in schools. Other kinds of waste are responsible for around a tenth in offices and schools and for slightly less, 6%, in restaurants.
+* Abzaslar yer üzrə deyil, material üzrə qurulub: üç diaqramı müqayisə etməyin ən təmiz yolu.
+* "The reverse is true of food waste" iki cümləni əks müqayisə ilə bağlayır.
+* "make up", "account for", "represent", "amount to": eyni məna üçün dörd fel.
 
 # pie | % | Origin of students at a university
 The pie charts below show where the students of one university came from in 2000 and 2020.
 x: Same city, Same country, Europe, Asia, Other
 2000: 38, 44, 9, 5, 4
 2020: 21, 36, 14, 23, 6
+= The pie charts show where the students of one university came from in the years 2000 and 2020.
+Overall, the university became far more international during these two decades. Although the majority of students still came from the same country in 2020, their share had fallen sharply, mainly because of a large increase in the number of students from Asia.
+In 2000, more than four in five students were from within the country. The largest group, 44%, came from other parts of it, while a further 38% were from the same city as the university. Only 9% had come from elsewhere in Europe, and Asian students made up just 5% of the total.
+Twenty years later, the proportion of local students had almost halved to 21%, and that of students from the rest of the country had gone down to 36%. Even so, this remained the largest single group. The most dramatic change concerned students from Asia, whose share more than quadrupled to 23%, so that they even outnumbered those from the city itself. The figure for Europe also rose, but only to 14%, and other parts of the world accounted for 6%, as against 4% in 2000. Altogether, 43% of students now came from abroad.
+* "Even so" zidd nəticəni bağlayır: azalıb, amma yenə də birincidir.
+* Sondakı 43% cədvəldə yoxdur, 14 + 23 + 6 hesablanıb. Bu cür cəmlər balı qaldırır.
+* "their share" yazılıb, "number" yox: diaqram sayı deyil, payı göstərir.
 
 # pie | % | How a journey to work begins
 The pie charts below show how people in the centre and in the suburbs of a city usually travel to work.
@@ -396,6 +461,14 @@ London | 7.5 | 7.3 | 10.2
 Osaka | 15.3 | 18.7 | 18.7
 São Paulo | 7.6 | 17.0 | 23.8
 Milan | 2.9 | 2.9 | 3.2
+= The table gives information about the population of six cities in 1970 and 2000, together with a forecast for 2030.
+Overall, the cities in Asia, Africa and South America have generally grown very quickly, and Delhi and Lagos most of all, while the populations of the European cities have hardly changed. As a result, the order of the cities is expected to be very different in 2030.
+In 1970, Osaka was by far the largest of the six, with 15.3 million inhabitants, twice as many as São Paulo and London, which came next. It gained a further 3.4 million by 2000, but no more growth is predicted.
+Delhi and Lagos have developed in a very different way. Delhi had only 3.5 million people in 1970, yet its population more than quadrupled to 15.7 million in 2000, and it is likely to reach 38.9 million by 2030, which would make it the biggest city in the table. Growth in Lagos has been even faster in relative terms, from a mere 1.4 million to an expected 20.6 million. São Paulo has also expanded, though less rapidly, and should have 23.8 million inhabitants by 2030.
+In London and Milan, by contrast, there was practically no change between 1970 and 2000. London is now forecast to grow to 10.2 million, whereas Milan will remain the smallest city, at 3.2 million.
+* Şəhərlər artım tempinə görə qruplaşdırılıb: Osaka, sürətli böyüyənlər, Avropa.
+* "in relative terms": Lagos nisbətən (15 dəfə) daha sürətli böyüyüb, Delhi isə mütləq rəqəmlə.
+* "which would make it the biggest": gələcək ehtimal üçün would.
 
 # table | Sleep of six animals
 The table below gives information about how long six mammals sleep, how much they weigh and how long they live.
@@ -415,6 +488,14 @@ Paris | 1900 | 226 | 308 | 1,480
 Tokyo | 1927 | 304 | 285 | 3,160
 Baku | 1967 | 41 | 27 | 230
 Shanghai | 1993 | 831 | 408 | 3,660
+= The table compares the underground railway systems of five cities in terms of their age, size and number of passengers.
+Overall, Shanghai has the newest system, but it is also the longest and the busiest. The table further shows that there is no clear connection between the age of a network and the number of people who use it.
+London's underground is the oldest by a considerable margin. It opened in 1863, almost four decades before the one in Paris, and at 402 kilometres it is the second longest. Nevertheless, it carries only 1,180 million passengers a year. Paris has a network that is little more than half as long, but it has more stations, 308 as against 272, and it transports 300 million more passengers.
+The two large Asian systems are used far more heavily. Tokyo, which opened in 1927, carries 3,160 million passengers on just 304 kilometres of track. This is only surpassed by Shanghai, where the figure is 3,660 million. The network there did not open until 1993, but it now has 831 kilometres and 408 stations, making it more than twice as long as London's.
+Baku has by far the smallest system. It has 27 stations on 41 kilometres and serves 230 million passengers annually.
+* Overview-da əlaqə tapılıb: yaş ilə sərnişin sayı arasında bağlılıq yoxdur. Cədvəllərdə belə nəticə yüksək bal verir.
+* Vahidlər qarışmır: "1,180 million", yəni 1,18 milyard. Cədvəldəki yazılışı saxlamaq daha təhlükəsizdir.
+* Hər rəqəm yazılmayıb, yalnız müqayisəyə lazım olanlar seçilib.
 
 # table | Satisfaction of passengers
 The table below shows the percentage of passengers who were satisfied with different aspects of a railway company in 2015 and 2023.
@@ -425,6 +506,13 @@ Cleanliness | 55 | 78
 Friendly staff | 81 | 83
 Internet on board | 24 | 69
 Information about delays | 41 | 63
+= The table shows how satisfied the passengers of a railway company were with six aspects of its service in 2015 and in 2023.
+Overall, passengers became more satisfied with most aspects, and the internet connection improved more than anything else. There were two exceptions, however, namely punctuality and price, both of which received lower ratings than before.
+The most remarkable improvement concerned internet access on board. In 2015, not even a quarter of passengers, 24%, had been happy with it, which was the lowest figure in the table, but by 2023 this had almost tripled to 69%. Satisfaction with cleanliness and with information about delays also rose substantially, by more than 20 percentage points in each case, to 78% and 63% respectively. The friendliness of the staff had already been rated very highly, at 81%, and it remained the most positive aspect, with a slight increase to 83%.
+On the other hand, punctuality had been the second best aspect in 2015, when 72% of passengers were satisfied with it, but the figure fell sharply to 54%. The price had never been popular, and approval of it went down further, from 38% to only 31%. This made it the aspect with which passengers were least satisfied in 2023.
+* Artanlar bir abzasda, azalanlar başqa abzasda: oxucu dərhal quruluşu görür.
+* Cleanliness 55-dən 78-ə (23), delays 41-dən 63-ə (22): "more than 20 percentage points in each case" ikisini də düzgün əhatə edir.
+* "with which passengers were least satisfied": formal relative clause, sonda "with" qalmır.
 
 # table | Fair trade products
 The table below shows the sales of coffee and bananas with a fair trade label in five countries in 2010 and 2020 (in millions of euros).
@@ -486,6 +574,13 @@ Region | Trees cut down | Over-farming | Too many animals | Total
 North America | 0.2 | 3.3 | 1.5 | 5.0
 Europe | 9.8 | 7.7 | 5.5 | 23.0
 Oceania | 1.7 | 0.0 | 11.3 | 13.0
+= The pie chart shows why agricultural land around the world becomes less productive, while the table gives details of how three regions were affected by the same causes.
+Overall, there are three main causes worldwide, which are responsible for similar shares of the damage. Europe is the worst affected of the three regions, and the principal cause differs from region to region.
+Globally, the most important reason is that too many animals are kept on the land, which accounts for 35% of all damage. Cutting down trees and over-farming follow closely with 30% and 28% respectively, whereas other causes are of little importance and make up only 7%.
+As far as the individual regions are concerned, 23% of the land in Europe has been damaged. The loss of trees is the main factor there, at 9.8%, but over-farming, at 7.7%, also plays a considerable part. In Oceania, the total is much lower, at 13%, and nearly all of this, 11.3%, is due to animals, while over-farming does no damage at all. North America is the least affected region, with only 5%. In contrast to the other two, over-farming is the chief cause there, at 3.3%, and the figure for cutting down trees is negligible.
+* Giriş iki diaqramı bir cümlədə "while" ilə bağlayır.
+* Overview iki məlumatı birləşdirir: dünyada üç səbəb oxşardır, bölgələrdə isə fərqlidir.
+* "is due to", "is responsible for", "the chief cause": səbəb bildirmək üçün müxtəlif ifadələr.
 
 # mixed | Rainfall and temperature in a city
 The bar chart and the line graph below give information about the average rainfall and temperature in one city.
@@ -496,6 +591,13 @@ Rainfall: 12, 24, 85, 210, 160, 30
 x: Jan, Mar, May, Jul, Sep, Nov
 Day: 14, 21, 32, 33, 31, 22
 Night: 3, 9, 20, 25, 21, 10
+= The bar chart and the line graph provide information about rainfall and about average daytime and night-time temperatures in one city over the course of a year.
+Overall, the city has hot, wet summers and mild, dry winters. Rainfall and temperatures follow the same pattern, as both of them reach their highest point in July and their lowest in January.
+There is very little rain at the beginning of the year, with 12 mm in January and 24 mm in March. The amount then increases sharply to 85 mm in May and peaks at 210 mm in July, which is more than 17 times the January figure. September is also very wet, with 160 mm, but by November rainfall has dropped again to only 30 mm.
+Temperatures change less abruptly. During the day, the average is 14°C in January and rises to 32°C in May. It then stays above 30°C until September and falls to 22°C in November. The nights are cooler throughout the year, with temperatures that range from 3°C in January to 25°C in July. The difference between day and night is usually between 10 and 12 degrees, but it is noticeably smaller in July, when it is only 8 degrees.
+* İki diaqram arasındakı əlaqə (ikisi də iyulda ən yüksək) overview-dadır. Bunu yazmayanlar 6-da qalır.
+* Fərqlər hesablanıb: 11, 12, 12, 8, 10, 12 dərəcə.
+* İqlim ümumi fakt kimi indiki zamanda təsvir olunur.
 
 # mixed | Water use around the world
 The graph below shows how much water was used for three purposes worldwide in the twentieth century. The table shows water use in two countries in 2000.
@@ -524,6 +626,13 @@ Employees: 4, 7, 13, 12, 18, 21
 + pie | % | Where they worked in 2020
 x: Production, Research, Sales, Administration
 2020: 34, 31, 24, 11
+= The bar chart shows how many people worked for a company between 1995 and 2020, and the pie chart illustrates how they were distributed among its departments at the end of this period.
+Overall, the company grew enormously, with more than five times as many employees in 2020 as in 1995. Production and research were the two largest departments, and together they employed about two thirds of the staff.
+In 1995, the company had a workforce of only 4,000. This figure rose to 7,000 in 2000 and then almost doubled to 13,000 over the next five years. After a slight decrease to 12,000 in 2010, which was the only interruption to the upward trend, growth resumed. The number of employees jumped by 6,000 to 18,000 in 2015 and finally reached a peak of 21,000 in 2020.
+In that year, just over a third of the employees, 34%, were working in production, which corresponds to roughly 7,000 people. Research was nearly as large, with 31%, while about a quarter of the staff, 24%, were employed in sales. Administration was by far the smallest department and accounted for only 11% of all jobs, or approximately 2,300 positions.
+* Pie chart faizləri bar chart-dakı 21 000 ilə birləşdirilib: 34% təxminən 7 000 nəfərdir. Mixed tapşırıqda ən güclü addım budur.
+* "the only interruption to the upward trend" istisnanı ayrıca göstərir.
+* "or approximately 2,300 positions": hesablanmış rəqəmdə mütləq "roughly" və ya "approximately".
 
 # mixed | Cinema visits
 The graph below shows how often people went to the cinema in one country, and the table shows the price of a ticket in the same years.
@@ -594,6 +703,13 @@ Shells removed
 Beans crushed to a thick liquid
 Mixed with sugar, milk and cocoa butter
 Poured into forms and cooled
+= The diagram illustrates the individual stages in the production of chocolate, from the harvesting of the cocoa fruits to the finished product.
+Overall, the process consists of ten steps, which can be divided into two main phases. The beans are first harvested and prepared where they are grown, and they are then turned into chocolate in a factory after being shipped there.
+To begin with, the cocoa fruits are cut from the trees, which happens twice a year. They are then opened so that the beans, together with the white flesh that surrounds them, can be removed. In the next step, the beans are covered with banana leaves and left for between five and seven days. After this, they have to be dried in the sun for a week before they are packed into 60-kilogram bags and transported by ship.
+Once they have reached the factory, the beans are roasted at a temperature of 130°C, and their shells are removed. They are subsequently crushed until they form a thick liquid, to which sugar, milk and cocoa butter are added. Finally, this mixture is poured into forms, where it is left to cool and becomes solid chocolate.
+* Prosesdə overview addımların sayını və mərhələlərini deyir, burada: tarla və zavod.
+* Hər yerdə Present Simple Passive: "are cut", "are roasted", "is poured".
+* Ardıcıllıq sözləri müxtəlifdir: To begin with, then, In the next step, After this, Once, subsequently, Finally.
 
 # process | From rain to tap water
 The diagram below shows how river water is treated before it reaches people's homes.
@@ -645,6 +761,13 @@ Melted in an oven at 1,500°C with sand
 Shaped into new bottles
 Filled in a factory and sold in shops
 loop
+= The diagram shows the various steps involved in recycling used glass bottles.
+Overall, it is a circular process in which old bottles are collected, cleaned, melted down and turned into new ones. Since these can be recycled in turn after they have been used, the cycle can be repeated again and again.
+The process begins when people put their empty bottles into special containers in the street. From there, they are picked up by lorry and taken away to be cleaned, which is done with water under high pressure. The bottles are then sorted according to their colour, so that brown, green and clear glass are kept apart, and broken into small pieces.
+In the following stage, the pieces of glass are mixed with sand and melted in an oven at a temperature of 1,500°C. While it is still hot and soft, the glass is given the shape of new bottles. These are subsequently delivered to a factory, where they are filled, and finally they are offered for sale in shops. Once customers have emptied them, the bottles can be returned to the containers, and the whole process starts from the beginning.
+* Dövri prosesdə overview-da "circular process" və ya "cycle" mütləq deyilməlidir.
+* "While it is still hot and soft" məntiqi əlaqə qurur, amma diaqrama zidd məlumat əlavə etmir.
+* Relative clause-lar (which is done, where they are filled) qısa addımları bir cümlədə birləşdirir.
 
 # process | Solar power for a home
 The diagram below shows how solar panels provide electricity for a house.
@@ -666,6 +789,13 @@ Baked at 230°C (25 minutes)
 Cooled for 2 hours
 Cut into slices
 Put into bags and delivered during the night
+= The diagram illustrates how bread is produced on a large scale, from the preparation of the flour to the delivery of the finished loaves.
+Overall, the production of bread involves eight stages. These fall into three phases, namely making the dough, baking it, and preparing the bread for sale, and the whole process takes at least three and a half hours.
+First of all, the wheat is cleaned and then ground into flour. The flour is combined with water, yeast and salt, and the ingredients are mixed for five minutes until they have become a dough. This is cut into portions weighing 800 grams each, which are left in a warm room for 50 minutes so that they can rise.
+Once the dough has risen, it is baked for 25 minutes at a temperature of 230°C. The hot loaves then have to cool down, which takes two hours and is therefore the longest single stage of all. Only after this can the bread be cut into slices. Finally, it is packed into bags and delivered during the night, presumably so that customers can buy it fresh in the morning.
+* Müddətlər toplanıb: 5 + 50 + 25 + 120 dəqiqə 200 dəqiqədir, qalan addımlarla birlikdə ən azı üç saat yarım.
+* "Only after this can the bread be cut": Only ilə başlayan cümlədə inversiya, C1 səviyyəli quruluş.
+* "presumably" ehtimalı fakt kimi göstərməyə imkan vermir. Bir dəfədən çox işlətmə.
 
 # process | Coffee from plant to cup
 The diagram below shows how coffee is grown and prepared for the shops.

@@ -132,6 +132,13 @@ b 30 140 90 34 Holiday flats
 b 180 80 100 50 Hotel
 green 180 140 100 60 Golf course
 b 180 214 60 26 Car park
+= The two maps show how a coastal village called Pebmarsh Bay has changed since 1970.
+Overall, the village has been transformed from a traditional fishing and farming community into a holiday resort. The road has kept its original position, but practically every building now serves a different purpose.
+In 1970, there was a harbour on the coast, and a little further inland stood a row of fishermen's houses. The other side of the road was taken up almost entirely by farmland, and at its southern end there was a station.
+Today, tourism dominates the village. The harbour has been turned into a marina, next to which a museum has been built. The houses where the fishermen used to live have been converted into holiday flats. The changes on the opposite side of the road have been even more far-reaching. The farmland has disappeared completely, and it has been replaced by a hotel in the northern part and a golf course in the southern part. It also appears that most visitors now arrive by car, as the station has been closed and a car park has been laid out on the same site.
+* Overview dəyişikliyin mahiyyətini bir sözlə deyir: balıqçı kəndindən istirahət yerinə.
+* Dəyişiklik felləri: "has been turned into", "converted into", "replaced by", "laid out". Hamısı Present Perfect Passive, çünki "today" ilə müqayisədir.
+* 1970 üçün Past Simple, "used to live" isə indi belə olmadığını göstərir.
 
 # map | A sports centre
 The plans below show a sports centre now and after its planned extension.
@@ -152,6 +159,13 @@ b 160 104 120 66 Sports hall
 b 24 186 60 34 Office
 b 200 186 80 34 Café
 gate 150 232 Entrance
+= The plans show the present layout of a sports centre and what it will look like once it has been extended.
+Overall, the left-hand side of the building will remain exactly as it is, whereas the right-hand side will be completely redesigned in order to offer visitors a wider choice of activities.
+At the moment, the centre has a swimming pool in the top left-hand corner, with the changing rooms directly below it and a small office near the entrance. The whole of the right-hand side is occupied by a single large gym, and there is some unused space between this and the entrance.
+Under the new plan, neither the pool nor the changing rooms nor the office will be altered. The gym, however, will be reduced to about a quarter of its current size and will be confined to a small area at the top of the building. A dance studio of the same size will be added next to it. The rest of the space that the gym takes up today will be used for a sports hall, which will be the largest of the new facilities. Finally, a café is going to be opened to the right of the entrance, in the area that is empty at present.
+* Gələcək plan: "will be reduced", "will be added", "is going to be opened". Past yoxdur.
+* Dəyişməyənləri də yazmaq lazımdır: "neither ... nor ... nor ... will be altered".
+* Yer bildirən ifadələr dəqiqdir: "in the top left-hand corner", "directly below it", "to the right of".
 
 # map | Two plans for a new airport building
 The plans below show the southern building of an airport today and after its reconstruction next year.
@@ -175,6 +189,13 @@ b 24 196 60 26 Café
 b 94 196 44 26 ATM
 b 174 196 106 26 Car hire
 gate 156 232 Doors
+= The two plans show the layout of the southern building of an airport at present and after its reconstruction, which will take place next year.
+Overall, the building will offer passengers considerably more gates and services. The basic arrangement, with the entrance at the bottom and the gates at the top, will be preserved, but the areas in between will be reorganised.
+The most important change concerns the gates. There are only eight of them today, and passengers reach them immediately after security. Next year their number will rise to 18, and they will be connected by a train known as the Sky Train. A row of shops will be built between security and the gates, so the security area will be moved slightly closer to the entrance and will become narrower.
+In the lower part of the building, the check-in area, which currently takes up most of the left-hand side, will be made smaller in order to create room for a separate bag drop. Baggage collection will stay on the right. The café near the doors will not be affected, but there will be two new services near it: a cash machine right beside it, and a car hire office on the other side of the entrance.
+* "will be preserved", "will not be affected": dəyişməyən hissə üçün iki fərqli ifadə.
+* Bina girişdən içəriyə doğru, yəni sərnişinin yolu ilə deyil, əhəmiyyət sırası ilə təsvir olunub: əvvəl ən böyük dəyişiklik.
+* Plan yazısındakı "ATM" "a cash machine" kimi paraphrase edilib.
 
 # map | Growth of a village
 The maps below show how the village of Chorley grew between 1900 and 2000.
@@ -194,6 +215,13 @@ b 226 40 60 60 School
 b 226 150 60 40 Supermarket
 green 20 150 100 80 Forest
 b 130 150 64 34 Station
+= The maps illustrate how the village of Chorley developed over the course of the twentieth century.
+Overall, a small rural settlement grew into a much larger village with modern facilities and better transport links. This growth took place at the expense of the surrounding countryside, since both the fields and a large part of the forest disappeared.
+In 1900, Chorley consisted of little more than a few houses and a church, which stood side by side on the northern side of a single road that ran from east to west. There were fields to the east of the church, while the whole area to the south of the road was covered by forest.
+By 2000, the houses and the church were still there, but almost everything around them had changed. A second road had been built, running from north to south and crossing the original one. More houses had been added in the north-west, and a school had been constructed on the former fields in the north-east. South of the main road, more than half of the forest had been cut down. Only the western part of it remained, next to which there was now a railway station, and a supermarket had been opened in the south-east.
+* 2000-ci il üçün Past Perfect ("had been built"): dəyişikliklər 1900 ilə 2000 arasında olub və bitib.
+* "at the expense of the countryside" səbəb və nəticəni bir ifadədə verir.
+* Cəhətlər (north-west, south-east) xəritənin yuxarısı şimal sayılaraq yazılıb, bu, imtahanda qəbul olunur.
 
 # map | A park in the city
 The maps below show a public park in 1920 and today.
