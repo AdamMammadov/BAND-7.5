@@ -26,6 +26,11 @@ const REUSE = new RegExp(`\\b(${[
   'takes the pressure off', 'precisely because', "I'll have to defend my choice", 'got things moving', 'a big step for me', 'give in', "I've never forgotten", 'none of us was quite sure', "it's never going to get any easier",
   'by chance', 'all the same', 'much of an excuse', 'I pride myself on', 'jump to conclusions', 'led? you up the garden path', 'bring herself to', 'get hold of', 'as I went along',
   'tripping over', 'there must be something in it', 'so to speak', 'deal with it',
+  'having said that', 'that said', 'the way I see it', 'by and large', 'to a certain extent', 'to some extent', 'in all likelihood', 'more often than not',
+  'on balance', 'I doubt whether', 'I doubt it', 'my guess is that', "there's some truth in it", 'for instance', 'for example', "I'd draw the line",
+  'in principle', 'if you think about it', 'it depends (?:a lot on|almost entirely on|on)', "there's a stick and there's a carrot", 'a poor substitute for', "I'm (?:fairly|cautiously) optimistic", 'a small price to pay', 'at any price',
+  'in the end', 'in my view', 'from the point of view of', 'as such', 'it adds up', 'a matter of debate', 'in one respect', 'in favour of (?:it|that)',
+  'even so', "that's asking rather a lot", 'round the clock', 'no question', 'I suppose that', 'up to each of us', 'at the other end of it', "I'm (?:a bit wary of|sceptical about)",
   'out of necessity', 'next to nothing', 'without thinking twice', 'as far as I know', 'as far as I can tell'
 ].join('|')})\\b`, 'gi');
 const bright = t => t.split(REUSE).map((x, i) => (i % 2 ? `<mark>${esc(x)}</mark>` : esc(x))).join('');
@@ -66,12 +71,12 @@ export function modelTalk(el, cards, id, cue) {
   return aloud(el);
 }
 
-/* short answers for one Part 1 topic */
-export function modelShort(el, part1, answers, i) {
-  const [t, q] = part1[i] || [], a = answers[t]?.split('\n');
-  if (!a) throw new Error('Bu mövzu tapılmadı.');
-  el.innerHTML = `<header class="top"><p><a href="#/speaking/model">Nümunə cavablar</a></p><h1 class="en">${esc(t)}</h1><p>Part 1 cavabı qısadır: birbaşa cavab, sonra bir səbəb və ya nümunə. Hər biri 10-15 saniyə.</p></header>
+/* answers for one Part 1 topic or one Part 3 theme */
+export function modelShort(el, list, i, part) {
+  if (!list[i]) throw new Error('Bu mövzu tapılmadı.');
+  const [t, q, a] = list[i], one = part === 1;
+  el.innerHTML = `<header class="top"><p><a href="#/speaking/model">Nümunə cavablar</a></p><h1 class="en">${esc(t)}</h1><p>${one ? 'Part 1 cavabı qısadır: birbaşa cavab, sonra bir səbəb və ya nümunə. Hər biri 10-15 saniyə.' : 'Part 3 cavabı 30-40 saniyədir: fikir, səbəb, nümunə, sonra digər tərəf və ya nəticə. Öz hekayəndən çox cəmiyyət haqqında danış.'}</p></header>
   ${TOP}<div class="essay en talk">${q.map((x, k) => `<h2 class="ask">${esc(x)}</h2><p>${lines(a[k])}</p>`).join('')}</div>
-  <p class="row"><a class="btn" href="#/speaking/p1/${i}">İndi özüm danışım</a><a class="btn ghost" href="#/speaking/with/p${i}">AI ilə birlikdə qur</a>${part1[i + 1] ? `<a href="#/speaking/model/p${i + 1}">Növbəti mövzu</a>` : ''}</p>`;
+  <p class="row">${one ? `<a class="btn" href="#/speaking/p1/${i}">İndi özüm danışım</a><a class="btn ghost" href="#/speaking/with/p${i}">AI ilə birlikdə qur</a>` : '<a class="btn" href="#/speaking/live">Canlı söhbətdə yoxla</a>'}${list[i + 1] ? `<a href="#/speaking/model/${one ? 'p' : 'd'}${i + 1}">Növbəti mövzu</a>` : ''}</p>`;
   return aloud(el);
 }
