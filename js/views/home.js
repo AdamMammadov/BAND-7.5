@@ -43,7 +43,7 @@ async function plan() {
     { k: 'words', h: '#/vocab/review', t: 'Söz kartları', s: `${S.set.newWords} yeni söz və vaxtı çatmış təkrarlar`, need: 10 },
     { k: 'grammar', h: `#/grammar/${topic.id}`, t: topic.t, s: `Qrammatika, ${topic.lvl}`, need: 1 },
     pick ? { k: skill, h: `#/test/${pick.t.id}/${pick.i + 1}`, t: `${pick.t.title}, hissə ${pick.i + 1}`, s: `${skill === 'reading' ? 'Reading' : 'Listening'}, təxminən 20 dəqiqə`, need: 1 } : { k: skill, h: `#/${skill}`, t: 'AI ilə yeni test yarat', s: 'Hazır testlərin hamısını bitirmisən', need: 1 },
-    n % 2 ? { k: 'writing', h: '#/writing', t: 'Bir esse yaz', s: 'Task 1 və ya Task 2, vaxtla', need: 1 } : { k: 'speaking', h: '#/speaking', t: 'Bir cue card danış', s: '1 dəqiqə hazırlıq, 2 dəqiqə danışıq', need: 1 },
+    n % 2 ? { k: 'writing', h: '#/writing/pair', t: 'AI ilə birlikdə bir esse yaz', s: 'Cümlə-cümlə, sonra birini tək və vaxtla', need: 1 } : { k: 'speaking', h: '#/speaking', t: 'Bir cue card danış', s: '1 dəqiqə hazırlıq, 2 dəqiqə danışıq', need: 1 },
     [{ k: 'phrases', h: '#/phrases/idioms/all/play', t: 'İdiom məşqi', s: '10 ifadə, üç mərhələ', need: 1 }, { k: 'pron', h: '#/pron/shadow', t: 'Cümlə təkrarı', s: 'Səsi dinlə, eyni ritmlə təkrarla', need: 1 }, { k: 'phrases', h: '#/phrases/colloc/all/play', t: 'Söz birləşmələri', s: 'Esse və Speaking üçün', need: 1 }, { k: 'podcast', h: '#/media', t: 'Bir podcast dinlə', s: 'Əvvəl mətnsiz, sonra mətnlə', need: 1 }][n % 4],
     ...(low ? [{ k: 'fix', h: linkFor(low.k), t: `Düzəlt: ${tagName(low.k)}`, s: 'Ən zəif nöqtən, beş ardıcıl düz cavaba qədər', need: 1 }] : []),
     { k: 'errors', h: '#/weak/errors', t: 'Səhv dəftəri', s: 'Köhnə səhvləri yenidən həll et', need: 3 }
@@ -69,8 +69,12 @@ export function ruler() {
     <div class="goal" style="left:${pos(S.set.target)}%"><span>Hədəf ${S.set.target}</span></div></div>`;
 }
 
+/* next unsolved part of a skill, opened in the guided mode */
+const next = (all, skill) => { for (const t of all) if (t.skill === skill && t.kind === 'full') for (let i = 0; i < t.parts.length; i++) if (!S.seen[`${t.id}:${i}`]) return `#/test/${t.id}/${i + 1}/with`; return `#/${skill}`; };
+
 export default async function (el) {
-  const p = await plan(), log = S.log[day()] || {};
+  const p = await plan(), all = await tests(), log = S.log[day()] || {};
+  const pair = [['Writing', 'cümlə-cümlə yaz', '#/writing/pair'], ['Speaking', 'cavab-cavab danış', '#/speaking/with'], ['Reading', 'sual-sual həll et', next(all, 'reading')], ['Listening', 'sual-sual dinlə', next(all, 'listening')]];
   const bs = SK.map(([k]) => band(k)), full = bs.every(Boolean);
   const left = S.set.exam ? Math.ceil((new Date(S.set.exam + 'T09:00') - Date.now()) / 864e5) : null;
   const weak = weakList().filter(w => w.p < 0.8).slice(0, 4);
@@ -81,6 +85,7 @@ export default async function (el) {
     ${known || S.level ? '' : '<p class="row"><a class="btn" href="#/level">Səviyyə testi</a><a class="btn ghost" href="#/strategy/s-plan">12 həftəlik plan</a></p>'}</header>
   ${ruler()}
   <div class="figs"><div><b>${streak()}</b>gün ardıcıl</div><div><b>${log.min || 0}</b>dəqiqə bu gün</div><div><b>${dueCards().length}</b>söz təkrar gözləyir</div>${left !== null && left >= 0 ? `<div><b>${left}</b>gün imtahana qalıb</div>` : `<div><a href="#/settings">İmtahan tarixini yaz</a></div>`}</div>
+  <section class="blk"><h2>AI ilə birlikdə işlə</h2><ul class="secs pairs">${pair.map(([a, b, h]) => `<li><a href="${h}"><b>${a}</b><small>${b}</small></a></li>`).join('')}</ul></section>
   <div class="grid2">
     <section class="blk"><h2>Bugünkü plan</h2><ul class="list">${p.map(x => `<li class="${(log[x.k] || 0) >= x.need ? 'done' : ''}"><a class="item" href="${x.h}"><span class="check"></span><span class="t"><b>${esc(x.t)}</b><small>${esc(x.s)}</small></span></a></li>`).join('')}</ul></section>
     <section class="blk"><h2>Ən çox itirdiyin yerlər</h2>${weak.length ? `<ul class="bars">${weak.map(w => `<li class="${w.p < 0.6 ? 'low' : ''}"><a href="${linkFor(w.k)}">${esc(tagName(w.k))}</a><div class="bar"><i style="width:${Math.max(3, w.p * 100)}%"></i></div><span class="n">${Math.round(w.p * 100)}%</span></li>`).join('')}</ul><p><a href="#/weak">Hamısına bax</a></p>` : '<p class="mute">Hələ kifayət qədər cavab yoxdur. Bir test həll edəndən sonra hansı sual növündə bal itirdiyin burada görünəcək.</p>'}

@@ -17,6 +17,9 @@ writeFileSync(`${root}data/offline.json`, JSON.stringify([
   group('Kitab və hekayə mətnləri', read('books/index.json').map(k => `books/${k.slug}.json`))
 ].filter(g => g.files.length)));
 
+const isNew = f => { try { return read(`audio/t/${f.slice(6, -4)}.json`).v === 2; } catch { return false; } };
+writeFileSync(`${root}js/old-audio.js`, `export default ${JSON.stringify(mp3.filter(f => /^audio\/[LPAS][A-C\d]*-?\d/.test(f) && !isNew(f)).map(f => f.slice(6, -4)))};\n`);
+
 /* big text files are fetched in the background, each with its own version */
 const lazy = f => /^data\/(l|r|pod)\/|^data\/(writing-bank|essays|phrases|audiobooks)\.json$|^audio\/t\//.test(f);
 const all = ['index.html', 'manifest.webmanifest', ...['css', 'js', 'data', 'fonts', 'icons', 'audio/t'].flatMap(walk), 'books/index.json', 'audio/times.json'].filter(f => !/\/\./.test(f)).sort();

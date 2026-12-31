@@ -17,7 +17,7 @@ const ROUTES = {
 };
 
 const main = $('#main');
-let leave;
+let leave, turn = 0, last = Promise.resolve();
 
 function shell(cur) {
   const link = ([h, i, t]) => `<a class="nav" href="#/${h}" ${h === cur ? 'aria-current="page"' : ''}>${icon(i)}${t}</a>`;
@@ -29,6 +29,9 @@ function shell(cur) {
 
 async function go() {
   const [name = '', ...args] = decodeURIComponent(location.hash.replace(/^#\/?/, '')).split('/');
+  const me = ++turn, before = last;
+  let done;
+  last = new Promise(r => (done = r));
   leave?.();
   leave = null;
   hide();
@@ -42,12 +45,17 @@ async function go() {
   const fresh = main.cloneNode(false);
   $('#main').replaceWith(fresh);
   try {
-    const m = await import(`./views/${v}.js`);
-    leave = await m.default(fresh, args, name) || null;
+    /* a page that is still loading must not write into the next one */
+    const [m] = await Promise.all([import(`./views/${v}.js`), Promise.race([before, new Promise(r => setTimeout(r, 3000))])]);
+    if (me !== turn) return;
+    const l = await m.default(fresh, args, name) || null;
+    if (me !== turn) { l?.(); return; }
+    leave = l;
   } catch (e) {
+    if (me !== turn) return;
     console.error(e);
     fresh.innerHTML = `<h1>Səhifə açılmadı</h1><p>${esc(e.message)}</p><p><a class="btn" href="#/">Əsas səhifə</a></p>`;
-  }
+  } finally { done(); }
   scrollTo(0, 0);
 }
 export const refresh = go;

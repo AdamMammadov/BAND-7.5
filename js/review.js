@@ -1,3 +1,4 @@
+import { sound } from './player.js';
 import { $, $$, esc, md, toast } from './util.js';
 import { S, save, addCard, track } from './store.js';
 import { TAGS } from './quiz.js';
@@ -47,7 +48,7 @@ export function review(host, { T, idx, res, id, key, title, jump, coach }) {
     const P = T.parts[p], ls = lines(P), t = T.ai ? null : await lineTimes(`${T.id}-${p + 1}`).catch(() => null);
     if (!t) { for (let i = a; i <= b; i++) await speak(ls[i].t, { sex: P.voices?.[ls[i].who], rate: v }); return; }
     const src = `audio/${T.id}-${p + 1}.mp3`;
-    if (!audio || !audio.src.endsWith(src)) { audio = new Audio(src); audio.ontimeupdate = () => { if (stopAt && audio.currentTime >= stopAt) audio.pause(); }; audio.onerror = () => toast('Səs yüklənmədi. İnterneti yoxla.'); }
+    if (!audio || !audio.src.endsWith(src)) { audio = sound(src); audio.ontimeupdate = () => { if (stopAt && audio.currentTime >= stopAt) audio.pause(); }; audio.onerror = () => toast('Səs yüklənmədi. İnterneti yoxla.'); }
     audio.playbackRate = v;
     audio.currentTime = Math.max(0, t[a][0] - 0.15);
     stopAt = t[b][1] + 0.25;

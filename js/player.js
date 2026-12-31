@@ -1,9 +1,22 @@
 import { $, $$, esc, mmss } from './util.js';
 import { speak, hush } from './speech.js';
 import { S } from './store.js';
+import OLD from './old-audio.js';
+
+/* recordings of the first version are too fast: they play slower until a new one takes their place */
+const rate = Object.getOwnPropertyDescriptor(HTMLMediaElement.prototype, 'playbackRate');
+export function sound(src) {
+  const a = new Audio(src);
+  if (!OLD.includes(src.slice(6, -4))) return a;
+  let v = 1;
+  Object.defineProperty(a, 'playbackRate', { get: () => v, set: x => { v = x; rate.set.call(a, x * 0.78); } });
+  a.defaultPlaybackRate = 0.78;
+  a.playbackRate = 1;
+  return a;
+}
 
 export function player(host, src, { exam, onEnd, onTime } = {}) {
-  const a = new Audio(src);
+  const a = sound(src);
   a.preload = 'auto';
   host.innerHTML = exam
     ? `<div class="player"><button class="pp">Səsi başlat</button><span class="tm">Səs bir dəfə gedir, dayandırmaq olmur</span><label class="row">Səs <input type="range" class="vol" min="0" max="1" step=".05" value="1" aria-label="Səs səviyyəsi"></label></div>`
