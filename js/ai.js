@@ -63,7 +63,7 @@ function parse(t) {
   }
 }
 
-async function google(parts, { system, json, shape, fast, lead, history = [], temp = 0.6, tries }) {
+async function google(parts, { system, json, shape, fast, lead, wait = fast ? 8000 : 35000, history = [], temp = 0.6, tries }) {
   const list = tries || [...new Set([...(lead ? [lead] : []), ...(S.set.model && !fast ? [S.set.model] : []), ...(fast ? FAST : MAIN)])];
   list.sort((a, b) => (slow[a] > Date.now()) - (slow[b] > Date.now()));
   const body = { contents: [...history, { role: 'user', parts }], generationConfig: { temperature: temp, ...(json ? { responseMimeType: 'application/json' } : {}), ...(shape ? { responseSchema: SHAPE[shape] } : {}) } };
@@ -93,16 +93,16 @@ async function google(parts, { system, json, shape, fast, lead, history = [], te
       if (e instanceof TypeError) hard ||= new AiError('net', e.message);
     }
   };
-  let from = 0;
+  let left = list;
   if (list.length > 1) {
     /* a slow first model gets company, the first answer wins */
-    const first = once(list[0]);
-    let x = await Promise.race([first, new Promise(f => setTimeout(f, fast ? 8000 : 35000, LATE))]);
-    from = 1;
-    if (x === LATE) { slow[list[0]] = Date.now() + 18e4; x = await Promise.any([first, once(list[1])].map(p => p.then(v => v || Promise.reject()))).catch(() => null); from = 2; }
+    const [a] = list, b = (wait < 2e4 && list.slice(1).find(m => /lite/.test(m))) || list[1], first = once(a);
+    let x = await Promise.race([first, new Promise(f => setTimeout(f, wait, LATE))]);
+    if (x === LATE) { slow[a] = Date.now() + 18e4; x = await Promise.any([first, once(b)].map(p => p.then(v => v || Promise.reject()))).catch(() => null); left = list.filter(m => m !== b); }
     if (x) return x;
+    left = left.filter(m => m !== a);
   }
-  for (const m of list.slice(from)) { if (hard?.code === 'net') break; const x = await once(m); if (x) return x; }
+  for (const m of left) { if (hard?.code === 'net') break; const x = await once(m); if (x) return x; }
   if (full.length) {
     await new Promise(f => setTimeout(f, 2500));
     for (const m of full.slice(0, 4)) { const x = await once(m); if (x) return x; }
@@ -197,6 +197,7 @@ const who = () => {
 const AZ = 'Explanations must be in clear, natural Azerbaijani (Latin script: ə ğ ı ö ü ç ş), not Turkish. Keep English examples in English.';
 
 export const tutor = (msg, history, ctx) => gemini(msg, {
+  wait: 10000,
   history, system: `You are a strict but kind IELTS tutor. ${who()} ${AZ} If the student writes in English, first correct their mistakes briefly, then answer. Be concrete and short: a rule, 2-3 examples, then one small question that checks understanding. Use simple Markdown: **bold**, lists. No emojis. Never invent official IELTS facts; say when unsure. ${ctx ? `Context the student is looking at:\n${ctx.slice(0, 6000)}` : ''}`
 });
 
