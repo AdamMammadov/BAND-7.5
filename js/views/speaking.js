@@ -3,6 +3,8 @@ import { S, save, track, result, files, overall } from '../store.js';
 import { part1 as base1, cards as cards1, phrases } from '../../data/speaking.js';
 import { part1 as more1, cards as cards2 } from '../../data/speaking2.js';
 import { part1 as last1, cards as cards3, discuss } from '../../data/speaking3.js';
+import models from '../../data/speaking-models.js';
+import { modelTalk } from './speaking-model.js';
 import { more3 } from '../../data/speaking-part3.js';
 import { speak, hush, record, wav, base64, dictate } from '../speech.js';
 import { gradeHtml, learn } from '../check.js';
@@ -12,19 +14,20 @@ import { together, steps } from '../with.js';
 import { addToNote } from '../auto.js';
 import * as ai from '../ai.js';
 
-const part1 = [...base1, ...more1, ...last1], cards = [...cards1, ...cards2, ...cards3];
+const part1 = [...base1, ...more1, ...last1], cards = [...cards1, ...cards2, ...cards3].map(c => (models[c.id] ? { ...c, model: models[c.id] } : c));
 /* Part 1 always opens with home, work or studies; two more topics follow, four questions each */
 const FRAME = ['Home', 'Studies and work', 'Hometown', 'Work', 'Your neighbourhood'].map(n => part1.findIndex(x => x[0] === n)).filter(i => i >= 0);
 const trio = i => { const a = FRAME[i % FRAME.length] === i ? FRAME[(i + 1) % FRAME.length] : FRAME[i % FRAME.length], out = [a, i]; for (let k = i * 7 + 11; out.length < 3; k++) { const x = k % part1.length; if (!out.includes(x) && !FRAME.includes(x)) out.push(x); } return out; };
 const first = l => l.flatMap(i => part1[i][1].map((q, k) => ({ q, max: 35, part: 1, topic: part1[i][0], lead: k ? '' : `Let's talk about ${/^(Your|The) /.test(part1[i][0]) ? part1[i][0].replace(/^Your/, 'your').replace(/^The/, 'the') : { Home: 'your home', Hometown: 'your hometown', Work: 'your work', 'Studies and work': 'what you do' }[part1[i][0]] || part1[i][0].toLowerCase()}.` })));
 const ROUND = ['Have you talked about this with anyone before?', 'Do you often think about this?', 'Was it easy to choose something to talk about?'];
 const long = (c, n) => [{ q: c.t, card: c, max: 120, prep: 60, part: 2 }, { q: ROUND[(parseInt(c.id.replace(/\D/g, ''), 10) || 0) % 3], max: 20, part: 2 }, ...[...c.f, ...more3(c)].slice(0, n).map((q, k) => ({ q, max: 60, part: 3, lead: k ? '' : "We've been talking about this topic, and I'd like to discuss some more general questions with you." }))];
-const TABS = { '': 'Part 2 və 3: cue card', p1s: 'Part 1: 12 sual', with: 'AI ilə birlikdə', live: 'Canlı söhbət', phrases: 'Danışıq ifadələri', mine: 'Yazıların' };
+const TABS = { '': 'Part 2 və 3: cue card', p1s: 'Part 1: 12 sual', with: 'AI ilə birlikdə', model: 'Nümunə cavablar', live: 'Canlı söhbət', phrases: 'Danışıq ifadələri', mine: 'Yazıların' };
 
 export default function (el, [a = '', b]) {
   if (a === 'p1') return run(el, part1[+b] && { title: `Part 1: ${trio(+b).map(i => part1[i][0]).join(', ')}`, steps: first(trio(+b)) });
   if (a === 'card') { const c = cards.find(x => x.id === b); return run(el, c && { title: 'Part 2 və Part 3', card: c, steps: long(c, 10) }); }
   if (a === 'with' && b) return pair(el, b);
+  if (a === 'model' && b) return modelTalk(el, cards, b, cue);
   if (a === 'exam') return exam(el, b);
   if (a === 'talk') return talk(el, b);
   if (a === 'live' && b) return live(el, b);
@@ -43,6 +46,7 @@ export default function (el, [a = '', b]) {
   }
   if (a === 'p1s') v.innerHTML = `<p style="max-width:70ch">İmtahandakı kimi: 3 mövzu, 12 sual, 4-5 dəqiqə. Hər suala 2-3 cümlə ilə cavab ver: cavab, səbəb, nümunə.</p><ul class="list" ${W}>${part1.map(([t], i) => row(`p1/${i}`, t, `12 sual: ${trio(i).map(x => part1[x][0]).join(', ')}`)).join('')}</ul>`;
   if (a === 'with') v.innerHTML = `<p style="max-width:70ch">Cavabı AI ilə addım-addım qurursan: bir fikir deyirsən, AI dinləyir, səhvini və balını deyir, 7.5+ variantını göstərir, sonra növbəti addıma keçirsiniz. Sonda hazır cavabı 2 dəqiqə ərzində özün danışırsan.</p><div class="grid2"><section class="blk"><h2>Cue card və Part 3</h2><ul class="list">${cards.map(c => `<li><a class="item" href="#/speaking/with/${c.id}"><span class="t"><b class="en">${esc(c.t)}</b></span></a></li>`).join('')}</ul></section><section class="blk"><h2>Part 1</h2><ul class="list">${part1.map(([t], i) => `<li><a class="item" href="#/speaking/with/p${i}"><span class="t"><b class="en">${esc(t)}</b></span></a></li>`).join('')}</ul></section></div>`;
+  if (a === 'model') v.innerHTML = `<p style="max-width:70ch">Band 8 səviyyəsində 2 dəqiqəlik cavablar. Əzbərləmə: examiner əzbər cavabı tanıyır və bal düşür. Quruluşa və işarələnmiş ifadələrə bax, sonra eyni kartı öz hekayənlə danış.</p><ul class="list" ${W}>${cards.filter(c => c.model).map(c => `<li><a class="item" href="#/speaking/model/${c.id}"><span class="t"><b class="en">${esc(c.t)}</b></span></a></li>`).join('')}</ul>`;
   if (a === 'live') v.innerHTML = `<p style="max-width:70ch">Examiner səninlə danışır: cavabını dinləyir, ona uyğun növbəti sualı verir. Sən susanda özü başa düşür. Hər cavabdan sonra bir düzəliş görürsən, sonda ümumi bal alırsan. İnternet və Gemini açarı lazımdır.</p><div class="grid2"><section class="blk"><h2>Part 1 üslubu: şəxsi suallar</h2><div class="tags">${part1.map(([t], i) => `<a class="btn ghost small en" href="#/speaking/live/1-${i}">${esc(t)}</a>`).join('')}</div></section><section class="blk"><h2>Part 3 üslubu: müzakirə</h2><div class="tags">${DISCUSS.map(([t], i) => `<a class="btn ghost small en" href="#/speaking/live/3-${i}">${esc(t)}</a>`).join('')}</div></section></div>`;
   if (a === 'phrases') v.innerHTML = `<div ${W}>${phrases.map(([t, l]) => `<details open><summary>${esc(t)}</summary><ul class="en">${l.map(x => `<li>${esc(x)} <button class="link" data-say="${esc(x)}" aria-label="Səsləndir">${icon('sound')}</button></li>`).join('')}</ul></details>`).join('')}<p><a class="btn ghost" href="#/phrases">İdiom və söz birləşmələri</a></p></div>`;
   if (a === 'mine') v.innerHTML = S.talks.length ? `<ul class="list" ${W}>${S.talks.map(t => `<li><a class="item" href="#/speaking/talk/${t.id}"><span class="t"><b class="en">${esc(t.title)}</b><small>${t.date}</small></span><span class="score">${t.grade ? Number(t.grade.overall).toFixed(1) : ''}</span></a></li>`).join('')}</ul>` : '<p>Hələ yazı yoxdur. Bir cue card seç və danış.</p>';
