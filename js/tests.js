@@ -24,8 +24,8 @@ const light = t => ({ ...t, parts: t.parts.map(p => ({ title: p.title, tags: [..
 /* list of every test without the texts; byId loads one test in full */
 export const tests = async () => [...(await old()).map(light), ...await bank(), ...S.gen.filter(g => g.parts).map(light)];
 export async function byId(id) {
-  if (/^L[12]$/.test(id)) id = id.replace('L', 'L0');
-  await bank().catch(() => 0);
+  const list = await bank().catch(() => []), now = id.replace(/^L([12])$/, 'L0$1');
+  if (list.some(t => t.id === now)) id = now;
   const t = [...await old(), ...S.gen].find(x => x.id === id);
   if (t || !/^[LR]\d\d$/.test(id)) return t;
   return get(`data/${id[0].toLowerCase()}/${id}.json`);
