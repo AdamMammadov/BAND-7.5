@@ -16,7 +16,7 @@ W: That's shorter. It's 6 weeks, on Thursdays. You bring your own bike and work 
 M: Hmm. I haven't got a bike at the moment. Mine was stolen.
 W: Oh dear. Then perhaps the woodwork would be better.
 M: Yes, I think so. I've always wanted to make a table.
---- 6
+--- 5
 W: Shall I book you a place?
 M: Please.
 W: What's your name?

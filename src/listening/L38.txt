@@ -1,0 +1,222 @@
+# L38 | Having documents translated, protecting a town from floods, a product that failed and the science of boredom | hard
+
+@@ Having documents translated
+W=em:Clerk, M=ge:Customer
+You will hear a telephone conversation between a man who needs some documents translated and an employee of a translation agency.
+W: Lingua Services, good afternoon, this is Priya.
+M: Good afternoon. I've got some papers that need to be translated into English, and I'm not at all sure how it works. I've never had to do it before.
+W: That's fine, I'll take you through it. What kind of papers are they?
+M: Well, I've been offered a job at a hospital here, and they've asked for my degree certificate, which is in Portuguese. And there's my marriage certificate as well, but my wife's already had that one done, so it's just the degree.
+W: Just the degree, then. Is it only the certificate itself, or do they want the list of all your courses and marks too?
+M: Oh, they do want that. It's rather long, I'm afraid.
+W: That's called the transcript. How many pages would that be?
+M: The certificate's a single page. The transcript was six pages originally, but the last one's completely blank apart from a stamp.
+W: We have to translate stamps too, I'm sorry to say. So that's seven altogether.
+M: Seven, right.
+W: And could I take a name? Exactly as it's written on the certificate, please.
+M: It's Rui Marquand. That's M, A, R, Q, U, A, N, D.
+W: Thank you. And when does the hospital need it?
+M: I start on the 3rd of March, but they've told me that everything has to be with them a week before that. No, hang on, I'm looking at the email. Ten working days before. So that's the 17th of February.
+W: The 17th. That gives us a fortnight. We can do it in the normal way, then, there's no need to pay for the express service.
+M: And what will the normal way cost me?
+W: For official documents we don't charge by the word, we charge by the page. It's £28 a page, and that includes a signed statement from the translator that it's correct.
+M: Do I need that? The statement?
+W: For an employer, always. They won't accept it otherwise. What you may not need is the next step up, where a solicitor signs it as well. That's another 60, and as far as I know hospitals don't ask for that. Universities sometimes do.
+M: I'll check, but I don't think that they mentioned a solicitor.
+--- 6
+M: So how do I get the papers to you? Do you need the originals?
+W: No, please don't send us any originals. We had a case last year where something was lost in the post, and it took the poor woman eight months to replace it. A scan's perfect. Not a photograph from your phone, though, because the edges are never sharp, and the translator has to be able to read every word on those stamps.
+M: I haven't got a scanner. I suppose that the library's got one.
+W: They have, or you can drop in here, and we'll do it for you while you wait. It takes five minutes. We're above the bakery in Mill Lane. People always walk past, because our sign's so small.
+M: I might do that. When are you open?
+W: Nine till five, but we're closed on Wednesday afternoons.
+M: OK. And who'll do the translation? I'm asking because there's quite a lot of medical vocabulary in it, the names of the courses and so on.
+W: I'm glad that you've told me. I would've given it to Ana, who does most of our Portuguese, but she's a lawyer by training. We've got a colleague in Leeds who used to be a nurse. I'll ask her. It won't cost any more.
+M: That's very reassuring.
+W: And she'll send you a draft before it's finished. Do look at it carefully, please, and above all at the dates. That's where most of the mistakes happen, because some countries put the month first. We can change anything at that stage for nothing. Once it's been signed and printed, we have to charge for it.
+M: Understood. And how do I get the finished thing?
+W: You'll get a file by email, and a printed copy by post. If you want more than one printed copy, tell us now. It's £5 for each extra one if we do them together, and it's a lot more if you come back later.
+M: I'd better have two extra, then. I've got a feeling that somebody else will ask for them. The bank, probably.
+W: Very sensible. And we ask for half of the money in advance, and the rest when you've approved the draft. You can pay by card, over the phone, or here.
+M: I'll come in, then, and do everything at once. Would tomorrow morning suit you?
+W: Tomorrow's Wednesday, so yes, as long as it's before one. Oh, and bring some identification with you, would you? A passport's best. We need to see that the name's the same.
+M: My passport. I'll bring that. Actually, that reminds me. My passport's got my mother's surname in it as well. The degree hasn't. Is that a problem?
+W: It happens all the time with Portuguese names. The translator will add a short note at the bottom of the page to explain it. I'll write that down for her now, so that it isn't forgotten.
+M: That's wonderful. You've saved me a lot of worry.
+== form ONE WORD AND/OR A NUMBER | Lingua Services: new order
+| Documents | degree certificate and transcript, now in [[Portuguese]] |
+| Total number of pages | [[7/seven@So that's seven altogether#Transkript altı səhifədir, möhürlü boş səhifə də sayılır, üstəgəl sertifikat.]] |
+| Customer's name | Rui [[Marquand@M, A, R, Q, U, A, N, D#Hərf-hərf deyilir. Q-dan sonra U gəlir.]] |
+| Needed by | 17 [[February/Feb#"A week before" deyib düzəldir: on iş günü əvvəl. ~ needed by = has to be with them]] |
+| Price per page | £[[28#£60 vəkilin imzası üçündür, ona ehtiyac yoxdur.]] |
+== notes ONE WORD ONLY | What the customer has to do
+- Do not send the [[originals#Keçən il poçtda itən sənəd olub. ~ do not send = please don't send us any]]
+- Give the agency a scan; their office is above a [[bakery#Lövhə kiçikdir, ona görə hamı yanından keçir.]]
+- The translator chosen for this job was once a [[nurse#Ana hüquqşünasdır, ona görə tibbi sözlər üçün başqasını seçirlər. ~ was once = used to be]]
+- When the draft arrives, check the [[dates#Bəzi ölkələrdə ay birinci yazılır. ~ check = look at it carefully]] in particular
+- Bring a [[passport@A passport's best#Adın eyni olduğunu görmək üçün.]] to the office
+
+@@ Protecting a town from floods
+W=al:Engineer
+You will hear an engineer speaking to the residents of a town about a plan to protect it from floods.
+W: Good evening, everyone, and thank you for turning out on such a wet night. I'm Joanna Price, and I'm the engineer in charge of the flood scheme here in Hexley. I know that many of you have come because of what happened two winters ago, and I know that some of you are still living with the smell of it.
+W: So let me begin with why it happened, because there's been a lot of talk. It wasn't the heaviest rain that we've ever had. We measured more in 1998, and the town stayed dry. It wasn't the old bridge either, although it's true that a few trees got stuck under it, and that made a good photograph. What had changed was the land up above the town. Since the 1990s nearly all the small farms in the valley have been joined together, and the hedges and ditches between the fields have gone. The water used to take a day and a half to get down here. Now it takes six hours.
+W: That's why we're not proposing what many of you have asked for, which is a high concrete wall along the river. It would've worked, I'll be honest. For Hexley. But a wall doesn't get rid of water, it only sends it on faster, and the next place down the river is Burrow, where there are 300 houses and a school. We're simply not allowed to save one town by drowning another.
+W: So what we want to do is to slow the water down before it ever reaches you. I'll show you on the map in a minute how that works. The government will pay for 70 per cent of it, and the county for 20. For the last ten we did think about a small rise in local taxes, and I can tell you that that idea lasted for about one meeting. Instead, it'll come from the water company, which will save a good deal of money if there's less mud in the river.
+W: When will it be ready? The work in the hills starts this autumn, and that part will take two years. The part in the town itself can't begin until the fish have finished laying their eggs, so that'll be next July. We hope to be finished within three years from now. I'd love to promise you that there'll never be another flood. I can't. What I can say is that what used to happen every ten years should now happen every 80.
+W: One last point before we look at the details. I've been asked whether your insurance will get cheaper. The companies have told us that they'll look at it when the scheme's finished, and not before. So I wouldn't count on it just yet.
+--- 16
+W: Right, here's the map. Let me go through the different parts of the scheme, starting at the top of the valley.
+W: Up here, at Coldwell, are the peat bogs. In the 1960s people dug channels through them to dry the land out. We're going to block those channels again, with wood and stones. A healthy bog's like an enormous sponge. It's the cheapest part of the whole plan, by the way, and we think that it'll do the most good.
+W: A little lower down there's Ashen Wood. We'll be planting 40,000 trees on the slopes round it. I should warn you that you won't notice any effect from those for 15 years or so. We're doing that for your children.
+W: Then the meadows at Long Reach. That's where we're going to let the river do what it did 200 years ago. It'll have its bends back, and in a wet winter the whole of the meadows will be under water. The farmer there, Mr Dunn, was against it to begin with, as some of you will know. He's now agreed, because he'll be paid for every day that he can't use his fields.
+W: Then we come to the car park behind the station. This is the part that surprises people. We're taking up the asphalt, and putting down a kind of brick that lets the rain through. You'll still be able to park there. But we'll have to close it for three months, and I'm afraid that there's no way round that.
+W: And lastly Priory Gardens, in the middle of the town. There'll be a low wall there, only as high as your knee, and it's been designed so that you can sit on it. When there's a flood warning, volunteers will put metal panels on top. That takes two hours, and we need at least 20 people who know how to do it. So you'll find a list by the door. I'd be very glad if it wasn't empty when I left.
+W: Now, I've talked for long enough. Who'd like to start?
+== mcq
+Q According to Joanna, what was the main cause of the flood two winters ago? >> What had changed was the land up above the town // Yağış rekord deyildi, körpü də səbəb deyildi. ~ farming = small farms ... joined together
++ changes in the way that the land is farmed
+- the largest amount of rain on record
+- a bridge that was blocked by trees
+Q Why has the idea of a high wall been rejected? >> the next place down the river is Burrow // ~ another community = the next place down the river
++ It would put another community in danger.
+- It would not be effective in Hexley.
+- It would spoil the view of the river.
+Q Who will pay the last ten per cent of the costs? >> it'll come from the water company // Yerli vergi fikri "bir iclas qədər yaşadı", yəni rədd olundu.
++ a private company
+- the county
+- local taxpayers
+Q What does Joanna say about the work in the town? >> can't begin until the fish have finished laying their eggs // ~ wildlife = fish; wait = can't begin until
++ It has to wait because of wildlife.
+- It will start this autumn.
+- It will take longer than the work in the hills.
+Q What does Joanna say about the result of the scheme? >> what used to happen every ten years should now happen every 80 // Söz vermir ki, heç olmayacaq. ~ less often = every ten years ... every 80
++ Floods will happen less often.
+- Floods will no longer be possible.
+- Insurance will become cheaper at once.
+== match | What does Joanna say about each part of the scheme? Choose FIVE answers from the box.
+Coldwell = It costs little and is likely to help the most. >> It's the cheapest part of the whole plan // ~ help the most = do the most good
+Ashen Wood = The benefits will come much later. >> you won't notice any effect from those for 15 years // ~ benefits = effect
+Long Reach = Somebody will receive money for a loss. >> he'll be paid for every day that he can't use his fields // ~ receive money = be paid
+the station car park = It will not be available for some time. >> we'll have to close it for three months // ~ not available = close it
+Priory Gardens = Local people are needed to help. >> we need at least 20 people who know how to do it // ~ local people = volunteers
+x: The plan for it has changed several times.
+x: It will be paid for by visitors.
+
+@@ A product that failed
+W=is:Imogen, M=da:Kofi, T=le:Dr Hart
+You will hear two business students, Imogen and Kofi, talking to their tutor about a case study.
+T: Come in, both of you. So, you've chosen the Juno juice machine for your case study. Remind me what that was.
+W: It was a machine for the kitchen that made fresh juice. You bought it for £400, and then you ordered bags of chopped fruit, which came every week. You put a bag in, and the machine pressed it.
+M: And the company went bankrupt after 16 months. That's all that most people know, because of the video.
+T: Tell me about the video.
+M: A journalist showed that you could squeeze the bags with your hands. You got the same amount of juice, and you were faster. It was watched 11 million times in a week.
+W: And in every article that you read, that's the reason why it failed. We thought so as well, when we chose it. But then we looked at the dates. Sales had already been falling for five months before that video came out.
+T: Now that's interesting. So what was the video?
+W: The end of the story, not the beginning. It gave people a reason to laugh at something that they'd already stopped buying.
+T: Good. That could be your central argument. So what was the real cause?
+M: We don't agree about that, to be honest. Imogen thinks that it was the price.
+W: I did at first. I've changed my mind, actually, since I read the interviews with customers. Hardly anyone complained about the £400. They were people with money. What annoyed them was the bags. You had to order at least five a week, and if you went on holiday you couldn't stop them. People had fridges full of old fruit.
+M: Oh, so we do agree. That's what I've been saying since Monday.
+T: What did the company's own research say?
+M: They'd asked 2,000 people whether they'd like to drink more fresh juice, and 90 per cent said yes.
+T: And what do you make of that?
+W: It's a useless question, isn't it? Of course they said yes. It's like asking people whether they'd like to be healthier. Nobody was ever asked whether they'd want a machine, let alone a contract.
+T: Quite. I'd put that in the first half of your report. It's a mistake that you'll see again and again in your working lives.
+--- 24
+T: Now, how are you going to structure it? You've got 3,000 words.
+M: We'd thought of telling the story from start to finish, month by month.
+T: You could. The danger is that it turns into a story and nothing else. I've read a lot of those. What about starting with the question instead, and using the facts as evidence?
+W: That'd fit in better with the point about the video. We could begin with what everybody believes, and then show that it can't be right.
+M: Yes. OK, I'm convinced.
+T: And which theory will you use? You need at least one, or you'll lose marks.
+W: We've looked at three. There's Rogers, on how new products spread. Everybody in the class is using him, so we'd rather not, even though he'd fit.
+M: Then there's a paper by a woman called Lindqvist, about what she calls hidden work. It says that every product gives the customer something to do, and that companies never count it. Unpacking, cleaning, remembering to cancel.
+T: I don't know that one. It sounds just right for you.
+M: The only trouble is that it's very new, and it's only been tested on phone apps.
+T: That isn't a reason not to use it. Say so openly, and it'll make your report stronger, not weaker. What was the third?
+W: Porter, on competition. But there wasn't really a competitor, so we've dropped that.
+T: Fine. What about your sources? I noticed that a lot of them were newspaper articles.
+M: We've got the interviews, there are 14 of those. And we've found the figures that the company had to publish when it closed.
+T: Excellent, use those. Have you tried to talk to anybody who worked there?
+W: We wrote to the founder, and we got a letter from his lawyer. It was two lines long.
+M: But there's an engineer who's written a long blog about it. She says that she warned them about the bags in the very first month, and that she was told to concentrate on the machine.
+T: Be a little careful with that. She may well be right, but she's also got a reason to say so. She lost her job, and she's looking for another one. See if you can find somebody else who remembers it.
+W: That's a fair point. We'll look for a second source.
+T: And the ending? Please don't finish with a list of advice for managers. Everybody does that.
+M: What would you suggest?
+T: Well, was there anything that the company did well? You haven't said a word about that.
+W: The machine itself was beautiful. It won a prize for its design. And it never broke down.
+M: That's rather sad, isn't it? They built a perfect answer to a question that nobody had asked.
+T: There's your last sentence. Write it down before you forget it. So, let me see a first draft by the 20th, and send me the figures before that, if you can. I'd like to check your sums.
+== mcq
+Q What do the students say about the journalist's video? >> Sales had already been falling for five months before that video came out // Video sonluqdur, səbəb deyil. ~ already in trouble = already been falling
++ The company was already in trouble when it appeared.
+- It was the reason why the company failed.
+- It was not entirely true.
+Q What annoyed the customers most, according to the interviews? >> What annoyed them was the bags // Qiymətdən şikayət demək olar ki, yox idi. ~ deliveries that they could not stop = you couldn't stop them
++ deliveries that they could not stop
+- the price of the machine
+- the taste of the juice
+Q What does Imogen think of the company's research? >> Nobody was ever asked whether they'd want a machine // ~ wrong question = useless question
++ It asked people the wrong question.
+- It did not ask enough people.
+- It was carried out too late.
+Q How will the students begin their report? >> We could begin with what everybody believes // ~ common opinion = what everybody believes
++ with a common opinion that is false
+- with the first month of the company
+- with a theory
+Q Why will the students not use the work of Rogers? >> Everybody in the class is using him // Uyğun gəlir, amma hamı ondan istifadə edir. ~ too many other students = everybody in the class
++ Too many other students have chosen it.
+- It does not suit their case.
+- It is out of date.
+== multi
+Q Which TWO things are said about Lindqvist's paper? >> companies never count it // ~ effort = work; ignore = never count
++ It deals with effort that companies ignore. >> companies never count it
++ It has only been tried on one kind of product. >> it's only been tested on phone apps
+- It was recommended by the tutor.
+- It has been widely criticised.
+- It is about competition between companies.
+== mcq
+Q What does Dr Hart say about the engineer's blog? >> She may well be right, but she's also got a reason to say so // ~ may not be neutral = got a reason to say so
++ She may not be neutral.
+- She is probably wrong.
+- She should be invited to the class.
+Q What should the students do about the blog? >> We'll look for a second source // ~ confirm = second source
++ find another person who can confirm it
+- leave it out of the report
+- write to the engineer's lawyer
+Q What does Dr Hart want to see before the first draft? >> send me the figures before that // ~ calculations = figures, sums
++ the students' calculations
+- a list of sources
+- the last sentence
+
+@@ The science of boredom
+M=mi:Lecturer
+You will hear part of a lecture about boredom.
+M: Good afternoon. I'd like to talk today about something that you've all experienced, perhaps even in this room: boredom. For a long time psychologists hardly looked at it. When I started, about 20 years ago, a colleague told me that it would be the end of my career. There were thousands of papers on fear and on anger, and on boredom there were perhaps a few dozen. That's changed completely, and I'd like to show you why.
+M: The first problem was simply to say what it is. We tend to think that people are bored when they've got nothing to do. But you can be bored in a meeting, or while you're driving, and you can be perfectly happy doing nothing on a beach. So most of us now use a definition that a team in Canada came up with in 2012. Boredom's the feeling of wanting to do something satisfying, and not being able to. The key word there is wanting. If the wish isn't there, we don't call it boredom, we call it rest.
+M: And it's surprisingly unpleasant. In a well-known study from 2014, people were asked to sit in an empty room for a quarter of an hour, with nothing but their own thoughts. There was one thing in the room, a button, and if you pressed it you got an electric shock. They'd all tried it before, and they'd all said that they'd pay money not to feel it again. Even so, a quarter of the women pressed it, and two-thirds of the men. One man did it 190 times. We leave him out of the statistics.
+M: So why has evolution given us something like that? A useful comparison is pain. Pain tells you to take your hand off the stove. Boredom tells you that what you're doing isn't worth your time, and that you should look for something else. It's a signal, no more than that. And like pain it's a poor guide to what you should do next. It says "move", but it doesn't say where.
+M: That's why the results can be so different. Let me take the bad news first. People who are easily bored are more likely to smoke, to gamble and to drive too fast. In a study of car drivers in a simulator, the ones who got the highest scores for boredom weren't slower to react, as you might expect. They had more accidents because they'd started to look for excitement. In hospitals, too, it's a serious matter. Nurses who watch screens all night make more mistakes in the quiet hours than in the busy ones.
+M: Now for the good news, and here you'll have read a lot in the papers. In one experiment people had to copy numbers out of a telephone book for 15 minutes. After that they were given two paper cups, and they were asked to think of as many uses for them as they could. They came up with more ideas than a group who'd gone straight to the cups. It's a lovely result, and headlines told us that boredom makes us creative. I have to disappoint you. Several teams have tried to repeat it, and about half of them found no difference at all. My own view is that it's not the boredom that helps. It's the daydreaming that sometimes comes with it. If you fill every gap with your phone, you get neither.
+M: That brings me to a question which I'm asked all the time. Are we more bored than our grandparents? You'd think not, with all the entertainment in the world in our pockets. But surveys of American teenagers show that boredom has gone up every year since 2010. One explanation is that our expectations have risen. If every minute can be exciting, then an ordinary one feels like a loss. There's a nice experiment on this from Toronto. People were allowed to skip forward in a video whenever they liked, or to change to another one. They were more bored than the people who had to watch a single one to the end.
+M: So what can you do about it? Two things have been shown to work. The first is to give a dull task a meaning. Students who were told that a very boring exercise would help other people went on with it for much longer, although they didn't enjoy it any more than the rest. And the second is to look at the details. In one factory in Finland, a man who'd been checking the same kind of screw for 30 years was asked how he could bear it. He said that he'd never seen two that were the same.
+M: I'd like to leave you with him. Next week we'll turn to curiosity, which some people regard as the opposite of boredom. I don't, and I'll try to explain why.
+== notes ONE WORD ONLY | The science of boredom
+## What is it?
+- According to a Canadian definition, a bored person is [[wanting#İstək yoxdursa, bu, darıxmaq deyil, istirahətdir. ~ definition = the feeling of wanting to do something satisfying]] to do something satisfying but cannot
+- In a study from 2014, many people chose to press a [[button#Yeganə əşya. Basan elektrik zərbəsi alırdı. ~ chose to press = pressed it]] rather than sit with their thoughts
+## Its purpose
+- The lecturer compares boredom to [[pain#İkisi də siqnaldır: nəyisə dəyiş. ~ compares = a useful comparison]], because both are signals
+## Negative effects
+- In a simulator, bored drivers had more accidents because they were looking for [[excitement#Reaksiyaları yavaş deyildi, bu tələdir. ~ were looking for = started to look for]]
+- In hospitals, [[nurses#Sakit saatlarda daha çox səhv edirlər. ~ hospitals = in hospitals, too]] make more mistakes when it is quiet
+## Possible positive effects
+- People had more ideas about how to use paper [[cups#Telefon kitabından rəqəm köçürəndən sonra.]] after they had done a dull task
+- The lecturer believes that it is [[daydreaming#Darıxmaq yox, onunla gələn xəyala dalmaq kömək edir. ~ believes = my own view]] that helps, not boredom itself
+## Are we more bored than before?
+- Teenagers may be more bored because their [[expectations#Hər dəqiqə maraqlı ola bilərsə, adi dəqiqə itki kimi görünür. ~ may be = one explanation]] are higher
+## Solutions
+- It helps to give a dull task a [[meaning#"Başqalarına kömək edəcək" deyilən tələbələr daha uzun davam etdi.]]
+- A worker in Finland was never bored because he noticed small [[details#Hər vint ona fərqli görünürdü. ~ noticed = look at the details]]

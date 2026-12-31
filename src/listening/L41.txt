@@ -1,0 +1,205 @@
+# L41 | Applying for an allotment, a long-distance path, a water pump for a village and why languages disappear | hard
+
+@@ Applying for an allotment
+W=ae:Caller, M=le:Secretary
+You will hear a telephone conversation between a woman who would like to rent a piece of land for growing vegetables and the secretary of a garden association.
+M: Garden Lane Allotments, Derek Hollis speaking.
+W: Oh, hello. I hope that I've got the right number. I've just moved to the area, and I'd love to have a piece of land for vegetables. My flat's only got a balcony.
+M: You've come to the right man. I'm the secretary. I have to warn you, though, there's a waiting list. There are 26 people on it at the moment.
+W: 26! How long does that take?
+M: It used to be three years. But a lot of people started in the summer when everybody was at home, and now they're finding out how much work it is. So I'd say about 18 months. If you take a half plot, it'd be a good deal quicker.
+W: How big's a half plot?
+M: A full one's 250 square metres, so a half's 125. That's plenty for one person, believe me. Most beginners take on too much.
+W: I'll put my name down for a half, then.
+M: Very wise. Let me take down your details. Your name?
+W: It's Carla Reyes. R, E, Y, E, S.
+M: And do you live inside the city? I have to ask, because we get the land from the city council, and people from outside can't have one.
+W: Yes, in Fenwick Road. Number 84.
+M: 84, Fenwick Road. That's just round the corner. And a phone number?
+W: It's 07700 900 318.
+M: 318. Lovely. Now, the rent. It's £62 a year for a full plot, and 34 for a half. You'd think that it'd be exactly half, but there are some costs that are the same for everybody. And water's extra, that depends on the summer. Last year it came to £11.
+W: That's very cheap.
+M: It is. And there's a deposit of £50, which you get back when you leave. If you leave it tidy, that is!
+--- 6
+W: And what are the rules? Are there a lot of them?
+M: There's a whole booklet, but I'll give you the ones that people fall out about. You've got to use at least three-quarters of the ground for growing things. The rest can be grass, or a place to sit. We go round twice a year and look. If it's full of weeds, you'll get a letter, and after the second letter you lose it.
+W: That's fair, if there's a waiting list. Can I put up a shed?
+M: You can, but not a big one. Two metres by two and a half's the limit. And no concrete underneath. It's got to stand on wood, so that it can be taken away again.
+W: And could I keep a few chickens? I've always dreamed of that.
+M: I wish I could say yes. We used to allow it, until we had foxes. Rabbits are fine, and bees as well, if you've done a course. We've got four people with bees, and since then we've had twice as many apples.
+W: Bees! I hadn't thought of that.
+M: What else? No fires between April and October. That's not because of the smoke, although the neighbours do complain. It's because of the hedgehogs. They crawl into the heaps of wood.
+W: I'd never forgive myself. And do I need my own tools?
+M: For the small things, yes, a fork, a spade and so on. The association's got a big mower, and a machine for cutting up branches. Members can borrow those for nothing. There's a book in the hut, you just sign your name in it.
+W: That's useful. I should tell you that I've never grown anything bigger than a tomato.
+M: That's no problem at all. We've got something that we started two years ago, and I'm very proud of it. Every beginner gets a partner for the first year, someone who's been here for ages. They won't dig for you. But they'll tell you what you're doing wrong, whether you've asked them or not.
+W: That sounds perfect. And is there anything that I could do in the meantime? 18 months is a long time to wait.
+M: There is, now you mention it. Mrs Pell's got a full plot, and she's 81. She doesn't want to give it up, but she can't manage the digging any more. If you helped her on Saturdays, she'd let you have a corner of your own. I could ask her.
+W: I'd love that!
+M: I'll ring her tonight. And come to our open day, if you can. It's on the 9th of May, there's a plant sale, and you'll meet everybody. Bring some cash with you, because we don't take cards.
+W: The 9th of May. I'll be there. Thank you so much, Mr Hollis.
+M: Derek. We're all on first names here. Except for Mrs Pell.
+== form ONE WORD AND/OR A NUMBER | Garden Lane Allotments: waiting list
+| Size | half plot: [[125@so a half's 125#250 tam sahədir.]] square metres |
+| Name | Carla [[Reyes@R, E, Y, E, S]] |
+| Address | 84 [[Fenwick@in Fenwick Road]] Road |
+| Rent per year | £[[34@34 for a half#£62 tam sahə üçündür; dəqiq yarısı deyil.]] |
+| Deposit | £[[50@a deposit of £50#Çıxanda geri qaytarılır.]] |
+== notes ONE WORD ONLY | Rules and advice
+- A shed must stand on [[wood@It's got to stand on wood#Beton olmaz ki, sonra götürmək mümkün olsun.]]
+- Members may not keep [[chickens@could I keep a few chickens#Tülkülərə görə. Dovşan və arı olar. ~ may not = I wish I could say yes]]
+- Fires are not allowed in summer in order to protect the [[hedgehogs#Səbəb tüstü deyil: kirpilər odun qalağına girir. ~ in order to protect = because of]]
+- For the first year, every beginner is given a [[partner#Təcrübəli üzv. ~ is given = gets]]
+- Visitors to the open day should bring [[cash#Kart qəbul etmirlər. ~ should bring = bring some ... with you]]
+
+@@ A long-distance path
+M=fa:Speaker
+You will hear a man speaking to a walking club about a long-distance path.
+M: Good evening. My name's Gareth Mould, and I look after the Saltway, all 163 miles of it. I've been asked to tell you what you need to know if you're thinking of walking it this year.
+M: Let me begin with the name, because people get it wrong. There was never a road called the Saltway. Salt was carried from the coast to the towns, that's true enough, but every trader had his own route, and he kept it to himself. What we've done is to join up about 40 old paths and farm tracks. It was the idea of a schoolteacher, Edna Bright, who drew it on a map in 1968 with a red pencil. It took the authorities another 23 years to put up the first sign.
+M: Most people take between 12 and 14 days. The record's 39 hours, and I met the man when he'd finished, and he couldn't remember a thing that he'd seen. So I'd say, take your time. If you've only got a week, don't try to do half of it in one go. Do the northern part this year and the southern part next year. They're so different that you'll think you're in another country.
+M: Which direction? The guidebook says from south to north, and that's how the signs were designed, to tell you the truth. But I'd do it the other way round. It's got nothing to do with the hills, they're the same both ways. It's the light. If you walk to the north, you'll have the sun behind you all day long, and that's comfortable, but everything looks flat. Going south, the sea's in front of you, and it shines.
+M: When to go? July and August are the busiest, and you'll have trouble finding a bed. People think that spring must be the ideal time, because of the flowers. But we've got two bridges that are under water until the middle of May in most years, and then you have to go round by the road. September's what I'd recommend. The sea's still warm, and the farmers have got time to talk.
+M: What about dogs? You can take one, of course. Bear in mind that there are sheep on more than half of the route, and that a farmer has the right to shoot a dog that's chasing them. It happened last year, twice. So I'm not telling you to leave him at home. I'm telling you to bring a lead, and to use it.
+--- 16
+M: I'd like to say something about a few places on the way, starting in the north.
+M: The first is Cullen Sands. It's five miles along the beach, and it's the only stretch that can kill you. When the tide comes in, it comes in behind you, and it's faster than you are. There's a board with the times at both ends. If you've missed it by even ten minutes, have a cup of tea, and wait.
+M: Then there's Harrow Moor. That's open country, no trees, no houses, for a whole day. Mobile phones don't work there. In fog I've gone round in a circle myself, and I've been doing this for 20 years. So have a paper map with you, and make sure that you can read it.
+M: On the third or fourth day you'll get to Stanbridge. It's a pretty little town, and you might be tempted to walk straight through. Don't, because it's the last place with a proper supermarket and a bank for 45 miles. Everybody who forgets that writes me an angry letter.
+M: Roughly half-way there's the Abbey at Wick. The monks have been putting up travellers since the 12th century, and they still do. You can't book, and they won't ask you for any money. There's a box by the door, and I'd like to think that you know what it's for. The gate's locked at nine, so don't be late.
+M: And lastly the cliffs at Penn Head, right at the end. The path that you'll see in the guidebook isn't there any more. It fell into the sea in February. We've put up new signs, with yellow arrows, and the new path goes about 200 metres further inland. Please follow the arrows, even if your book or your telephone tells you something different.
+M: Well, that's the Saltway. I've brought some leaflets with me, and I'm happy to answer questions. The one about blisters always comes first, so I'll answer it now: two pairs of socks.
+== mcq
+Q What does Gareth say about the route of the Saltway? >> What we've done is to join up about 40 old paths // Belə adda tarixi yol olmayıb. ~ combines = join up
++ It combines many shorter paths.
+- It follows a single historic road.
+- It was planned by the authorities.
+Q What does he recommend to people who have only got one week? >> Do the northern part this year and the southern part next year // ~ separate trips = this year ... next year
++ to divide the route into separate trips
+- to walk faster
+- to choose the southern half
+Q Why does he prefer to walk from north to south? >> It's the light // Təpələr hər iki istiqamətdə eynidir. ~ views = the sea's in front of you, and it shines
++ The views are better.
+- There are fewer hills.
+- The signs are easier to follow.
+Q What is the disadvantage of spring? >> two bridges that are under water until the middle of May // ~ cannot be used = under water
++ Part of the route cannot be used.
+- It is hard to find accommodation.
+- The weather is too cold.
+Q What does he say about dogs? >> I'm telling you to bring a lead, and to use it // Evdə qoymaq demir. ~ under control = lead
++ They must be kept under control.
+- They should be left at home.
+- They are not allowed on farms.
+== match | What advice does Gareth give about each place? Choose FIVE answers from the box.
+Cullen Sands = Check the times before you go on. >> There's a board with the times at both ends // ~ check = board with the times
+Harrow Moor = Do not rely on your phone. >> have a paper map with you // ~ do not rely = Mobile phones don't work
+Stanbridge = Buy what you need there. >> it's the last place with a proper supermarket // ~ buy = supermarket
+the Abbey at Wick = Give what you think is right. >> There's a box by the door // Pul istəmirlər, amma qutu var. ~ give = box
+Penn Head = Ignore the information in the guidebook. >> Please follow the arrows, even if your book // ~ ignore = isn't there any more
+x: Reserve a bed in advance.
+x: Do not go there alone.
+
+@@ A water pump for a village
+W=he:Beth, M=da:Amir
+You will hear two engineering students, Beth and Amir, discussing a design project.
+W: Right, Amir, the pump. We've got to present the design in two weeks, and I don't think that we've really agreed on what we're building.
+M: I thought that we had. A pump that brings up water from 30 metres, for a village with 400 people, and no electricity.
+W: That's the task. I mean how. I've been reading about what's gone wrong with other projects, and it's made me rather nervous. You remember the roundabout that Dr Ferris showed us, the one that children were supposed to play on, and it'd pump water while they were playing?
+M: I loved that. I thought that it was a brilliant idea.
+W: So did everybody. They put up 1,800 of them. And then somebody worked it out. To get enough water for a village, the children would've had to play for 27 hours a day.
+M: Oh no.
+W: In the end it was the women who were pushing it. And they said that they'd rather have had their old hand pump back.
+M: Had nobody asked them?
+W: That's just the point. So before we draw anything, I'd like us to write down who's going to use it, how many times a day, and what they were doing before.
+M: OK. I'm with you. But we can't go there.
+W: No, but Dr Ferris can put us in touch with a woman who's worked there for years, a nurse. I've already written to her.
+M: Good. So what about the energy? I'd still like to use the sun. The panels have got so cheap.
+W: I was against that at first, because of the batteries. They're expensive, they last for five years, and then they're poison. But I talked to my brother, and he said, "Why do you need a battery? Pump when the sun shines, and store the water."
+M: In a tank! Of course. A tank doesn't wear out.
+W: And if you put it on a hill, you don't need a second pump, because it runs down on its own.
+M: That's so simple that I'm ashamed of not having thought of it.
+--- 26
+W: So what are the parts, then? The panel, the pump, the tank, the pipes. And we need to think about what breaks first.
+M: It's nearly always the seals, the little rubber rings. I read a study about hand pumps in Malawi, and in two out of three cases that's what it was. A part that costs 20 cents, and the whole village goes back to the river, because the nearest one's in the capital.
+W: Then why don't we use something that can be bought locally? Couldn't you cut a ring out of an old tyre?
+M: You could, I think! It wouldn't last as long. Perhaps six months, and not two years.
+W: I'd still rather have a part that breaks twice a year and can be repaired in ten minutes than one that never breaks until it does.
+M: That's good. Put that on a slide.
+W: And someone's got to do the repairs. What do other projects do about that?
+M: They train somebody, usually a young man, and as soon as he's been trained, he moves to the city and gets a job.
+W: Because he's got a certificate.
+M: Exactly. There's one organisation in India that only trains grandmothers. They don't go away. And everybody listens to them.
+W: I love that. We'll put it in our plan. And what about the money?
+M: I think that there should be a small payment for every bucket. I know that it sounds hard. But where the water's free, there's never any money when something breaks.
+W: I'm not so sure. The poorest ones would go back to the river, and then they'd be ill again. What about a payment for each family, once a month? And those who can't pay could help with the cleaning.
+M: That's fairer. Yes, let's say that.
+W: We ought to test it, though. We can't just present a drawing.
+M: There's a stairwell in the engineering building, it's 28 metres from the bottom to the top. I've measured it. I've asked the caretaker, and we can use it on Sunday, when there's nobody there.
+W: 28's near enough. And the panel?
+M: We'll have to borrow one. The physics department's got three on the roof, and they only use them in the summer term.
+W: I'll ask them. You do the calculations for the tank. How big does it have to be, if there's no sun for three days?
+M: At 20 litres for each person, that's 8,000 litres a day. So 24,000.
+W: That's heavy. That's a lot of concrete on a hill.
+M: Or three smaller ones. Then you can clean one while you use the others.
+W: Even better. Let's meet on Friday and put it all together, before we start carrying water up the stairs.
+== mcq
+Q What do the students say about the roundabout pump? >> In the end it was the women who were pushing it // ~ did not work as planned = children were supposed to play
++ It did not work in the way that was planned.
+- It was too expensive to build.
+- The children were injured by it.
+Q What does Beth want to do first? >> write down who's going to use it // ~ users = who's going to use it
++ find out about the users
+- draw a plan
+- visit the village
+Q Why was Beth against solar energy at first? >> because of the batteries // Panellər ucuzlaşıb, problem batareyadır. ~ store electricity = batteries
++ because of the problem of storing electricity
+- because of the price of the panels
+- because of the weather
+Q Where did Beth get the idea for the solution? >> I talked to my brother // Dr Ferris yox, qardaşı.
++ from a member of her family
+- from her tutor
+- from a study
+Q Why will the tank be put on a hill? >> because it runs down on its own // ~ no extra energy = on its own
++ The water can be supplied without extra energy.
+- The water will stay cleaner.
+- Animals will not be able to reach it.
+== multi
+Q Which TWO things do the students decide about the pump in the village? >> There's one organisation in India that only trains grandmothers // Hər vedrə üçün ödəniş fikri rədd olunur. ~ older women = grandmothers
++ Older women will be taught to repair it. >> that only trains grandmothers
++ Families will pay a regular amount. >> a payment for each family, once a month
+- People will pay for every bucket.
+- Spare parts will be sent from the capital.
+- The parts must last for at least two years.
+== notes ONE WORD ONLY | Before the presentation
+- Test the pump on Sunday in a [[stairwell#28 metr hündürlük, 30 metrə yaxındır.]] of the engineering building
+- Beth will ask the [[physics#Damda üç paneli var, yalnız yay semestrində işlədirlər. ~ ask = borrow]] department for a panel
+- Amir will do the calculations for the [[tank@You do the calculations for the tank#Günəş üç gün olmasa, 24,000 litr lazımdır.]]
+
+@@ Why languages disappear
+M=ge:Lecturer
+You will hear part of a lecture about endangered languages.
+M: Good afternoon. In 2010, in the Andaman Islands, a woman called Boa Sr died at the age of about 85. She'd been the last person who spoke Bo, a language which may have been 65,000 years old. For the last 30 years of her life she'd had nobody to talk to in it. People who knew her said that she used to talk to the birds, because she believed that they understood her.
+M: There are about 7,000 languages in the world today. Linguists don't agree on much, but nearly all of them expect that at least half of those will be gone by the end of this century. That's one about every two weeks, you'll often read. The more recent figures are a little less dramatic, one every three months or so. It's still faster than anything that's happening to animals or plants.
+M: I'd like to look first at how it happens, because it's rarely the way people imagine. There've been cases where a whole people was destroyed, by war or by illness. But that's the exception. Normally nobody dies. The speakers simply stop passing the language on. It takes three generations. The grandparents speak only the old language. The parents speak both. And the children understand it, but they answer in the other one. After that it's a matter of time.
+M: Why would parents do that? Hardly ever because they don't love their language. They do it because they love their children. In Scotland and in Wales, in the 19th century, a child who spoke the wrong language at school had to wear a piece of wood round the neck. Whoever was wearing it at the end of the day was beaten. You can imagine what such a child decided to do 20 years later, when he'd got a family of his own. In our time it's usually more friendly. It's the television, it's the internet, and above all it's work. If the only jobs are in the city, and the city speaks Spanish, then you speak Spanish to your baby.
+M: And you might ask, so what? Wouldn't it be simpler if we could all understand each other? I'm asked that at every party. Let me give you three answers.
+M: The first is knowledge. Many of these languages are spoken by people who've lived in the same place for a very long time. In the Amazon, there are groups that have got names for hundreds of plants which science has never described, and they know which ones are good for fever. That knowledge isn't written down anywhere. It's in the words, and when the words go, it goes as well.
+M: The second is what we can learn about the human mind. In English, you'd say that the cup's on your left. There's a language in Australia, Guugu Yimithirr, that hasn't got any words for left and right. Its speakers say that the cup's to the north of you. Even in a closed room, even at night. They've got a compass in their heads, because their grammar demands it. If we'd never met them, we would've said that nobody could do that.
+M: And the third answer's about health, and this one surprised me. In British Columbia, researchers compared 150 native communities. In the ones where at least half of the people could still speak their own language, there were far fewer suicides among the young. It'd be too simple to say that the one causes the other. But it does tell us that a language is more than a tool.
+M: So can it be stopped? Sometimes, yes. The most famous case is Hebrew, which nobody had spoken at home for nearly 2,000 years. That needed a very special situation, and I wouldn't take it as a model. I find the Maori in New Zealand more useful. By 1980 hardly any children could speak the language. Then the grandparents had an idea. They opened nurseries, in kitchens and garages to begin with, and looked after the little ones all day long, and spoke nothing but Maori to them. They called them language nests. Within six years there were more than 500. The government had nothing to do with it at first. It paid later.
+M: That tells us something important. Dictionaries are useful, and recordings are useful, and I've spent half my life making them. But they don't keep a language alive, any more than a photograph keeps a person alive. A language lives if somebody uses it to tell a child to put his shoes on.
+M: Technology can help a bit. There are keyboards now for alphabets that you couldn't type ten years ago, and that matters, because teenagers write more than any generation before them. If they can't use their language to send a joke to a friend, they'll use another one. So don't ask whether there's a grammar book. Ask whether there are any jokes.
+== notes ONE WORD ONLY | Endangered languages
+## How languages disappear
+- The last speaker of Bo used to talk to [[birds#Onu başa düşdüklərinə inanırdı.]]
+- Normally the change takes three [[generations#Nənə-baba, valideyn, uşaq.]]
+- In the past, children in Wales who used their own language had to wear a piece of [[wood#Günün sonunda kimin boynunda idisə, onu döyürdülər. ~ in the past = in the 19th century]]
+- Today the most important reason is [[work@above all it's work#Televizor və internet də var, amma "above all" iş deyir. ~ the most important = above all]]
+## Why it matters
+- Some languages contain knowledge about [[plants@names for hundreds of plants#Hansının qızdırmaya kömək etdiyini bilirlər.]] that are unknown to science
+- Speakers of an Australian language always know where [[north@the cup's to the north of you#Sol və sağ sözləri yoxdur, başlarında kompas var. ~ always = even in a closed room, even at night]] is
+- Communities that still speak their language have fewer [[suicides#Biri o birinin səbəbidir demək olmaz, amma əlaqə var.]] among young people
+## What can be done
+- In New Zealand, [[grandparents@Then the grandparents had an idea#Dövlət əvvəl qarışmayıb, sonra pul verib. ~ started = opened]] started nurseries where only Maori was spoken
+- According to the lecturer, dictionaries and [[recordings#Şəkil insanı yaşatmadığı kimi, bunlar da dili yaşatmır.]] do not keep a language alive
+- Teenagers need to be able to use their language for [[jokes@Ask whether there are any jokes#Qrammatika kitabından vacibdir.]]

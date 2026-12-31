@@ -21,7 +21,7 @@ M: A dictionary! Has anybody tried to screw it in further?
 W: My brother's a carpenter. He's had a look, and he says that it's simply been cut wrong.
 M: Then there's no point in discussing it. I can send you a new one, and that'd be quickest, or I can have the whole sofa exchanged.
 W: Oh, please don't take it away again. It took two men half an hour to get it up the stairs. Just send me the part.
---- 6
+--- 5
 M: That's easily done. It'll come by post, in a small parcel. You should have it by Friday. No, wait, I'm sorry, there's a holiday this week. Let's say Monday.
 W: Monday's fine. Will I need any tools?
 M: No, you can do it with your hands. But don't do it alone. Somebody's got to lift the sofa while you change it. Now, was that everything?

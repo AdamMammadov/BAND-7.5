@@ -111,7 +111,7 @@ B: I thought that was obvious.
 A: It's only good if you buy the old coat instead of a new one. If you buy it as well as a new one, there's no difference. And there's a study which says that people who sell their old clothes on the internet buy more new ones afterwards, because they've got money, and because they don't feel guilty.
 B: Oh no. That's me. I sold two jackets last month, and bought three.
 A: You're our first example.
---- 25
+--- 23
 B: So how are we going to find out what people really do? I'd planned a questionnaire.
 A: I'm not sure about that. If you ask people whether they buy too many clothes, nobody will say yes.
 B: What about interviews?

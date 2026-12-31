@@ -1,0 +1,213 @@
+# L40 | Damage after a storm, a printing museum, translating a novel and the life of the soil | hard
+
+@@ Damage after a storm
+W=li:Adviser, M=da:Customer
+You will hear a telephone conversation between a man whose house has been damaged by a storm and an employee of an insurance company.
+W: Good morning, Castle Insurance, claims department. My name's Fiona.
+M: Good morning. I'd like to report some damage to my house. It's the storm that we had last week.
+W: I'm sorry to hear that. You're not the first one today. Do you have your policy number there?
+M: I've got the letter in front of me. It's HC, and then 40772.
+W: HC 40772. Thank you. And your name, please?
+M: Neil Strachan. That's S, T, R, A, C, H, A, N.
+W: Mr Strachan, of 12 Orchard Rise?
+M: That's the old address. We moved in the spring. It should be 9 Weaver Street now. I did write to you about it.
+W: Weaver Street. You're right, I can see a note here, it just hasn't been changed in the main file. I'll do that now. So, what happened?
+M: It was the night from Tuesday to Wednesday, the 19th. We heard an enormous bang at about three in the morning. We thought that a tree had come down on the roof, but it was the chimney. It had fallen over and gone straight through into the bathroom.
+W: Goodness. Was anybody hurt?
+M: No, thank God. We were all asleep at the front of the house. But I wouldn't like to think about what would've happened if it'd been seven o'clock.
+W: And what exactly's been damaged, apart from the roof itself?
+M: The bath's cracked, the window's gone, and there was a lot of water, because it rained for the rest of the night. The ceiling in the kitchen came down the next day. That's directly underneath.
+W: Any furniture or electrical goods?
+M: The washing machine still works, amazingly. But the oven's finished. It was full of water.
+W: Right. Now, do you have any idea what it'll cost to repair? It doesn't have to be exact.
+M: I've had one builder round. He said nine and a half thousand, but that was without the kitchen. With that it'd be about 12.
+W: I'll put down 12,000, then. We'll need two estimates in writing for anything over five, so if you could find a second builder, that'd help.
+M: That won't be easy. They're all on somebody's roof.
+W: I know. We've got a list of firms that we work with. I'll send it to you.
+--- 7
+W: Now, there are a few things that I need from you, and I'll tell you what happens next. Have you got a pen?
+M: Yes, go ahead.
+W: First of all, photographs. As many as you can, and please take them before anything's moved.
+M: I've taken about 50 already. But we did have to clear the bathroom floor. The bricks were everywhere.
+W: That's all right, as long as you've still got them. Don't throw the bricks away. Our inspector will want to look at them.
+M: The bricks? Why?
+W: To see how old the mortar was, the stuff that holds them together. If it was the storm that brought the chimney down, we'll pay. If it would've come down anyway, because nobody had looked after it, then it gets more complicated.
+M: We had the whole chimney checked when we bought the house. I've got the report somewhere.
+W: Oh, do find that! That'll settle it. It could save you weeks.
+M: I'll look tonight. What about the hole? It's covered with a plastic sheet at the moment, and there's more rain coming.
+W: You can have an emergency repair done straight away. In fact, you must. You've got a duty to stop it from getting any worse. You don't have to wait for our permission for that. Just keep the receipt.
+M: That's a relief. I'd thought that I wasn't allowed to touch it.
+W: Lots of people think that, and then they've got a much bigger problem. And is the house safe to live in?
+M: We're all right. We're using my neighbour's shower. She's been wonderful.
+W: If that gets too much, you can go to a hotel, and we'll pay for up to 14 nights. You'd have to let us know beforehand, though.
+M: I'll talk to my wife about that. When will the inspector come?
+W: Normally it's within three days, but after last week, I'd be lying if I said that. It'll be Thursday of next week at the earliest. He'll ring you the evening before. He's called Mr Boateng.
+M: Next Thursday. OK. And how much of it do I have to pay myself?
+W: The first £250. That's in your contract. It'd be 500 for floods, but this counts as storm damage, even though most of it was done by the water.
+M: That's something, I suppose. Thank you, you've been very clear. I haven't slept much, and I was dreading this call.
+W: You've done everything right, Mr Strachan. Put the kettle on, and look for that report.
+== form ONE WORD AND/OR A NUMBER | Castle Insurance: claim
+| Policy number | HC [[40772]] |
+| Name | Neil [[Strachan@S, T, R, A, C, H, A, N#Tələffüzünə yox, hərflərə qulaq as.]] |
+| Address | 9 [[Weaver@It should be 9 Weaver Street now#Orchard Rise köhnə ünvandır.]] Street |
+| Cause of damage | the [[chimney#Əvvəl ağac olduğunu düşünüblər. ~ cause = it was the]] fell through the roof during a storm |
+| Electrical goods damaged | [[oven#Paltaryuyan işləyir, bu tələdir. ~ damaged = finished]] |
+| Estimated cost of repairs | £[[12,000/12000@I'll put down 12,000#9,500 mətbəxsizdir.]] |
+== notes ONE WORD AND/OR A NUMBER | What to do now
+- Keep the [[bricks@Don't throw the bricks away#Müfəttiş məhlulun yaşına baxacaq. ~ keep = don't throw ... away]] for the inspector
+- Look for the [[report@do find that#Bacanın yoxlandığını sübut edir, həftələr qazandırır. ~ look for = find]] on the chimney
+- Have an emergency repair done and keep the [[receipt#İcazə gözləmək lazım deyil.]]
+- The inspector will come on [[Thursday@Thursday of next week#"Three days" adi haldadır, indi yox. ~ will come = at the earliest]] of next week or later
+
+@@ A printing museum
+W=em:Guide
+You will hear a guide welcoming a group of visitors to a printing museum.
+W: Good afternoon, and welcome to the Type House. I'm Martha, and I worked in this building for 31 years when it was still a newspaper. So if you smell ink, that's not an exhibit, that's the floor.
+W: I'll say a few words about the house first. It was built in 1904 for the Westland Mercury, and people often ask why a newspaper needed such enormous windows. It wasn't to impress anybody. The men who put the letters together were paid for every line, and they made fewer mistakes in daylight. Mistakes were expensive. In 1911 the Mercury left out one little word, "not", in a report about a local banker, and it had to sell a whole printing machine to pay for that.
+W: The last newspaper was printed here in 1994. After that, the owners wanted to turn the place into flats. They had the permission, they'd even got the kitchens. What stopped them was the weight of the machines. The biggest one weighs 42 tons, and it had been put in before the roof was built. Nobody could work out how to get it out again without pulling down a wall. So they sold the building to us for one pound.
+W: We're a museum now, but we aren't the kind where everything stands behind glass. All the machines that you're going to see still work, and we use them. We print wedding invitations, labels for a jam factory, and posters for half the theatres in the county. That pays for about 60 per cent of what we need. We don't get any money from the city, and I'm not even sure that we'd want it.
+W: What I'm proudest of, though, isn't a machine. Every one of these needs somebody who knows how to look after it, and most of those people are over 70. So since 2015 we've been training young people, two every year. When we advertised the first two places, we thought that we'd be lucky to get five letters. We got 340.
+W: Now, a few practical things. You may take as many photographs as you like. You can touch anything that's got a green dot on it. If there's a red dot, please don't, and it's not because we're worried about the machine. It's got 400 degrees inside, or it bites. And tie back long hair, please, and take off scarves. I mean that very seriously.
+--- 16
+W: We'll split up in a moment, because there's a lot to see and not much space. Let me tell you what's going on in each of the rooms this afternoon.
+W: In the Composing Room, on this floor, you can put your own name together from metal letters. It sounds easy. Remember that you have to do it upside down and from right to left. Most people need three attempts, and children are always faster than their parents. You can take the result home with you.
+W: Next door's the Foundry, where the letters were made out of hot lead. Peter's in charge there, and he'll pour some for you at three o'clock and again at four. You can't just walk in, though, because of the heat. There's room for eight at a time, so you'll need one of the tickets from the desk. They're free.
+W: The Machine Hall is down the steps. That's where the 42-ton lady lives. We only start her once a day, and that's at half past three. You'll feel it in your feet before you hear it. There are ear protectors on the hooks by the door. Do wear them. I didn't, for years, and that's why I'm talking so loudly now.
+W: On the first floor there's the Paper Room. It's the quiet one. You'll learn how to make a sheet of paper out of old jeans. Yes, really. It has to dry overnight, so you won't be able to take it with you today, but if you leave your address, we'll post it to you.
+W: And then there's the Archive, under the roof. We've got every single copy of the Mercury up there, from the first to the last. If you tell Joan the date when you were born, she'll find you the front page of that day. It's far and away the most popular thing that we do, so if there's a queue, my advice would be to go up there right at the beginning, or just before we close.
+W: We close at half past five, and the café closes half an hour before that. Off you go, then. Mind your fingers!
+== mcq
+Q Why was the building given such large windows? >> they made fewer mistakes in daylight // ~ accurate = fewer mistakes
++ to help the workers to be more accurate
+- to make an impression on visitors
+- to save money on lighting
+Q Why was the building not turned into flats? >> What stopped them was the weight of the machines // İcazə vardı. ~ could not be removed = how to get it out again
++ Some equipment could not be removed.
+- The owners did not get permission.
+- The museum offered more money.
+Q How does the museum get most of its money? >> We print wedding invitations, labels for a jam factory // Şəhər pul vermir. ~ printing jobs = invitations, labels, posters
++ from printing jobs
+- from the city
+- from ticket sales
+Q What is Martha most proud of? >> since 2015 we've been training young people // ~ passes on skills = training
++ The museum passes on old skills.
+- The machines are all in good condition.
+- The museum has a great many visitors.
+Q What does Martha say about objects with a red dot? >> It's got 400 degrees inside, or it bites // Səbəb maşının qorunması deyil. ~ could hurt = bites
++ They could hurt you.
+- They are easily damaged.
+- They may not be photographed.
+== match | What does Martha say about each room? Choose FIVE answers from the box.
+the Composing Room = Adults find the activity harder than children. >> children are always faster than their parents // ~ harder = children are always faster
+the Foundry = You cannot go in without a ticket. >> you'll need one of the tickets from the desk // ~ cannot go in = can't just walk in
+the Machine Hall = You should protect yourself from the noise. >> There are ear protectors on the hooks // ~ protect yourself = wear them
+the Paper Room = You will receive what you have made later. >> we'll post it to you // ~ receive ... later = post it
+the Archive = It is best to go there early or late. >> right at the beginning, or just before we close // ~ early or late = at the beginning, or just before we close
+x: The activity takes place only once a week.
+x: You have to pay extra for it.
+
+@@ Translating a novel
+W=is:Nadia, M=ge:Oscar
+You will hear two students, Nadia and Oscar, talking about a translation project.
+M: Nadia, have you got a minute? I'm stuck with the second chapter.
+W: So am I! I was going to ask you. Which page are you on?
+M: 31, where the grandmother starts telling the story about the well. I thought that the first chapter was hard, with all those long descriptions of the village. But that was only long. This is something else.
+W: It's the way that she speaks, isn't it? She uses the dialect from the south, and everybody else in the book speaks normally.
+M: Exactly. And what do you do with that in English? I tried giving her a bit of Scottish, and I read it to my flatmate. He couldn't stop laughing. All at once she was a woman from Glasgow, in the middle of a desert.
+W: I had the opposite problem. I put everything into standard English, and it's correct, and she's completely dead. You wouldn't know that she's 80, or that she can't read.
+M: So what's the answer?
+W: I went to see Dr Lowry about it. She said that we shouldn't look for a dialect at all. We should look for a rhythm. Short sentences, a lot of "and", hardly any difficult words. So that she sounds like someone who's talking and not like someone who's writing.
+M: That makes sense. I'll try that.
+W: And there's something else that she told me. Read it out loud. If you run out of breath, she would've done, too.
+M: Ha! OK. What have you done about the food? There's that dish that they eat at the wedding. I've found four different ways of explaining it, and they're all longer than the scene.
+W: I've left the word as it is.
+M: Without any explanation?
+W: You can guess from the sentence that it's something with rice. That's enough. If you were reading a book from Japan, you wouldn't want somebody to stop and give you a recipe.
+M: But we'll have to put in a note at the bottom of the page, won't we? Or a list of words at the end.
+W: I hate those. Nobody reads a novel with one finger in the back of it. I thought that perhaps you could write a short introduction, two pages, and explain a few things in there.
+M: Why me?
+W: Because you're good at it. You've got a way of making things sound simple. I always want to say everything.
+--- 26
+M: OK, I'll do the introduction. When's the whole thing due? The 12th?
+W: They've moved it. It's the 19th now, because Dr Lowry's away at a conference. But we've got to hand in a sample before that. Ten pages, by Friday.
+M: This Friday? We'd better decide which ten, then.
+W: I thought that we'd take the scene at the station. It's got a bit of everything.
+M: I'd rather not. It's the best thing in the book, and I'm not happy with it yet. What about the letters, in chapter four?
+W: They're a bit dry. Though that'd show that we can do two different voices, the brother's and the sister's. All right. Let's do those.
+M: Good. And you know what we've never talked about? The title.
+W: Oh, don't. "The Year of the Well". It sounds like a book for children.
+M: In the original it's got two meanings. The word for "well" is nearly the same as the one for "eye". You can't get that into English, whatever you do.
+W: So we'd lose half of it anyway. Then why don't we take something else altogether? There's that line of the grandmother's, "Water remembers". What about that?
+M: That's beautiful. Are we allowed to do that? Just change it?
+W: Publishers do it all the time. We'll have to give a reason, that's all. You can put it in your introduction.
+M: Everything's going into my introduction! It'll be longer than the book.
+W: Then there's the question of the author. She lives in Lisbon. Dr Lowry knows her, and she says that she answers emails.
+M: Really? I've got about 50 questions for her.
+W: Three, Oscar. We'll choose the three most important ones. The rest we'll decide ourselves. That's what a translator's for.
+M: You sound like Dr Lowry. What about the English, though? Yours is as good as anybody's, but we've both grown up with two languages. Shouldn't somebody read it who's never seen the original?
+W: I was thinking of your flatmate, the one who laughed.
+M: Ben? He's studying engineering!
+W: That's just what we need. He won't be polite. If he gets bored, we'll know that something's wrong, and if he laughs in the wrong place, we'll know where.
+M: I'll cook him something. He'll do anything for a curry. Shall we meet again on Thursday evening and put the ten pages together?
+W: Thursday's fine. Bring the letters, and I'll bring the coffee.
+== mcq
+Q What do the students find difficult about chapter two? >> She uses the dialect from the south // Birinci fəsil sadəcə uzun idi. ~ language of one character = the way that she speaks
++ the language of one character
+- the long descriptions
+- the unusual story
+Q What was wrong with Oscar's first solution? >> All at once she was a woman from Glasgow, in the middle of a desert // ~ wrong place = a woman from Glasgow
++ It made the character seem to come from the wrong place.
+- It was grammatically incorrect.
+- It made the character sound too old.
+Q What did Dr Lowry advise Nadia to do? >> We should look for a rhythm // Dialekt axtarmaq yox. ~ patterns of spoken language = sounds like someone who's talking
++ copy the patterns of spoken language
+- choose a different English dialect
+- use more formal vocabulary
+Q What does Nadia think about foreign words for food? >> You can guess from the sentence that it's something with rice // ~ the context = the sentence
++ The context makes them clear enough.
+- They should be explained in a note.
+- They should be replaced by English ones.
+Q Why does Nadia want Oscar to write the introduction? >> You've got a way of making things sound simple // ~ clearly = simple
++ He explains things clearly.
+- He knows more about the country.
+- He has got more time.
+== multi
+Q Which TWO decisions do the students make about their work? >> Let's do those // Stansiya səhnəsini Oscar istəmir, məktubları seçirlər. ~ sample = ten pages
++ The sample will be taken from the letters. >> All right. Let's do those.
++ They will not use the original title. >> why don't we take something else altogether
+- They will put a list of words at the end.
+- They will send the author all of their questions.
+- They will ask for more time.
+== short ONE WORD AND/OR A NUMBER
+On what date must the whole project be finished? = 19th/19/the 19th@It's the 19th now
+How many questions will they send to the author? = 3/three@Three, Oscar
+What subject does the person study who will read the translation? = engineering@He's studying engineering
+
+@@ The life of the soil
+W=al:Lecturer
+You will hear part of a lecture about soil.
+W: Good morning. I'd like to start with a teaspoon. If you go into a forest, and fill a teaspoon with earth, there'll be more living things in it than there are people on this planet. We know the names of about one per cent of them. We've got better maps of the moon than we have of what's under our feet. Leonardo da Vinci said something very similar 500 years ago, and I'm sorry to say that it's still true.
+W: So what is soil? It's not simply broken rock. If you grind up a stone, you get sand, and nothing will grow in it. Soil's a mixture. A bit less than half of it's minerals. Another half's just space, tiny holes that are filled with air or with water. And only about five per cent is what we call organic matter, the remains of plants and animals. But that five per cent does nearly all the work. It's a kind of glue. It holds the grains together, it stores water, and it feeds everything that lives there.
+W: And it takes an astonishing amount of time to make. For one centimetre, nature needs between 200 and 1,000 years. That's why I don't like it when people call it a renewable resource. In theory it is. In practice, for you and me, it's as limited as oil.
+W: Let me introduce you to a few of the workers. Everybody knows the earthworm. Charles Darwin studied it for 40 years, and his last book was about worms, and in his lifetime it sold better than the one that made him famous. He worked out that the worms in a single field bring up as much as 40 tons of earth a year. He even played the piano to them, to find out whether they could hear. They couldn't. But when he put the pots on top of the piano, they disappeared into their holes at once. They'd felt the vibrations.
+W: Less well known, but more important, are the fungi. What we call a mushroom is only the fruit. The real organism's underground, a net of threads much finer than a hair. Nine out of ten plants live together with a fungus like that. The plant gives it sugar. In return, it gets water and minerals from places that its own roots could never reach. In 1997, a Canadian researcher showed that trees can even pass sugar on to one another through this network. You'll have read that the trees are "talking" to each other. Please be careful with that. It makes a lovely headline, but we still don't know how much it really matters in a forest.
+W: So how are we treating this wonderful thing? Not well. The United Nations says that a third of the world's soils are in poor condition. The most famous warning came from America. In the 1920s, farmers on the Great Plains ploughed up grassland that was as big as a country. The roots of that grass had held the earth together for thousands of years. Then came a drought, and in 1934 the wind simply picked the soil up. In New York, 2,500 kilometres away, the street lights had to be switched on at midday. Congress was just discussing the problem when the sky outside the windows went dark. They passed the law very quickly.
+W: Today's problems are less dramatic, and you can't see them so easily. The first is weight. A modern tractor can weigh as much as 20 tons. That's roughly what the largest dinosaurs weighed. It presses the holes shut, and then the rain can't get in. It runs off over the surface, and takes the best part with it. The second is that we simply cover it up. In Europe, an area as large as Berlin disappears under concrete every year.
+W: But I didn't want to depress you before lunch, so let me end with what can be done, because this is a problem that can be solved. The simplest idea is to plough less, or not at all. You plant the new seeds straight into what's left of the old crop. In Brazil that's done on more than half of all the fields now. It saves fuel as well, which is why the farmers like it. Another is never to leave a field empty. In winter you plant clover, for example, not to sell it, but simply to keep the ground covered.
+W: And there's a bonus. Soil contains more carbon than all the plants and the whole of the atmosphere put together. If we could raise the amount by a very small percentage every year, it'd help us with the climate too. It wouldn't solve that problem on its own, whatever some people promise you. But I can't think of a cheaper place to begin.
+== notes ONE WORD ONLY | Soil
+## What is it?
+- Half of it consists of minute spaces with air or [[water@filled with air or with water#Məsamələrdə ya hava, ya su olur. ~ minute = tiny; spaces = holes]]
+- The organic part acts like [[glue#Cəmi beş faizdir, amma işin çoxunu görür. ~ acts like = a kind of]] and holds everything together
+## Life in the soil
+- Darwin discovered that worms cannot hear but react to [[vibrations#Piano çalıb yoxladı: eşitmirlər, amma titrəyişi hiss edirlər. ~ react to = they'd felt]]
+- Plants supply fungi with [[sugar@The plant gives it sugar#Əvəzində su və mineral alırlar. ~ supply = gives]] and receive water and minerals
+## Damage in the past
+- On the Great Plains, farmers destroyed the [[grass/grassland@The roots of that grass#Kökləri torpağı saxlayırdı. ~ destroyed = ploughed up]] that had protected the soil
+- In 1934, the [[wind@the wind simply picked the soil up#Quraqlıqdan sonra. ~ carried = picked ... up]] carried the soil as far as New York
+## Damage today
+- Heavy machines close the holes, so that [[rain@then the rain can't get in#Səthdən axıb ən yaxşı hissəni aparır.]] cannot enter the soil
+- In Europe, large areas are covered with [[concrete#Hər il Berlin boyda sahə. ~ are covered with = disappears under]]
+## Solutions
+- Farmers who do not plough also use less [[fuel#Fermerlər buna görə sevir. ~ use less = saves]]
+- In winter, a plant such as [[clover#Satmaq üçün yox, torpağı örtmək üçün. ~ such as = for example]] protects the ground

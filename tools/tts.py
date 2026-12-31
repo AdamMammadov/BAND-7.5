@@ -4,7 +4,7 @@ usage: python tools/tts.py MODEL_DIR WORKER WORKERS [--watch]
 Reads data/l/*.json and data/listening*.js, writes audio/ID-PART.mp3 and audio/t/ID-PART.json.
 needs: pip install kokoro-onnx soundfile numpy, ffmpeg, node
 """
-import glob, json, re, subprocess, sys, time, zlib
+import os, glob, json, re, subprocess, sys, time, zlib
 from pathlib import Path
 
 import numpy as np
@@ -74,7 +74,7 @@ def fresh(k):
 
 def main():
     d, me, total = Path(sys.argv[1]), int(sys.argv[2]), int(sys.argv[3])
-    opt = ort.SessionOptions(); opt.intra_op_num_threads = 2; opt.inter_op_num_threads = 1
+    opt = ort.SessionOptions(); opt.intra_op_num_threads = max(1, (os.cpu_count() or 4) // total); opt.inter_op_num_threads = 1
     tts = Kokoro.from_session(ort.InferenceSession(str(d / "model.onnx"), opt, providers=["CPUExecutionProvider"]), str(d / "voices.bin"))
     (ROOT / "audio" / "t").mkdir(exist_ok=True)
     while True:

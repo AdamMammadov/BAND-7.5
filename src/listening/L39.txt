@@ -1,0 +1,201 @@
+# L39 | Adopting a dog, working on an island for the summer, robots in a care home and how cold changed the world | hard
+
+@@ Adopting a dog
+W=sa:Volunteer, M=fa:Caller
+You will hear a telephone conversation between a volunteer at an animal shelter and a man who would like to adopt a dog.
+W: Hollybank Animal Shelter, Ruth speaking.
+M: Hello. I've been looking at your website, and there's a dog on it that I'm interested in. Bramble, the brown one with the white foot.
+W: Oh, I'm so sorry, Bramble went to a family yesterday. We're always a day or two behind with the website. But don't hang up! Tell me what you're looking for. We've got 23 dogs here at the moment.
+M: Well, a middle-sized dog. Not a puppy, I haven't got the time to train one. And it has to be good with children, that's the most important thing. My son's four.
+W: That does narrow it down. We don't give dogs that we don't know very well to families with children under five. But there are two that would be fine. There's Otto, who's nine, and there's Juniper. She's just turned three.
+M: Nine's a bit old for us, I think. What's Juniper like?
+W: She's a darling. She was brought in by an old man who had to go into a nursing home, so she's used to people, and she's very calm. She walks well on the lead. She doesn't bark, except at one thing, and that's bicycles. We don't know why.
+M: That could be difficult, we live next to a cycle path!
+W: It's something that you can work on. She used to do it with cars as well, and that's stopped completely.
+M: OK. And is she healthy?
+W: Yes, she's had all her injections. The one thing is that she's got a sensitive stomach, so she mustn't have any milk, not even a little cheese. It's a pity, because she loves it.
+M: That's not a problem. What do you charge?
+W: It's £180. It used to be 150, but we had to put it up in January. That sounds a lot, I know, but if you went to a vet for the injections and the chip alone, you'd pay more than that.
+M: No, that seems reasonable.
+W: And then you'd need insurance. The first month's included. After that it's up to you, but we'd strongly recommend it.
+--- 6
+M: So how does it work? Can I just come and pick her up?
+W: I'm afraid not! There are a few steps, and people do sometimes get impatient. The first is that you all come and meet her. And I do mean all of you. We had a case where the husband came alone, and it turned out that his wife was afraid of dogs.
+M: My wife grew up with them. She's keener than I am.
+W: Wonderful. So you'd take Juniper for a walk, the three of you, with one of us. That takes about an hour. If that goes well, somebody will come and see where you live.
+M: You inspect the house?
+W: It sounds worse than it is. We don't care whether it's tidy. We look at the garden, because we need to know that there's a proper fence. It has to be at least a metre and a half high.
+M: Ours is higher than that, but there's a gap in one corner, behind the shed. The neighbour's cat comes through it.
+W: Then you'd have to repair that first. And have you got stairs?
+M: We have. Is that bad?
+W: Not for Juniper. For Otto it would've been. After the visit you'd get an answer within three days, and then you can take her home. Oh, and we ask everybody to do a short course with us, on two evenings. It doesn't cost anything.
+M: A course? I had dogs when I was a boy.
+W: Everybody says that. And afterwards everybody says that they were glad that they'd come. What people knew about dogs 30 years ago isn't what we know today. They tell you what a dog means by its body language, when it's frightened, for example. With a small child in the house that's really useful.
+M: Fair enough. I'll do it.
+W: And one more question that I have to ask. Who'd be at home during the day?
+M: I work from home on three days, and my wife's a teacher, so she's back by four. On Tuesdays there'd be nobody there until lunchtime.
+W: That's all right. We say no more than four hours on her own. And what would you do with her in the holidays?
+M: Take her with us, usually. We go camping. And if we can't, my sister's got a farm.
+W: She'd love that. Now, is there a day that would suit you for the first meeting? We're closed on Mondays.
+M: It'd have to be the weekend. Saturday morning?
+W: Saturdays are always full of visitors, and the dogs get nervous. Could you make it Sunday, at about ten? It's much quieter.
+M: Sunday at ten. That's fine.
+W: Wear old shoes, because it's muddy. And please don't bring any treats for her. Everybody does, and by the evening she's ill. But if you've got an old blanket that smells of your house, bring that. We'll put it in her basket, and she'll get used to you before she's even met you properly.
+M: What a clever idea. We'll do that.
+== form ONE WORD AND/OR A NUMBER | Hollybank Animal Shelter: enquiry
+| Name of dog | Juniper |
+| Age | [[3/three@She's just turned three#Doqquz yaşlı olan Ottodur.]] years old |
+| Reason for being at the shelter | owner moved to a [[nursing#Yaşlı sahibi qocalar evinə köçüb. ~ moved to = had to go into]] home |
+| Behaviour | calm, but barks at [[bicycles/bikes@that's bicycles#Əvvəl maşınlara da hürürdü, indi yox. ~ barks at = doesn't bark, except at]] |
+| Food | must not have [[milk/cheese@she mustn't have any milk#Mədəsi həssasdır. ~ must not = mustn't]] |
+| Price | £[[180#150 köhnə qiymətdir, yanvarda qalxıb.]] |
+== notes ONE WORD ONLY | Before the dog can be taken home
+- The whole family takes the dog for a walk
+- Somebody from the shelter visits the house and checks the [[fence#Hündürlüyü ən azı metr yarım olmalıdır. ~ checks = need to know that there's a proper]]
+- The caller has to [[repair/mend@you'd have to repair that first#Küncdəki boşluğu. Pişik oradan keçir.]] a gap behind the shed
+- He has to attend a free [[course#İki axşam. ~ free = doesn't cost anything]] about the behaviour of dogs
+- First meeting: [[Sunday@Could you make it Sunday#Şənbə günü çox qonaq olur, itlər əsəbiləşir.]] at ten
+- He should bring an old [[blanket#Yemək yox, ev iyi verən ədyal. ~ bring = bring that]]
+
+@@ Working on an island for the summer
+M=ge:Warden
+You will hear a warden speaking to a group of people who are going to work on an island for the summer.
+M: Hello, everybody. I'm Callum, I'm the head warden on Skerra, and from tomorrow you'll be living on a piece of rock with me, seven other people and 60,000 birds. So let me tell you a few things before you get on the boat, because once you're there, you're there.
+M: I'll begin with the crossing. It's officially two hours. The captain's been doing it for 26 years, and he'll look at the sea tomorrow at six and decide whether he goes. If he says no, please don't argue with him. Last June a group waited in the harbour for four days. So keep a book in your hand luggage, and don't book a flight for the day when you leave the island either. I can't tell you how many people have missed one.
+M: What surprises people most when they arrive isn't the wind, and it isn't the cold. They've been told about those. It's the noise. The birds never stop, not even at night, because it hardly gets dark. The first two nights you won't sleep. After that you won't hear them any more, and when you go home, you won't be able to sleep because it's too quiet.
+M: You're all here to do different jobs, but there's one thing that everybody does, and that's the visitors. We get up to 150 a day in July. They've got three hours, they've paid a lot of money, and they all want a photograph of a puffin. Your most important job is to make sure that they stay on the path. It isn't about keeping the place tidy. Puffins live in holes in the ground, just under the grass, and a person who steps off the path can break through and crush a nest without even noticing it.
+M: Now, there's no shop. There's a delivery every ten days, if the weather allows. We order together, we cook together, and everybody takes a turn. I've worked in places where each person had their own shelf in the fridge, and by August nobody was talking to anybody. So we share. If there's something that you can't live without, chocolate, coffee, whatever it is, buy it tonight, and hide it.
+M: And water. We collect rain, and that's all there is. In a dry summer it means one shower a week, two minutes long. I know what you're thinking. You'll be surprised how quickly you stop caring.
+--- 16
+M: Let me show you the buildings. There are only six of them, and most weren't built for what we use them for.
+M: You'll be sleeping in the old lighthouse keepers' house. It's the best building on the island, the walls are a metre thick. But please take your boots off at the door. That isn't about the dirt, it's about seeds. We've got plants on Skerra that don't grow anywhere else, and we don't want any new ones brought in on people's shoes.
+M: The lighthouse itself has been automatic since 1984. An engineer comes twice a year. You can't go in, much as I'd like to show you the view. I've got no key myself.
+M: The chapel's where we keep the instruments and the computers. It's the only place with a really dry roof. All the numbers that you write down outside have to be typed in there on the same evening. Not the next day. You'd be amazed at what people can't read in their own handwriting the next day.
+M: Then there's the boathouse. We call it the hospital. If you find an injured bird, take it there, put it in one of the boxes, and close the lid, because darkness calms it down. Then come and find Marit. Don't try to feed it, whatever you do.
+M: The hut on the north cliff is the one that you'll either love or hate. Two people stay there for three nights at a time to count the seabirds as they come in from the ocean. There's no electricity and no phone signal. We'll draw up a list for that. If you're afraid of heights, please tell me tonight, in private if you like, and your name won't be on it.
+M: And finally the old school. There were 11 children on Skerra once. These days it's for the visitors, there's a small exhibition in there. But on Friday nights it's ours. We push the glass cases against the wall, and somebody usually has a fiddle. You don't have to dance. But you'll find that you do.
+M: Right. The boat leaves at seven, if it leaves. Any questions?
+== mcq
+Q What does Callum say about the boat? >> he'll look at the sea tomorrow at six and decide whether he goes // Səyahət iki saatdır, amma kapitan qərar verir. ~ depends on the conditions = look at the sea ... and decide
++ Whether it sails depends on the conditions.
+- It always takes more than two hours.
+- It leaves the harbour at six o'clock.
+Q What do new workers find most surprising? >> It's the noise // Külək və soyuq barədə onlara əvvəldən deyilir. ~ sound = noise
++ the sound of the birds
+- the strong wind
+- the short nights
+Q Why must visitors stay on the path? >> a person who steps off the path can break through and crush a nest // ~ damage = crush
++ to avoid damage to the nests
+- to keep the island clean
+- to avoid getting injured
+Q Why do the workers share their food? >> by August nobody was talking to anybody // Səbəb pul və ya soyuducu deyil, münasibətlərdir. ~ good relations = nobody was talking to anybody
++ to keep good relations in the group
+- to save space in the fridge
+- to save money
+Q What does Callum advise people to buy? >> If there's something that you can't live without // ~ favourite = can't live without
++ some favourite food for themselves
+- a supply of water
+- food for the first ten days
+== match | What does Callum say about each building? Choose FIVE answers from the box.
+the keepers' house = You must take care not to bring in plants. >> we don't want any new ones brought in on people's shoes // Ayaqqabını palçığa görə yox, toxumlara görə çıxarırlar. ~ plants = seeds
+the chapel = Work must be done there on the same day. >> have to be typed in there on the same evening // ~ on the same day = on the same evening
+the boathouse = Animals must be kept in the dark. >> close the lid, because darkness calms it down // ~ in the dark = darkness
+the hut on the north cliff = Some people should not go there. >> If you're afraid of heights, please tell me tonight // ~ some people = afraid of heights
+the old school = It is used for social events. >> But on Friday nights it's ours // ~ social events = fiddle, dance
+x: It is dangerous when it rains.
+x: You need to ask Callum for the key.
+
+@@ Robots in a care home
+W=he:Lena, M=le:Marcus
+You will hear two students, Lena and Marcus, discussing an article about robots in a home for elderly people.
+W: Have you read the article about the robots? The one for Thursday's seminar.
+M: Twice. I didn't expect to like it, and I did. I'd thought that it'd be one of those pieces about how machines are going to take all our jobs.
+W: So had I. It's much more careful than that. OK, let's go through it, because we've got to start the discussion. They put a robot that looks like a baby seal into a care home in Denmark, for a year.
+M: And it reacts when you stroke it. It moves its head, it makes little sounds. What do you think of the fact that it was a seal?
+W: I'd wondered about that! Apparently, they'd tried a cat first, in an earlier study, and people were disappointed. Everybody knows how a real cat behaves. Hardly anyone's ever held a seal, so nobody notices what's wrong.
+M: That's clever. So what did they find? The headline result was that people took less medicine.
+W: That's what got into the newspapers, yes. But look at the table on page nine. The difference was tiny, and it'd disappeared after six months. The authors say so themselves. For me, the important result was a different one. The residents talked more. And not to the seal. To each other.
+M: Because it gave them something to talk about.
+W: Exactly. Somebody would have it on their lap, and somebody else would come over. It was like having a dog in the park.
+M: And then there's the question of whether it's honest. That's where I got stuck. Some of the people had dementia, and they believed that it was alive. Isn't that a kind of lie?
+W: The nurses didn't agree about that either. Some of them told everybody that it was a machine, and some of them just said nothing. What do you think?
+M: I'd have said that you should never let somebody believe a thing that isn't true. But then there was that woman, on page 14, who knew perfectly well that it was a robot, and she said, "I know what it is, and I like it anyway." She made me think again. Perhaps it's us who've got the problem.
+W: I thought that that was the best sentence in the whole article.
+--- 25
+M: What about the weak points? We ought to have a few.
+W: Well, it was one care home, with 31 people. That's always the first thing that people say, and I think it's a bit boring. Everybody'll see that for themselves.
+M: Then what about who paid for it? I looked that up. Half of the money came from the company that makes the seal.
+W: No! Does it say that anywhere?
+M: In very small print, on the last page. It doesn't mean that the results are wrong. But they should've mentioned it at the beginning.
+W: We've got to bring that up. And there was something else that bothered me. They asked the nurses, and the families, and they measured all kinds of things. But they hardly ever asked the residents themselves. There are just four short quotations.
+M: That's true. I hadn't noticed. It's a study about old people with hardly any old people in it.
+W: How are we going to start the discussion, though? If we just ask what everybody thinks, there'll be silence. You know what it's like on Thursdays.
+M: We could show the film of the seal.
+W: Everybody's seen it. I was thinking of something different. We could ask them to imagine that it's their own grandmother, and that the home's sent them a letter asking for permission. Yes or no. They've got to write it down before anybody speaks.
+M: That's good, because then they can't just agree with the first person. And at the end we ask them again, and see whether anybody's changed their mind.
+W: Perfect. Then we'll need two or three questions for the middle part. One about honesty, that's clear.
+M: One about money. A seal costs about £5,000. That's what you'd pay a nurse for two months. So is it instead of a nurse, or as well as a nurse? In the article nobody lost their job, but what if everybody starts buying them?
+W: That's a strong one. They'll all have an opinion on that. Will you do it?
+M: Sure. And you do the one about honesty. Shall we give them something to read? There's that short reply by a philosopher.
+W: I found that very hard to follow. I'd leave it out, to be honest. Let's use the reports from the night staff instead. They're only a page, and they're rather moving.
+M: OK. I'll make copies. How many are we, 16?
+W: 18, with the two who've just joined. When shall we meet? I'd like to go through it once more before Thursday.
+M: Wednesday's no good for me, I'm working. Tomorrow, after the lecture?
+W: Fine. I'll book one of the small rooms, the café's always so loud.
+== mcq
+Q What did Marcus expect before he read the article? >> I'd thought that it'd be one of those pieces about how machines are going to take all our jobs // ~ familiar argument = one of those pieces
++ that it would repeat a familiar argument
+- that he would find it interesting
+- that it would be difficult to follow
+Q Why did the researchers use a robot that looked like a seal? >> Hardly anyone's ever held a seal, so nobody notices what's wrong // Pişiklə əvvəl sınaq olub və insanlar məyus olub. ~ do not know = hardly anyone's ever held
++ People do not know how a real one behaves.
+- It was cheaper than a cat.
+- Elderly people had asked for it.
+Q Which result does Lena consider the most important? >> The residents talked more. And not to the seal. To each other. // Dərman fərqi kiçik idi və altı aydan sonra itdi. ~ contact = talked ... to each other
++ There was more contact between the residents.
+- The residents needed less medicine.
+- The nurses had more free time.
+Q How did the woman on page 14 influence Marcus? >> She made me think again // ~ doubt = think again
++ She made him doubt his own opinion.
+- She confirmed what he had always believed.
+- She made him feel sorry for the residents.
+== multi
+Q Which TWO weak points do the students want to mention? >> Half of the money came from the company that makes the seal // 31 nəfər olması "darıxdırıcı" irad sayılır.
++ The company behind the product helped to pay for the study. >> Half of the money came from the company that makes the seal
++ The residents' own views were not collected properly. >> they hardly ever asked the residents themselves
+- The number of residents was too small.
+- The study did not last long enough.
+- The nurses had not been trained.
+== flow ONE WORD AND/OR A NUMBER | Plan for the discussion
+- Everybody imagines that a care home has sent a [[letter#Ev icazə istəyir. ~ imagines = imagine that it's their own grandmother]] about their own grandmother and writes down "yes" or "no"
+- Lena leads a discussion about honesty, and Marcus compares the price of the robot with the pay of a [[nurse@That's what you'd pay a nurse#£5,000 iki aylıq maaşdır. ~ pay = what you'd pay]]
+- The group reads the [[reports@Let's use the reports#Filosofun cavabı çətindir, onu çıxarırlar. ~ reads = let's use]] of the night staff; Marcus makes [[18@18, with the two who've just joined#16 deyil: iki nəfər yeni qoşulub.]] copies
+- Everybody answers the first question again
+
+@@ How cold changed the world
+W=al:Lecturer
+You will hear part of a lecture about the history of refrigeration.
+W: Good morning. When people are asked to name the invention that's changed our lives the most, they'll say the computer, or the car, or electric light. Hardly anybody mentions the one that's humming in the corner of every kitchen. So today I'd like to make a case for cold.
+W: Before there were machines, cold was something that you had to collect. In Persia, more than 2,000 years ago, people were already building large domes of mud brick in the desert, with deep holes under them, in which ice from the winter lasted until the summer. But it was always a luxury. The first person who turned it into a real business was a young man from Boston, called Frederic Tudor. In 1806, he filled a ship with ice from a pond near his home and sent it to the Caribbean. People laughed at him, and at first they were right. The ice arrived, but nobody there knew what to do with it. So he changed his plan. He gave it away to the owners of bars for a year, for nothing, until their customers wouldn't drink anything warm any more. Then he sent them a bill.
+W: The secret of his success wasn't the ice at all. It was sawdust, which the timber factories of New England were throwing away. If you packed the ice in that, two-thirds of it survived a journey of four months, even to India. By 1850, ice was the second largest export of the United States by weight, after cotton.
+W: What ended the trade wasn't a better idea, to begin with, but dirt. As the cities grew, the ponds and rivers became polluted, and in the 1880s doctors showed that people were getting ill from the ice in their drinks. Machines for making ice had existed for 30 years by then, but they'd been expensive and rather dangerous. Now there was a reason to buy one. The first big customers weren't butchers, as you might think, but breweries. They could now make beer all through the year.
+W: The greatest effect, though, was on where our food comes from. In 1882 a ship called the Dunedin left New Zealand with nearly 5,000 frozen sheep. The journey to London took 98 days. At one point the captain noticed that the air wasn't moving properly below deck, so he crawled into the pipes himself to repair them, and almost froze to death. But the meat arrived in perfect condition, and all but one of the animals could be sold. For New Zealand, it changed everything. Until then it had sold wool. Farmers in England, on the other hand, lost a third of their income within a few years.
+W: In the home it all came much later. The early refrigerators cost more than a car, and they used gases that were poisonous. In 1930 a new gas was introduced, called Freon, which was supposed to be completely safe. The chemist who developed it even breathed it in, in front of an audience, and blew out a candle with it. It was 50 years before anyone understood that it was destroying the ozone layer. It's been banned since 1987, and that's still the most successful environmental agreement in history.
+W: And what did the refrigerator do to us? We shop once a week, and not every day. We eat strawberries in January. Our kitchens are in a different place, by the way. They used to be on the north side of the house, for good reasons. And here's something less obvious: our stomachs are healthier. Before 1930, stomach cancer was the most common cancer in many countries. To make meat last, people used to put enormous amounts of salt on it. When they stopped, the numbers went down, and they've been going down ever since.
+W: There's a darker side as well. You might expect that people who own a fridge throw away less food. In fact it's the other way round. In rich countries we waste about a third, and most of that's in private homes. A cold shelf gives us the feeling that there's plenty of time. In poor countries they lose about as much, but there it's lost on the way to the market, because there are no cold trucks.
+W: So for much of the world, the next step isn't a new invention at all. In Nigeria, there are now small cold rooms next to village markets, which run on sunlight. A farmer pays for each box, about the price of a cup of tea for a day. That way tomatoes last for three weeks, not two days. Frederic Tudor would've liked that. He always said that people didn't know what they needed until it was in front of them.
+== notes ONE WORD ONLY | A history of cold
+## The ice trade
+- Tudor first gave ice free of charge to people who owned [[bars#Bir il pulsuz verdi ki, müştərilər isti içki içməsin. ~ free of charge = for nothing]]
+- On long journeys the ice was kept in [[sawdust#Uğurunun sirri buz yox, taxta tullantısı idi. ~ kept in = packed the ice in]]
+- The trade came to an end because the water was [[polluted/dirty@the ponds and rivers became polluted#Yaxşı fikir yox, çirk səbəb oldu. ~ came to an end = what ended the trade]]
+- The first important buyers of ice machines were [[breweries#Qəssablar yox: "weren't butchers, as you might think". ~ buyers = customers]]
+## Food from far away
+- Before frozen meat was exported, New Zealand mainly sold [[wool#"Until then it had sold wool". ~ mainly = until then]]
+## In the home
+- The inventor of Freon used it to put out a [[candle#Qazın təhlükəsiz olduğunu göstərmək üçün. ~ put out = blew out]] in public
+- Stomach cancer became less common because people ate less [[salt#Ət qalsın deyə duzlayırdılar. ~ became less common = the numbers went down]]
+## Food waste
+- In rich countries, most food is wasted in private [[homes#Dolab bizə "vaxt çoxdur" hissi verir.]]
+- In poor countries, food is lost because there are no cold [[trucks#Bazara gedən yolda itir.]]
+- In Nigeria, cold rooms next to markets are powered by [[sunlight#"Which run on sunlight". ~ are powered by = run on]]

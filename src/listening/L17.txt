@@ -22,7 +22,7 @@ M: One child seat. Fine. And the address, please?
 W: It's 34 Lindon Avenue. That's L-I-N-D-O-N.
 M: With an I? Not Lyndon with a Y?
 W: That's right, with an I.
---- 7
+--- 6
 M: And your name?
 W: Carol Hadley. H-A-D-L-E-Y.
 M: Thank you. Is there anything that the driver should know? Is it easy to find?
@@ -63,7 +63,7 @@ S: During the war they couldn't get sugar. A lot of companies like this one went
 S: The company still belongs to the family. We've had offers from the big international firms, as you'd imagine. The answer's always been the same. The present director, who's Mary's great-grandson, says that if we grew any bigger we'd have to use machines for the decoration. And he wants every chocolate to be finished by hand.
 S: We buy our beans directly from 26 farms in Ghana. We pay them about a fifth more than the market price. It's partly because we think it's fair, but it's also good for us. Farmers who earn a decent living can afford to take their time, and the longer the beans are dried in the sun, the better the taste.
 S: Now, before we go in. You'll need to wear a white coat, and one of these rather attractive hats. Take off your watches and rings, please, and leave them in a locker. You can keep your phones, but no videos. I'm sorry about that. One of our machines was built for us and nobody else has one like it.
---- 16
+--- 15
 S: So let me explain how chocolate's made, and then you'll understand what you're looking at.
 S: When the beans arrive, they've already been dried. The first thing we do is clean them. You'd be surprised at what we find: stones, bits of wood, and once a gold tooth.
 S: Then they're roasted. It's the most important moment of all. We do it at a low temperature, for about half an hour. Our roaster, Mr Ansah, doesn't use a clock. He listens. The beans make a cracking noise when they're ready.
