@@ -2,7 +2,7 @@ import { day, addDays, uid } from './util.js';
 
 const DEF = {
   set: { key: '', key2: '', model: '', theme: 'auto', target: 7.5, exam: '', name: '', newWords: 15, voice: 'en-GB', rate: 1, size: 18 },
-  hist: [], stats: {}, errors: [], cards: {}, notes: [], draft: {}, log: {}, essays: [], talks: [], chat: [], gen: [], tr: {}, seen: {}, read: {}, done: {}, why: {}, heard: {}, level: '', mock: null, plan: {}, gram: {}
+  hist: [], stats: {}, errors: [], cards: {}, notes: [], draft: {}, log: {}, essays: [], talks: [], chat: [], gen: [], tr: {}, seen: {}, read: {}, done: {}, why: {}, heard: {}, level: '', mock: null, plan: {}, gram: {}, voc: {}, vsize: []
 };
 export const S = structuredClone(DEF);
 

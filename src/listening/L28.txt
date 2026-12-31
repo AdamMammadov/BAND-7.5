@@ -1,0 +1,202 @@
+# L28 | A broken washing machine, a library plan, handwriting and the octopus
+@@ Reporting a broken washing machine
+W=ko:Agent, M=da:Customer
+You will hear a man telephoning a company about his washing machine.
+W: Brightwell customer service. This is Nadia. How can I help?
+M: Hello. My washing machine's broken down, and I'd like somebody to come and have a look at it.
+W: I'm sorry to hear that. Can I take your name, please?
+M: It's Robert Tansley. T-A-N-S-L-E-Y.
+W: Thank you, Mr Tansley. And have you got the model number? It's on a little sticker inside the door.
+M: Hold on. Yes, it says WX 750.
+W: WX 750. And when did you buy it?
+M: About three years ago. No, I'll tell you exactly, I've got the receipt here. It was in March 2023.
+W: That's good news for you, because this model's got a guarantee of five years. So you won't have to pay for the repair.
+M: Oh, excellent. I was afraid that it'd be a new machine.
+W: And what seems to be the problem?
+M: Well, it fills with water, and it turns, but it doesn't empty at the end. So I'm left with a machine full of wet clothes and dirty water.
+W: Does it make any noise?
+M: There's a kind of humming. It used to be quiet.
+W: It's probably the pump. It often is. Has anybody left something in a pocket? A coin, or a button?
+M: I've got three children, so I wouldn't be surprised.
+--- 6
+W: Now, let me find you an engineer. Where do you live?
+M: At 9 Orchard Close, in Penfold.
+W: We've got somebody in your area on Tuesday and on Thursday.
+M: Tuesday's no good, I'm at work all day. Thursday, please. In the morning, if that's possible.
+W: He could be with you between 10 and 12.
+M: That's perfect.
+W: He'll send you a text message when he's on his way. Could you give me your mobile number?
+M: It's 07700 900 316.
+W: Lovely. Now, before he comes, could you do two things? First, please take the clothes out, if you can open the door.
+M: I can't. It's locked.
+W: Then switch the machine off at the wall, and wait for ten minutes. It'll unlock by itself. But put some towels on the floor first.
+M: I'd have learnt that the hard way.
+W: Everybody does, once. And the second thing is, he'll need space to work. He has to pull the machine out, so if there's anything in front of it, please move it.
+M: There's a table. I'll move that.
+W: Is there anybody else in the building who might be affected? If you live in a flat, we have to turn the water off for a short time.
+M: No, it's a house. But I've got a dog. She's friendly, but she doesn't like men with bags.
+W: Then perhaps she could stay in the garden.
+M: I'll make sure of that.
+W: Is there anything else?
+M: Yes. If he can't repair it, what happens then?
+W: We'd give you a new one. Not the same model, because we don't make it any more, but one that's just as good. And there's no charge for delivery.
+M: I almost hope that he can't repair it.
+W: I didn't hear that, Mr Tansley.
+== form ONE WORD AND/OR A NUMBER | Brightwell: repair request
+| Name | Robert [[Tansley#Hərf-hərf: T-A-N-S-L-E-Y.]] |
+| Model | WX [[750#Model nömrəsi: hərflər və rəqəm ayrı-ayrı deyilir.]] |
+| Date of purchase | [[March#"three years ago" dəqiq deyil, qəbzdə yazılan: "in March 2023". ~ Date of purchase = when did you buy it]] 2023 |
+| Guarantee | [[5/five@this model's got a guarantee of five years#Üç il əvvəl alıb, zəmanət isə beş ildir.]] years |
+| Fault | does not empty; probably a problem with the [[pump#"It's probably the pump. It often is."]] |
+== notes ONE WORD AND/OR A NUMBER | Visit by the engineer
+- Day: [[Thursday#Çərşənbə axşamı işdədir: "Tuesday's no good".]], between 10 and 12
+- The engineer will send a [[text#"He'll send you a text message when he's on his way".]] before he arrives
+- To open the door: switch off, wait ten [[minutes#"wait for ten minutes. It'll unlock by itself".]]
+- Move the [[table#Mühəndisə yer lazımdır, maşının qabağında masa durur.]] that stands in front of the machine
+- Keep the dog in the [[garden#"perhaps she could stay in the garden".]]
+
+@@ The new city library
+S=sa:Librarian
+You will hear a librarian welcoming visitors to a new city library.
+S: Good morning, everybody, and welcome to the new Central Library. We opened on Monday, so you're some of our very first visitors. My name's Joanna Pike.
+S: You may have read about us in the paper. There was a lot of argument about this building. It cost 18 million, and people asked why anybody needs a library when everything's on the internet. I'd ask them to come here on a wet Tuesday. Yesterday 1,900 people walked in, and only one in four of them borrowed a book. The others came to work, to meet somebody, to use a computer, or just to be warm. That's what a library is today.
+S: The architects did something unusual. Before they drew a single line, they spent two weeks in the old library, and they watched where people sat. And they noticed that nobody likes a big table in the middle of a room. Everyone looks for a corner, or a window. So this building's got 94 corners. I haven't counted them. They told me.
+S: A few things have changed. You don't need a card any more. Your phone will do, or just your name and your date of birth. You can keep a book for four weeks, and if nobody else wants it, it's renewed automatically. And there are no more fines. We found that people who owed us two pounds were so ashamed that they never came back, and they kept the book as well. Since we stopped, more books have been returned, not fewer.
+S: We do have one rule, and it's about food. You can drink coffee anywhere you like. But please don't eat near the books. It isn't the crumbs that we mind. It's the mice.
+--- 16
+S: Now, let me show you where things are. Here's the plan. You've come in through the main entrance, at the bottom, and the desk's right in front of you.
+S: If you've got children with you, you'll want to know where the children's library is. It's as far from the quiet areas as we could put it. Turn right when you come in, and it's in the bottom corner on that side. You'll hear it before you see it.
+S: The quiet study room is at the opposite end, diagonally. So it's in the top corner on the left. There are 60 places, and phones have to be switched off, not just silent.
+S: The café's in the middle of the building. It's that round space behind the desk, with a glass roof above it. The coffee's good, and it's a pound cheaper than across the road.
+S: Many of you will be interested in the local history room. We've got maps, photographs and newspapers that go back to 1790. It's halfway up the building, on the right-hand side. You have to ask at the desk for the key.
+S: And then there's something that we're very proud of, the workshop. You can use a 3D printer there, or a sewing machine, and there's somebody who'll show you how. It's at the very top of the plan, in the centre, between the two corner rooms.
+S: The room on the left there, by the way, halfway up, is for the staff. So if you see somebody asleep in there, that's me.
+== mcq
+Q What does Joanna say about yesterday's visitors? >> only one in four of them borrowed a book // Qalanlar işləmək, görüşmək, isinmək üçün gəlib. ~ Most did not come for books = only one in four borrowed a book
++ Most of them did not borrow a book.
+- Most of them used a computer.
+- There were fewer of them because of the weather.
+Q What does Joanna say about the money spent on the building? >> That's what a library is today // Sual ümumi mövqeyi soruşur: tənqidə cavab olaraq kitabxananın çoxlu istifadəsini göstərir. ~ useful in many ways = to work, to meet somebody, to use a computer
++ It is justified, because a library has many uses.
+- It would be better spent on computers.
+- It was less than people think.
+Q What did the architects learn from watching people? >> Everyone looks for a corner, or a window // Otağın ortasındakı böyük masanı heç kim sevmir.
++ People prefer to sit at the edge of a room.
+- People like to sit together at large tables.
+- People need more light than they had.
+Q What happened when the library stopped asking for fines? >> more books have been returned, not fewer // Cərimədən utananlar qayıtmırdı, kitab da itirdi. ~ brought back = returned
++ More people brought their books back.
+- The library lost a lot of money.
+- People kept their books for longer.
+Q What is not allowed in the library? >> But please don't eat near the books // Kofe hər yerdə olar, yemək kitabların yanında olmaz.
++ eating next to the books
+- drinking coffee outside the café
+- using a phone as a card
+== map library | Label the plan below. Choose the correct letter, A-H.
+children's library = G >> Turn right when you come in, and it's in the bottom corner on that side // Girişdən sağa, aşağı künc: G.
+quiet study room = A >> it's in the top corner on the left // Uşaq bölməsinin diaqonalı: yuxarı sol: A.
+café = H >> It's that round space behind the desk // Ortadakı dəyirmi yer: H.
+local history room = E >> It's halfway up the building, on the right-hand side // Sağ tərəfin ortası: E. Solun ortası işçilər üçündür.
+workshop = B >> It's at the very top of the plan, in the centre, between the two corner rooms // Ən yuxarı, mərkəz: B.
+
+@@ A presentation on handwriting
+A=no:Hannah, B=er:Dev, T=ge:Mr Lang
+You will hear two students called Hannah and Dev talking to their tutor about a presentation on handwriting.
+T: So, you two are doing handwriting. Is it still worth learning? What's your answer?
+A: When we started, I'd have said no. I haven't written more than a birthday card for years. But I've changed my mind.
+T: What changed it?
+A: There was a study with small children, five-year-olds, who couldn't read yet. One group learned letters by typing them, and the other by writing them. And afterwards they looked at their brains. Only the ones who'd written them used the areas that we use for reading.
+T: And why is that, do you think?
+B: The professor who did it says that it's because the children's letters were so bad. Every time that you write an A, it looks a bit different. So you learn what an A really is. On a keyboard it's always the same.
+T: That's a lovely idea. The mess is what teaches you.
+B: But I don't think that we should say it's better in every way. I type three times as fast as I write. If I had to write an essay by hand, I'd be thinking about my hand and not about the essay.
+T: That's a good point, and there's research to support you. Children who write slowly write worse stories. They forget what they wanted to say.
+A: Then there's the famous study about students in lectures. The ones who took notes on paper remembered more than the ones with a laptop.
+T: Ah. Be careful with that one. Do you know what happened when others repeated it?
+A: No?
+T: They found a much smaller effect. Two teams tried, and one of them found nothing at all.
+B: But it's in every newspaper article!
+T: Of course it is. It's what people would like to believe. I'm not saying that you should leave it out. Tell the whole story, and it'll be the best part of your talk.
+A: What we'd like to do is to test it ourselves. We could do it with the audience.
+T: How?
+A: One half writes, and the other half types. We read them a short text, and at the end of our talk we ask them five questions.
+T: That's fun. But don't take it too seriously. You'll have 20 people in the room.
+B: No, we'll say that it's a game.
+--- 27
+T: Now, have you got everything that you need?
+B: Nearly. I'm still waiting for the pictures. We'd like to show how one person's handwriting changes in a lifetime. My grandmother's got all her school books, and she's going to scan some pages for us.
+T: That'll be charming. What about the history? You said that you'd talk about pens.
+A: We've cut that. It was interesting, but it had nothing to do with our question.
+T: Good. That's always the hardest thing to do. And how long is it now?
+A: 14 minutes. And you gave us 15.
+T: Then it's too long. People always speak more slowly than they think. Get it down to 12.
+B: We could leave out the part about other countries. In Finland, schools have stopped teaching joined-up writing.
+T: No, keep that. It's the only part that shows what a government can do about it. I'd shorten the beginning. You take three minutes to tell us what you're going to tell us.
+A: OK. We'll do that. And should we bring a handout?
+T: One page. And I'll give you an idea. Write it by hand.
+== mcq
+Q What did the study of five-year-olds show? >> Only the ones who'd written them used the areas that we use for reading // Yazan uşaqların beynində oxu sahələri işləyib. ~ prepares for reading = used the areas that we use for reading
++ Writing letters by hand prepares children for reading.
+- Children learn faster with a keyboard.
+- Children should not learn letters before the age of five.
+Q Why is it useful that children's letters are not perfect? >> So you learn what an A really is // Hər dəfə fərqli olur, uşaq hərfin mahiyyətini öyrənir.
++ They learn which features of a letter are important.
+- They have to repeat them more often.
+- They get more help from the teacher.
+Q What is Dev's opinion about typing? >> If I had to write an essay by hand, I'd be thinking about my hand and not about the essay // Sürət fikirləşməyə imkan verir. ~ concentrate on the content = thinking about the essay
++ It allows him to concentrate on the content.
+- It makes his essays longer than they should be.
+- It is harder to learn than handwriting.
+Q What does Mr Lang say about the study of students in lectures? >> They found a much smaller effect // Təkrarlayanlar demək olar effekt tapmayıb. ~ not confirmed = found nothing at all
++ Its result was not confirmed by others.
+- It should not be mentioned.
+- It was done with too few students.
+Q What will the students do with the audience? >> One half writes, and the other half types // Kiçik oyun-təcrübə: sonda beş sual verəcəklər.
++ They will carry out a small experiment.
+- They will ask them about their habits.
+- They will show them how to take notes.
+Q What does Mr Lang think about the plan for the audience? >> But don't take it too seriously. You'll have 20 people in the room // 20 nəfər elmi nəticə üçün azdır: oyun kimi yaxşıdır. ~ prove = take it too seriously
++ It is enjoyable, but it cannot prove anything.
+- It will take too much time.
+- It should be done before the talk.
+== multi
+Q Which TWO things does Mr Lang advise the students to do? >> I'd shorten the beginning // Girişi qısaltmaq birinci, əl ilə yazılmış vərəq ikinci məsləhətdir. Finlandiya hissəsini saxlamağı deyir.
++ make the introduction shorter >> I'd shorten the beginning
++ write the handout themselves with a pen >> Write it by hand
+- leave out the part about Finland
+- add more about the history of pens
+- find some better pictures
+== multi
+Q Which TWO things do the students still have to do? >> Nearly. I'm still waiting for the pictures // Şəkillər hələ gəlməyib, danışıq isə 14 dəqiqədir, 12-yə endirilməlidir. ~ receive = still waiting for
++ receive some material from a relative >> My grandmother's got all her school books, and she's going to scan some pages for us
++ reduce the length of the talk >> Get it down to 12
+- ask for permission to use a photograph
+- choose a topic for the second half
+- read a study from Finland
+
+@@ Lecture: the intelligence of the octopus
+L=ge:Lecturer
+You will hear part of a lecture about the intelligence of the octopus.
+L: Good morning. When we look for intelligence in animals, we usually look at our relatives, at apes, or at least at mammals. Today I want to talk about an animal whose last common ancestor with us lived about 600 million years ago, and was probably a small flat worm. The octopus is as close as we'll ever come to meeting an alien.
+L: Let's start with the body. It's got three hearts, and its blood is blue, because it contains copper instead of iron. It hasn't got a single bone. The only hard part is its beak, which looks like a parrot's. That means that an octopus of 20 kilos can get through a hole that's no bigger than a coin. People who keep them in aquariums have learnt this in the unpleasant way. In 2016 an octopus called Inky left his tank in New Zealand at night, walked across the floor, and went down a pipe that led to the sea. He was never seen again.
+L: It's got about 500 million nerve cells, as many as a dog. But only a third of them are in its head. The rest are in its arms. Each arm can taste, touch and even make decisions by itself. If you cut one off, it'll still avoid something painful. So when an octopus looks for food in a hole, the brain only gives the general order, and the arm works out the details. Some scientists ask whether there's one mind in there, or nine.
+L: Now, what can it do? It can open a jar from the outside, and from the inside as well. It can find its way through a maze. In Indonesia, divers filmed octopuses that carried the two halves of a coconut with them, and shut themselves in when they were in danger. That's the use of a tool, and we used to think that only a few birds and mammals were capable of it. They also recognise people. In one laboratory, there was an octopus that disliked a certain member of staff. Every time she walked past, it shot water at the back of her neck. It never did that to anybody else.
+L: And they play. In Seattle, scientists gave them an empty bottle. Most of them lost interest when they found out that it wasn't food. But two of them blew it to the other end of the tank with a jet of water, so that the current brought it back, and they did it again and again, more than 20 times. That's just what a child does with a ball.
+L: And here's the riddle. Intelligent animals usually have two things in common. They live long, and they live in groups. Think of elephants, or of ourselves. An octopus lives alone, and most kinds live for only one or two years. The mother stops eating when she's laid her eggs. She protects them, and she dies when they hatch. So nobody ever teaches a young octopus anything. Why would nature build such an expensive brain, for such a short life?
+L: The best answer that we have is the shell. The ancestors of the octopus had one, like a snail. About 140 million years ago they lost it. It made them fast, and it allowed them to hunt in new places. But it also meant that they were a soft piece of meat in a sea that was full of teeth. They could only survive if they were clever. So its intelligence, perhaps, didn't come from friendship, as ours did. It came from fear.
+L: This has practical consequences. Since 2022, British law has recognised that octopuses can feel pain. At the same time a company in Spain is planning the first octopus farm. As you can imagine, there've been protests, and you'll find the arguments of both sides on your reading list.
+== notes ONE WORD ONLY | The octopus
+## Body
+- Its blood is blue because there is [[copper#Bizdə dəmir, onda mis: "copper instead of iron".]] in it
+- The only hard part of its body is the [[beak#"The only hard part is its beak", tutuquşununki kimi.]]
+- Most of its nerve cells are in the [[arms#Üçdə biri başdadır, "The rest are in its arms". ~ Most = The rest (üçdə iki)]]
+## Behaviour
+- In Indonesia, octopuses used the shell of a [[coconut#İki yarısını gəzdirib təhlükədə içinə girirdilər: alət istifadəsi.]] for protection
+- One octopus attacked a member of staff with [[water#"it shot water at the back of her neck".]]
+- Two octopuses played with a [[bottle#Boş butulkanı su axını ilə o başa göndərirdilər. "Ball" isə uşaqla müqayisədir.]]
+## A riddle
+- Unlike other intelligent animals, they do not live in [[groups#Ağıllı heyvanlar uzun yaşayır və qrupla yaşayır, ahtapot isə tək. ~ do not live in groups = lives alone]]
+- The mother dies when the [[eggs#Yumurtalar çatlayanda ölür: "she dies when they hatch". ~ open = hatch]] open
+- Their ancestors lost their [[shell#"The best answer that we have is the shell": müdafiəsiz qalıb ağıllı olmalı idilər.]], so they needed intelligence
+## Today
+- British law accepts that they can feel [[pain#"British law has recognised that octopuses can feel pain". ~ accepts = has recognised]]

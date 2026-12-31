@@ -1,0 +1,195 @@
+# L30 | House-sitting, a walk with bats, the placebo effect and land from the sea
+@@ Joining a house-sitting agency
+W=al:Manager, M=pu:Applicant
+You will hear a man telephoning an agency which finds people to look after houses.
+W: Homewatch, good morning. This is Patricia.
+M: Hi, I'm calling about house-sitting. I've read that you look for people who stay in somebody's house while they're away. Is that right?
+W: That's right. Our clients go on holiday, and you live in their house, water the plants, and very often look after a pet.
+M: That sounds ideal. I can work anywhere.
+W: That's just the kind of person that we like. Let me take some details. What's your name?
+M: Nathan Kershaw. K-E-R-S-H-A-W.
+W: And how old are you, Nathan? I have to ask, because our insurance only covers people over 25.
+M: I'm 34.
+W: Good. And what do you do?
+M: I'm a translator, so all I need is a table and a laptop.
+W: Do you smoke?
+M: No. I gave up two years ago.
+W: And are you happy to look after animals?
+M: I love dogs. Cats are fine too. But I'm not keen on snakes.
+W: I can't say that we get many of those. We did have a parrot last year. The sitter said that by the end of the week it was speaking with his accent.
+M: A parrot would be fun.
+W: And have you got a car? Many of our houses are in the country.
+M: I haven't. I've got a bicycle.
+W: I'll write that down. There are some in towns as well.
+--- 6
+W: Now, let me explain how it works. Each job's at least one week. The longest that we've ever had was seven months.
+M: And what do you pay?
+W: It's £15 a day, and £5 more if there's a dog, because you have to take it out. You won't get rich, but you don't pay any rent, and the clients leave you food for the first day.
+M: That's fair. Are there any rules?
+W: A few. The most important one's that you can't leave the house empty for more than three hours in the day, and you've got to sleep there every night. That's what the client's paying for.
+M: OK. Can I have visitors?
+W: Not without asking the client. Some of them don't mind. And please don't move the furniture. You'd be surprised how many people do.
+M: I promise. And what do you need from me?
+W: Your passport, and two references. One of them should be from a landlord, if possible.
+M: I've had the same landlord for six years. He'll write me something nice.
+W: And then there's a training day. We show you what to do if a pipe bursts, or if the alarm goes off. It's on the last Saturday of the month, in our office in Leeds.
+M: This month? That's the 28th?
+W: That's right. It starts at 10. Lunch is included, and it's free.
+M: I'll be there. And when could I get my first job?
+W: Probably in June. We've got a lady with two old cats who's going to Canada for three weeks. She lives in York, five minutes from the station, so you wouldn't need a car.
+M: That sounds perfect.
+W: The only problem's that one of the cats needs a tablet every morning. Have you ever given a tablet to a cat?
+M: No. Is it difficult?
+W: You'll have three weeks to practise.
+== form ONE WORD AND/OR A NUMBER | Homewatch: new sitter
+| Name | Nathan [[Kershaw#Hərf-hərf: K-E-R-S-H-A-W.]] |
+| Age | [[34#25 sığorta üçün alt hədddir, onun yaşı isə 34-dür.]] |
+| Job | [[translator#"I'm a translator, so all I need is a table and a laptop".]] |
+| Animals | dogs, cats, birds, but no [[snakes#"I'm not keen on snakes". ~ no = not keen on]] |
+| Transport | has a [[bicycle/bike#Maşını yoxdur: "I haven't. I've got a bicycle".]] |
+== notes ONE WORD AND/OR A NUMBER | How it works
+- Pay: £15 a day, more if there is a [[dog#İti gəzdirmək lazımdır, ona görə £5 əlavə.]]
+- The house must not be empty for more than [[3/three@for more than three hours in the day#Gündüz üç saat, gecə isə mütləq orada yatmalısan.]] hours during the day
+- One reference should be from a [[landlord#Altı ildir eyni ev sahibi var.]]
+- Training: 28th, at the office in [[Leeds#"in our office in Leeds", York isə ilk işin yeridir.]]
+- First job: looking after two cats in York for a client who is going to [[Canada#"a lady with two old cats who's going to Canada for three weeks".]]
+
+@@ A walk with bats
+S=no:Guide
+You will hear a guide talking to a group at the start of an evening walk.
+S: Good evening, everybody, and well done for finding us in the dark. I'm Dr Amy Sutton, and I've been studying bats for 14 years. Tonight we'll walk about two kilometres along the river, and with a bit of luck we'll meet at least four different kinds.
+S: Before we go, let me get rid of a few stories. Bats aren't blind. They see about as well as you do. They won't fly into your hair, whatever your grandmother told you. In all these years it's happened to me exactly once, and I'm fairly sure that the bat was more shocked than I was. And they don't drink blood, at least not here. There are three kinds that do, in South America, and they prefer cows.
+S: What our bats eat is insects. The smallest one, the pipistrelle, weighs no more than a one-pound coin, and it eats up to 3,000 midges in a night. So if you've ever sat in a garden by the river, and not been bitten, you know who to thank. Farmers have understood this. It's been worked out that in the United States bats save them more than 3 billion dollars a year, because they need less poison.
+S: How do they find something so tiny in the dark? They shout. They make sounds that are as loud as a fire alarm, but so high that we can't hear them, and then they listen for the echo. That's what these little boxes are for. Everyone will get one. They turn the sound into something that you can hear. If it goes "tick, tick, tick", the bat's looking around. If it suddenly goes "brrrr", it's just caught its supper.
+S: I'm sorry to say that they're in trouble. In the last hundred years we've lost most of them. Part of the reason's that there are fewer insects. But the main one's simply that they've got nowhere to live. They used to sleep in old barns, in church towers, and under loose tiles. We've made our houses warm and dry, and we've closed every hole. That's good for us, and it's a disaster for them.
+--- 16
+S: So, a few things about tonight, and I'd like you to listen carefully, please.
+S: First, light. I know that you've all got a torch, and you'll need it on the steps. But when we get to the bridge, please turn it off. After ten minutes your eyes will get used to the dark, and you'll be amazed at what you can see. If you look at your phone just once, you'll have to start again.
+S: Second, your voices. You can whisper. The bats don't mind, but there are people living along here, and they've got children in bed.
+S: Third, stay on the path. The bank of the river's soft, and a gentleman went in last year. He was very nice about it.
+S: Now, what to look for. The first ones will come out about 20 minutes after sunset. They'll be high up, above the trees, and they're big and fast. Those are the noctules. Then, near the bridge, look at the water. There's a bat that flies just above the surface, and it picks up insects with its feet. It's my favourite, and I think it's one of the most beautiful things in England.
+S: If you find a bat on the ground, don't touch it with your bare hands. It's probably just tired. Call me, and I'll put on gloves.
+S: And if you'd like to do something for them at home, there are three things that really help. Leave a corner of your garden wild, because that's where the insects are. Turn off the light outside when you go to bed. And put up a wooden box, high on a wall, facing south. Don't be disappointed if nobody moves in at first. Mine was empty for four years.
+S: Right. Has everybody got a box? Then let's go.
+== mcq
+Q What does Amy say about common beliefs about bats? >> it's happened to me exactly once // Kor deyillər, saça uçmurlar: 14 ildə bir dəfə. ~ almost never = exactly once
++ They almost never fly into people.
+- They cannot see very well.
+- They are dangerous to cows in England.
+Q Why are bats useful for farmers? >> because they need less poison // Həşəratı yarasalar yeyir, ona görə az zəhər lazım olur. ~ chemicals = poison
++ Farmers can use fewer chemicals.
+- They help plants to grow.
+- They keep other animals away.
+Q What are the small boxes for? >> They turn the sound into something that you can hear // Yarasanın səsi insan üçün çox yüksək tezlikdədir. ~ make the calls of bats audible = turn the sound into something that you can hear
++ They make the calls of bats audible.
+- They attract bats to the group.
+- They show people the way in the dark.
+Q What is the main reason why there are fewer bats? >> they've got nowhere to live // Həşəratın azalması da deyilir, amma "the main one" yaşamağa yerin olmamasıdır. ~ places to sleep = nowhere to live
++ They cannot find places to sleep.
+- There are not enough insects.
+- Winters have become colder.
+Q What should people do at the bridge? >> But when we get to the bridge, please turn it off // "It" fənərdir: göz qaranlığa öyrəşsin. ~ torch = it
++ switch off their torches
+- use their phones to take pictures
+- wait for ten minutes for the others
+== multi
+Q Which TWO things does Amy say about the bats that they may see? >> They'll be high up, above the trees, and they're big and fast // Noctule hündürdə, sürətli uçur, su üzərindəki isə həşəratı ayaqları ilə tutur.
++ The first ones fly high in the air. >> They'll be high up, above the trees, and they're big and fast
++ One kind catches insects with its feet. >> it picks up insects with its feet
+- They come out before sunset.
+- They live under the bridge.
+- One kind swims in the river.
+== multi
+Q Which TWO pieces of advice does Amy give about helping bats at home? >> Leave a corner of your garden wild // Bağın küncünü vəhşi saxla və gecə çöl işığını söndür. Qutu cənuba baxmalıdır.
++ Let part of your garden grow freely. >> Leave a corner of your garden wild
++ Avoid light outside at night. >> Turn off the light outside when you go to bed
+- Put out water for the insects.
+- Put a wooden box on the north side of the house.
+- Pick up tired bats and take them inside.
+== sentence ONE WORD ONLY | Complete the sentence.
+- Amy says that a new box may stay [[empty#"Mine was empty for four years": tələsmə.]] for a long time.
+
+@@ A tutorial on the placebo effect
+A=ae:Freya, B=pu:Jamal
+You will hear two psychology students called Freya and Jamal discussing the placebo effect.
+A: Hi, Jamal. So, the placebo effect. You take a tablet with nothing in it, and you feel better. Shall we start with why it works?
+B: Let's. When I first read about it, I thought it was just imagination. People are told that they'll feel better, so they say that they do, to be polite.
+A: And now?
+B: Now I think there's more to it. There was that American study about pain, from 1978. They gave people a placebo, and the pain went away. And then they secretly gave them another drug, which blocks the body's own painkillers. And the pain came back.
+A: So the body had really produced something.
+B: Exactly. It isn't politeness. You can't be polite with your blood.
+A: I like that. We should use it. What I found interesting was the colours. Red tablets wake you up, and blue ones make you sleepy. Except in Italy.
+B: Why not in Italy?
+A: For the men there, blue didn't work as a sleeping pill at all. One explanation's that it's the colour of the national football team.
+B: That can't be serious.
+A: It's in the article! But I'd say that it's a guess. They didn't test it.
+B: And bigger tablets work better than small ones, and an injection works better than a tablet. It's as if the body looks at how much trouble the doctor takes.
+A: That's the thing which I'd put in the centre of our talk. It isn't the pill. It's the whole scene. The white coat, the questions, somebody who's got time for you.
+B: There's a study from Boston about that. They had patients with stomach problems. One group got a placebo from a doctor who hardly spoke. The other group got the same thing from a doctor who sat down with them for 45 minutes, and listened. And the second group did much better, nearly twice as well.
+A: So our doctors ought to have more time.
+B: Tell that to the government.
+--- 25
+A: There's one question we haven't talked about. Is it right? If a doctor gives me a sugar pill, and says that it's medicine, he's lying to me.
+B: I used to think that that was the end of the argument. But then there's this new research, where they tell the patients. "This is a placebo. There's nothing in it. Please take it twice a day." And it still helped.
+A: Yes, I read that, and I couldn't believe it. But the group was small, 80 people. And they'd all answered an advertisement, so perhaps they wanted to believe in it.
+B: That's true. We ought to say so.
+A: And where are the limits? I'm worried that somebody in the audience will go home, and stop taking their tablets.
+B: That's important. It works for pain, for sleep, and when people feel sick. It doesn't make a tumour smaller, and it doesn't heal a broken leg. Let's have one slide with just that on it, in big letters.
+A: Good. So who's going to say what?
+B: You take the history, because you've read more about the war. That doctor who ran out of morphine, and gave the soldiers salt water.
+A: Beecher. Yes, all right. And you do the studies. And then we'll do the question of lying as a discussion. You're for it, and I'm against it.
+B: Even though I agree with you?
+A: That'll make it more interesting.
+B: Shall we meet again before the seminar? I'd like to practise it once.
+A: The library's got rooms that you can book. I'll do that. Tuesday at three?
+B: I'll bring the coffee. With real coffee in it.
+== mcq
+Q How has Jamal's opinion changed? >> Now I think there's more to it // Əvvəl nəzakət sanırdı, 1978 tədqiqatından sonra bədəndə real proses olduğunu qəbul edir. ~ real change in the body = the body had really produced something
++ He now believes that there is a real change in the body.
+- He now believes that patients are being polite.
+- He now believes that the studies were badly done.
+Q What does Freya say about the explanation for the Italian men? >> But I'd say that it's a guess. They didn't test it // ~ no evidence = They didn't test it
++ There is no evidence for it.
+- It was written as a joke.
+- It is the best that we have.
+Q What do the students want to emphasise in their talk? >> It isn't the pill. It's the whole scene // Həkim, ağ xalat, suallar, ayrılan vaxt. ~ the situation = the whole scene
++ the importance of the situation in which a treatment is given
+- the colour and size of tablets
+- the cost of medicine
+Q What was the result of the study in Boston? >> And the second group did much better, nearly twice as well // İkinci qrupda həkim 45 dəqiqə qulaq asıb. ~ attention = sat down with them ... and listened
++ Attention from a doctor increased the effect.
+- The placebo worked only in one group.
+- Patients preferred short visits.
+== features | What do the students say about each of the following? Choose the correct answer.
+The patients had volunteered, so the result is not certain. = research in which patients knew the truth >> they'd all answered an advertisement, so perhaps they wanted to believe in it // ~ volunteered = answered an advertisement
+There should be a clear warning about this. = the limits of the placebo effect >> Let's have one slide with just that on it, in big letters // Şişi kiçiltmir, sınığı sağaltmır. ~ clear warning = in big letters
+Freya will explain this. = the history >> You take the history, because you've read more about the war // "You" burada Freya-dır.
+Jamal will present these. = the studies >> And you do the studies // "you" indi Jamal-dır.
+They will discuss this from two sides. = the question of honesty >> You're for it, and I'm against it // ~ from two sides = for it ... against it
+Freya will organise this. = a room for practice >> The library's got rooms that you can book. I'll do that // ~ organise = book
+x: a list of sources
+
+@@ Lecture: taking land from the sea
+L=le:Lecturer
+You will hear part of a lecture about how the Dutch have taken land from the sea.
+L: Good morning. There's an old saying that God made the world, but the Dutch made Holland. About a quarter of the Netherlands lies below the level of the sea, and nine million people live there. Today I'd like to explain how that was done, and whether it can go on.
+L: The first people who lived in this wet country, about 2,500 years ago, didn't fight the water. They built hills. They were made of earth, and of what their animals left behind, and they put their farms on the top. Twice a day the sea came in, and the houses stood there like ships. A Roman writer, Pliny, visited them, and he felt sorry for them. He couldn't understand why they didn't want to be Romans.
+L: Around the year 1000 they began to build dykes, long walls of earth, to keep the sea out. To look after a dyke, you need every farmer who lives behind it, because a wall's only as strong as its weakest metre. So they formed water boards, and they elected the members. These boards are the oldest democratic institutions in the country, and they still exist. If a farmer didn't repair his part, he lost his land. The custom was to put a spade in the dyke. Whoever pulled it out took over the farm, and the work.
+L: But there was a problem that nobody had expected. When you drain wet land, it sinks. The soil there's peat, and it's like a sponge. Take the water out, and it shrinks. So the more they pumped, the lower the land became, and the more they had to pump. In the fifteenth century they started to use windmills for that. By 1850 there were about ten thousand of them. With a row of mills they could even empty a whole lake. The largest one, the Haarlem lake, was emptied with steam in 1852, by three English engines. Today it's the site of the airport. If you fly to Amsterdam, you land four metres below the sea.
+L: The greatest project was planned by an engineer, Cornelis Lely, in 1891. He wanted to close off a whole bay with a dyke of 32 kilometres. Everybody said that it was too expensive. Then in 1916 there was a flood, and in the war there wasn't enough bread. Suddenly it wasn't too expensive any more. The dyke was finished in 1932, and there's now a province behind it, where 400,000 people live. In the first years they sowed reeds from aeroplanes, to dry the mud, and then the state chose the farmers very strictly. An inspector even came to look at their kitchens.
+L: And then came the night of the first of February 1953. A storm from the north-west met a very high tide. The dykes in the south broke in more than 80 places, and 1,836 people were drowned. The country promised itself that it'd never happen again. The answer was the Delta Works, a system of dams, which took more than 40 years to build. The most famous of them has 62 steel gates. They're normally open, because the fishermen and biologists had protested, so that the salt water, and the oysters, can stay. They're only closed when there's a storm.
+L: And the future? The sea's rising, and the land's still sinking. You can't build walls higher for ever. So in recent years there's been a change in thinking. It's called "Room for the River". At more than 30 places they've moved the dykes back, and they've given land back to the water, so that it can spread out without doing any harm. Some farmers had to leave. One group of them asked if they could stay, and have their farms put on hills. So after two and a half thousand years, they're back where they started.
+== notes ONE WORD ONLY | Holland and the sea
+## Early history
+- The first inhabitants built [[hills@They built hills#Suya qarşı döyüşmürdülər, təpə tikirdilər.]] to live on
+- c. 1000: dykes were built; each farmer had to repair a part, or he lost his [[land/farm#Bel dykeyə sancılırdı, kim çıxarsa, təsərrüfat onun olurdu.]]
+- When wet land is drained, it [[sinks#"When you drain wet land, it sinks": torf süngər kimidir.]]
+- Later water was pumped out with the help of [[windmills#1850-ci ildə on minə yaxın idi.]]
+- The [[airport#Haarlem gölü 1852-də buxarla qurudulub, indi orada hava limanıdır.]] of Amsterdam is on the site of a former lake
+## The twentieth century
+- Lely's plan was accepted after a flood and a lack of [[bread#Müharibədə çörək çatmırdı: "there wasn't enough bread". ~ a lack of = there wasn't enough]]
+- The mud was dried with the help of [[reeds#Qamış təyyarədən səpilirdi.]]
+- 1953: many people died in a [[storm@A storm from the north-west met a very high tide#Şimal-qərb fırtınası güclü qabarma ilə üst-üstə düşüb.]]
+- One dam has steel [[gates#Adətən açıqdır, yalnız fırtınada bağlanır.]] that are usually open
+## Today
+- "Room for the River": in some places the [[dykes@they've moved the dykes back#Torpaq çaya qaytarılır ki, su zərərsiz yayılsın.]] have been moved back

@@ -1,0 +1,185 @@
+# L32 | A student bank account, a toy museum, second-hand clothes and bridges
+@@ Opening a bank account
+W=ko:Adviser, M=mi:Student
+You will hear a new student asking an adviser about opening a bank account.
+W: Good morning. Is it Mr Osei? Come and sit down. My name's Joanna.
+M: Thanks. I've just started at the university, and I'd like to open an account.
+W: Congratulations. What are you studying?
+M: Architecture. It's a long course.
+W: Seven years, isn't it? My nephew did it. Well, we've got two accounts for students. The first one's called Student Plus. It's free, and you can borrow up to £500 without paying any interest.
+M: And the other one?
+W: That's the Student Saver. You can't borrow anything, but you get a railcard. It gives you a third off every train ticket, for four years.
+M: My parents live in Newcastle, so I'd use that every month. And I'd rather not borrow money, if I can help it.
+W: Then that's the one for you. Let me fill in the form. Your first name?
+M: It's Kwame. K-W-A-M-E.
+W: And your surname's O-S-E-I?
+M: That's right.
+W: Date of birth?
+M: The 23rd of August 2007.
+W: And your address here in the city?
+M: I'm in a hall of residence. Ashdown House, room 418.
+W: And the postcode?
+M: It's LS6 4BD.
+W: Good. And is there a phone number?
+M: 07700 900 652.
+--- 7
+W: Now, what I need from you is some proof of who you are. A passport or a driving licence.
+M: I've got my passport with me.
+W: Lovely. And I need something that shows that you're really a student here. Your student card isn't enough, I'm afraid.
+M: Really? What do you need, then?
+W: A letter from the university, with your name, your course and your address on it. You can download it. Just look for "bank letter" on their website.
+M: I'll do that tonight.
+W: Then you can send it to me, or bring it in. As soon as we've got it, it takes about five days. The card will come in the post, and the number for it will come separately, two days later.
+M: Is there an app?
+W: There is, and it's quite good. There's one thing in it that I'd really recommend for a student. You can set a limit for each week. If you've spent more than that, it sends you a message.
+M: My mother used to do that.
+W: The app's a bit more polite. Now, a word about safety. Nobody from this bank will ever phone you and ask for your password. If someone does, put the phone down.
+M: OK.
+W: And be careful with offers to earn easy money. We've had students who were asked by a stranger to let some money go through their account, and to keep a part of it. That's a crime, and you can go to prison for it.
+M: I had no idea. Thanks for telling me.
+W: And one nice thing at the end. If you open the account before the end of September, you get a present. You can choose between a rucksack and a coffee machine.
+M: I don't drink coffee. I'll take the rucksack.
+W: That's what everyone says. We've got a cellar full of coffee machines.
+== form ONE WORD AND/OR A NUMBER | New student account
+| Course | [[architecture#"What are you studying? Architecture".]] |
+| Type of account | Student [[Saver#Borc istəmir, amma qatar kartı lazımdır, ona görə ikinci hesabı seçir.]] |
+| First name | [[Kwame#Hərf-hərf: K-W-A-M-E.]] |
+| Date of birth | 23rd [[August#Doğum tarixi: 23 avqust 2007.]] 2007 |
+| Address | Ashdown House, room [[418#Yataqxana otağının nömrəsi.]] |
+| Postcode | LS6 [[4BD#Poçt kodu: LS6 4BD.]] |
+== notes ONE WORD ONLY | What Kwame should know
+- He must bring his passport and a [[letter#Tələbə kartı kifayət deyil: "A letter from the university".]] from the university
+- In the app he can set a [[limit#"You can set a limit for each week".]] for every week
+- The bank never asks for a [[password#"Nobody from this bank will ever phone you and ask for your password".]] on the phone
+- As a present, he chooses a [[rucksack#Qəhvə içmir: "I'll take the rucksack".]]
+
+@@ The toy museum
+S=he:Guide
+You will hear a guide welcoming visitors to a toy museum.
+S: Good morning, everybody, and welcome to the Museum of Toys. My name's Rosie. I'm going to tell you a little about the place, and then you're free to look round.
+S: The collection was started by a lady called Edith Marlow, who was a doctor in this town for 40 years. People think that she must have had a lot of toys as a child. It was just the opposite. She was one of seven, and she had one wooden horse, which she had to share. She began to buy toys when she was 60, and she couldn't stop. When she died, there were 9,000 of them, and there was only one chair left to sit on.
+S: She left it all to the town, but on one condition, and I love her for it. Children must be allowed to play. So in every room there's a red box, and what's in the red box is for you. Everything that's behind glass is just for looking at. And please don't take anything from one room to another. We spent three weeks last year looking for a policeman.
+S: The museum's paid for by the town, but that isn't enough, so we depend on our visitors. It's free to come in, as you know. If you'd like to help us, don't put money in the box at the door. Buy something in the shop instead, because then we get the whole amount.
+S: I'd also like to mention our repair café. On the first Sunday of every month, you can bring a broken toy, and our volunteers will try to mend it. They're mostly retired engineers, and they're very serious about it. Last month they spent four hours on a talking bear. It talks again now. Its owner told me that she'd forgotten how annoying it was.
+--- 15
+S: So, what can you see in the rooms?
+S: Room 1 has the dolls. The oldest one's from about 1750. What I'd like you to notice is their faces. Until the end of the nineteenth century, dolls looked like adults. They were ladies. The idea that a doll could be a baby is quite new.
+S: Room 2 is trains. Now, there's a big model railway in the middle, and it's the one thing that everybody wants to see. It runs only twice a day, at 11 and at 3, because the engines are nearly a hundred years old. So be there on time.
+S: Room 3 is my favourite. It's toys which children made themselves. There's a car from a sardine tin, and a football that's made of banana leaves. Nothing in there cost a penny, and it's the room where people stay longest.
+S: Room 4 is board games. You'll see that many of them were meant to teach you something. There's one from 1840 where you lose your turn if you've been lazy, and go to prison if you've told a lie. I wouldn't have enjoyed it. If you'd like to play, ask the lady at the desk, and she'll give you one.
+S: Room 5 is the electronic toys, from the 1970s until today. I've got to warn you, it's noisy. The parents usually enjoy it more than the children. I've seen a man of fifty with tears in his eyes in front of a computer game.
+S: And Room 6 is closed, I'm afraid. We found some water coming through the ceiling on Friday. The teddy bears are all right. They're sitting in my office, and they're looking at me.
+S: That's all from me. The café closes at four, and the scones are usually gone by two. Enjoy yourselves.
+== mcq
+Q What does Rosie say about Edith Marlow's childhood? >> she had one wooden horse, which she had to share // Çox oyuncağı olduğunu düşünürlər, əslində əksinədir. ~ very few = one
++ She had very few toys.
+- She collected toys with her family.
+- She was often ill.
+Q What was the condition when the town received the collection? >> Children must be allowed to play // ~ touch and use = play
++ Visitors should be able to use some toys.
+- The museum should be free.
+- Nothing should be moved.
+Q What is the best way of helping the museum? >> Buy something in the shop instead // Qapıdakı qutuya pul yox, dükandan alış.
++ buying from the shop
+- putting money in the box
+- working as a volunteer
+Q What is the repair café? >> our volunteers will try to mend it // ~ get old toys fixed = mend
++ an event where people can get broken toys fixed
+- a course where people learn to make toys
+- a place where old toys are sold
+== match | What does Rosie say about each room? Choose SIX answers from the box.
+Room 1 = The objects show a change in ideas. >> The idea that a doll could be a baby is quite new // Əvvəl kuklalar böyük qadın kimi idi.
+Room 2 = Visitors should come at certain times. >> It runs only twice a day, at 11 and at 3 // ~ certain times = at 11 and at 3
+Room 3 = People spend the most time there. >> it's the room where people stay longest // ~ spend the most time = stay longest
+Room 4 = Visitors can borrow something. >> ask the lady at the desk, and she'll give you one // ~ borrow = she'll give you one
+Room 5 = Adults like it better than children. >> The parents usually enjoy it more than the children // ~ adults = parents
+Room 6 = It cannot be visited because of damage. >> We found some water coming through the ceiling // ~ damage = water coming through the ceiling
+x: It has the most valuable objects.
+x: It will be moved to another building.
+
+@@ A project about second-hand clothes
+A=sa:Nina, B=fe:Oscar
+You will hear two business students called Nina and Oscar discussing a project about second-hand clothes.
+A: Right, Oscar. Second-hand clothes. We've got to hand in the plan on Monday. Have you read the report from the consultants?
+B: I have. The market's growing three times as fast as the market for new clothes. That's amazing.
+A: And did you look at the reasons? I'd thought that people did it for the environment.
+B: So had I. But that came third. The first reason was price. And the second one surprised me. People like looking for things. They said that it was like hunting for treasure.
+A: That's true for me. I once found a designer coat for £12, and I still tell everyone about it. I'm telling you now.
+B: So people buy the story, as well as the coat.
+A: That's a nice sentence. Write it down. Now, is it really good for the environment? That's what I'd like our project to look at.
+B: I thought that was obvious.
+A: It's only good if you buy the old coat instead of a new one. If you buy it as well as a new one, there's no difference. And there's a study which says that people who sell their old clothes on the internet buy more new ones afterwards, because they've got money, and because they don't feel guilty.
+B: Oh no. That's me. I sold two jackets last month, and bought three.
+A: You're our first example.
+--- 25
+B: So how are we going to find out what people really do? I'd planned a questionnaire.
+A: I'm not sure about that. If you ask people whether they buy too many clothes, nobody will say yes.
+B: What about interviews?
+A: That's the same problem. I'd rather look at something that they can't change. What if we asked 20 students to count the clothes in their wardrobe? And then they write down everything that comes in or goes out for two months.
+B: A wardrobe diary. I like it. But will they do it for two months?
+A: We've got to make it easy. A photograph with the phone's enough.
+B: And shall we visit some shops, too? There are five charity shops on Mill Street.
+A: Yes, but I'd only talk to the managers. I'd like to know what happens to the things that nobody buys.
+B: I can tell you that. I worked in one last summer. Only about a third's sold in the shop. The rest's sold by weight, and a lot of it goes to Ghana, or Kenya.
+A: And what happens there?
+B: Some of it's sold at the market. There are thousands of people who live from that. But the quality's getting worse every year, so a lot of it ends up on the beach.
+A: That's a part of the story which nobody tells in the shop. We've got to have that in.
+B: I could ask my old boss for the figures. She owes me a favour.
+A: Good. Then I'll look for the students. I'll put a notice in the gym, not in the fashion department. Otherwise we'll only get people who love clothes.
+B: That's clever. What shall we give them? A voucher?
+A: Not for clothes!
+B: For the cinema, then. And who's going to write the plan?
+A: I'll do the first version tonight, and you can make it shorter. You're good at that.
+B: I'll take that as a compliment.
+== mcq
+Q According to the report, what is the most important reason for buying second-hand clothes? >> The first reason was price // Ətraf mühit üçüncü yerdədir, axtarış həzzi ikinci. ~ cheaper = price
++ They are cheaper.
+- They are better for the environment.
+- It is exciting to look for them.
+Q What does Nina say about selling clothes online? >> buy more new ones afterwards // ~ encourages = buy more afterwards
++ It can encourage people to buy more.
+- It is a good way of saving money.
+- It takes a lot of time.
+Q Why does Nina not want to use a questionnaire? >> nobody will say yes // ~ honest = nobody will say yes
++ People would not give honest answers.
+- It would take too long.
+- Nobody would fill it in.
+Q What will the students in the study have to do? >> write down everything that comes in or goes out for two months // ~ record = write down
++ keep a record of their clothes
+- take part in an interview
+- stop buying clothes for two months
+Q What does Oscar say about clothes that are sent to Africa? >> the quality's getting worse every year // ~ no longer as good = getting worse
++ They are no longer as good as they were.
+- They are not wanted at the markets.
+- They are given away for nothing.
+== notes ONE WORD ONLY | Plan of the project
+- Students record new clothes by taking a [[photograph@A photograph with the phone's enough#İki ay davam etmək üçün asan olmalıdır.]]
+- Oscar asks his former [[boss#"I could ask my old boss for the figures". ~ former = old]] for figures
+- Nina puts a notice in the [[gym#Moda fakültəsində yox, çünki orada yalnız paltar sevənlər olar.]] to find students
+- The students receive a voucher for the [[cinema#Paltar üçün yox, kino üçün: "For the cinema, then".]]
+- Nina writes the plan and Oscar makes it [[shorter#"you can make it shorter. You're good at that".]]
+
+@@ Lecture: why bridges fall down
+L=ge:Lecturer
+You will hear part of an engineering lecture about bridges.
+L: Good morning. There are about three million bridges in the world, and nearly all of them do their job without any thanks. We only talk about a bridge when it falls down. I think that's unfair, but it's also useful, because engineers have learnt more from the ones that fell than from the ones that stood.
+L: Let's begin with the oldest type, the beam. It's a tree across a stream. When you stand on it, the top's squeezed, and the bottom's stretched. Stone's very strong when you squeeze it, and very weak when you stretch it. So a flat stone bridge can't be longer than about five metres, or it cracks at the bottom. The Romans found the way round that. They used the arch. In an arch everything's squeezed, and nothing's stretched. That's why hundreds of Roman bridges are still standing, and some of them are still used by lorries.
+L: Then came iron. It was the first material that was good at both. In the nineteenth century, engineers were building railways as fast as they could, and they often guessed. The worst accident in Britain happened on the 28th of December 1879. The bridge over the River Tay in Scotland was just 19 months old. That evening there was a storm, and the middle part fell into the river, with a train on it. About 75 people died. The engineer, Thomas Bouch, had asked how strong the wind could be, and he'd been told not to worry about it. After that, every bridge in the country had to be designed for the wind.
+L: But the wind had another surprise for us. In 1940 a beautiful, slim bridge was opened at Tacoma, on the west coast of America. From the first day, it moved. People called it "Galloping Gertie", and they came from far away to drive across it, for fun. Four months later, in a wind which wasn't even very strong, the road began to twist, more and more, and after an hour it broke. The only victim was a dog, which was too frightened to leave a car. It wasn't the force of the wind that had done it. It was the rhythm. The bridge and the wind had begun to dance together. Since then, a model of every long bridge has been tested in a wind tunnel.
+L: And sometimes it's people who make the rhythm. In London, in the year 2000, a new bridge for pedestrians was opened over the Thames. On the first day, 90,000 people walked across it, and it began to swing from side to side. When the ground moves under you, you put your feet further apart, and you walk in step with it, without noticing. That makes it worse. It was closed after two days, and it took nearly two years, and 5 million pounds, to put in the dampers which keep it still. They're a bit like the shock absorbers in a car.
+L: What's the greatest danger today? It isn't wind, and it isn't trains. The most common reason why bridges fall is water. A river that's in flood takes away the sand around the foot of the bridge, and you can't see that from above. The second reason's simply age. Many bridges were built in the 1960s, for 50 years, and for half as much traffic. Salt from the road gets into the concrete, and the steel inside begins to rust. In Genoa, in 2018, that cost 43 lives.
+L: So the most important tool for a bridge engineer isn't a computer. It's a hammer. You walk along the bridge, and you knock on it, and you listen. Good concrete rings. Bad concrete sounds dull. Next week we'll go out and do it ourselves, so please bring boots.
+== notes ONE WORD ONLY | What engineers have learnt from bridges
+## Early bridges
+- Flat bridges of stone must be short, because stone is weak when it is [[stretched@very weak when you stretch it. So a flat stone bridge#Daş sıxılmağa davamlıdır, dartılmağa yox.]]
+- Roman bridges have lasted because of the shape of the [[arch#"They used the arch": hər şey sıxılır, heç nə dartılmır.]]
+## Two disasters
+- 1879, Tay Bridge: the engineer had not thought about the [[wind#"he'd been told not to worry about it" küləyə aiddir.]]
+- 1940, Tacoma: the only one who died was a [[dog#"The only victim was a dog". ~ the only one who died = the only victim]]
+- The problem was not the force but the [[rhythm#Güc yox, ritm: körpü və külək birlikdə yellənib.]] of the wind
+- Today a [[model#Hər uzun körpünün modeli külək tunelində yoxlanır.]] of a long bridge is tested first
+## Modern problems
+- London, 2000: the bridge moved from side to side because people walked in [[step#"you walk in step with it": addımlar körpünün ritminə uyğunlaşır.]]
+- Today most bridges are destroyed by [[water#"The most common reason why bridges fall is water".]]
+- In older bridges, [[salt#Yoldakı duz betona keçir və polad paslanır.]] makes the steel rust
+- Engineers check concrete by using a [[hammer#Yaxşı beton cingildəyir, pis beton boğuq səs verir.]] and listening

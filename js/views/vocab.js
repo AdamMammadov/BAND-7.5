@@ -1,6 +1,8 @@
 import { $, $$, esc, toast, shuffle, debounce, icon, day } from '../util.js';
 import { S, save, addCard, review, dueCards, track, STEP } from '../store.js';
-import { loadDict, all, search, POS } from '../dict.js';
+import { all, search, posName } from '../dict.js';
+import { THEMES, loadCourse, courseWords, group, wordsOf, share, known, nextSet } from '../words.js';
+import { setPage, theme, groupPage, sizeTest, cells } from './words.js';
 import topics from '../../data/topics.js';
 import { speak, hush } from '../speech.js';
 import { clean } from '../quiz.js';
@@ -8,38 +10,47 @@ import { clean } from '../quiz.js';
 const L = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
 export default async function (el, [a, b]) {
-  await loadDict();
+  if (a === 'set') return setPage(el, b);
+  if (a === 'theme') return theme(el, b);
+  if (a === 'academic' || a === 'ielts') return groupPage(el, a);
+  if (a === 'topic') return groupPage(el, 'ielts');
+  if (a === 'size') return sizeTest(el);
+  await loadCourse();
   if (a === 'review') return session(el);
-  if (a === 'topic') return pack(el, topics.find(t => t.id === b));
-  if (a === 'level') return level(el, L.includes(b) ? b : 'B2');
+  if (a === 'list') return level(el, L.includes(b) ? b : 'B2');
   if (a === 'mine') return mine(el);
-  const n = Object.keys(S.cards).length, strong = Object.values(S.cards).filter(c => c.box >= 4).length, left = Math.max(0, S.set.newWords - (S.log[day()]?.newc || 0));
-  el.innerHTML = `<header class="top"><h1>Lüğət</h1><p>Kartlar aralıqlı təkrar ilə işləyir: bildiyin söz 1, 3, 7, 16, 35 gün sonra yenidən soruşulur, bilmədiyin isə bu gün qayıdır.</p><p class="row"><a class="btn" href="#/vocab/review">Təkrara başla</a><a class="btn ghost" href="#/vocab/mine">Kartlarım (${n})</a></p></header>
-  <div class="figs" style="margin:0 0 36px"><div><b>${dueCards().length}</b>təkrar gözləyir</div><div><b>${left}</b>yeni söz bu gün</div><div><b>${strong}</b>möhkəm öyrənilib</div></div>
+  let lvl = L.includes(b) ? b : L.includes(S.set.vlvl) ? S.set.vlvl : S.level || 'A1';
+  const words = courseWords(), done = words.filter(e => known(e.w)).length, due = dueCards().length, size = S.vsize.at(-1);
+  el.innerHTML = `<header class="top"><h1>Lüğət</h1><p>${words.length} söz: tələffüz, tərcümə, nümunə cümlə və söz birləşmələri ilə. Sözlər 20-lik dəstlərə bölünüb, hər dəsti 100% edənə qədər işləyirsən, sonra kartlar onu unutmağa qoymur.</p><p class="row" id="go"></p></header>
+  <div class="figs" style="margin:0 0 30px"><div><b>${done}</b>söz tam öyrənilib</div><div><b>${due}</b>təkrar gözləyir</div><div><b>${size ? size.n : '?'}</b>${size ? `söz ehtiyatın (${size.date})` : 'söz ehtiyatın'} <a href="#/vocab/size">${size ? 'yenidən yoxla' : 'yoxla'}</a></div></div>
   <label class="f" style="max-width:560px"><span>Lüğətdə axtar (ingiliscə və ya azərbaycanca)</span><input type="search" id="s" autocomplete="off" autocapitalize="off"></label><div id="found"></div>
-  <div class="grid2" style="margin-top:30px"><section class="blk"><h2>IELTS mövzuları</h2><ul class="list">${topics.map(t => { const k = t.words.filter(w => S.cards[w.w.toLowerCase()]).length; return `<li class="${k === t.words.length ? 'done' : ''}"><a class="item" href="#/vocab/topic/${t.id}"><span class="check"></span><span class="t"><b>${esc(t.az)}</b><small class="en">${esc(t.en)}</small></span><span class="mute">${k}/${t.words.length}</span></a></li>`; }).join('')}</ul></section>
-  <section class="blk"><h2>Səviyyə üzrə sözlər</h2><ul class="list">${L.map(l => { const w = all().filter(e => e.lvl === l), k = w.filter(e => S.cards[e.w]).length; return `<li><a class="item" href="#/vocab/level/${l}"><span class="lvl">${l}</span><span class="t"><b>${w.length} söz</b></span><span class="mute">${k ? `${k} kartda` : ''}</span></a></li>`; }).join('')}</ul></section></div>`;
+  <h2 style="margin:34px 0 12px">Səviyyə üzrə dəstlər</h2><div class="tags lv" role="group" aria-label="Səviyyə">${L.map(l => `<button data-l="${l}">${l} <small>${Math.round(share(wordsOf(l)) * 100)}%</small></button>`).join('')}</div><div id="lv"></div>
+  <div class="grid2" style="margin-top:36px"><section class="blk"><h2>IELTS üçün</h2><ul class="list"><li><a class="item" href="#/vocab/ielts"><span class="t"><b>IELTS mövzuları</b><small>${wordsOf('ielts').length} söz birləşməsi, ${topics.length} mövzu</small></span><span class="score">${Math.round(share(wordsOf('ielts')) * 100)}%</span></a></li><li><a class="item" href="#/vocab/academic"><span class="t"><b>Akademik sözlər</b><small>${wordsOf('academic').length} söz, New Academic Word List</small></span><span class="score">${Math.round(share(wordsOf('academic')) * 100)}%</span></a></li><li><a class="item" href="#/phrases"><span class="t"><b>İdiom, phrasal verb, birləşmələr</b><small>over the moon, hang out, make a decision</small></span></a></li><li><a class="item" href="#/vocab/mine"><span class="t"><b>Kartlarım</b><small>${Object.keys(S.cards).length} kart, Anki üçün yükləmək olar</small></span></a></li></ul></section>
+  <section class="blk"><h2>Mövzu üzrə</h2><div class="tags">${THEMES.map((t, i) => `<a class="btn small ghost" href="#/vocab/theme/${i}">${t}</a>`).join('')}</div></section></div>
+  <p class="mute" style="margin-top:30px">Səviyyələr: CEFR-J Wordlist (Tono Laboratory, TUFS) və Octanove C1/C2 (CC BY-SA 4.0). Akademik siyahı: NAWL, Browne, Culligan, Phillips (CC BY-SA 4.0). Tələffüz: ipa-dict (MIT). Nümunələrin bir hissəsi: Tatoeba (CC BY 2.0 FR).</p>`;
+  const draw = () => {
+    const n = nextSet(lvl);
+    $('#go').innerHTML = `${n ? `<a class="btn" href="#/vocab/set/${n.id}">${n.p ? 'Davam et' : 'Yeni dəst'}: ${lvl}, ${esc(n.t)}</a>` : ''}<a class="btn ${n ? 'ghost' : ''}" href="#/vocab/review">Kartları təkrar et${due ? ` (${due})` : ''}</a>`;
+    $$('[data-l]', el).forEach(x => x.setAttribute('aria-pressed', x.dataset.l === lvl));
+    $('#lv').innerHTML = `<p class="mute">${wordsOf(lvl).length} söz, ${group(lvl).reduce((s, p) => s + p.sets.length, 0)} dəst. <a href="#/vocab/list/${lvl}">Siyahı ilə bax</a></p><div class="shelf">${group(lvl).map(p => `<section><h3>${p.t}</h3>${cells(p)}</section>`).join('')}</div>`;
+  };
+  $$('[data-l]', el).forEach(x => (x.onclick = () => { lvl = S.set.vlvl = x.dataset.l; save(); draw(); }));
+  draw();
   $('#s').oninput = debounce(async e => {
     const r = await search(e.target.value, 25);
     $('#found').innerHTML = e.target.value.trim() ? (r.length ? rows(r) : '<p class="mute">Lüğətdə tapılmadı. Tərcümə bölməsində online yoxla.</p>') : '';
     bindRows($('#found'), r);
   }, 120);
 }
-const rows = list => `<ul class="list">${list.map((e, i) => `<li class="item" style="align-items:flex-start"><span class="t"><b class="en" style="font-size:18px">${esc(e.w)}</b> ${e.pos ? `<i class="mute">${POS[e.pos] || ''}</i>` : ''} ${esc(e.az)}${e.ex ? `<small class="en" style="display:block;margin-top:3px">${esc(e.ex)}</small>` : ''}</span><button class="link" data-say="${i}" aria-label="Səsləndir">${icon('sound')}</button><button class="ghost small" data-add="${i}" ${S.cards[e.w.toLowerCase()] ? 'disabled' : ''}>${S.cards[e.w.toLowerCase()] ? 'Kartda' : 'Əlavə et'}</button></li>`).join('')}</ul>`;
+const rows = list => `<ul class="list">${list.map((e, i) => `<li class="item" style="align-items:flex-start"><span class="t"><b class="en" style="font-size:18px">${esc(e.w)}</b> ${e.ipa ? `<span class="mute">/${esc(e.ipa)}/</span> ` : ''}${e.lvl ? `<span class="lvl">${e.lvl}</span> ` : ''}${e.pos ? `<i class="mute">${posName(e.pos)}</i>` : ''} ${esc(e.az)}${e.ex ? `<small class="en" style="display:block;margin-top:3px">${esc(e.ex)}</small>` : ''}</span><button class="link" data-say="${i}" aria-label="Səsləndir">${icon('sound')}</button><button class="ghost small" data-add="${i}" ${S.cards[e.w.toLowerCase()] ? 'disabled' : ''}>${S.cards[e.w.toLowerCase()] ? 'Kartda' : 'Əlavə et'}</button></li>`).join('')}</ul>`;
 function bindRows(host, list) {
   $$('[data-say]', host).forEach(b => (b.onclick = () => { hush(); speak(list[b.dataset.say].w, { rate: 0.9 }); }));
   $$('[data-add]', host).forEach(b => (b.onclick = () => { const e = list[b.dataset.add]; addCard(e.w, e.az, e.ex); b.disabled = true; b.textContent = 'Kartda'; }));
 }
-function pack(el, t) {
-  if (!t) throw new Error('Belə mövzu yoxdur.');
-  el.innerHTML = `<header class="top"><p><a href="#/vocab">Lüğət</a></p><h1>${esc(t.az)}</h1><p>Writing və Speaking üçün hazır söz birləşmələri. Tək söz yox, birləşməni bütöv öyrən.</p><p><button id="all">Hamısını kartlara əlavə et</button></p></header><div id="r">${rows(t.words)}</div>`;
-  bindRows($('#r'), t.words);
-  $('#all').onclick = () => { const n = t.words.filter(w => addCard(w.w, w.az, w.ex, t.id)).length; toast(n ? `${n} birləşmə əlavə olundu` : 'Hamısı artıq kartlardadır'); $$('[data-add]', el).forEach(b => { b.disabled = true; b.textContent = 'Kartda'; }); };
-}
 function level(el, l) {
-  const list = all().filter(e => e.lvl === l).sort((a, b) => a.w.localeCompare(b.w));
+  const list = courseWords().filter(e => e.lvl === l).sort((a, b) => a.w.localeCompare(b.w));
   let n = 60, cur = list;
-  el.innerHTML = `<header class="top"><p><a href="#/vocab">Lüğət</a></p><h1>${l} sözləri</h1><p>${list.length} söz. Bilmədiklərini kartlara əlavə et.</p></header><div class="tags">${L.map(x => `<a class="btn small ${x === l ? '' : 'ghost'}" href="#/vocab/level/${x}">${x}</a>`).join('')}</div><label class="f" style="max-width:420px"><span>Bu siyahıda axtar</span><input type="search" id="f"></label><div id="r"></div><p><button class="ghost" id="m">Daha 60 söz</button></p>`;
+  el.innerHTML = `<header class="top"><p><a href="#/vocab">Lüğət</a></p><h1>${l} sözləri</h1><p>${list.length} söz. Bilmədiklərini kartlara əlavə et.</p></header><div class="tags">${L.map(x => `<a class="btn small ${x === l ? '' : 'ghost'}" href="#/vocab/list/${x}">${x}</a>`).join('')}</div><label class="f" style="max-width:420px"><span>Bu siyahıda axtar</span><input type="search" id="f"></label><div id="r"></div><p><button class="ghost" id="m">Daha 60 söz</button></p>`;
   const draw = () => { const s = cur.slice(0, n); $('#r').innerHTML = rows(s); bindRows($('#r'), s); $('#m').hidden = n >= cur.length; };
   $('#m').onclick = () => { n += 60; draw(); };
   $('#f').oninput = debounce(e => { const q = e.target.value.toLowerCase().trim(); cur = q ? list.filter(x => x.w.includes(q) || x.az.includes(q)) : list; n = 60; draw(); }, 120);
@@ -66,7 +77,7 @@ function fresh(n) {
   if (n <= 0) return [];
   const lv = L.indexOf(S.level || 'B1'), want = [L[lv], L[Math.min(5, lv + 1)]];
   const col = shuffle(topics.flatMap(t => t.words)).filter(w => !S.cards[w.w.toLowerCase()]).slice(0, Math.ceil(n / 3));
-  const dic = shuffle(all().filter(e => want.includes(e.lvl) && e.ex && e.w.length > 3 && !S.cards[e.w])).slice(0, n - col.length);
+  const dic = shuffle(courseWords().filter(e => want.includes(e.lvl) && e.ex && e.w.length > 3 && !S.cards[e.w.toLowerCase()] && !known(e.w))).slice(0, n - col.length);
   return shuffle([...col, ...dic]).map(e => ({ nw: e, k: e.w.toLowerCase() }));
 }
 function session(el) {

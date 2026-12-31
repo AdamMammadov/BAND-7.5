@@ -1,0 +1,198 @@
+# L33 | A cycling holiday, a new community garden, a museum internship and the science of smell
+@@ A cycling holiday
+W=li:Agent, M=er:Customer
+You will hear a man telephoning a company which organises cycling holidays.
+W: Easy Rider Holidays, this is Karen. How can I help?
+M: Hello. I've seen your cycling holidays on the internet, and I'd like some more information about the one along the river Danube.
+W: Of course. That's our most popular one. It's eight days, from Passau to Vienna. That's about 330 kilometres.
+M: That sounds a lot. I'm not very fit, to be honest.
+W: Don't worry. It's never more than 50 a day, and it's completely flat. The river does the same thing, and it never gets tired.
+M: Do we have to carry our luggage?
+W: No. We take it by van from one hotel to the next. All that you need's a small bag for your lunch and your raincoat.
+M: That's good. And what kind of hotels are they?
+W: They're small, family-run places. You get breakfast every day, and dinner on the first and the last evening.
+M: And how much is it?
+W: In May and September it's £740 for each person. In the summer it's £860.
+M: Then we'd like to go in September. There are two of us, me and my daughter. She's 14. Is there a discount for her?
+W: If she shares a room with you, it's 25 percent less.
+M: Great. Can we hire bikes from you?
+W: You can. An ordinary bicycle's £70 for the week, and an electric one's £150.
+M: I'd like an electric one, please. My daughter will laugh at me, but I don't care.
+W: I had one myself last year. I'd never go back. Does your daughter need a helmet?
+M: No, she's got her own. But I'll need one.
+--- 6
+W: Let me take your details. What's the name, please?
+M: Martin Haverley. That's H-A-V-E-R-L-E-Y.
+W: And how tall are you both? It's for the bikes.
+M: I'm one metre 82, and Sophie's one metre 65.
+W: Thank you. Now, we've got two dates in September, the 5th and the 19th.
+M: She'll be back at school by the 19th. We'll take the 5th.
+W: Good. And is there anything that you don't eat?
+M: I'm allergic to nuts. It's quite serious. I've got to be careful with cakes.
+W: And in Austria there are a lot of cakes. I'll let all the hotels know. You'll also get a small card in German, which you can show in restaurants.
+M: That's a great idea. How do we get there?
+W: You fly to Munich, and from there it's two hours by train. We don't book the flights, but I can send you a list of good connections.
+M: Yes, please. And how do we find our way? Neither of us speaks German.
+W: You'll get a map, and there's an app as well. But really, you just follow the green signs. If you've got the river next to you, you're right.
+M: And what if a bike breaks down?
+W: There's a phone number that you can call, day or night. Someone will be with you within an hour. In 12 years the most common problem's been a flat tyre. The second was a duck.
+M: A duck?
+W: It sat down in front of a customer, and it wouldn't move.
+M: I'll look out for it. Is there anything we should visit on the way?
+W: There's a very old monastery at Melk, with a library that you won't forget. The ticket's included. And most of our guests take a boat on the sixth day, instead of cycling. That's the most beautiful part of the valley, and it's nice to put your feet up.
+M: We'll do that. So what happens now?
+W: I'll send you an email. We need a deposit of £200, and you pay the rest four weeks before you leave.
+== form ONE WORD AND/OR A NUMBER | Danube cycling holiday
+| Length | [[8/eight@It's eight days#Passaudan Vyanaya, 330 km.]] days |
+| Luggage | taken from hotel to hotel by [[van#"We take it by van from one hotel to the next".]] |
+| Price in September | £[[740#£860 yay qiymətidir, sentyabrda £740.]] per person |
+| Discount for daughter | [[25#Bir otaqda qalsa: "25 percent less".]] percent, if she shares a room |
+| Equipment to hire | two bikes and one [[helmet#Qızının öz dəbilqəsi var, atasına lazımdır.]] |
+== notes ONE WORD AND/OR A NUMBER | Further details
+- Customer: Martin [[Haverley#Hərf-hərf: H-A-V-E-R-L-E-Y.]]
+- He must not eat [[nuts#"I'm allergic to nuts". ~ must not eat = allergic to]]
+- From the airport they continue by [[train#Münhenə təyyarə, oradan iki saat qatarla.]]
+- At Melk they can visit a famous [[library#"with a library that you won't forget". Bilet daxildir.]]
+- Deposit: £[[200#"We need a deposit of £200".]]
+
+@@ A new community garden
+M=fe:Speaker
+You will hear the organiser of a new community garden talking to local residents.
+M: Good evening, everyone. It's lovely to see so many of you. My name's Daniel, and I'm one of the four people who had the mad idea of turning the old car park in Weaver Street into a garden.
+M: A lot of people have asked me how it started. It wasn't with a plan. It was with a tomato. My neighbour, Mrs Ali, had grown some on her balcony, and she had too many, so she left them on the stairs with a note. By the evening, people who'd lived in the same house for ten years, and never said a word, were standing there and talking about recipes. And I thought, if a bag of tomatoes can do that, what could a garden do?
+M: We asked the council for the car park in January last year. I'd expected them to say no. They didn't. They said that nobody had ever asked. What took a long time was the ground. It had to be tested, because there'd once been a garage there, and it turned out that there was oil in it. So we can't plant anything in the earth itself. Everything's going to grow in big wooden boxes, with new soil in them.
+M: That's turned out to be a good thing. The boxes are 80 centimetres high, so you don't have to bend down, and people in wheelchairs can use them as well.
+M: Now, about money. The council's given us the ground for ten years, for one pound a year. The wood was a present from the timber yard. The most expensive thing's the water. We've had to pay £3,000 for the pipe. That's why there'll be a small fee, £20 a year for each family. If that's a problem for you, talk to me, and nobody else will hear about it.
+--- 16
+M: Let me show you the plan. It's on the wall behind me. You come in through the gate here, at the bottom, in the middle. Straight in front of you there's a round area with benches. That's where we'll meet, and it's the heart of the whole thing.
+M: To the left of the gate, in the corner, there's the tool shed. It's got a lock with a number, and I'll send you that by email. Please put things back clean.
+M: On the other side of the gate, in the right-hand corner, is the compost. I know that some of you were worried about the smell. If it's done properly, there isn't any. My wife will give a course.
+M: All along the left side we'll have the boxes for families. There are 24 of them, and we've got 31 names on the list, so we'll have to draw lots. Those who don't get one this year will be first next year.
+M: Along the right side are the boxes for the school. Weaver Street Primary's going to have a lesson here every Thursday.
+M: And at the top, along the wall at the back, there'll be fruit trees. The wall faces south, and it keeps the warmth, so we're going to try apricots. Everybody's told me that it won't work. That's what they said about the car park.
+M: Finally, there are a few rules, and we've kept them short. The gate's open from eight in the morning until sunset. You can bring your dog, but on a lead. And no chemicals. If there are snails, you pick them up, and you carry them away. How far is a matter for your own conscience.
+M: The first working day's on Saturday the 14th of March. We'll fill the boxes. There are 40 tonnes of soil, so bring your friends, and bring gloves. There'll be soup.
+== mcq
+Q How did the idea of the garden begin? >> with a tomato // Qonşu artıq pomidorları pilləkəndə qoyub, insanlar söhbətə başlayıb.
++ Neighbours started talking because of some vegetables.
+- The council was looking for ideas.
+- A neighbour wanted to have more space.
+Q Why will everything grow in boxes? >> it turned out that there was oil in it // ~ polluted = oil in it
++ The ground is polluted.
+- The ground is too hard.
+- It is cheaper.
+Q What has cost the most? >> The most expensive thing's the water // Taxta hədiyyə idi, torpaq ildə bir funt.
++ the supply of water
+- the wood for the boxes
+- the ground
+Q What does Daniel say about the yearly fee? >> If that's a problem for you, talk to me // ~ cannot afford = that's a problem for you
++ People who cannot afford it should speak to him.
+- It will be higher next year.
+- It has to be paid at the gate.
+Q What will happen because there are too many families? >> we'll have to draw lots // 24 qutu, 31 ad: püşk atılacaq. ~ by chance = draw lots
++ The boxes will be given out by chance.
+- Families will share a box.
+- More boxes will be built.
+== match | What does Daniel say about each part of the garden? Choose THREE answers from the box.
+the shed = You need a code to open it. >> It's got a lock with a number // ~ code = number
+the compost = It will not cause a problem. >> If it's done properly, there isn't any // "Any" iyə aiddir. ~ will not cause a problem = there isn't any
+the wall at the back = Something unusual will be tried here. >> we're going to try apricots // Hamı alınmayacaq deyir. ~ unusual = Everybody's told me that it won't work
+x: It is only for the school.
+x: It will be built next year.
+== multi
+Q Which TWO rules apply in the garden? >> You can bring your dog, but on a lead // İt yalnız iplə, kimyəvi maddə qadağandır.
++ Dogs must be on a lead. >> You can bring your dog, but on a lead
++ The use of chemicals is not allowed. >> And no chemicals
+- Snails must be killed.
+- The gate must always be closed.
+- Children need an adult with them.
+
+@@ An internship at a museum
+A=da:Theo, T=em:Dr Lang
+You will hear a student called Theo talking to his tutor about his internship in a museum.
+T: Come in, Theo. So, three months at the Maritime Museum. How was it?
+A: It was great. It was very different from what I'd expected, though.
+T: What had you expected?
+A: Old things, I suppose. I thought that I'd be writing labels for ship models. In fact, I spent the first four weeks in the cellar, with a camera.
+T: Doing what?
+A: They're putting their whole collection on the internet. There are 60,000 objects, and only two thousand of them are on show. So I photographed spoons, buttons and ropes. About 80 a day.
+T: That sounds rather dull.
+A: It was, for the first few days. Then I began to see things. There was a spoon with teeth marks in it. Somebody had been in pain, and had bitten on it. And it was in a box that said "Spoon, 1805". Nobody had ever looked at it properly.
+T: So what did you do?
+A: I told my supervisor. And she didn't say, "Well done." She said, "How do you know that it was pain?" And I didn't. It could've been a dog.
+T: That's a good supervisor.
+A: She was. She taught me to write down what I see, and then, in another column, what I think. I've been doing it ever since. Even in my essays.
+T: I've noticed. Your last one was much better than the one before.
+--- 25
+T: And after the cellar?
+A: Then I was allowed to help with an exhibition. It's about the wives of sailors, and it opens in April. My job was the texts.
+T: That's a real responsibility.
+A: It nearly killed me. You've got 60 words. My first one had 200, and I thought that every one of them was important. My supervisor read it aloud to me, standing up. After a minute, my own feet were hurting.
+T: That's clever. I might do that with my students. So what makes a good text, do you think?
+A: It's got to begin with what people can see. If I write about the economy, and they're looking at a shoe, they stop reading. You start with the shoe.
+T: I like that. And how did the visitors react?
+A: We tested the texts on people in the café. We gave them a piece of cake, and they told us the truth. The older ones wanted bigger letters. And the children asked the best questions. One girl wanted to know who'd looked after the babies while the women were working. We hadn't said a word about that. Now there's a whole wall.
+T: So, has it changed your plans? You wanted to become a teacher.
+A: I still do, I think. But perhaps in a museum. There's a department for schools, and I spent my last week there. It's teaching, but every class is new, and you've got a real anchor in the room.
+T: You'd need another qualification for that.
+A: I know. There's a master's course in Leicester. It takes a year, and you can do it part-time.
+T: Then you'd better apply soon. The deadline's usually in January. I'll write you a reference, if you like.
+A: That would be fantastic. I'd wanted to ask you, but I didn't dare.
+T: And what about your dissertation? Have you thought of a subject?
+A: The spoon.
+T: I thought you'd say that.
+== mcq
+Q What did Theo do in the first month? >> So I photographed spoons, buttons and ropes // ~ took pictures = photographed
++ He took pictures of objects.
+- He wrote labels for ship models.
+- He showed visitors round.
+Q What did Theo learn from the spoon? >> write down what I see, and then, in another column, what I think // ~ separate facts from ideas = in another column
++ He should separate facts from ideas.
+- He should ask more experts.
+- He should look at more expensive objects.
+Q Why did the supervisor read Theo's text aloud? >> After a minute, my own feet were hurting // Ziyarətçi ayaq üstə oxuyur, ona görə 200 söz çoxdur. ~ too long = 200
++ to show him that it was too long
+- to check the spelling
+- to find out if it was interesting
+Q According to Theo, how should a text begin? >> It's got to begin with what people can see // İqtisadiyyatdan yox, ayaqqabıdan başla.
++ with the object
+- with a question
+- with some history
+Q What was added after the test in the café? >> who'd looked after the babies while the women were working // ~ childcare = looked after the babies
++ information about childcare
+- larger pictures
+- a game for children
+Q What does Theo say about his future? >> But perhaps in a museum // Müəllim olmaq istəyir, amma muzeydə.
++ He may teach in a museum.
+- He no longer wants to teach.
+- He wants to organise exhibitions.
+== notes ONE WORD ONLY | What happens next
+- Theo would like to do a master's course that lasts one [[year#"It takes a year, and you can do it part-time".]]
+- He should apply before the end of [[January@The deadline's usually in January#Son müraciət tarixi adətən yanvardadır.]]
+- Dr Lang will write him a [[reference#"I'll write you a reference, if you like".]]
+- His dissertation will be about the [[spoon#Zirzəmidə tapdığı diş izli qaşıq.]]
+
+@@ Lecture: the forgotten sense
+L=al:Lecturer
+You will hear part of a lecture about the sense of smell.
+L: Good afternoon. If you had to give up one of your senses, which would it be? When people are asked that, most of them choose smell. In one survey, more than half of the young people said that they'd rather lose their sense of smell than their phone. By the end of this lecture, I hope that you'll have changed your mind.
+L: Let's start with how it works. Every smell's made of molecules, tiny pieces of the thing itself, which are floating in the air. I'm sorry to tell you that this is true of every smell. They go up your nose, and at the top, there's a small yellow patch, about as big as a stamp. In it there are some 400 kinds of receptor. You've only got three kinds for colour. One smell doesn't fit just one receptor. It's more like a chord on a piano. A rose is made up of about 300 different molecules, and your brain hears them all together.
+L: For a long time people said that humans were bad at smelling. That goes back to a French doctor called Paul Broca, in the nineteenth century. He'd seen that the part of the brain for smell's small in humans, compared with the rest. But nobody had tested it. In 2006 some students in California were asked to follow the smell of chocolate across a lawn, on their hands and knees, with their eyes covered. Two thirds of them could do it. And after a few days of training they were twice as fast. We're better than dogs at smelling some things, bananas, for example. The dog's simply never been interested in them.
+L: What's special about smell is where it goes. What you see and hear first goes to a kind of reception desk in the brain. Smell doesn't. It goes straight to the areas for feelings and for memory. That's why one breath of floor polish can take you back to your first school, before you've even thought of the word "school". And these memories are older than others. Most of the memories that are brought back by a photograph come from our teens. Those which come from a smell are from before we were ten.
+L: Can we put it into words? In English we're bad at that. We say that something smells "like a lemon", or "like my aunt". There's hardly a word that's only for smells. But that isn't so everywhere. The Jahai, a people who live in the forest in Malaysia, have got about a dozen of them. There's one word for the smell that petrol, smoke, and bats have in common. When they were tested, they could name smells as quickly as colours. For them it's a question of survival. One of the words means "a smell that attracts tigers".
+L: And what happens when it's gone? Since 2020 we've known a lot more about that, because millions of people lost their sense of smell when they had COVID. Many of them said that food tasted like paper. What we call taste is mostly smell. Others didn't notice that the milk was sour, or that there was gas in the kitchen. But what they talked about most was something else. They couldn't smell their own children. They felt as if they were behind glass.
+L: The good news is that it can be trained. You take four strong smells, usually rose, lemon, clove and eucalyptus, and you smell each of them for 20 seconds, twice a day, and you think about what it used to be like. After three months, many people are better. And it's good for healthy people, too. So here's your homework. Before you drink your next coffee, stop, and smell it.
+== notes ONE WORD ONLY | The sense of smell
+## How it works
+- In a survey, many young people said that their [[phone#Qoxu duyğusunu telefondan əvvəl qurban verərdilər.]] was more important to them
+- The area for smell in the nose is the size of a [[stamp#"about as big as a stamp". ~ the size of = as big as]]
+- A smell is compared to a [[chord#Bir qoxu bir reseptora yox, pianodakı akkord kimi çoxuna uyğun gəlir.]] on a piano
+- In an experiment, students followed the smell of [[chocolate#Otluqda, gözləri bağlı, dizi üstə.]]
+- Smell is directly connected with feelings and [[memory#Görmə və eşitmədən fərqli olaraq birbaşa ora gedir. ~ directly = straight]]
+## Language
+- The Jahai have special words for smells; one describes a smell that attracts [[tigers#Onlar üçün bu, sağ qalmaq məsələsidir.]]
+## Losing the sense
+- After COVID many people said that food was like [[paper#Dad dediyimiz şeyin çoxu qoxudur.]]
+- Some people did not notice the smell of [[gas#"that there was gas in the kitchen": təhlükəli tərəfi.]] at home
+- People felt as if they were behind [[glass#Uşaqlarının qoxusunu hiss etməmək onları ayrı salırdı.]]
+- Training with four smells can help after three [[months@After three months, many people are better#Gündə iki dəfə, hər qoxu 20 saniyə.]]

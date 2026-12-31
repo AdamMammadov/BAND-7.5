@@ -50,13 +50,13 @@ function groups(blocks, first, src, id, listening) {
       const extra = L.filter(l => l.startsWith('x:')).flatMap(l => l.slice(2).split(',').map(s => s.trim()));
       const body = L.filter(l => !l.startsWith('x:')).join('\n');
       const a = {}, loc = {}, ex = {}, hits = [];
-      const text = body.replace(/\[\[(.+?)\]\]/g, (_, raw) => {
-        const [w, snip] = raw.split('@'), alts = w.split('/').map(s => s.trim());
+      const text = body.replace(/\[\[(.+?)\]\]/g, (_, full) => {
+        const [raw, note = ''] = full.split('#'), [w, snip] = raw.split('@'), alts = w.split('/').map(s => s.trim());
         let h;
         if (snip) h = cite(snip, w); else { h = find.word(alts[0], at); if (!h) { bad(`${id} answer not in text: ${w}`); h = { loc: '', u: 0, k: 0 }; } else if (h.many > 1 && !listening) bad(`${id} answer "${w}" occurs ${h.many} times, add @snippet`); }
         if (kind !== 'wordbank') { const max = /ONE/.test(lim) ? 1 : /TWO/.test(lim) ? 2 : 3; if (alts[0].split(' ').filter(x => !/^[\d£$€]/.test(x)).length > max) bad(`${id} over limit: ${w}`); }
         at = h.u * 1e5 + h.k; hits.push(h);
-        a[n] = alts; loc[n] = h.loc;
+        a[n] = alts; loc[n] = h.loc; if (note) ex[n] = note.trim();
         return `[[${n++}]]`;
       });
       order(hits, kind);
@@ -106,10 +106,12 @@ function groups(blocks, first, src, id, listening) {
 function notes(id, gs) {
   const f = `${root}src/notes/${id}.json`, N = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f)) : {};
   const get = n => N[n] || {};
+  /* a note written in the source itself: "text ~ word in question = word in passage; ..." */
+  const own = x => { const [ex, p] = (x || '').split(' ~ '); return [ex, p?.split('; ').map(s => s.split(' = ').map(y => y.trim())).filter(y => y.length === 2)]; };
   for (const g of gs) {
-    if (g.t === 'gap') { g.pp = {}; for (const n in g.a) { g.ex[n] = get(n).ex || ''; if (get(n).pp?.length) g.pp[n] = get(n).pp; } }
-    else if (g.t === 'multi') { g.ex ||= get(g.n[0]).ex || ''; if (get(g.n[0]).pp?.length) g.pp = get(g.n[0]).pp; }
-    else for (const q of g.items) { q.ex ||= get(q.n).ex || ''; if (get(q.n).pp?.length) q.pp = get(q.n).pp; }
+    if (g.t === 'gap') { g.pp = {}; for (const n in g.a) { const [ex, pp] = own(g.ex[n]), p = pp || get(n).pp; g.ex[n] = ex || get(n).ex || ''; if (p?.length) g.pp[n] = p; } }
+    else if (g.t === 'multi') { const [ex, pp] = own(g.ex), p = pp || get(g.n[0]).pp; g.ex = ex || get(g.n[0]).ex || ''; if (p?.length) g.pp = p; }
+    else for (const q of g.items) { const [ex, pp] = own(q.ex), p = pp || get(q.n).pp; q.ex = ex || get(q.n).ex || ''; if (p?.length) q.pp = p; }
   }
   return gs;
 }
@@ -163,14 +165,18 @@ export function listening(txt) {
 
 const only = process.argv.slice(2);
 const index = [];
+const wait = [];
 for (const [dir, out, fn] of [['listening', 'l', listening], ['reading', 'r', reading]]) for (const f of fs.readdirSync(`${root}src/${dir}`).sort()) {
   problems = [];
   let t;
   try { t = fn(fs.readFileSync(`${root}src/${dir}/${f}`, 'utf8')); } catch (e) { console.log(f, 'CRASH', e.stack.split('\n').slice(0, 3).join(' ')); process.exitCode = 1; continue; }
   if (!only.length || only.includes(t.id)) for (const p of problems) { console.log('ERR', p); process.exitCode = 1; }
   fs.writeFileSync(`${root}data/${out}/${t.id}.json`, JSON.stringify(t));
+  /* a listening test is listed once all its recordings exist */
+  if (dir === 'listening' && !t.parts.every((p, i) => fs.existsSync(`${root}audio/${t.id}-${i + 1}.mp3`))) { wait.push(t.id); continue; }
   const tags = p => [...new Set(p.groups.map(g => g.tag))];
   index.push({ id: t.id, title: t.title, skill: t.skill, kind: 'full', level: t.level, parts: t.parts.map(p => ({ title: p.title, words: p.words, tags: tags(p), n: p.groups.reduce((s, g) => s + (g.t === 'gap' ? Object.keys(g.a).length : g.t === 'multi' ? 2 : g.items.length), 0) })) });
 }
 fs.writeFileSync(`${root}data/bank.json`, JSON.stringify(index));
+if (wait.length) console.log('no audio yet:', wait.join(' '));
 console.log(index.length, 'tests,', index.reduce((s, t) => s + t.parts.length, 0), 'parts');

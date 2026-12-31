@@ -47,6 +47,15 @@ export const maps = {
     <circle cx="260" cy="200" r="28" class="water"/>${T(260, 205, 'Fountain')}${P('M506 176v48', 'gate')}${T(494, 244, 'Entrance', 'end')}
     ${L('A', 52, 46)}${L('B', 260, 46)}${L('C', 468, 46)}${L('D', 46, 200)}${L('E', 440, 150)}${L('F', 52, 366)}<ellipse cx="260" cy="362" rx="44" ry="24" class="water"/><text x="260" y="368" text-anchor="middle" class="big">G</text>${L('H', 468, 366)}
     ${[[130, 90], [156, 110], [120, 300], [360, 300], [386, 320], [350, 96]].map(([x, y]) => tree(x, y)).join('')}`),
+  park: () => svg('Map of a country park', `
+    ${P('M70 414V330Q56 92 260 84T452 214T260 346T70 330', 'path')}${P('M46 392h48', 'gate')}${T(24, 380, 'Gate', 'start')}
+    <ellipse cx="260" cy="214" rx="118" ry="74" class="water"/>${T(206, 240, 'Lake')}${B(106, 368, 92, 34, 'Car park')}
+    ${L('A', 36, 214)}${L('B', 84, 60)}${L('C', 260, 48)}${L('D', 440, 60)}${O('E', 296, 204)}${L('F', 492, 214)}${L('G', 412, 366)}${L('H', 262, 376)}
+    ${[[150, 60], [172, 46], [476, 120], [492, 140], [350, 382], [336, 366]].map(([x, y]) => tree(x, y)).join('')}`),
+  library: () => svg('Floor plan of a library', `
+    ${B(40, 30, 440, 340, '', 'court')}${P('M40 140H170V30M350 30V140H480M40 170H140V260H40M480 170H380V260H480M40 290H170V370M350 370V290H480', 'wall thin')}${P('M240 370H40V30H480V370H300', 'wall')}
+    ${P('M240 370H300', 'gate')}${T(270, 394, 'Entrance')}${B(226, 288, 88, 30, 'Desk')}${B(180, 330, 46, 38, 'Stairs')}
+    <text x="105" y="92" text-anchor="middle" class="big">A</text>${L('B', 260, 52, 110, 34)}<text x="415" y="92" text-anchor="middle" class="big">C</text><text x="90" y="222" text-anchor="middle" class="big">D</text><text x="430" y="222" text-anchor="middle" class="big">E</text><text x="105" y="338" text-anchor="middle" class="big">F</text><text x="415" y="338" text-anchor="middle" class="big">G</text>${O('H', 260, 196, 30)}`),
   lock: () => svg('A canal lock seen from the side and from above', `
     <rect width="520" height="250" class="sky"/>${T(8, 20, 'Seen from the side', 'start')}
     ${P('M0 112H190V214H0z', 'water')}${P('M190 150H372V214H190z', 'water')}${P('M372 178H520V214H372z', 'water')}

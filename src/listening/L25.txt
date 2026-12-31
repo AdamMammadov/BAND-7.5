@@ -1,0 +1,198 @@
+# L25 | Moving house, a lifeboat station, food labels and the history of spectacles
+@@ A removal company
+W=be:Assistant, M=fa:Customer
+You will hear a man telephoning a removal company to ask for a price.
+W: Good morning, Harrison Removals. Kelly speaking.
+M: Hello. I'm moving house next month, and I'd like to know what it would cost.
+W: Of course. I'll need to take a few details first. Could I have your name?
+M: It's Daniel Whitlock. That's W-H-I-T-L-O-C-K.
+W: Thank you. And where are you living at the moment?
+M: At 27 Mercer Street. It's a flat, on the second floor.
+W: Mercer Street. Is there a lift?
+M: There is one, but it's tiny. You can get two people in it, but not a sofa. So everything big will have to come down the stairs.
+W: That's useful to know. And where are you moving to?
+M: To a house in Alderton. The postcode's AL6 9TR.
+W: So that's about 40 miles. What date are you thinking of?
+M: We get the keys on Friday the 12th, so I was thinking of that day.
+W: Fridays are very busy, I'm afraid. We've got nothing on the 12th. I could do Monday the 15th, and it would be cheaper too.
+M: Oh. Well, yes, that's all right. Let's say the 15th.
+W: Now, how many rooms are there?
+M: Four, if you count the kitchen.
+W: And is there anything that's unusually heavy, or that could break easily?
+M: There's a piano. It was my grandmother's. And I've got a big mirror, but I'll take that in my own car.
+W: No problem. We've got special equipment for a piano, but it does need an extra man.
+--- 7
+W: Now, would you like us to do the packing?
+M: How much is that?
+W: It's £180 for a flat of your size. Or you can do it yourself, and we'll bring you the boxes a week before. They're free, as long as you give them back.
+M: I'll do it myself, then. The boxes would be helpful.
+W: I'd advise you to write on each box what's in it, and the room it belongs to. People always forget the second thing, and then they spend their first evening looking for the kettle.
+M: I've done that before!
+W: What about insurance? It's included up to £10,000. Is that enough?
+M: I should think so. We haven't got any expensive paintings.
+W: Fine. And one other thing. Is there somewhere for our lorry to park outside your flat?
+M: That's the difficult part. It's residents only. I think that you have to ask the council for a permit.
+W: That's right. You'll need to do that yourself, and it takes about ten days, so I'd apply this week.
+M: Right. I'll do it today.
+W: So then, with three men and one lorry, that comes to £640. We ask for a deposit of £100, and the rest is paid on the day.
+M: That sounds reasonable. Can I pay by card?
+W: You can for the deposit. On the day the men can only take a bank transfer, I'm afraid, no cash and no cards.
+M: That's fine. What time would they arrive?
+W: Between 7:30 and 8. It's a long day, so they like to start early. And they're always grateful for a cup of tea.
+M: I'll keep the kettle out, then.
+== form ONE WORD AND/OR A NUMBER | Harrison Removals: customer details
+| Name | Daniel [[Whitlock#Soyad hərf-hərf deyilir: W-H-I-T-L-O-C-K.]] |
+| Moving from | 27 [[Mercer#Küçənin adı iki dəfə deyilir: "At 27 Mercer Street".]] Street, second floor |
+| Moving to | a house in Alderton, postcode AL6 [[9TR#Poçt indeksi: "AL6 9TR".]] |
+| Date of move | Monday the [[15th/15#Müştəri əvvəl 12-sini istəyir, amma o gün doludur. Razılaşdıqları gün: "Let's say the 15th".]] |
+| Number of rooms | [[4/four@Four, if you count the kitchen#"Four, if you count the kitchen": mətbəx də sayılır, yenə bir əlavə etmə.]] |
+| Special items | a [[piano#Güzgü də deyilir, amma onu öz maşınında aparacaq. Şirkətin daşıyacağı ağır əşya pianodur. ~ Special items = unusually heavy]] |
+== notes ONE WORD AND/OR A NUMBER | What the customer should know
+- The company delivers [[boxes#"we'll bring you the boxes a week before". Qablaşdırmanı müştəri özü edir. ~ delivers = we'll bring you]] a week before the move
+- Label them with the contents and the [[room#"what's in it, and the room it belongs to". İnsanların unutduğu ikinci şey otaqdır. ~ the contents = what's in it]]
+- Ask the council for a parking [[permit#"you have to ask the council for a permit": dayanacaq yalnız sakinlər üçündür.]]
+- Total price: £[[640#£180 qablaşdırma, £100 depozitdir. Yekun: "that comes to £640". ~ Total price = that comes to]]
+
+@@ Shoreham lifeboat station
+S=al:Guide
+You will hear a guide talking to visitors at a lifeboat station.
+S: Good morning, everyone, and welcome to the lifeboat station. I'm Ruth, and I've been on the crew here for 11 years. I'm also a maths teacher, which surprises people. They think that we sit here all day waiting for the bell. In fact only one of us, the mechanic, is paid. The other 24 have ordinary jobs. We've got a baker, two students, and the man who runs the chip shop.
+S: So how does it work? When somebody's in trouble at sea, the coastguard calls us. Each of us carries one of these, a pager. When it goes off, I drop everything and run. My pupils love it. We have to be in the water within 10 minutes. The record's four and a half. That was at three in the morning, and one man was still wearing his pyjamas under the yellow suit.
+S: People often ask me about storms. They imagine huge waves, and ships breaking on the rocks. That happens, but not often. If you look at last year, we went out 63 times, and more than half of those were on calm, sunny days. The typical call is a family on an inflatable boat, a toy really, and the wind takes them out so gently that they don't notice until the beach is a thin line.
+S: The boat that you see behind me is 13 metres long, and it cost over 2 million pounds. If a wave turns it over, it comes back up by itself in about six seconds. I've done that in training, and I can tell you that they're very long seconds. It was paid for by a lady called Margaret Hills, who'd never been on a boat in her life. She worked in a shoe shop, and she left us everything she had. That's how nearly all our boats are paid for. We don't get any money from the government, and to be honest most of us like it that way.
+S: Now, there's one thing that I'd like you to take home. If you ever fall into cold water, don't swim. I know, everything in you wants to. But the cold takes your breath away, and people who fight it are the ones who drown. Lie on your back, spread your arms, and float. After a minute or so you'll be able to breathe, and then you can shout.
+--- 16
+S: Now I'd like to tell you who does what, because it isn't just the people on the boat.
+S: First there's the mechanic. That's Dave, over there with the cup of tea. He checks the engines every morning. But he's also the one who knows where everything is, and if you want to go on board the boat this afternoon, he's the person you should ask.
+S: The coxswain is the captain. That's Helen. She decides whether we go out at all, and once we've left the harbour, nobody can give her orders. Not the coastguard, not even the owner of the ship that we're going to help.
+S: Then there's the shore crew. They're the ones who get the boat into the water with a tractor, and get it out again. They don't go to sea, but they're often the last to go home, because every inch of the boat has to be washed. Salt destroys everything.
+S: Our water safety team go into schools. They visited 40 last year. They show the children what the flags on the beach mean, and we think they save more lives than the boat does.
+S: And finally the fundraisers. They run the shop, and they organise the open day in August. Last year they had an idea that I thought was mad. They sold old yellow boots as flower pots, and they made £3,000.
+S: Right. Let's go down and look at the boat. Mind your heads.
+== mcq
+Q What does Ruth say about the crew? >> The other 24 have ordinary jobs // Yalnız mexanik maaş alır, qalan 24 nəfərin adi işi var. ~ work elsewhere = have ordinary jobs
++ Most of them work elsewhere.
+- They all live close to the station.
+- They are paid for each rescue.
+Q What does Ruth say about most of last year's calls? >> more than half of those were on calm, sunny days // Fırtına barədə danışır, amma "not often" deyir. Çağırışların yarıdan çoxu sakit günlərdə olub. ~ in good weather = on calm, sunny days
++ They came in good weather.
+- They came from large ships.
+- They came at night.
+Q How was the lifeboat paid for? >> she left us everything she had // Margaret Hills bütün əmlakını onlara qoyub: vəsiyyət. Hökumət pul vermir. ~ money left by one person = she left us everything she had
++ with money that was left by one person
+- with money from the government
+- with money from a local company
+== multi
+Q Which TWO pieces of advice does Ruth give to people who fall into cold water? >> Lie on your back, spread your arms, and float // "Lie on your back" birinci məsləhətdir. Qışqırmaq isə yalnız nəfəs düzələndən sonra gəlir: "then you can shout".
++ Stay on your back. >> Lie on your back, spread your arms, and float
++ Wait before you call for help. >> After a minute or so you'll be able to breathe, and then you can shout
+- Take off your shoes.
+- Swim towards the beach.
+- Keep your arms close to your body.
+== match | What does Ruth say about each person or group? Choose FIVE answers from the box.
+mechanic = can show visitors round the boat >> if you want to go on board the boat this afternoon, he's the person you should ask // Mühərriki yoxlamaq da deyilir, amma variantlarda ziyarətçi hissəsi var. ~ show visitors round the boat = go on board the boat
+coxswain = has complete authority at sea >> nobody can give her orders // Limandan çıxandan sonra heç kim ona əmr verə bilməz. ~ complete authority = nobody can give her orders
+shore crew = have to clean the equipment >> every inch of the boat has to be washed // "They're often the last to go home", çünki qayıq yuyulmalıdır. ~ clean = washed
+water safety team = work with young people >> go into schools // Məktəblərə gedib bayraqların mənasını öyrədirlər. ~ young people = the children
+fundraisers = had a surprising success >> They sold old yellow boots as flower pots, and they made £3,000 // Ruth "mad" adlandırdığı ideya 3 000 funt gətirib. ~ surprising = an idea that I thought was mad
+x: are looking for new members
+x: must pass a medical test
+
+@@ A project on food labels
+A=ae:Priya, B=le:Tom, T=is:Dr Hartley
+You will hear two students called Priya and Tom talking to their tutor about a project on food labels.
+T: Hello, you two. So you've finished your survey on food labels. How did it go?
+A: Better than we expected. We stood outside a supermarket for three days, and we talked to 212 people.
+T: That's a good number. And what exactly did you ask?
+B: At first we asked them whether they read the labels. And nearly everyone said yes.
+A: But then I thought, they're just being polite. Nobody wants to say that they don't care what they eat. So on the second day we asked them to tell us how much sugar there was in something in their bag.
+T: Clever. And?
+B: Eleven people out of a hundred got it right. Most of them weren't even close.
+T: So what people say, and what they do, aren't the same. That's a finding in itself. I'd put it right at the start.
+A: We were a bit worried that we'd changed the question in the middle.
+T: You should mention it, certainly. But it isn't a fault. You learnt something, and you acted on it.
+B: The other thing we looked at was the colours. You know, the red, orange and green circles on the front. We thought that red would stop people from buying something.
+T: And it doesn't?
+B: It does the opposite with some people. One man told us that red means it tastes good.
+A: He wasn't the only one. What worked better was a green circle. People were pleased with themselves, and they put a second one in the basket.
+T: Which means that they may eat more in the end.
+A: Exactly. We hadn't thought of that at all.
+T: What about the size of a portion? You had a section on that.
+B: That was the part that made me angry. There's a bag of crisps, and it says that a portion is 25 grams. The bag's 40. Who eats half a bag of crisps, and saves the rest?
+T: Nobody that I know. But be careful. When you write it, don't sound angry. Give the figures, and let your readers get angry by themselves.
+B: That's good advice. I'll rewrite it.
+--- 26
+T: Now, you've got to design a label of your own. Where are you with that?
+A: We've got five steps. First we collected labels from other countries. There were some really interesting ones from Chile. They've got black signs on them, in the shape of a stop sign.
+T: They've been very successful, I believe.
+A: Yes. So then we drew three designs. Tom did that, because I can't draw.
+B: And next we need to test them with a group of people.
+T: And after that?
+A: After that we'll talk to an expert. We've got an appointment with a nutritionist at the hospital, and she'll tell us whether the information's correct.
+T: I'd do that before the test. If something's wrong, you'll have to change the design, and do the test all over again.
+A: Oh. Yes, of course. So the nutritionist first, and then the test.
+T: And how will the test work?
+B: We'll show each one to people, but only for two seconds.
+T: Why so short?
+B: Because that's how long people look at a packet in a shop. We found a study which measured it, with a camera that follows your eyes.
+T: Excellent.
+B: And the last step's to print the best one, and stick it on real products. We've asked the student shop, and they'll let us do it for a week.
+T: And what will you measure?
+B: The sales. They'll give us the numbers for the week before, and for the week with our labels.
+T: Splendid. I wish that all my students were as practical as you. One last thing. Your report's got a limit of 3,000 words. Last year somebody gave me 9,000.
+A: Did you read it?
+T: I read the first 3,000.
+== mcq
+Q Why did the students change their question? >> they're just being polite // Hamı "bəli" deyirdi, Priya isə bunun nəzakətdən olduğunu düşündü. ~ not honest = just being polite
++ They thought the answers were not honest.
+- People did not understand it.
+- Their tutor told them to.
+Q What does Dr Hartley say about the change? >> But it isn't a fault. You learnt something, and you acted on it // Qeyd etməyi məsləhət görür, amma səhv saymır.
++ It was a reasonable thing to do.
+- It makes the results less useful.
+- It should not be mentioned.
+Q What surprised the students about the coloured circles? >> they put a second one in the basket // Yaşıl dairə insanları ikinci paketi götürməyə təşviq edir. Qırmızının təsiri isə gözlənilənin əksidir. ~ buy more = put a second one in the basket
++ A green circle can make people buy more.
+- People did not know what they meant.
+- A red circle stopped people from buying a product.
+Q What makes Tom angry? >> it says that a portion is 25 grams. The bag's 40 // Porsiya 25 q yazılır, paket isə 40 q-dır: real deyil. ~ not realistic = Who eats half a bag of crisps
++ The size of a portion is not realistic.
+- The figures on the label are too small to read.
+- Unhealthy food is cheaper.
+Q How should Tom write about portions, according to Dr Hartley? >> Give the figures, and let your readers get angry by themselves // Hissə yox, rəqəm: "don't sound angry". ~ present the facts = Give the figures
++ He should only present the facts.
+- He should give his own opinion.
+- He should make it shorter.
+== flow ONE WORD ONLY | Designing a new label
+- Look at labels from other [[countries#"First we collected labels from other countries": məsələn, Çili.]]
+- Draw three different [[designs#"then we drew three designs": Tom çəkib.]]
+- Have the information checked by a [[nutritionist#Tutor sıranı dəyişdirir: əvvəl mütəxəssis, sonra test. ~ Have the information checked = she'll tell us whether the information's correct]]
+- Show each label to people for two [[seconds@but only for two seconds#İnsan mağazada paketə elə bu qədər baxır.]]
+- Put the best label on real products and compare the [[sales@The sales. They'll give us the numbers#Əvvəlki həftə ilə etiketli həftənin satışı müqayisə olunur. ~ compare = the numbers for the week before, and for the week with our labels]]
+
+@@ Lecture: the history of spectacles
+L=da:Lecturer
+You will hear part of a lecture about the history of spectacles.
+L: Good morning. More than 4 billion people in the world wear glasses, and I can see about 30 of them in this room. Today I'd like to look at where they came from, and I'd like to argue that they're one of the most important inventions in history, although hardly anyone ever puts them on the list.
+L: Before glasses, there were stones. Around the year 1000, monks in Europe discovered that if you put a piece of polished crystal on a page, the letters looked bigger. These were called reading stones. You could only use them for one line at a time, and you needed a hand to move them.
+L: Real glasses were invented in Italy, probably in Pisa, around 1286. We don't know the name of the person. We only know about him because of a priest, who said in a sermon, 20 years later, that he'd once met the man who made the first pair. There was a rich gentleman in Florence whose tomb said that he was the inventor, but historians have shown that this was a joke, or a lie, from the seventeenth century.
+L: Those first glasses had two round lenses, in frames of wood or bone, and they were joined in the middle with a nail. They had nothing to go over your ears. You had to hold them, or balance them on your nose. And they only helped people who couldn't see things that were near. That sounds like a small thing, but think of what it meant. At the age of 45, a craftsman's eyes begin to fail. A watchmaker, a tailor, or a writer had to stop working just when he was at his best. Glasses gave him 20 more years. One historian has said that they doubled the number of skilled workers in Europe.
+L: For the next step, we need the printing press. Before Gutenberg, most people had never noticed that they couldn't see well, because they'd never had to look at anything small. As soon as books were cheap, there was a huge demand for glasses. They were sold in the street, by men who carried them in a basket. You simply tried them on until you found a pair that worked.
+L: It took a surprisingly long time until somebody solved the problem of how to keep them on. The arms, the pieces which go over your ears, only came in the 1720s, from a London optician called Edward Scarlett. That's more than 400 years after the first pair. The Spanish had tried it with ribbons, and in China people had used small weights that hung behind the ears.
+L: Glasses weren't always something to be proud of. In France and England they were seen as a sign of old age, and people wore them only at home. In Spain it was quite the opposite. There, large glasses were a sign of importance, and noblemen wore them even if their eyes were perfect. Benjamin Franklin, who was tired of changing from one pair to another, had two lenses cut in half and put together. He was very happy with the result, and he wrote that they even helped him to understand French, because he could see the faces of the people who were talking to him at dinner.
+L: Now, the present. In East Asia, up to 90 percent of young people in cities can't see well at a distance. It used to be thought that this was because of reading, or screens. But a study in Sydney found something else. What mattered wasn't how much the children read, but how much time they spent outside. Bright light seems to stop the eye from growing too long. In Taiwan, schools have now introduced two hours outdoors every day, and the numbers have begun to fall.
+L: And at the other end of the scale there are about a billion people who need glasses and don't have them. In a study in India, tea pickers over 40 were given simple reading glasses. They cost less than a dollar and a half. The amount of tea that they picked went up by more than 20 percent. No other tool, no machine, has ever had such an effect at such a price.
+== notes ONE WORD ONLY | The history of spectacles
+## Before 1300
+- Reading stones were made of polished [[crystal#"a piece of polished crystal": hərflərin üstünə qoyulan daş.]]
+- We know about the inventor of glasses only from a [[priest#"because of a priest, who said in a sermon". Florensiyalı varlı adam isə yalan və ya zarafat idi.]]
+- The parts of the first glasses were joined by a [[nail#"joined in the middle with a nail". Taxta və sümük çərçivənin materialıdır.]]
+## Effects
+- Craftsmen could continue to work for another 20 [[years@Glasses gave him 20 more years#"Glasses gave him 20 more years". ~ could continue to work = gave him 20 more years]]
+- When books became cheap, glasses were sold in the [[street#Səbətdə gəzdirib küçədə satırdılar.]]
+- 1720s: arms were added; in China people had used [[weights#İspanlar lentdən, çinlilər qulağın arxasından asılan kiçik ağırlıqlardan istifadə edib.]]
+- In [[Spain@In Spain it was quite the opposite#Fransa və İngiltərədə qocalıq əlaməti sayılırdı, İspaniyada isə tərsinə. ~ showed that a person was important = a sign of importance]], large glasses showed that a person was important
+## Today
+- Children who spend little time [[outside/outdoors#Səbəb oxumaq və ya ekran deyil, açıq havada keçən vaxtdır.]] often have problems with their eyes
+- Schools in [[Taiwan#Tədqiqat Sidneydə olub, amma gündə iki saatı məktəblərə Tayvan əlavə edib.]] have changed their timetable
+- India: glasses helped workers to pick more [[tea#"tea pickers": yığım 20 faizdən çox artıb. ~ more = went up by more than 20 percent]]

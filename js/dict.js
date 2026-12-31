@@ -3,7 +3,8 @@ import { esc } from './util.js';
 
 let map, loading;
 export const POS = { n: 'isim', v: 'fel', adj: 'sifət', adv: 'zərf', prep: 'ön söz', conj: 'bağlayıcı', pron: 'əvəzlik', det: 'təyinedici', num: 'say', intj: 'nida' };
-export const loadDict = () => (loading ||= fetch('data/dict.json').then(r => r.json()).then(a => (map = new Map(a.map(r => [r[0], { w: r[0], pos: r[1], lvl: r[2], az: r[3], ex: r[4] }])))));
+export const posName = p => p.split('/').map(x => POS[x] || x).join(', ');
+export const loadDict = () => (loading ||= fetch('data/dict.json').then(r => r.json()).then(a => (map = new Map(a.map(r => [r[0].toLowerCase(), { w: r[0], pos: r[1], lvl: r[2], az: r[3], ex: r[4] || '', ipa: r[5] || '', exaz: r[6] || '', col: r[7] || '', th: r[8], ac: r[9] }])))));
 export const all = () => [...map.values()];
 
 export async function lookup(word) {
@@ -53,4 +54,4 @@ export async function online(word) {
     defs: j.flatMap(x => x.meanings).slice(0, 4).map(m => ({ pos: m.partOfSpeech, d: m.definitions[0]?.definition, ex: m.definitions.find(d => d.example)?.example, syn: (m.synonyms || []).slice(0, 5) }))
   });
 }
-export const entryHtml = e => `<b class="en">${esc(e.w)}</b> ${e.pos ? `<i class="pos">${POS[e.pos] || e.pos}</i>` : ''} ${e.lvl ? `<span class="lvl">${e.lvl}</span>` : ''}<div class="az">${esc(e.az)}</div>${e.ex ? `<div class="ex en">${esc(e.ex)}</div>` : ''}`;
+export const entryHtml = e => `<b class="en">${esc(e.w)}</b> ${e.ipa ? `<span class="mute">/${esc(e.ipa)}/</span> ` : ''}${e.pos ? `<i class="pos">${posName(e.pos)}</i>` : ''} ${e.lvl ? `<span class="lvl">${e.lvl}</span>` : ''}<div class="az">${esc(e.az)}</div>${e.ex ? `<div class="ex en">${esc(e.ex)}</div>` : ''}`;

@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 const root = new URL('../data/', import.meta.url), audio = new URL('../audio/', import.meta.url);
+const listed = new Set(JSON.parse(fs.readFileSync(new URL('bank.json', root))).map(t => t.id));
 let bad = 0;
 const err = (...a) => { bad++; console.log('ERR', ...a); };
 const json = f => JSON.parse(fs.readFileSync(new URL(f, root)));
@@ -38,7 +39,7 @@ function test(t) {
       }
     }
     if (full && !read && nums.length - at !== 10) err(t.id, i + 1, 'part has', nums.length - at);
-    if (!read && t.id !== 'demo' && !fs.existsSync(new URL(`${t.id}-${i + 1}.mp3`, audio))) err(t.id, i + 1, 'no audio');
+    if (!read && t.id !== 'demo' && listed.has(t.id) && !fs.existsSync(new URL(`${t.id}-${i + 1}.mp3`, audio))) err(t.id, i + 1, 'no audio');
   });
   nums.sort((a, b) => a - b);
   if (nums.some((n, i) => n !== i + 1)) err(t.id, 'numbering', nums.join());

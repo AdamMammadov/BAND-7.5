@@ -1,0 +1,182 @@
+# L27 | A summer camp job, a community orchestra, wind turbines and the umbrella
+@@ A job at a summer camp
+W=em:Manager, M=li2:Student
+You will hear a student telephoning about a job at a children's summer camp.
+W: Lakeside Summer Camps, Fiona speaking.
+M: Hi. I saw your advertisement for summer jobs, and I've got a few questions, if you've got a minute.
+W: Of course. Which job are you interested in?
+M: The activity leader. I'd like to work outdoors.
+W: Good. We've got camps in three places, but the one in Wales is full. We still need people for the camp in Scotland.
+M: That's fine. I've never been there. When would I have to start?
+W: The children come on the 8th of July, but we need our staff a week before that, for the training. So you'd start on the 1st.
+M: And how long is it?
+W: Seven weeks. You can't do less than that, I'm afraid. We tried it, and the children don't like it when people keep changing.
+M: Seven weeks is all right. And what's the pay?
+W: It's £310 a week, and your food and your bed are free.
+M: Do we get our own room?
+W: No, you'd share a cabin with three other people. It's simple, but it's clean, and it's right next to the lake.
+M: Sounds good. How old are the children?
+W: They're between 9 and 13. You'd have a group of eight.
+--- 7
+W: Have you done anything like this before?
+M: I've helped my uncle. He coaches a football team for children. And I can play the guitar.
+W: Oh, that's useful. We've got plenty of people who can teach football, but nobody for the music evenings.
+M: I'd love to do that.
+W: Now, there are some documents that we need. First, we'll have to do a police check, because you'd be working with children. We'll send you the form, and it's free.
+M: OK.
+W: And you'll need a certificate in first aid. If you haven't got one, you can do the course with us in the first week.
+M: I did one at school, but it's probably too old.
+W: Then do it again with us. And could you give us the names of two people who know you well? Not your family. A teacher, for example, or somebody that you've worked for.
+M: Yes, that's no problem. Is there an interview?
+W: There is, but it's online. It takes half an hour. We'll ask you what you'd do in different situations. If a child's homesick, for example.
+M: I was that child once.
+W: Then you'll know the answer! What are you doing on Thursday evening?
+M: Thursday's my exam. Could we do it on Friday?
+W: Friday at 5?
+M: That's great. What do I have to do now?
+W: Go to our website, and fill in the application. There's a box at the end, where you can write something about yourself. Most people leave it empty. If I were you, I'd write a few lines in it.
+M: I will. Thank you very much.
+== form ONE WORD AND/OR A NUMBER | Lakeside Summer Camps
+| Job | [[activity#"The activity leader": açıq havada işləmək istəyir.]] leader |
+| Place | camp in [[Scotland#Uelsdəki yer doludur: "the one in Wales is full".]] |
+| First day of work | [[1st/1#Uşaqlar 8 iyulda gəlir, işçilər isə bir həftə əvvəl təlimə. "So you'd start on the 1st".]] July |
+| Length of job | [[7/seven@Seven weeks. You can't do less than that#"Seven weeks. You can't do less than that".]] weeks |
+| Pay | £[[310#Həftəlik maaş, yemək və yataq daxildir.]] a week, food and bed included |
+| Accommodation | a shared [[cabin#Ayrıca otaq yoxdur: "you'd share a cabin with three other people". ~ shared = with three other people]] near the lake |
+== notes ONE WORD ONLY | Before the summer
+- He can help with the [[music#Futbol üçün adam çoxdur, musiqi axşamları üçün yoxdur. ~ help with = nobody for the music evenings]] evenings
+- The camp will arrange a [[police#"we'll have to do a police check", çünki uşaqlarla işləyəcək.]] check
+- He should take a course in first [[aid#Məktəbdəki sertifikat köhnədir, birinci həftə kursu yenidən keçəcək.]] during the first week
+- Interview: online, on [[Friday#Cümə axşamı imtahanı var: "Could we do it on Friday?"]] at 5
+
+@@ A community orchestra
+S=fa:Conductor
+You will hear the conductor of an orchestra speaking on local radio.
+S: Hello, and thank you for inviting me. My name's Martin Oyelaran, and I'm the conductor of the Westbrook Community Orchestra. I'd like to persuade a few of your listeners to join us, so I'll start with the thing that they're most afraid of. You don't have to be good.
+S: I mean it. When I took over, nine years ago, there was a test. You had to play in front of a committee, and half of the people who came never dared to come back. I got rid of it in my first week. Now anybody can come, and play whatever they can. If a piece is too hard for you, I'll write you an easier part. Last year we had a man of 71 who'd started the violin six months before. He played four notes in the whole concert, and he told me that it was the best night of his life.
+S: So who are we? There are 85 of us at the moment. Some people think that a community orchestra is a club for the retired. In fact our largest group is people in their thirties. They learned an instrument at school, and they gave it up when they got a job. Then one day they find the case under the bed. They all tell me the same story, and nearly all of them say that they wish they'd never stopped.
+S: We meet on Wednesday evenings in the old fire station in Mill Road. Our first home was a church. It sounded beautiful, but it was so cold that the trumpets went out of tune, and then we moved to a school, where the chairs were made for people of eight. The fire station isn't pretty, but it's warm, and the doors are wide enough for a piano.
+S: It costs £5 a month, or nothing at all, if that's difficult for you. You don't have to explain why. There's a box by the door, and nobody looks at who puts in what. My accountant said that it would never work. After three years, there's more money in the box than when everybody had to pay.
+S: And if you haven't got an instrument, don't worry. We've got a cupboard full of them. People give them to us when they clear out the attic. At the moment we've got more clarinets than we know what to do with, and we're desperate for somebody to play the cello.
+--- 16
+S: Let me tell you what's coming up this year.
+S: In March there's our family concert. It's short, only 45 minutes, and the children are allowed to walk around between the musicians. They can sit under the drums if they like. The parents get more nervous than we do.
+S: In May we're going to play at the hospital. That isn't in a hall. We split up into groups of four or five, and go from one floor to another. We've done it twice. The nurses have asked us to come more often.
+S: In July we'll be in the park, and that's the one where you can join in. Bring any instrument, come at two o'clock, learn a simple piece in the afternoon, and play it with us at six. Last summer 130 people did it, and one of them had brought a saw.
+S: In October we've got something quite new. We're going to play the music to an old silent film, while it's shown on a screen above our heads. It's harder than it sounds, because the film won't wait for us.
+S: And in December there's the winter concert in the town hall. It's the only one that you need a ticket for. It sells out every time, so don't leave it too late. All the money goes to the food bank.
+S: So go and look under the bed. We'll see you on Wednesday.
+== mcq
+Q What did Martin change when he became conductor? >> I got rid of it in my first week // "It" yoxlama imtahanıdır: "there was a test". Birinci həftə ləğv edib. ~ stopped testing = got rid of it
++ He stopped testing new members.
+- He chose easier music for everybody.
+- He invited older people to join.
+Q What does Martin say about the members? >> They learned an instrument at school, and they gave it up when they got a job // Ən böyük qrup təqaüdçülər deyil, otuz yaşlılardır, uzun fasilədən sonra qayıdıblar. ~ after a long break = gave it up when they got a job
++ Many have started to play again after a long break.
+- Most of them are retired.
+- Many of them are professional musicians.
+Q Why did the orchestra leave the church? >> it was so cold that the trumpets went out of tune // Səs gözəl idi, stullar isə məktəbdə pis idi. ~ temperature = so cold
++ because of the temperature
+- because of the sound
+- because of the chairs
+Q What is surprising about the money? >> there's more money in the box than when everybody had to pay // Mühasib inanmırdı, amma könüllü ödənişlə daha çox yığılır.
++ The orchestra gets more although nobody has to pay.
+- The accountant collects it himself.
+- Members have to explain why they cannot pay.
+Q Which player does the orchestra need most? >> we're desperate for somebody to play the cello // Klarnet həddən çoxdur, violonçel çatmır. ~ need most = desperate for
++ a cellist
+- a clarinet player
+- a violinist
+== match | What is special about each event? Choose FIVE answers from the box.
+March = The audience can move about during the music. >> the children are allowed to walk around between the musicians // ~ move about = walk around
+May = The orchestra plays in several small groups. >> We split up into groups of four or five // Xəstəxanada mərtəbə-mərtəbə gəzirlər. ~ small groups = groups of four or five
+July = People can learn a piece and perform it. >> learn a simple piece in the afternoon, and play it with us at six // ~ perform = play it with us
+October = The musicians have to follow something else. >> because the film won't wait for us // Səssiz filmə uyğunlaşmalıdırlar.
+December = You have to pay to get in. >> It's the only one that you need a ticket for // Digərləri pulsuzdur. ~ pay to get in = need a ticket
+x: It will be broadcast on the radio.
+x: It takes place in a church.
+
+@@ A seminar on wind turbines and birds
+A=be:Leila, B=mi:Marcus
+You will hear two students called Leila and Marcus preparing a seminar about wind turbines and birds.
+A: OK, Marcus, our seminar's in a week. Wind turbines and birds. What did you think of the articles?
+B: To be honest, I'd made up my mind before I started. I thought turbines were terrible for birds, because you see those photographs. But then I looked at the figures. In Britain, cats kill about 55 million birds a year. For turbines it's perhaps a hundred thousand.
+A: I saw that comparison too, and I don't like it. Cats kill sparrows. Turbines kill eagles. There are millions of sparrows, and an eagle has one chick a year.
+B: Yes. You're right. It isn't the number that counts, it's which birds they are.
+A: So we shouldn't use that figure on its own. Or we show it, and then we explain what's wrong with it.
+B: I like that. People will all be nodding, and then we take it away from them.
+A: And what about the Norwegian study? The one with the black blade?
+B: That's the most interesting one, I think. They painted one of the three blades black, and 70 percent fewer birds were killed. It's so cheap.
+A: But did you look at how many turbines they painted? Four. You can't build a policy on four turbines.
+B: Oh. I missed that. It was all over the newspapers.
+A: That's exactly the problem. It might be true. But somebody has to repeat it, in another place, with a hundred turbines.
+B: So what does work? For certain, I mean.
+A: Putting them in the right place to begin with. Birds use the same routes every year. If you keep away from those, you've solved most of it. Everything else is repair work.
+B: And who decides on the place? The energy companies?
+A: They pay for the study, and I think that's a weakness. The expert who counts the birds is paid by the people who want to build.
+B: That's worth a slide. I'm not saying that they cheat. But you'd want somebody independent.
+--- 26
+A: Good. So what's our plan? We've got 40 minutes.
+B: I thought we could begin with a photograph. No words, just an eagle in front of a turbine, and ask people what they feel.
+A: Not the one that's dead, please.
+B: No, no. A living one. And then we ask them to vote. Who's for turbines, who's against?
+A: And vote again at the end, to see if anybody's changed their mind. I love that.
+B: After the vote, I'll show the figures, and you'll take them to pieces.
+A: With pleasure. And then I'd like to play the recording. I found an interview with a farmer, who's got six turbines on his land. He's really funny, and he knows every bird by name.
+B: How long is it?
+A: Three minutes. And after that they'll need to do something. If we talk for 40 minutes, they'll fall asleep.
+B: What about a map? We give each group a map of a coast, with the routes of the birds, some villages and the wind speeds. And they have to find a place for ten turbines.
+A: That's brilliant. And whatever they choose, somebody will be unhappy.
+B: Welcome to politics. And then we vote again, and finish.
+A: Shall I make a handout, with the sources on it?
+B: Yes, but don't give it out before the end, or they'll read it instead of listening to us.
+== mcq
+Q Why does Leila dislike the comparison with cats? >> There are millions of sparrows, and an eagle has one chick a year // Say yox, hansı quşun öldüyü vacibdir: qartal azdır. ~ rare birds = an eagle has one chick a year
++ It ignores the kind of birds that are killed.
+- The numbers are not correct.
+- It comes from a newspaper.
+Q What is the weakness of the Norwegian study? >> Four. You can't build a policy on four turbines // Cəmi dörd turbin boyanıb: nümunə çox kiçikdir. ~ small = Four
++ It was too small.
+- It was too expensive.
+- It was done in the wrong place.
+Q What is the best way to protect birds, according to Leila? >> Putting them in the right place to begin with // Digər hər şey "repair work"dür. ~ choosing the location = Putting them in the right place
++ choosing the location carefully
+- painting the turbines
+- counting the birds every year
+Q What worries the students about the studies of new places? >> The expert who counts the birds is paid by the people who want to build // Müstəqil mütəxəssis lazımdır: "you'd want somebody independent".
++ who pays for them
+- how long they take
+- how many birds they miss
+== flow ONE WORD ONLY | Plan for the seminar
+- Show a [[photograph/photo#"begin with a photograph. No words": canlı qartal turbinin qarşısında.]] of an eagle
+- Ask everybody to [[vote#Sonda bir də təkrarlanır ki, fikir dəyişibmi görünsün.]] for or against turbines
+- Discuss the [[figures#"I'll show the figures, and you'll take them to pieces". ~ Discuss = take them to pieces]]
+- Play an interview with a [[farmer#Torpağında altı turbin var və hər quşu adı ilə tanıyır.]]
+- Give each group a [[map#Qruplar on turbin üçün yer tapır.]] of a coast and ask them to find a place for ten turbines
+- Finish, and give out the [[handout#Əvvəldən paylasalar, hamı oxuyar, qulaq asmaz. ~ give out = give it out]]
+
+@@ Lecture: the umbrella
+L=al:Lecturer
+You will hear part of a lecture about the history of the umbrella.
+L: Good morning. In this series we take an ordinary object, and we ask how it became ordinary. Today it's something that you've probably lost at least once. About 80,000 of them are left on the trains and buses of London every year. It's the umbrella.
+L: The first thing to say is that it wasn't invented for rain. The word comes from the Latin "umbra", which means shadow. In ancient Egypt, Assyria and India, umbrellas protected people from the sun. And not just any people. In Assyria only the king was allowed to have one. The king of Burma called himself "Lord of the Twenty-Four Umbrellas". The more umbrellas you had above your head, the more important you were.
+L: It was the Chinese, about 1,700 years ago, who had the idea of putting oil and wax on the paper, and so they had something that would keep them dry as well. Around the same time they made them so that they could be folded. For that, somebody had to invent the little sliding part on the stick, and it's hardly changed since then.
+L: In Europe the umbrella arrived late, by way of Italy, and it was for women only. A man who was seen with one was laughed at. If you were rich, you had a carriage. If you were poor, you got wet. So an umbrella told the world that you were neither. In London this was changed by one stubborn man. His name was Jonas Hanway. He'd travelled in Persia, and he'd seen umbrellas there, and from about 1750 he carried one through the streets of London for 30 years. Children threw rubbish at him. His worst enemies were the coachmen, because they earned most of their money in the rain. One of them even tried to run him over. But little by little, others followed him.
+L: Those early umbrellas were terrible. The frame was made of whalebone, and it cracked when it got dry. The cloth was cotton with oil on it, and it leaked, and it weighed as much as a small child. What changed everything was steel. In 1852 Samuel Fox, who had a factory near Sheffield, invented a very light frame made of steel. The story goes that he had a lot of wire left over, which had been made for ladies' skirts, and he was looking for something to do with it. Suddenly an umbrella was light, strong and cheap, and every clerk in London had one.
+L: The next big step was in 1928. A German called Hans Haupt had been injured in the war, and he walked with a stick. He couldn't carry a stick and a long umbrella at the same time. So he invented one that was short enough for his pocket. It's still the most common kind in the world.
+L: And since then? Not much, one has to say. The patent office in the United States has more than 3,000 patents for umbrellas, and they once had four people who did nothing else. There are umbrellas that you wear on your head, and umbrellas with windows. Hardly any of them have ever been sold. The exception's a Dutch one. A student who'd lost three umbrellas in a week designed one that isn't round. It's longer at the back, and it points into the wind like a bird. It doesn't turn inside out, even in a storm.
+L: There's a serious side to this. More than a billion umbrellas are thrown away every year. They contain enough metal to build 25 Eiffel Towers, and they can't be recycled, because nobody wants to take the cloth and the metal apart. So perhaps the best umbrella isn't the cleverest one. It's the one that you don't lose.
+== notes ONE WORD ONLY | The history of the umbrella
+## Origins
+- The first umbrellas protected people from the [[sun#"umbra" kölgə deməkdir: yağış üçün yox, günəş üçün.]]
+- In Assyria only the [[king#Yalnız kralın ixtiyarı var idi.]] could have one
+- The Chinese put oil and wax on [[paper#"putting oil and wax on the paper": beləcə yağışdan da qorudu.]] umbrellas
+## Europe
+- Jonas Hanway had seen umbrellas in [[Persia#"He'd travelled in Persia, and he'd seen umbrellas there".]]
+- Drivers hated him, because they earned more money in the [[rain@they earned most of their money in the rain#Fayton sürücüləri yağışda daha çox qazanırdı, çətir isə müştərini aparırdı. ~ Drivers = coachmen]]
+- Early frames made of whalebone [[cracked#Quruyanda çatlayırdı. Sızan isə parça idi: "it leaked". ~ broke = cracked]] easily
+- 1852: Samuel Fox used [[steel#Qadın ətəkləri üçün hazırlanmış məftil artıq qalmışdı.]], and umbrellas became light
+- 1928: Hans Haupt made one that fitted into a [[pocket#Əsa ilə uzun çətiri birlikdə daşıya bilmirdi. ~ fitted into = short enough for]]
+## Today
+- A new design from Holland is [[longer@It's longer at the back#Dəyirmi deyil, arxası uzundur, küləyə tərəf dönür.]] at the back and works well in the wind
+- Old umbrellas are not recycled, because it is hard to separate the metal and the [[cloth@nobody wants to take the cloth and the metal apart#"take the cloth and the metal apart". ~ separate = take apart]]
