@@ -157,8 +157,9 @@ function later(ms) { clearTimeout(timer); timer = setTimeout(() => { timer = 0; 
 
 /* a state that has a copy is joined with it, otherwise the copy is made from this device */
 export async function join(token) {
-  token = token.trim();
-  if (!/^(gh[pousr]_|github_pat_)\w{20,}$/.test(token)) throw new SyncError('token', 'Bu, GitHub koduna oxşamır. Kod ghp_ ilə başlayır.');
+  /* the whole link of the QR code may be pasted, too */
+  token = /(?:gh[pousr]_|github_pat_)\w{20,}/.exec(token)?.[0];
+  if (!token) throw new SyncError('token', 'Bu, GitHub koduna oxşamır. Kod ghp_ ilə başlayır.');
   const was = { ...link };
   Object.assign(link, { token, gist: '', ver: '', base: null, at: 0 });
   etag = ''; inbox = null; dirty = true;
