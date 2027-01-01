@@ -30,8 +30,6 @@ Sayt: https://adammammadov.github.io/BAND-7.5/
 
 GitHub Pages ilə işləyir: Settings, Pages, Deploy from a branch, `main` və `/ (root)`. Hər push-dan bir neçə dəqiqə sonra özü yenilənir.
 
-`move/` köhnə Vercel ünvanındakı kiçik səhifədir: cihazın son nəticələrini göndərir və yeni ünvanı açır. `vercel.json` Vercel-də yeni nüsxələrin yaranmasını dayandırır.
-
 Öz kompüterində:
 
 ```bash
