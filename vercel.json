@@ -3,5 +3,8 @@
   "framework": null,
   "installCommand": "",
   "buildCommand": "mkdir -p out/js && cp move/* out/ && cp js/sync.js js/store.js js/util.js out/js/",
-  "outputDirectory": "out"
+  "outputDirectory": "out",
+  "git": {
+    "deploymentEnabled": false
+  }
 }
